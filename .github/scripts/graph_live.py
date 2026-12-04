@@ -235,14 +235,14 @@ def main() -> int:
     # кнопка или run-now.txt в main — принудительно; пинок с ПК (ветка graph-kick) и расписание — по правилам ниже
     forced = ev == "workflow_dispatch" or (ev == "push" and os.environ.get("GITHUB_REF_NAME") == "main")
     server_age = age_min(lambda: load("health", k)["at"], now)
-    if not forced and server_age < SERVER_FRESH_MIN:
-        print(f"сервер выгружал {server_age:.0f} мин назад — он и обновляет сайт, API не трогаю (лимит Meta общий)")
+    missing = None if forced else hour_missing(net, users, now)
+    if not forced and server_age < SERVER_FRESH_MIN and missing == []:
+        print(f"сервер выгружал {server_age:.0f} мин назад, почасовой замер есть у всех страниц")
         return 0
     hour = now.strftime("%Y-%m-%dT%H")
     prev_bad = net.get("apiBad") if isinstance(net.get("apiBad"), dict) else {}
     bad = set(prev_bad.get("u") or []) if prev_bad.get("h") == hour else set()
     targets, partial = users, False
-    missing = None if forced else hour_missing(net, users, now)
     if missing is None and not forced:   # почасового графика нет — старое правило: не чаще раза в 50 мин
         api_age = age_min(lambda: net.get("apiAt"), now)
         if api_age < API_EVERY_MIN:

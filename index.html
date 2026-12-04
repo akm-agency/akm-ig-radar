@@ -2009,21 +2009,37 @@ function liveMount(total) {
 }
 /* ---------- по часам, 48 ч ---------- */
 // H: {start: "YYYY-MM-DDTHH:00", acc: {u: {f: [48], p: [48]}}}; f — подписчики (null — замера не было), p — постов в этот час
-function h48Slots(us) {
-  const H = S.extra?.hourly; if (!H) return null;
-  const A = us.map(u => H.acc?.[u]).filter(Boolean); if (!A.length) return null;
-  const t0 = Date.parse(H.start + ":00+03:00"), n = A[0].f.length;
-  return Array.from({ length: n }, (_, k) => {
+let hourlyBackup = {};
+function h48Slots(us, now = Date.now()) {
+  const H = S.extra?.hourly, A = H?.acc || {};
+  if (!us.length || (!H && !Object.keys(hourlyBackup).length)) return null;
+  const base = H ? Date.parse(H.start + ":00+03:00") : NaN;
+  const end = Math.floor(now / 36e5) * 36e5;
+  const key = t => new Date(t + 3 * 36e5).toISOString().slice(0, 13) + ":00";
+  const index = t => (t - base) / 36e5;
+  const count = (u, t, backup) => A[u]?.f?.[index(t)] ?? backup?.[u] ?? null;
+  return Array.from({length: 48}, (_, k) => {
+    const t = end - (47 - k) * 36e5, before = t - 36e5;
+    const backup = hourlyBackup[key(t)], previous = hourlyBackup[key(before)];
     let g = 0, m = 0, p = 0, f = 0, fn = 0;
-    for (const a of A) {
-      p += a.p[k] || 0;
-      if (a.f[k] != null) { f += a.f[k]; fn++; }
-      if (k && a.f[k] != null && a.f[k - 1] != null) { g += a.f[k] - a.f[k - 1]; m++; }
+    for (const u of us) {
+      const current = count(u, t, backup), prev = count(u, before, previous);
+      p += A[u]?.p?.[index(t)] || 0;
+      if (current != null) { f += current; fn++; }
+      if (current != null && prev != null) { g += current - prev; m++; }
     }
-    const t = t0 + k * 36e5;
     const ai = AIP.filter(x => us.includes(x.u) && x.ms >= t && x.ms < t + 36e5);
-    return { t, g: m ? g : null, m, p, f: fn === A.length ? f : null, ai };
+    return {t, g: m ? g : null, m, p, f: fn === us.length ? f : null, fn, total: us.length, ai};
   });
+}
+async function refreshHourlyBackup() {
+  if (!window.akmData) return;
+  try {
+    hourlyBackup = await akmData("hourly-observations.json");
+    if (S.M && $("netHourly")) renderBento();
+    const account = H48.get("accHourly");
+    if (account) h48For($("accHourly"), ...account);
+  } catch { /* the primary hourly series remains available */ }
 }
 // 13.11 (владелец: «ИИ-посты тут надо вообще выделять особо»): вышедшие посты конвейера ig_autopost — pulse/data/ai_posts.enc
 // (пульт контента кладёт при каждой сборке). Тот же ключ сайта. Нет файла — графики как раньше.
@@ -2039,7 +2055,7 @@ function h48For(el, us, opts = {}) { if (!el) return; H48.set(el.id, [us, opts])
 })();
 function h48(el, slots, { line = false } = {}) {
   if (!el) return;
-  if (!slots || slots.filter(s => s.g != null).length < 2) { el.innerHTML = `<div class="vp-empty">Почасовые замеры наших страниц идут круглосуточно — график заполнится после пары часов замеров.</div>`; return; }
+  if (!slots || !slots.some(s => s.fn > 0)) { el.innerHTML = `<div class="vp-empty">За последние 48 часов нет замеров числа подписчиков.</div>`; return; }
   const W = 860, L = line ? 76 : 56, R = 10, n = slots.length, bw = (W - L - R) / n;
   const LT = 10, LH = line ? 110 : 0, BT = LT + LH + (line ? 14 : 0), BH = line ? 64 : 120, PT = BT + BH + 8, H = PT + 30;
   const X = k => L + k * bw;
@@ -2069,7 +2085,10 @@ function h48(el, slots, { line = false } = {}) {
   // столбики прироста за час
   svg += `<line x1="${L}" x2="${W - R}" y1="${z}" y2="${z}" stroke="var(--line)"/><text x="${L - 8}" y="${BT + 9}" text-anchor="end" font-size="11" fill="var(--muted)">+${esc(compact(Math.max(...gs, 0)))}</text>`;
   slots.forEach((s, k) => {
-    if (s.g == null) return;
+    if (s.g == null || s.g === 0) {
+      if (s.fn) svg += `<circle cx="${X(k) + bw / 2}" cy="${z}" r="2.8" fill="${s.g === 0 ? "var(--ink)" : "var(--blue)"}"/>`;
+      return;
+    }
     const h = Math.max(2, Math.abs(s.g) * sc);
     svg += `<rect x="${X(k) + 1.5}" y="${s.g >= 0 ? z - h : z}" width="${Math.max(2, bw - 3)}" height="${h}" rx="2" fill="${s.g >= 0 ? "var(--up)" : "var(--down)"}" fill-opacity=".85"/>`;
   });
@@ -2082,19 +2101,20 @@ function h48(el, slots, { line = false } = {}) {
       + `<path d="M${cx},${PT - 5} l6,8 l-6,8 l-6,-8 z" fill="${AIC}" stroke="#fff" stroke-width="1.2"/>`; });
   // подсказки на весь столбец часа
   slots.forEach((s, k) => { const [h, d] = hh(s.t);
-    svg += `<rect x="${X(k)}" y="${LT}" width="${bw}" height="${PT + 8 - LT}" fill="transparent"><title>${d} ${String(h).padStart(2, "0")}:00${s.f != null ? " · подписчиков " + fmt(s.f) : ""}${s.g != null ? " · за час " + signed(s.g) : " · замера не было"}${s.m && s.m > 1 ? ` (${s.m} акк.)` : ""}${s.p ? " · постов: " + s.p : ""}${(s.ai || []).map(x => `\nИИ-пост @${esc(x.u)}: ${esc(x.h)}`).join("")}</title></rect>`; });
+    svg += `<rect x="${X(k)}" y="${LT}" width="${bw}" height="${PT + 8 - LT}" fill="transparent"><title>${d} ${String(h).padStart(2, "0")}:00${s.f != null ? " · подписчиков " + fmt(s.f) : ""}${s.fn ? ` · замер ${s.fn}/${s.total} акк.` : " · нет замеров в этот час"}${s.m ? ` · изменение ${signed(s.g)} по ${s.m}/${s.total} акк. с обоими замерами` : s.fn ? " · нет предыдущего замера для сравнения" : ""}${s.p ? " · постов: " + s.p : ""}${(s.ai || []).map(x => `\nИИ-пост @${esc(x.u)}: ${esc(x.h)}`).join("")}</title></rect>`; });
   const nAI = slots.reduce((n, s) => n + (s.ai?.length || 0), 0);
   el.innerHTML = `<svg class="h48" viewBox="0 0 ${W} ${H}" role="img" aria-label="Прирост по часам за 48 часов">${svg}</svg>
-    <div class="legend"><span><i style="background:var(--up)"></i>прирост за час</span><span><i style="background:var(--down)"></i>отток</span>${line ? `<span><i style="background:var(--blue)"></i>подписчики</span>` : ""}${line ? `<span><i style="background:var(--orange);border-radius:50%"></i>в этот час выходили посты</span>` : ""}${nAI ? `<span><i style="background:${AIC};transform:rotate(45deg);border-radius:2px"></i>наш ИИ-пост (${nAI})</span>` : ""}</div>
-    ${slots.some(s => s.ai?.length) ? `<div class="h48-ai">${slots.filter(s => s.ai?.length).flatMap(s => s.ai.map(x => { const [h, d] = hh(s.t); return `<a href="${esc(x.url || "#")}" target="_blank" rel="noopener"><b>${d} ${String(h).padStart(2, "0")}:${x.t.slice(14, 16)}</b> @${esc(x.u)} — ${esc(x.h)}${s.g != null ? ` <span>${line ? "канал" : "сетка"} ${signed(s.g)} за час</span>` : ""}</a>`; })).join("")}</div>` : ""}`;
+    <div class="legend"><span><i style="background:var(--blue);border-radius:50%"></i>замер без предыдущего часа</span><span><i style="background:var(--ink);border-radius:50%"></i>без изменений</span><span><i style="background:var(--up)"></i>прирост за час</span><span><i style="background:var(--down)"></i>отток</span>${line ? `<span><i style="background:var(--blue)"></i>подписчики</span>` : ""}${line ? `<span><i style="background:var(--orange);border-radius:50%"></i>в этот час выходили посты</span>` : ""}${nAI ? `<span><i style="background:${AIC};transform:rotate(45deg);border-radius:2px"></i>наш ИИ-пост (${nAI})</span>` : ""}</div>
+    ${slots.some(s => s.ai?.length) ? `<div class="h48-ai">${slots.filter(s => s.ai?.length).flatMap(s => s.ai.map(x => { const [h, d] = hh(s.t); return `<a href="${esc(x.url || "#")}" target="_blank" rel="noopener"><b>${d} ${String(h).padStart(2, "0")}:${x.t.slice(14, 16)}</b> @${esc(x.u)} — ${esc(x.h)}${s.g != null ? ` <span>${line ? "канал" : "сетка"} ${signed(s.g)} за час · ${s.m}/${s.total} акк. · совпадение по времени</span>` : ""}</a>`; })).join("")}</div>` : ""}`;
 }
 function hourlyTile() {
   const sl = h48Slots(S.M.accounts.map(a => a.u)); if (!sl) return "";
+  const measured = sl.slice(-24).filter(s => s.fn > 0).length;
   const last24 = sl.slice(-24).filter(s => s.g != null), sum = last24.reduce((t, s) => t + s.g, 0);
   const best = [...sl].filter(s => s.g != null).sort((a, b) => b.g - a.g)[0];
   const bh = best ? new Date(best.t + 3 * 36e5) : null;
-  return `<section class="t s12"><div class="lab">Прирост сетки по часам · 48 ч <span class="tag">замеры каждый час, круглосуточно</span></div>
-    <div class="sub" style="opacity:1">${last24.length ? `за последние сутки в часы замеров <b class="${cls(sum)}">${signed(sum)}</b> за ${last24.length} ${plu(last24.length, "час", "часа", "часов")}` : ""}${best ? ` · лучший час — <b>${String(bh.getUTCHours()).padStart(2, "0")}:00 ${String(bh.getUTCDate()).padStart(2, "0")}.${String(bh.getUTCMonth() + 1).padStart(2, "0")}</b> (${signed(best.g)})` : ""}</div>
+  return `<section class="t s12"><div class="lab">Прирост сетки по часам · 48 ч <span class="tag">МСК · замеры в ${measured}/24 ч · прирост в ${last24.length}/24 ч</span></div>
+    <div class="sub" style="opacity:1">${last24.length ? `сумма изменений по доступным аккаунтам <b class="${cls(sum)}">${signed(sum)}</b> за ${last24.length} ${plu(last24.length, "час", "часа", "часов")}` : ""}${best ? ` · максимум за 48 ч — <b>${String(bh.getUTCHours()).padStart(2, "0")}:00 ${String(bh.getUTCDate()).padStart(2, "0")}.${String(bh.getUTCMonth() + 1).padStart(2, "0")}</b> (${signed(best.g)} по ${best.m}/${best.total} акк.)` : ""}</div>
     <div id="netHourly"></div></section>`;
 }
 function renderBento() {
@@ -3559,6 +3579,8 @@ if (window.__PUBLIC_DATA) {
   if (D.aiUrl) { $("aiForm").classList.add("on"); $("aiSub").textContent = "Готовые разборы — карточками, или спросите своими словами."; }
   S.compLoading = !D.cdays;
   reveal();
+  refreshHourlyBackup();
+  setInterval(refreshHourlyBackup, 10 * 60 * 1000);
   loadCurated();
   // конкуренты — отдельный файл, догружается после показа страницы
   if (!D.cdays) akmData("comp.json").then(C => {
