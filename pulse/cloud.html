@@ -659,6 +659,7 @@ textarea{resize:vertical;min-height:76px}
       <button class="icon-btn" id="out" title="Выйти" aria-label="Выйти">⎋</button>
     </div>
   </header>
+  <div style="margin:8px 0 12px"><a class="btn go" id="cloud-review-index" href="https://github.com/akm-agency/akm-ig-cloud-ops/blob/main/review/index.md" target="_blank" rel="noopener">Новые карусели в облаке ↗</a></div>
   <main id="view" style="display:flex;flex-direction:column;gap:16px"></main>
   <p class="hint" id="meta" style="text-align:center"></p>
 </div>
@@ -676,14 +677,27 @@ textarea{resize:vertical;min-height:76px}
 <script>
 window.akmKey.then(() => window.akmData('pulse')).then(async D => {
 /* akm-cloud-publisher-v1 */
+/* pinned-cloud-ref */
 let cloudLoadError = false;
+let cloudRevision = "pulse-cloud";
+const cloudRawBase = "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/";
 try {
-  const cloudResponse = await fetch("https://raw.githubusercontent.com/akm-agency/akm-ig-radar/pulse-cloud/cards.enc?t=" + Date.now(), {cache:"no-store"});
+  const ref = await fetch("https://api.github.com/repos/akm-agency/akm-ig-radar/git/ref/heads/pulse-cloud?t=" + Date.now(), {cache:"no-store"});
+  if (ref.ok) {
+    const sha = (await ref.json())?.object?.sha;
+    if (/^[a-f0-9]{40}$/.test(sha || "")) cloudRevision = sha;
+  }
+} catch (error) { /* The ordinary branch URL remains available offline from the ref API. */ }
+try {
+  const cloudResponse = await fetch(cloudRawBase + cloudRevision + "/cards.enc?t=" + Date.now(), {cache:"no-store"});
   if (!cloudResponse.ok) throw new Error("HTTP " + cloudResponse.status);
   const cloudData = JSON.parse(new TextDecoder().decode(await window.akmOpen(new Uint8Array(await cloudResponse.arrayBuffer()))));
   const oldKeys = new Set((D.posts || []).map(p => p.key));
   for (const card of cloudData.posts) {
-    if (card.cloud && !oldKeys.has(card.key) && card.key.startsWith(card.account + "__cloud-")) D.posts.push(card);
+    if (card.cloud && !oldKeys.has(card.key) && card.key.startsWith(card.account + "__cloud-")) {
+      card.slides = card.slides.map(p => p.replace(cloudRawBase + "pulse-cloud/", cloudRawBase + cloudRevision + "/"));
+      D.posts.push(card);
+    }
   }
 } catch (error) { cloudLoadError = true; }
 const knownAccounts = new Set((D.accounts || []).map(a => a.name));
@@ -1464,7 +1478,7 @@ function imgBlock(p) {
 }
 
 /* ---------- экран «Заливка»: ручные каналы без API — заливщик скачивает слайды, копирует подпись, отмечает «залито» ---------- */
-const FILES_RAW = p => p.startsWith('cloud:') ? `https://raw.githubusercontent.com/${REPO}/pulse-cloud/${p.slice(6)}` : `https://raw.githubusercontent.com/${REPO}/pulse-files/${p}`;
+const FILES_RAW = p => p.startsWith('cloud:') ? `https://raw.githubusercontent.com/${REPO}/${cloudRevision}/${p.slice(6)}` : `https://raw.githubusercontent.com/${REPO}/pulse-files/${p}`;
 async function fullBlob(path) {
   const r = await fetch(FILES_RAW(path), {cache: "force-cache"}); if (!r.ok) throw new Error("HTTP " + r.status);
   return new Blob([await window.akmOpen(new Uint8Array(await r.arrayBuffer()))], {type: "image/jpeg"});
