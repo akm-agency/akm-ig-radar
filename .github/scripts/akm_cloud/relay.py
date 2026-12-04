@@ -38,6 +38,12 @@ class NoRedirect(urllib.request.HTTPRedirectHandler):
         return None
 
 
+class SiteHTTPError(RuntimeError):
+    def __init__(self, status):
+        self.status = status
+        super().__init__(f"Private Site returned HTTP {status}")
+
+
 class Site:
     def __init__(self, origin, bearer):
         if origin.rstrip("/") != SITE or not bearer or any(c.isspace() for c in bearer):
@@ -45,26 +51,54 @@ class Site:
         self.bearer = bearer
 
     def get(self, path, limit, missing_ok=False):
-        if not (path in {"/api/hours","/api/export/manifest.json"} or
-                path.startswith("/api/export/") and (FRAME.fullmatch(path[12:]) or
-                re.fullmatch(r"snapshots/[0-9a-f]{64}\.enc",path[12:]))):
-            raise ValueError("Unexpected private Site path")
-        req = urllib.request.Request(SITE + path, headers={
+        return self._read("GET",path,limit,45,missing_ok)
+
+    def tick(self):
+        return json.loads(self._read("POST","/api/tick",16384,180))
+
+    def _read(self, method, path, limit, timeout, missing_ok=False):
+        read_path = path in {"/api/hours","/api/export/manifest.json"} or (
+            path.startswith("/api/export/") and (FRAME.fullmatch(path[12:]) or
+            re.fullmatch(r"snapshots/[0-9a-f]{64}\.enc",path[12:])))
+        if not (method == "GET" and read_path or method == "POST" and path == "/api/tick"):
+            raise ValueError("Unexpected private Site path or method")
+        req = urllib.request.Request(SITE + path,method=method,data=b"" if method == "POST" else None,headers={
             "OAI-Sites-Authorization":"Bearer " + self.bearer, "Cache-Control":"no-cache",
             "User-Agent":"akm-radar-relay",
         })
         try:
-            with urllib.request.build_opener(NoRedirect()).open(req,timeout=45) as resp:
+            with urllib.request.build_opener(NoRedirect()).open(req,timeout=timeout) as resp:
                 result = resp.read(limit + 1)
         except urllib.error.HTTPError as exc:
+            exc.close()
             if exc.code == 404 and missing_ok:
                 return None
-            raise RuntimeError(f"Private Site returned HTTP {exc.code}") from None
+            raise SiteHTTPError(exc.code) from None
         except OSError:
             raise RuntimeError("Private Site unavailable") from None
         if len(result) > limit:
             raise ValueError("Site response exceeds size limit")
         return result
+
+
+def backup_tick(site):
+    """The public relay exports previously observed hours even if a new tick fails."""
+    try:
+        report = site.tick()
+        hour = report.get("hour_msk")
+        counts = [report.get(key) for key in ("measured","expected","unavailable_110")]
+        if not isinstance(hour,str) or not HOUR.fullmatch(hour) or not all(type(n) is int and 0 <= n <= 38 for n in counts):
+            raise ValueError("Invalid tick status")
+        result = "deferred" if report.get("state") == "deferred" else (report.get("last") or {}).get("state")
+        states = {"complete","partial","deferred","transport","meta_quota","no_verified_network_route"}
+        if result not in states:
+            raise ValueError("Unknown tick state")
+        attempted = (report.get("last") or {}).get("attempted")
+        attempted = attempted if result != "deferred" and type(attempted) is int and 0 <= attempted <= 38 else 0
+        print(f"Backup follower tick: {result}; hour {hour} MSK, measured {counts[0]}/{counts[1]}, unavailable 110: {counts[2]}, attempted: {attempted}",flush=True)
+    except Exception as exc:
+        reason = f"HTTP {exc.status}" if isinstance(exc,SiteHTTPError) else type(exc).__name__
+        print(f"::warning::Backup follower tick unavailable ({reason}). Continuing export of existing hours and cards.",flush=True)
 
 
 def index_manifest(data):
@@ -228,6 +262,7 @@ def main():
     except (FileNotFoundError,ValueError):
         cache = {}
     errors = []
+    backup_tick(site)
     try:
         public_cloud(radar,site,cache)
         cache_file.parent.mkdir(parents=True,exist_ok=True)

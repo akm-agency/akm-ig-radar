@@ -27,7 +27,7 @@ jobs:
           path: ${{ runner.temp }}/radar-hash-cache
           key: radar-ciphertext-v1-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: radar-ciphertext-v1-
-      - name: Merge measured hours and encrypted posts
+      - name: Run backup follower tick and export measured hours and encrypted posts
         env:
           SITE_URL: ${{ vars.SITE_URL || 'https://akm-cloud-clock.divineguild.chatgpt.site' }}
           SITE_BEARER: ${{ secrets.SITE_BEARER }}
