@@ -1,0 +1,51 @@
+name: AKM cloud relay
+on:
+  schedule:
+    - cron: "13,43 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [cloud-clock, main]
+    paths: [".github/cloud-clock.json"]
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: akm-radar-cloud-relay
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          fetch-depth: 1
+          sparse-checkout: .github/scripts/akm_cloud
+      - uses: actions/cache@v4
+        with:
+          path: ${{ runner.temp }}/radar-hash-cache
+          key: radar-ciphertext-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: radar-ciphertext-v1-
+      - name: Merge measured hours and encrypted posts
+        env:
+          SITE_URL: ${{ vars.SITE_URL || 'https://akm-cloud-clock.divineguild.chatgpt.site' }}
+          SITE_BEARER: ${{ secrets.SITE_BEARER }}
+          AKM_SITE_PIN: ${{ secrets.AKM_SITE_PIN }}
+        run: |
+          git config user.name "AKM Radar relay"
+          git config user.email "akm-radar-relay@users.noreply.github.com"
+          python .github/scripts/akm_cloud/relay.py
+      - name: Request Pages build for the updated branch
+        if: always() && !cancelled()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          latest=$(gh api repos/akm-agency/akm-ig-radar/pages/builds/latest)
+          head=$(git ls-remote origin refs/heads/main | cut -f1)
+          previous=$(jq -r .commit <<< "$latest")
+          phase=$(jq -r .status <<< "$latest")
+          if [[ "$head" != "$previous" || "$phase" == "errored" ]]; then
+            gh api -X POST repos/akm-agency/akm-ig-radar/pages/builds --silent
+          fi
