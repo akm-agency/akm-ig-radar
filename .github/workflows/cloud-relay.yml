@@ -21,16 +21,10 @@ jobs:
         with:
           ref: main
           fetch-depth: 1
-          sparse-checkout: .github/scripts/akm_cloud
-      - uses: actions/cache@v4
-        with:
-          path: ${{ runner.temp }}/radar-hash-cache
-          key: radar-ciphertext-v1-${{ github.run_id }}-${{ github.run_attempt }}
-          restore-keys: radar-ciphertext-v1-
-      - name: Run backup follower tick and export measured hours and encrypted posts
+          sparse-checkout: .github/scripts
+      - name: Preserve Graph observations and measure missing followers
         env:
-          SITE_URL: ${{ vars.SITE_URL || 'https://akm-cloud-clock.divineguild.chatgpt.site' }}
-          SITE_BEARER: ${{ secrets.SITE_BEARER }}
+          GRAPH_TOKENS: ${{ secrets.GRAPH_TOKENS }}
           AKM_SITE_PIN: ${{ secrets.AKM_SITE_PIN }}
         run: |
           git config user.name "AKM Radar relay"
