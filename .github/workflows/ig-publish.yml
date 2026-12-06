@@ -25,7 +25,6 @@ jobs:
         env:
           GRAPH_TOKENS: ${{ secrets.GRAPH_TOKENS }}
           IG_TOKENS: ${{ secrets.IG_TOKENS }}
-          ALL_SECRETS: ${{ toJSON(secrets) }}
         run: |
           git config user.name "AKM publisher"; git config user.email "akm-publisher@users.noreply.github.com"
           end=$(( $(date +%s) + 330*60 ))
