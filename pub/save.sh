@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# Перезапуск цепочки с ноутбука: в pub/restart.txt пишется id запуска, который надо сменить (новый код workflow/секреты).
+if [ "$(tr -d '[:space:]' < pub/restart.txt 2>/dev/null)" = "$GITHUB_RUN_ID" ]; then echo "перезапуск по restart.txt"; kill "$PPID"; exit 0; fi
 # Сохраняет статусы облака в main, не теряя строк, дописанных ноутбуком.
 cp pub/schedule.json /tmp/s.json; cp pub/cloud_status.json /tmp/c.json
 for i in 1 2 3 4 5 6; do

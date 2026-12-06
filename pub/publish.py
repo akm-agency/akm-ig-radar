@@ -11,6 +11,11 @@ MSK = timezone(timedelta(hours=3))
 LATE = timedelta(minutes=90)
 SCHED, STATUS = "pub/schedule.json", "pub/cloud_status.json"
 TOKS = [t for t in re.split(r"[,\s]+", os.environ.get("GRAPH_TOKENS", "") + " " + os.environ.get("IG_TOKENS", "")) if t.strip()]
+try:   # токены из любого секрета репозитория (имя секрета не важно): значения вида EAA…/IG…
+    for v in json.loads(os.environ.get("ALL_SECRETS") or "{}").values():
+        TOKS += [t for t in re.split(r"[,\s;\"'=]+", str(v)) if re.fullmatch(r"(EAA|IG)[A-Za-z0-9_-]{60,}", t)]
+except ValueError:
+    pass
 TOKS = list(dict.fromkeys(TOKS))
 
 
