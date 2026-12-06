@@ -1,0 +1,20 @@
+name: IG publish probe
+on:
+  push:
+    branches: [main]
+    paths: ["pub/probe.txt"]
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with: {ref: main, fetch-depth: 1, sparse-checkout: pub}
+      - env: {GRAPH_TOKENS: "${{ secrets.GRAPH_TOKENS }}"}
+        run: |
+          python pub/probe.py
+          git config user.name "AKM publisher"; git config user.email "akm-publisher@users.noreply.github.com"
+          git add --sparse pub/probe_result.json; git commit -qm "probe result"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
