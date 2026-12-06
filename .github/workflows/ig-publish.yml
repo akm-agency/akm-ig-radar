@@ -1,0 +1,49 @@
+name: IG publish (cloud)
+on:
+  schedule:
+    - cron: "3,13,23,33,43,53 * * * *"
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ["pub/kick.txt"]
+permissions:
+  contents: write
+concurrency:
+  group: akm-ig-publish
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v5
+        with: {ref: main, fetch-depth: 1, sparse-checkout: pub}
+      - name: Publish due carousels
+        env:
+          GRAPH_TOKENS: ${{ secrets.GRAPH_TOKENS }}
+          IG_TOKENS: ${{ secrets.IG_TOKENS }}
+        run: python pub/publish.py
+      - name: Save schedule and heartbeat
+        if: always()
+        run: |
+          git config user.name "AKM publisher"; git config user.email "akm-publisher@users.noreply.github.com"
+          cp pub/schedule.json /tmp/s.json; cp pub/cloud_status.json /tmp/c.json
+          for i in 1 2 3 4 5 6; do
+            git fetch -q --depth=1 origin main && git reset -q --hard origin/main
+            python - <<'PY'
+          import json
+          mine = {r["key"]: r for r in json.load(open("/tmp/s.json", encoding="utf-8"))}
+          cur = json.load(open("pub/schedule.json", encoding="utf-8"))
+          keys = {r["key"] for r in cur}
+          out = []
+          for r in cur:   # новые строки с ноутбука сохраняем, статусы облака переносим
+              m = mine.get(r["key"])
+              out.append(m if m and m != r and r.get("status") == "scheduled" and r.get("slot_msk") == m.get("slot_msk") else r)
+          json.dump(out, open("pub/schedule.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+          PY
+            cp /tmp/c.json pub/cloud_status.json
+            git add --sparse pub/schedule.json pub/cloud_status.json
+            git diff --cached --quiet && break
+            git commit -qm "IG publish: статус" && git push -q origin HEAD:main && break
+            sleep 7
+          done
