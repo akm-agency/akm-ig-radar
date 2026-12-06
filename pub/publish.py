@@ -75,13 +75,14 @@ def wait_ready(cid, tok):
 def publish(row, tok):
     ig, cap = row["ig_id"], row["caption"]
     now = datetime.now(timezone.utc)
-    for it in call("GET", f"{ig}/media", tok, fields="caption,timestamp,permalink", limit=10).get("data", []):
+    for it in call("GET", f"{ig}/media", tok, fields="caption,timestamp,permalink,media_product_type", limit=10).get("data", []):
         if (it.get("caption") or "")[:120].strip() == cap[:120].strip():
             row.update(status="published", permalink=it.get("permalink"), note="найден в ленте (уже вышел)")
             return
         ts = datetime.strptime(it["timestamp"][:19], "%Y-%m-%dT%H:%M:%S").replace(tzinfo=timezone.utc)
-        if now - ts < timedelta(hours=3) - timedelta(minutes=5):
-            row["note"] = f"облако: последний пост {int((now - ts).total_seconds() // 60)} мин назад — жду 3 ч"
+        gap = timedelta(hours=1) if it.get("media_product_type") == "REELS" else timedelta(hours=2) - timedelta(minutes=5)
+        if now - ts < gap:   # 06.12: карусель — 2 ч, рилс сети — 1 ч (3 поста за ночь между рилсами)
+            row["note"] = f"облако: последний пост {int((now - ts).total_seconds() // 60)} мин назад — жду"
             return "wait"
     kids = []
     for u in row["urls"]:
