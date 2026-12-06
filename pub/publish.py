@@ -80,7 +80,7 @@ def publish(row, tok):
             row.update(status="published", permalink=it.get("permalink"), note="найден в ленте (уже вышел)")
             return
         ts = datetime.strptime(it["timestamp"][:19], "%Y-%m-%dT%H:%M:%S").replace(tzinfo=timezone.utc)
-        gap = timedelta(hours=1) if it.get("media_product_type") == "REELS" else timedelta(hours=2) - timedelta(minutes=5)
+        gap = timedelta(minutes=15) if it.get("media_product_type") == "REELS" else timedelta(hours=2) - timedelta(minutes=5)
         if now - ts < gap:   # 06.12: карусель — 2 ч, рилс сети — 1 ч (3 поста за ночь между рилсами)
             row["note"] = f"облако: последний пост {int((now - ts).total_seconds() // 60)} мин назад — жду"
             return "wait"
