@@ -16,6 +16,7 @@ try:   # токены из любого секрета репозитория (�
         TOKS += [t for t in re.split(r"[,\s;\"'=]+", str(v)) if re.fullmatch(r"(EAA|IG)[A-Za-z0-9_-]{60,}", t)]
 except ValueError:
     pass
+TOKS = [p for t in TOKS for p in (re.findall(r"EAA[A-Za-z0-9_-]+?(?=EAA|$)", t) if t.startswith("EAA") else [t])]   # 07.12: токены, вставленные подряд без пробела
 TOKS = list(dict.fromkeys(TOKS))
 
 
