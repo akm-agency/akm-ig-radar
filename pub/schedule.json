@@ -3462,7 +3462,7 @@
   "key": "a8-rockclimbe-1020",
   "account": "rockclimbermoments",
   "ig_id": "17841467091406351",
-  "slot_msk": "2026-12-10 20:05",
+  "slot_msk": "2026-12-10 05:05",
   "status": "scheduled",
   "caption": "Every record has a breaking point.\n\nWhen Alex Honnold and Tommy Caldwell targeted the sub-two-hour mark on El Capitan's Nose route, sports scientists warned that human grip endurance had a hard ceiling. Running 3,000 feet of vertical granite in under 120 minutes meant sustaining maximum anaerobic output without dropping a single piece of gear.\n\nWould you risk your safety for a speed record on El Capitan?\n\nFollow → @rockclimbermoments",
   "urls": [
@@ -3983,6 +3983,24 @@
    "https://akm-agency.github.io/akm-ig-radar/m/n1206/a8-rocksfalls-1122/06.jpg",
    "https://akm-agency.github.io/akm-ig-radar/m/n1206/a8-rocksfalls-1122/07.jpg",
    "https://akm-agency.github.io/akm-ig-radar/m/n1206/a8-rocksfalls-1122/08.jpg"
+  ]
+ },
+ {
+  "key": "a8-djtransiti-1019",
+  "account": "djtransitionsworlds",
+  "ig_id": "17841472232283282",
+  "slot_msk": "2026-12-10 03:05",
+  "status": "scheduled",
+  "caption": "Nobody expects a five-hour back-to-back stretch to feel tighter than a one-hour headliner slot.\n\nWhen two or three DJs trade records in real time, the room stops waiting for a single drop and locks into the swap itself. From Madison Square Garden in 2023 to Space Ibiza in 2016, shared late-night energy turns a crowd of strangers into one pulse.\n\nWhich pairing would you pull your wingman or partner to the front for first?\n\nFollow → @djtransitionsworlds",
+  "urls": [
+   "https://akm-agency.github.io/akm-ig-radar/m/n1206/a8-djtransiti-1019/01.jpg",
+   "https://akm-agency.github.io/akm-ig-radar/m/n1206/a8-djtransiti-1019/02.jpg",
+   "https://akm-agency.github.io/akm-ig-radar/m/n1206/a8-djtransiti-1019/03.jpg",
+   "https://akm-agency.github.io/akm-ig-radar/m/n1206/a8-djtransiti-1019/04.jpg",
+   "https://akm-agency.github.io/akm-ig-radar/m/n1206/a8-djtransiti-1019/05.jpg",
+   "https://akm-agency.github.io/akm-ig-radar/m/n1206/a8-djtransiti-1019/06.jpg",
+   "https://akm-agency.github.io/akm-ig-radar/m/n1206/a8-djtransiti-1019/07.jpg",
+   "https://akm-agency.github.io/akm-ig-radar/m/n1206/a8-djtransiti-1019/08.jpg"
   ]
  }
 ]
