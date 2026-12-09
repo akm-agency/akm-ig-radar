@@ -2924,7 +2924,7 @@
   "account": "wrestlingmomentsus",
   "ig_id": "17841465833617199",
   "slot_msk": "2026-12-09 22:05",
-  "status": "scheduled",
+  "status": "failed",
   "caption": "Some rules were simply too wild for television.\n\nFrom vicious guard dogs that ignored wrestlers to hidden bamboo structures that blocked every camera angle, management pulled these match stipulations immediately after one chaotic night.\n\nWhich of these banned gimmick matches would you actually bring back to television?\n\nFollow → @wrestlingmomentsus",
   "urls": [
    "https://akm-agency.github.io/akm-ig-radar/m/n1206/a8-wrestlingm-0922/01.jpg",
@@ -2936,7 +2936,7 @@
    "https://akm-agency.github.io/akm-ig-radar/m/n1206/a8-wrestlingm-0922/07.jpg",
    "https://akm-agency.github.io/akm-ig-radar/m/n1206/a8-wrestlingm-0922/08.jpg"
   ],
-  "errors": 2,
+  "errors": 3,
   "error": "GErr: 4/None: (#4) Application request limit reached"
  },
  {
@@ -3284,7 +3284,7 @@
   "account": "rockclimbermoments",
   "ig_id": "17841467091406351",
   "slot_msk": "2026-12-09 22:05",
-  "status": "scheduled",
+  "status": "failed",
   "caption": "In 1982, 17-year-old climber Hugh Herr lost both legs below the knee after getting trapped in a Mount Washington blizzard.\n\nDoctors said his climbing days were over. Instead, Herr realized human legs were actually inefficient for vertical rock: muscles burn out, calves pump, and feet slide.\n\nHe engineered custom titanium prosthetics with tiny foot profiles and zero muscle fatigue. Without calf pump or foot flex, he began sending 5.13 routes—harder than anything he climbed before his accident.\n\nToday, Herr leads the Biomechatronics group at MIT, designing neural prosthetics that reconnect directly to human nerves.\n\nWould you trust engineered limbs over human biology on a wall?\n\nFollow → @rockclimbermoments",
   "urls": [
    "https://akm-agency.github.io/akm-ig-radar/m/n1206/a8-rockclimbe-0922/01.jpg",
@@ -3296,7 +3296,7 @@
    "https://akm-agency.github.io/akm-ig-radar/m/n1206/a8-rockclimbe-0922/07.jpg",
    "https://akm-agency.github.io/akm-ig-radar/m/n1206/a8-rockclimbe-0922/08.jpg"
   ],
-  "errors": 2,
+  "errors": 3,
   "error": "GErr: 4/None: (#4) Application request limit reached"
  },
  {
