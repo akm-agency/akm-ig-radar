@@ -1,15 +1,15 @@
 {
- "at": "2026-12-11T17:20+00:00",
- "competitors_seen": 13,
+ "at": "2026-12-11T18:52+00:00",
+ "competitors_seen": 40,
  "competitors": 103,
- "graph_calls": 20,
- "usage_pct": 75,
- "app_usage": 75,
+ "graph_calls": 50,
+ "usage_pct": 69,
+ "app_usage": 69,
  "buc_usage": {},
  "senders": 6,
- "trends": 23,
- "news": 110,
- "new": 13,
+ "trends": 30,
+ "news": 120,
+ "new": 17,
  "errors": [
   "@astrology: 110: Invalid user id",
   "@bloodydisgusting: 110: Invalid user id",
@@ -18,6 +18,8 @@
   "@djmag: 110: Invalid user id",
   "@foodinsider: 110: Invalid user id",
   "@horror: 110: Invalid user id",
-  "конкуренты: остановлено на 20/103 — лимит приложения 75%"
+  "@nowthisnews: 110: Invalid user id",
+  "@punchdrink: 110: Invalid user id",
+  "@wrestlingnews: 110: Invalid user id"
  ]
 }
