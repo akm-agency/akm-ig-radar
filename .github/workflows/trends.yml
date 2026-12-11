@@ -35,14 +35,14 @@ jobs:
             git fetch -q --depth=1 origin main && git reset -q --hard origin/main
             python pub/trends.py || true
             for i in 1 2 3 4; do
-              git add pub/trends.json pub/trends_status.json 2>/dev/null
+              git add pub/trends.json pub/trends_status.json pub/trends_senders.json 2>/dev/null
               git diff --cached --quiet && break
               git commit -q -m "IG trends: $(TZ=Europe/Moscow date +'%d.%m %H:%M')"
               git push -q origin HEAD:main && break
               # main двигают публикатор и пульт — берём свежий и переносим наши два файла
-              cp pub/trends.json /tmp/t.json 2>/dev/null; cp pub/trends_status.json /tmp/s.json 2>/dev/null
+              cp pub/trends.json /tmp/t.json; cp pub/trends_status.json /tmp/s.json; cp pub/trends_senders.json /tmp/g.json
               git fetch -q --depth=1 origin main && git reset -q --hard origin/main
-              cp /tmp/t.json pub/trends.json 2>/dev/null; cp /tmp/s.json pub/trends_status.json 2>/dev/null
+              cp /tmp/t.json pub/trends.json; cp /tmp/s.json pub/trends_status.json; cp /tmp/g.json pub/trends_senders.json
               sleep 5
             done
             left=$(( end - $(date +%s) )); [ $left -gt 5400 ] && left=5400; [ $left -gt 0 ] && sleep $left || true

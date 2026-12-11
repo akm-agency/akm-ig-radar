@@ -37,7 +37,9 @@ UTC = timezone.utc
 OUT, STATUS = HERE / "trends.json", HERE / "trends_status.json"
 KEEP_H = 36
 TREND_X = 3.0
-USAGE_STOP = 60          # % лимита приложения Meta: дальше не идём — лимит общий с публикатором и graph-live (у него стоп 70)
+USAGE_STOP = 75          # % лимита приложения Meta (11.12: фон graph-live держит 65–66%); выше — стоп, запас публикатору
+PER_RUN = 50             # конкурентов за прогон: все нишевые + часть общих по кругу (раз в 90 мин ≈ 35 вызовов в час)
+BUC_STOP = 60            # % лимита страницы-отправителя (business use case) — она же публикует свои посты
 NEWS_PER_PAGE = 4
 TRENDS_PER_PAGE = 4
 
@@ -53,7 +55,7 @@ class Stop(Exception):
     pass
 
 
-def gget(path, tok, **p):
+def gget(path, tok, ig=None, **p):
     if USAGE[0] >= USAGE_STOP:
         raise Stop(f"лимит приложения {USAGE[0]}%")
     p["access_token"] = tok
@@ -61,11 +63,11 @@ def gget(path, tok, **p):
     try:
         with urllib.request.urlopen(url, timeout=40) as r:
             CALLS[0] += 1
-            _usage(r.headers)
+            _usage(r.headers, ig)
             return json.load(r)
     except urllib.error.HTTPError as e:
         CALLS[0] += 1
-        _usage(e.headers)
+        _usage(e.headers, ig)
         try:
             err = json.load(e).get("error", {})
             return {"error": f"{err.get('code', e.code)}: {str(err.get('message', ''))[:120]}"}
@@ -75,30 +77,54 @@ def gget(path, tok, **p):
         return {"error": type(e).__name__}
 
 
-def _usage(h):
+BUC = {}      # ig отправителя → % его лимита (x-business-use-case-usage)
+
+
+def _usage(h, ig=None):
     keys = ("call_count", "total_cputime", "total_time")
     try:
-        vals = [int(json.loads(h.get("x-app-usage") or "{}").get(k, 0)) for k in keys]
-        for items in json.loads(h.get("x-business-use-case-usage") or "{}").values():
-            vals += [int(x.get(k, 0)) for x in items for k in keys]
-        USAGE[0] = max(vals or [0])
+        app = [int(json.loads(h.get("x-app-usage") or "{}").get(k, 0)) for k in keys]
+        buc = [int(x.get(k, 0)) for items in json.loads(h.get("x-business-use-case-usage") or "{}").values() for x in items for k in keys]
+        USAGE[0] = max(app or [0])
+        APP[0] = USAGE[0]
+        if ig and buc:
+            BUC[ig] = max(buc)
     except Exception:
         pass
 
 
+APP = [0]
+SND = []
+
+
+SENDERS = HERE / "trends_senders.json"    # ig → sha256(токена)[:10]: пробы токенов дороги (11.12: 47–56 вызовов), делаем их раз
+
+
+def th(t):
+    return hashlib.sha256(t.encode()).hexdigest()[:10]
+
+
 def senders():
-    """(ig_id, токен) наших страниц, с которых проходит business_discovery — запросы раскладываются по ним по кругу."""
+    """(ig_id, токен) наших страниц для business_discovery."""
     ids = json.loads((HERE / "igids.json").read_text(encoding="utf-8"))
-    out = []
-    for acc, ig in ids.items():
-        for t in TOKS:
-            r = gget(ig, t, fields="username")
-            if r.get("username"):
-                out.append((ig, t))
+    by = {th(t): t for t in TOKS}
+    cache = json.loads(SENDERS.read_text(encoding="utf-8")) if SENDERS.exists() else {}
+    out = [(ig, by[h]) for ig, h in cache.items() if h in by]
+    if len(out) >= 4:
+        return out
+    found = {}
+    for t in TOKS:
+        for acc, ig in sorted(ids.items()):
+            if ig in found:
+                continue
+            if gget(ig, t, fields="id").get("id"):
+                found[ig] = th(t)
                 break
-        if len(out) >= 6:
+        if len(found) >= 6:
             break
-    return out
+    if found and found != cache:
+        SENDERS.write_text(json.dumps(found, indent=1), encoding="utf-8")
+    return [(ig, by[h]) for ig, h in found.items()]
 
 
 def ts(s):
@@ -138,15 +164,25 @@ def assign(cover, caption, pages, niche_of=None):
 def competitor_trends(src, now):
     comps = src["competitors"]
     snd = senders()
+    SND.extend(snd)
     if not snd:
         ERR.append("нет токена с business_discovery")
         return [], 0
     found, seen_ok = [], 0
     fields = ("followers_count,media.limit(30){id,caption,like_count,comments_count,timestamp,permalink,media_product_type,media_type}")
-    for i, (u, meta) in enumerate(sorted(comps.items())):
-        ig, tok = snd[i % len(snd)]
+    niche = sorted(kv for kv in comps.items() if kv[1].get("group") == "Ниша")        # нишевые — каждый прогон
+    gen = sorted(kv for kv in comps.items() if kv[1].get("group") != "Ниша")          # общие — по кругу, без состояния: по номеру полуторачасия
+    k = max(0, PER_RUN - len(niche))
+    off = (int(now.timestamp() // 5400) * k) % max(1, len(gen))
+    order = niche + (gen[off:] + gen[:off])[:k]
+    for i, (u, meta) in enumerate(order):
+        free = [x for x in snd if BUC.get(x[0], 0) < BUC_STOP]
+        if not free:
+            ERR.append(f"конкуренты: остановлено на {i}/{len(comps)} — лимит страниц-отправителей {max(BUC.values())}%")
+            break
+        ig, tok = free[i % len(free)]
         try:
-            r = gget(ig, tok, fields=f"business_discovery.username({u}){{{fields}}}")
+            r = gget(ig, tok, ig=ig, fields=f"business_discovery.username({u}){{{fields}}}")
         except Stop as e:
             ERR.append(f"конкуренты: остановлено на {i}/{len(comps)} — {e}")
             break
@@ -195,12 +231,17 @@ def competitor_trends(src, now):
 
 def gnews(q):
     url = "https://news.google.com/rss/search?" + urllib.parse.urlencode({"q": q + " when:1d", "hl": "en-US", "gl": "US", "ceid": "US:en"})
-    try:
-        with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (akm-trends)"}), timeout=30) as r:
-            root = ET.fromstring(r.read())
-    except Exception as e:
-        ERR.append(f"news «{q}»: {type(e).__name__}")
-        return []
+    root = None
+    for n in range(3):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (akm-trends)"}), timeout=30) as r:
+                root = ET.fromstring(r.read())
+            break
+        except Exception as e:
+            if n == 2:
+                ERR.append(f"news «{q}»: {type(e).__name__} {getattr(e, 'code', '')}")
+                return []
+            time.sleep(5 * (n + 1))
     out = []
     for it in root.iter("item"):
         title = (it.findtext("title") or "").strip()
@@ -234,7 +275,7 @@ def news(src, now):
                 if all(x["url"] != n["url"] for x in c["items"]):
                     c["items"].append(n)
                 c["pages"].add(acc)
-            time.sleep(0.5)
+            time.sleep(1.5)
     out = []
     for c in clusters:
         lead = max(c["items"], key=lambda x: (len(x["title"]) < 140, x["at"]))
@@ -291,7 +332,7 @@ def main():
     sig = lambda L: sorted((x["id"], tuple(sorted(x["accounts"]))) for x in L)
     changed = sig(res) != sig(old)
     st = {"at": now.isoformat(timespec="minutes"), "competitors_seen": ok, "competitors": len(src["competitors"]),
-          "graph_calls": CALLS[0], "usage_pct": USAGE[0], "trends": sum(x["kind"] == "trend" for x in res),
+          "graph_calls": CALLS[0], "usage_pct": USAGE[0], "app_usage": APP[0], "buc_usage": BUC, "senders": len(SND), "trends": sum(x["kind"] == "trend" for x in res),
           "news": sum(x["kind"] == "news" for x in res), "new": len(ids - set(prev)), "errors": ERR[:25]}
     old_st = json.loads(STATUS.read_text(encoding="utf-8")) if STATUS.exists() else {}
     if changed:
