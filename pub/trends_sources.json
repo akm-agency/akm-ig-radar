@@ -1,0 +1,1408 @@
+{
+ "built": "2026-12-11T10:53",
+ "groups": {
+  "djtransitionsworlds": [
+   "Интертеймент",
+   "Крупные"
+  ],
+  "americanfootballfights": [
+   "Мужское",
+   "Крупные",
+   "Интертеймент",
+   "Еда и здоровье"
+  ],
+  "rockclimbermoments": [
+   "Крупные",
+   "Мужское",
+   "Интертеймент"
+  ],
+  "womandrivings": [
+   "Интертеймент",
+   "Мужское",
+   "Крупные"
+  ],
+  "coverededit": [
+   "Интертеймент",
+   "Фильмы",
+   "Крупные"
+  ],
+  "privatehoroscope": [
+   "Гороскоп",
+   "Женское"
+  ],
+  "spottedhollywood": [
+   "Интертеймент",
+   "Фильмы",
+   "Крупные"
+  ],
+  "rocksfalls": [
+   "Крупные",
+   "Интертеймент",
+   "Еда и здоровье",
+   "Мужское",
+   "Крипи"
+  ],
+  "dangerconstruction": [
+   "Крупные",
+   "Мужское",
+   "Интертеймент"
+  ],
+  "basketballmomentsus": [
+   "Мужское",
+   "Интертеймент",
+   "Крупные"
+  ],
+  "wrestlingmomentsus": [
+   "Мужское",
+   "Интертеймент",
+   "Крупные"
+  ],
+  "foodservicecrash": [
+   "Еда и здоровье",
+   "Интертеймент",
+   "Крупные"
+  ],
+  "firstandlastdrink": [
+   "Еда и здоровье",
+   "Мужское",
+   "Интертеймент"
+  ],
+  "monstrousmovies": [
+   "Крипи",
+   "Фильмы",
+   "Интертеймент"
+  ],
+  "cookskillchief": [
+   "Еда и здоровье",
+   "Интертеймент",
+   "Крупные"
+  ],
+  "anesthesiareactiontopeople": [
+   "Интертеймент",
+   "Еда и здоровье",
+   "Крупные"
+  ]
+ },
+ "competitors": {
+  "factsdailyy": {
+   "group": "Крупные",
+   "pages": [
+    "djtransitionsworlds",
+    "americanfootballfights",
+    "rockclimbermoments",
+    "womandrivings",
+    "coverededit",
+    "spottedhollywood",
+    "rocksfalls",
+    "dangerconstruction",
+    "basketballmomentsus",
+    "wrestlingmomentsus",
+    "foodservicecrash",
+    "cookskillchief",
+    "anesthesiareactiontopeople"
+   ]
+  },
+  "wasted": {
+   "group": "Крупные",
+   "pages": [
+    "djtransitionsworlds",
+    "americanfootballfights",
+    "rockclimbermoments",
+    "womandrivings",
+    "coverededit",
+    "spottedhollywood",
+    "rocksfalls",
+    "dangerconstruction",
+    "basketballmomentsus",
+    "wrestlingmomentsus",
+    "foodservicecrash",
+    "cookskillchief",
+    "anesthesiareactiontopeople"
+   ]
+  },
+  "pubity": {
+   "group": "Крупные",
+   "pages": [
+    "djtransitionsworlds",
+    "americanfootballfights",
+    "rockclimbermoments",
+    "womandrivings",
+    "coverededit",
+    "spottedhollywood",
+    "rocksfalls",
+    "dangerconstruction",
+    "basketballmomentsus",
+    "wrestlingmomentsus",
+    "foodservicecrash",
+    "cookskillchief",
+    "anesthesiareactiontopeople"
+   ]
+  },
+  "ladbible": {
+   "group": "Крупные",
+   "pages": [
+    "djtransitionsworlds",
+    "americanfootballfights",
+    "rockclimbermoments",
+    "womandrivings",
+    "coverededit",
+    "spottedhollywood",
+    "rocksfalls",
+    "dangerconstruction",
+    "basketballmomentsus",
+    "wrestlingmomentsus",
+    "foodservicecrash",
+    "cookskillchief",
+    "anesthesiareactiontopeople"
+   ]
+  },
+  "wealth": {
+   "group": "Крупные",
+   "pages": [
+    "djtransitionsworlds",
+    "americanfootballfights",
+    "rockclimbermoments",
+    "womandrivings",
+    "coverededit",
+    "spottedhollywood",
+    "rocksfalls",
+    "dangerconstruction",
+    "basketballmomentsus",
+    "wrestlingmomentsus",
+    "foodservicecrash",
+    "cookskillchief",
+    "anesthesiareactiontopeople"
+   ]
+  },
+  "historyphotographed": {
+   "group": "Крупные",
+   "pages": [
+    "djtransitionsworlds",
+    "americanfootballfights",
+    "rockclimbermoments",
+    "womandrivings",
+    "coverededit",
+    "spottedhollywood",
+    "rocksfalls",
+    "dangerconstruction",
+    "basketballmomentsus",
+    "wrestlingmomentsus",
+    "foodservicecrash",
+    "cookskillchief",
+    "anesthesiareactiontopeople"
+   ]
+  },
+  "clips": {
+   "group": "Крупные",
+   "pages": [
+    "djtransitionsworlds",
+    "americanfootballfights",
+    "rockclimbermoments",
+    "womandrivings",
+    "coverededit",
+    "spottedhollywood",
+    "rocksfalls",
+    "dangerconstruction",
+    "basketballmomentsus",
+    "wrestlingmomentsus",
+    "foodservicecrash",
+    "cookskillchief",
+    "anesthesiareactiontopeople"
+   ]
+  },
+  "meme.ig": {
+   "group": "Крупные",
+   "pages": [
+    "djtransitionsworlds",
+    "americanfootballfights",
+    "rockclimbermoments",
+    "womandrivings",
+    "coverededit",
+    "spottedhollywood",
+    "rocksfalls",
+    "dangerconstruction",
+    "basketballmomentsus",
+    "wrestlingmomentsus",
+    "foodservicecrash",
+    "cookskillchief",
+    "anesthesiareactiontopeople"
+   ]
+  },
+  "conspiracytheorily": {
+   "group": "Крипи",
+   "pages": [
+    "rocksfalls",
+    "monstrousmovies"
+   ]
+  },
+  "whistleblower8888": {
+   "group": "Крипи",
+   "pages": [
+    "rocksfalls",
+    "monstrousmovies"
+   ]
+  },
+  "creepy.fact": {
+   "group": "Крипи",
+   "pages": [
+    "rocksfalls",
+    "monstrousmovies"
+   ]
+  },
+  "showingthehistory": {
+   "group": "Крипи",
+   "pages": [
+    "rocksfalls",
+    "monstrousmovies"
+   ]
+  },
+  "terrifies": {
+   "group": "Крипи",
+   "pages": [
+    "rocksfalls",
+    "monstrousmovies"
+   ]
+  },
+  "theorieshaunted": {
+   "group": "Крипи",
+   "pages": [
+    "rocksfalls",
+    "monstrousmovies"
+   ]
+  },
+  "scarybookrecs": {
+   "group": "Крипи",
+   "pages": [
+    "rocksfalls",
+    "monstrousmovies"
+   ]
+  },
+  "thescaryfact": {
+   "group": "Крипи",
+   "pages": [
+    "rocksfalls",
+    "monstrousmovies"
+   ]
+  },
+  "scary": {
+   "group": "Крипи",
+   "pages": [
+    "rocksfalls",
+    "monstrousmovies"
+   ]
+  },
+  "horrors": {
+   "group": "Крипи",
+   "pages": [
+    "rocksfalls",
+    "monstrousmovies"
+   ]
+  },
+  "thishowthingswork": {
+   "group": "Еда и здоровье",
+   "pages": [
+    "americanfootballfights",
+    "rocksfalls",
+    "foodservicecrash",
+    "firstandlastdrink",
+    "cookskillchief",
+    "anesthesiareactiontopeople"
+   ]
+  },
+  "knowledge.explaining": {
+   "group": "Еда и здоровье",
+   "pages": [
+    "americanfootballfights",
+    "rocksfalls",
+    "foodservicecrash",
+    "firstandlastdrink",
+    "cookskillchief",
+    "anesthesiareactiontopeople"
+   ]
+  },
+  "lifesavinginfo": {
+   "group": "Интертеймент",
+   "pages": [
+    "djtransitionsworlds",
+    "americanfootballfights",
+    "rockclimbermoments",
+    "womandrivings",
+    "coverededit",
+    "spottedhollywood",
+    "rocksfalls",
+    "dangerconstruction",
+    "basketballmomentsus",
+    "wrestlingmomentsus",
+    "foodservicecrash",
+    "firstandlastdrink",
+    "monstrousmovies",
+    "cookskillchief",
+    "anesthesiareactiontopeople"
+   ]
+  },
+  "elixirofscience": {
+   "group": "Еда и здоровье",
+   "pages": [
+    "americanfootballfights",
+    "rocksfalls",
+    "foodservicecrash",
+    "firstandlastdrink",
+    "cookskillchief",
+    "anesthesiareactiontopeople"
+   ]
+  },
+  "elevatemindhq": {
+   "group": "Еда и здоровье",
+   "pages": [
+    "americanfootballfights",
+    "rocksfalls",
+    "foodservicecrash",
+    "firstandlastdrink",
+    "cookskillchief",
+    "anesthesiareactiontopeople"
+   ]
+  },
+  "explaining.medicals": {
+   "group": "Еда и здоровье",
+   "pages": [
+    "americanfootballfights",
+    "rocksfalls",
+    "foodservicecrash",
+    "firstandlastdrink",
+    "cookskillchief",
+    "anesthesiareactiontopeople"
+   ]
+  },
+  "explaining.biology__": {
+   "group": "Еда и здоровье",
+   "pages": [
+    "americanfootballfights",
+    "rocksfalls",
+    "foodservicecrash",
+    "firstandlastdrink",
+    "cookskillchief",
+    "anesthesiareactiontopeople"
+   ]
+  },
+  "psychologysfacts_": {
+   "group": "Еда и здоровье",
+   "pages": [
+    "americanfootballfights",
+    "rocksfalls",
+    "foodservicecrash",
+    "firstandlastdrink",
+    "cookskillchief",
+    "anesthesiareactiontopeople"
+   ]
+  },
+  "calories.tips": {
+   "group": "Еда и здоровье",
+   "pages": [
+    "americanfootballfights",
+    "rocksfalls",
+    "foodservicecrash",
+    "firstandlastdrink",
+    "cookskillchief",
+    "anesthesiareactiontopeople"
+   ]
+  },
+  "naturalhealinglab": {
+   "group": "Еда и здоровье",
+   "pages": [
+    "americanfootballfights",
+    "rocksfalls",
+    "foodservicecrash",
+    "firstandlastdrink",
+    "cookskillchief",
+    "anesthesiareactiontopeople"
+   ]
+  },
+  "fitpulsecore": {
+   "group": "Мужское",
+   "pages": [
+    "americanfootballfights",
+    "rockclimbermoments",
+    "womandrivings",
+    "rocksfalls",
+    "dangerconstruction",
+    "basketballmomentsus",
+    "wrestlingmomentsus",
+    "firstandlastdrink"
+   ]
+  },
+  "lifespancode": {
+   "group": "Еда и здоровье",
+   "pages": [
+    "americanfootballfights",
+    "rocksfalls",
+    "foodservicecrash",
+    "firstandlastdrink",
+    "cookskillchief",
+    "anesthesiareactiontopeople"
+   ]
+  },
+  "habitclimb": {
+   "group": "Мужское",
+   "pages": [
+    "americanfootballfights",
+    "rockclimbermoments",
+    "womandrivings",
+    "rocksfalls",
+    "dangerconstruction",
+    "basketballmomentsus",
+    "wrestlingmomentsus",
+    "firstandlastdrink"
+   ]
+  },
+  "1percent_men": {
+   "group": "Мужское",
+   "pages": [
+    "americanfootballfights",
+    "rockclimbermoments",
+    "womandrivings",
+    "rocksfalls",
+    "dangerconstruction",
+    "basketballmomentsus",
+    "wrestlingmomentsus",
+    "firstandlastdrink"
+   ]
+  },
+  "getmanhood": {
+   "group": "Мужское",
+   "pages": [
+    "americanfootballfights",
+    "rockclimbermoments",
+    "womandrivings",
+    "rocksfalls",
+    "dangerconstruction",
+    "basketballmomentsus",
+    "wrestlingmomentsus",
+    "firstandlastdrink"
+   ]
+  },
+  "brainsecrets.hub": {
+   "group": "Мужское",
+   "pages": [
+    "americanfootballfights",
+    "rockclimbermoments",
+    "womandrivings",
+    "rocksfalls",
+    "dangerconstruction",
+    "basketballmomentsus",
+    "wrestlingmomentsus",
+    "firstandlastdrink"
+   ]
+  },
+  "badboyscode": {
+   "group": "Мужское",
+   "pages": [
+    "americanfootballfights",
+    "rockclimbermoments",
+    "womandrivings",
+    "rocksfalls",
+    "dangerconstruction",
+    "basketballmomentsus",
+    "wrestlingmomentsus",
+    "firstandlastdrink"
+   ]
+  },
+  "mensavings": {
+   "group": "Интертеймент",
+   "pages": [
+    "djtransitionsworlds",
+    "americanfootballfights",
+    "rockclimbermoments",
+    "womandrivings",
+    "coverededit",
+    "spottedhollywood",
+    "rocksfalls",
+    "dangerconstruction",
+    "basketballmomentsus",
+    "wrestlingmomentsus",
+    "foodservicecrash",
+    "firstandlastdrink",
+    "monstrousmovies",
+    "cookskillchief",
+    "anesthesiareactiontopeople"
+   ]
+  },
+  "doepli": {
+   "group": "Интертеймент",
+   "pages": [
+    "djtransitionsworlds",
+    "americanfootballfights",
+    "rockclimbermoments",
+    "womandrivings",
+    "coverededit",
+    "spottedhollywood",
+    "rocksfalls",
+    "dangerconstruction",
+    "basketballmomentsus",
+    "wrestlingmomentsus",
+    "foodservicecrash",
+    "firstandlastdrink",
+    "monstrousmovies",
+    "cookskillchief",
+    "anesthesiareactiontopeople"
+   ]
+  },
+  "detailed": {
+   "group": "Интертеймент",
+   "pages": [
+    "djtransitionsworlds",
+    "americanfootballfights",
+    "rockclimbermoments",
+    "womandrivings",
+    "coverededit",
+    "spottedhollywood",
+    "rocksfalls",
+    "dangerconstruction",
+    "basketballmomentsus",
+    "wrestlingmomentsus",
+    "foodservicecrash",
+    "firstandlastdrink",
+    "monstrousmovies",
+    "cookskillchief",
+    "anesthesiareactiontopeople"
+   ]
+  },
+  "interlinkmind": {
+   "group": "Интертеймент",
+   "pages": [
+    "djtransitionsworlds",
+    "americanfootballfights",
+    "rockclimbermoments",
+    "womandrivings",
+    "coverededit",
+    "spottedhollywood",
+    "rocksfalls",
+    "dangerconstruction",
+    "basketballmomentsus",
+    "wrestlingmomentsus",
+    "foodservicecrash",
+    "firstandlastdrink",
+    "monstrousmovies",
+    "cookskillchief",
+    "anesthesiareactiontopeople"
+   ]
+  },
+  "luxury": {
+   "group": "Интертеймент",
+   "pages": [
+    "djtransitionsworlds",
+    "americanfootballfights",
+    "rockclimbermoments",
+    "womandrivings",
+    "coverededit",
+    "spottedhollywood",
+    "rocksfalls",
+    "dangerconstruction",
+    "basketballmomentsus",
+    "wrestlingmomentsus",
+    "foodservicecrash",
+    "firstandlastdrink",
+    "monstrousmovies",
+    "cookskillchief",
+    "anesthesiareactiontopeople"
+   ]
+  },
+  "explain": {
+   "group": "Интертеймент",
+   "pages": [
+    "djtransitionsworlds",
+    "americanfootballfights",
+    "rockclimbermoments",
+    "womandrivings",
+    "coverededit",
+    "spottedhollywood",
+    "rocksfalls",
+    "dangerconstruction",
+    "basketballmomentsus",
+    "wrestlingmomentsus",
+    "foodservicecrash",
+    "firstandlastdrink",
+    "monstrousmovies",
+    "cookskillchief",
+    "anesthesiareactiontopeople"
+   ]
+  },
+  "ultimatefactsmedia": {
+   "group": "Интертеймент",
+   "pages": [
+    "djtransitionsworlds",
+    "americanfootballfights",
+    "rockclimbermoments",
+    "womandrivings",
+    "coverededit",
+    "spottedhollywood",
+    "rocksfalls",
+    "dangerconstruction",
+    "basketballmomentsus",
+    "wrestlingmomentsus",
+    "foodservicecrash",
+    "firstandlastdrink",
+    "monstrousmovies",
+    "cookskillchief",
+    "anesthesiareactiontopeople"
+   ]
+  },
+  "goodlife": {
+   "group": "Интертеймент",
+   "pages": [
+    "djtransitionsworlds",
+    "americanfootballfights",
+    "rockclimbermoments",
+    "womandrivings",
+    "coverededit",
+    "spottedhollywood",
+    "rocksfalls",
+    "dangerconstruction",
+    "basketballmomentsus",
+    "wrestlingmomentsus",
+    "foodservicecrash",
+    "firstandlastdrink",
+    "monstrousmovies",
+    "cookskillchief",
+    "anesthesiareactiontopeople"
+   ]
+  },
+  "pickuplines": {
+   "group": "Интертеймент",
+   "pages": [
+    "djtransitionsworlds",
+    "americanfootballfights",
+    "rockclimbermoments",
+    "womandrivings",
+    "coverededit",
+    "spottedhollywood",
+    "rocksfalls",
+    "dangerconstruction",
+    "basketballmomentsus",
+    "wrestlingmomentsus",
+    "foodservicecrash",
+    "firstandlastdrink",
+    "monstrousmovies",
+    "cookskillchief",
+    "anesthesiareactiontopeople"
+   ]
+  },
+  "blowingfact": {
+   "group": "Интертеймент",
+   "pages": [
+    "djtransitionsworlds",
+    "americanfootballfights",
+    "rockclimbermoments",
+    "womandrivings",
+    "coverededit",
+    "spottedhollywood",
+    "rocksfalls",
+    "dangerconstruction",
+    "basketballmomentsus",
+    "wrestlingmomentsus",
+    "foodservicecrash",
+    "firstandlastdrink",
+    "monstrousmovies",
+    "cookskillchief",
+    "anesthesiareactiontopeople"
+   ]
+  },
+  "bruhgram": {
+   "group": "Интертеймент",
+   "pages": [
+    "djtransitionsworlds",
+    "americanfootballfights",
+    "rockclimbermoments",
+    "womandrivings",
+    "coverededit",
+    "spottedhollywood",
+    "rocksfalls",
+    "dangerconstruction",
+    "basketballmomentsus",
+    "wrestlingmomentsus",
+    "foodservicecrash",
+    "firstandlastdrink",
+    "monstrousmovies",
+    "cookskillchief",
+    "anesthesiareactiontopeople"
+   ]
+  },
+  "explaining": {
+   "group": "Интертеймент",
+   "pages": [
+    "djtransitionsworlds",
+    "americanfootballfights",
+    "rockclimbermoments",
+    "womandrivings",
+    "coverededit",
+    "spottedhollywood",
+    "rocksfalls",
+    "dangerconstruction",
+    "basketballmomentsus",
+    "wrestlingmomentsus",
+    "foodservicecrash",
+    "firstandlastdrink",
+    "monstrousmovies",
+    "cookskillchief",
+    "anesthesiareactiontopeople"
+   ]
+  },
+  "exploringhistory": {
+   "group": "Интертеймент",
+   "pages": [
+    "djtransitionsworlds",
+    "americanfootballfights",
+    "rockclimbermoments",
+    "womandrivings",
+    "coverededit",
+    "spottedhollywood",
+    "rocksfalls",
+    "dangerconstruction",
+    "basketballmomentsus",
+    "wrestlingmomentsus",
+    "foodservicecrash",
+    "firstandlastdrink",
+    "monstrousmovies",
+    "cookskillchief",
+    "anesthesiareactiontopeople"
+   ]
+  },
+  "thatsinteresting": {
+   "group": "Интертеймент",
+   "pages": [
+    "djtransitionsworlds",
+    "americanfootballfights",
+    "rockclimbermoments",
+    "womandrivings",
+    "coverededit",
+    "spottedhollywood",
+    "rocksfalls",
+    "dangerconstruction",
+    "basketballmomentsus",
+    "wrestlingmomentsus",
+    "foodservicecrash",
+    "firstandlastdrink",
+    "monstrousmovies",
+    "cookskillchief",
+    "anesthesiareactiontopeople"
+   ]
+  },
+  "predators": {
+   "group": "Интертеймент",
+   "pages": [
+    "djtransitionsworlds",
+    "americanfootballfights",
+    "rockclimbermoments",
+    "womandrivings",
+    "coverededit",
+    "spottedhollywood",
+    "rocksfalls",
+    "dangerconstruction",
+    "basketballmomentsus",
+    "wrestlingmomentsus",
+    "foodservicecrash",
+    "firstandlastdrink",
+    "monstrousmovies",
+    "cookskillchief",
+    "anesthesiareactiontopeople"
+   ]
+  },
+  "matrixes": {
+   "group": "Интертеймент",
+   "pages": [
+    "djtransitionsworlds",
+    "americanfootballfights",
+    "rockclimbermoments",
+    "womandrivings",
+    "coverededit",
+    "spottedhollywood",
+    "rocksfalls",
+    "dangerconstruction",
+    "basketballmomentsus",
+    "wrestlingmomentsus",
+    "foodservicecrash",
+    "firstandlastdrink",
+    "monstrousmovies",
+    "cookskillchief",
+    "anesthesiareactiontopeople"
+   ]
+  },
+  "innovatiiveciety": {
+   "group": "Интертеймент",
+   "pages": [
+    "djtransitionsworlds",
+    "americanfootballfights",
+    "rockclimbermoments",
+    "womandrivings",
+    "coverededit",
+    "spottedhollywood",
+    "rocksfalls",
+    "dangerconstruction",
+    "basketballmomentsus",
+    "wrestlingmomentsus",
+    "foodservicecrash",
+    "firstandlastdrink",
+    "monstrousmovies",
+    "cookskillchief",
+    "anesthesiareactiontopeople"
+   ]
+  },
+  "limitlessmiinds": {
+   "group": "Интертеймент",
+   "pages": [
+    "djtransitionsworlds",
+    "americanfootballfights",
+    "rockclimbermoments",
+    "womandrivings",
+    "coverededit",
+    "spottedhollywood",
+    "rocksfalls",
+    "dangerconstruction",
+    "basketballmomentsus",
+    "wrestlingmomentsus",
+    "foodservicecrash",
+    "firstandlastdrink",
+    "monstrousmovies",
+    "cookskillchief",
+    "anesthesiareactiontopeople"
+   ]
+  },
+  "empowerwomenlegacy": {
+   "group": "Женское",
+   "pages": [
+    "privatehoroscope"
+   ]
+  },
+  "mental.aspect": {
+   "group": "Женское",
+   "pages": [
+    "privatehoroscope"
+   ]
+  },
+  "enjoythenostalgia": {
+   "group": "Фильмы",
+   "pages": [
+    "coverededit",
+    "spottedhollywood",
+    "monstrousmovies"
+   ]
+  },
+  "hirolog_hiromant": {
+   "group": "Гороскоп",
+   "pages": [
+    "privatehoroscope"
+   ]
+  },
+  "astroscopeapp": {
+   "group": "Гороскоп",
+   "pages": [
+    "privatehoroscope"
+   ]
+  },
+  "zodiacsignslovers": {
+   "group": "Гороскоп",
+   "pages": [
+    "privatehoroscope"
+   ]
+  },
+  "zodiac919": {
+   "group": "Гороскоп",
+   "pages": [
+    "privatehoroscope"
+   ]
+  },
+  "zodiacunion": {
+   "group": "Гороскоп",
+   "pages": [
+    "privatehoroscope"
+   ]
+  },
+  "glossy_zodiac": {
+   "group": "Гороскоп",
+   "pages": [
+    "privatehoroscope"
+   ]
+  },
+  "moonlyhoroscopes": {
+   "group": "Гороскоп",
+   "pages": [
+    "privatehoroscope"
+   ]
+  },
+  "thezodiacstea": {
+   "group": "Гороскоп",
+   "pages": [
+    "privatehoroscope"
+   ]
+  },
+  "moonomens": {
+   "group": "Гороскоп",
+   "pages": [
+    "privatehoroscope"
+   ]
+  },
+  "femastrology": {
+   "group": "Гороскоп",
+   "pages": [
+    "privatehoroscope"
+   ]
+  },
+  "nfl": {
+   "group": "Ниша",
+   "pages": [
+    "americanfootballfights"
+   ]
+  },
+  "nflonfox": {
+   "group": "Ниша",
+   "pages": [
+    "americanfootballfights"
+   ]
+  },
+  "bleacherreport": {
+   "group": "Ниша",
+   "pages": [
+    "americanfootballfights",
+    "basketballmomentsus"
+   ]
+  },
+  "espn": {
+   "group": "Ниша",
+   "pages": [
+    "americanfootballfights",
+    "basketballmomentsus"
+   ]
+  },
+  "barstoolsports": {
+   "group": "Ниша",
+   "pages": [
+    "americanfootballfights",
+    "basketballmomentsus"
+   ]
+  },
+  "nba": {
+   "group": "Ниша",
+   "pages": [
+    "basketballmomentsus"
+   ]
+  },
+  "houseofhighlights": {
+   "group": "Ниша",
+   "pages": [
+    "basketballmomentsus"
+   ]
+  },
+  "overtime": {
+   "group": "Ниша",
+   "pages": [
+    "basketballmomentsus"
+   ]
+  },
+  "wwe": {
+   "group": "Ниша",
+   "pages": [
+    "wrestlingmomentsus"
+   ]
+  },
+  "aew": {
+   "group": "Ниша",
+   "pages": [
+    "wrestlingmomentsus"
+   ]
+  },
+  "wrestlingnews": {
+   "group": "Ниша",
+   "pages": [
+    "wrestlingmomentsus"
+   ]
+  },
+  "natgeo": {
+   "group": "Ниша",
+   "pages": [
+    "rockclimbermoments",
+    "rocksfalls"
+   ]
+  },
+  "weatherchannel": {
+   "group": "Ниша",
+   "pages": [
+    "rocksfalls"
+   ]
+  },
+  "earthpix": {
+   "group": "Ниша",
+   "pages": [
+    "rocksfalls"
+   ]
+  },
+  "redbull": {
+   "group": "Ниша",
+   "pages": [
+    "djtransitionsworlds",
+    "rockclimbermoments"
+   ]
+  },
+  "climbing": {
+   "group": "Ниша",
+   "pages": [
+    "rockclimbermoments"
+   ]
+  },
+  "djmag": {
+   "group": "Ниша",
+   "pages": [
+    "djtransitionsworlds"
+   ]
+  },
+  "mixmag": {
+   "group": "Ниша",
+   "pages": [
+    "djtransitionsworlds"
+   ]
+  },
+  "tomorrowland": {
+   "group": "Ниша",
+   "pages": [
+    "djtransitionsworlds"
+   ]
+  },
+  "bloodydisgusting": {
+   "group": "Ниша",
+   "pages": [
+    "monstrousmovies"
+   ]
+  },
+  "horror": {
+   "group": "Ниша",
+   "pages": [
+    "monstrousmovies"
+   ]
+  },
+  "variety": {
+   "group": "Ниша",
+   "pages": [
+    "spottedhollywood"
+   ]
+  },
+  "popcrave": {
+   "group": "Ниша",
+   "pages": [
+    "coverededit",
+    "spottedhollywood"
+   ]
+  },
+  "hollywoodreporter": {
+   "group": "Ниша",
+   "pages": [
+    "spottedhollywood"
+   ]
+  },
+  "firstwefeast": {
+   "group": "Ниша",
+   "pages": [
+    "cookskillchief",
+    "foodservicecrash"
+   ]
+  },
+  "tasty": {
+   "group": "Ниша",
+   "pages": [
+    "cookskillchief"
+   ]
+  },
+  "foodinsider": {
+   "group": "Ниша",
+   "pages": [
+    "cookskillchief",
+    "foodservicecrash"
+   ]
+  },
+  "liquor": {
+   "group": "Ниша",
+   "pages": [
+    "firstandlastdrink"
+   ]
+  },
+  "punchdrink": {
+   "group": "Ниша",
+   "pages": [
+    "firstandlastdrink"
+   ]
+  },
+  "costar.app": {
+   "group": "Ниша",
+   "pages": [
+    "privatehoroscope"
+   ]
+  },
+  "astrology": {
+   "group": "Ниша",
+   "pages": [
+    "privatehoroscope"
+   ]
+  },
+  "engineering.explained": {
+   "group": "Ниша",
+   "pages": [
+    "dangerconstruction"
+   ]
+  },
+  "interestingengineering": {
+   "group": "Ниша",
+   "pages": [
+    "dangerconstruction"
+   ]
+  },
+  "carthrottle": {
+   "group": "Ниша",
+   "pages": [
+    "womandrivings"
+   ]
+  },
+  "supercarblondie": {
+   "group": "Ниша",
+   "pages": [
+    "womandrivings"
+   ]
+  },
+  "nowthisnews": {
+   "group": "Ниша",
+   "pages": [
+    "coverededit"
+   ]
+  },
+  "daquan": {
+   "group": "Ниша",
+   "pages": [
+    "coverededit"
+   ]
+  }
+ },
+ "news": {
+  "djtransitionsworlds": [
+   "DJ festival EDM",
+   "DJ set viral OR Tomorrowland OR Ultra OR Ibiza",
+   "electronic music producer"
+  ],
+  "americanfootballfights": [
+   "NFL",
+   "NFL fight OR brawl OR ejected OR fined",
+   "NFL record OR comeback OR viral"
+  ],
+  "rockclimbermoments": [
+   "climber Everest OR \"El Capitan\" OR summit",
+   "rock climbing record OR rescue"
+  ],
+  "womandrivings": [
+   "driver viral traffic",
+   "car crash OR parking viral",
+   "speeding ticket OR highway police chase"
+  ],
+  "coverededit": [
+   "viral video",
+   "internet reacts viral"
+  ],
+  "privatehoroscope": [
+   "horoscope zodiac",
+   "full moon OR eclipse OR \"Mercury retrograde\"",
+   "astrology"
+  ],
+  "spottedhollywood": [
+   "Hollywood actor",
+   "movie box office OR trailer",
+   "celebrity premiere OR Oscars OR Golden Globes"
+  ],
+  "rocksfalls": [
+   "landslide",
+   "rockfall OR \"rock slide\"",
+   "glacier collapse OR avalanche",
+   "sinkhole OR volcano eruption"
+  ],
+  "dangerconstruction": [
+   "construction accident OR collapse",
+   "crane collapse OR bridge collapse",
+   "skyscraper OR tunnel construction"
+  ],
+  "basketballmomentsus": [
+   "NBA",
+   "NBA fight OR ejected OR fined",
+   "NBA record OR buzzer beater OR viral"
+  ],
+  "wrestlingmomentsus": [
+   "WWE",
+   "AEW wrestling",
+   "WWE Raw OR SmackDown OR WrestleMania"
+  ],
+  "foodservicecrash": [
+   "restaurant customer viral",
+   "waiter OR server tip restaurant",
+   "fast food chain"
+  ],
+  "firstandlastdrink": [
+   "bar bartender",
+   "whiskey OR bourbon OR tequila OR beer news",
+   "cocktail OR brewery"
+  ],
+  "monstrousmovies": [
+   "horror movie",
+   "horror film trailer OR box office",
+   "Stephen King OR A24 horror"
+  ],
+  "cookskillchief": [
+   "chef restaurant",
+   "recipe OR dish viral food",
+   "Michelin OR celebrity chef"
+  ],
+  "anesthesiareactiontopeople": [
+   "anesthesia patient",
+   "surgery patient woke up OR hospital viral",
+   "surgeon surgery record"
+  ]
+ },
+ "must": {
+  "djtransitionsworlds": "\\b(DJs?|EDM|techno|house music|rave|festival|Tomorrowland|Ultra|Coachella|Ibiza|producer|remix|club|electronic music|Avicii|Guetta|Tiesto|Skrillex|Calvin Harris|Fred again|Peggy Gou)\\b",
+  "americanfootballfights": "\\b(NFL|football|Super ?Bowl|quarterback|touchdown|Patriots|Cowboys|Raiders|Steelers|Packers|Eagles|Chiefs|Bears|Giants|Jets|49ers|Broncos|Ravens|Bills|Dolphins|Lions|Vikings|Commanders|Browns|Bengals|Texans|Colts|Jaguars|Titans|Chargers|Seahawks|Rams|Cardinals|Saints|Falcons|Panthers|Buccaneers)\\b",
+  "rockclimbermoments": "\\b(climb\\w*|Everest|El Capitan|summit\\w*|mountaineer\\w*|free solo|Honnold|K2|Himalaya\\w*|alpinist\\w*)\\b",
+  "womandrivings": "\\b(drivers?|driving|cars?|traffic|parking|highways?|roads?|speeding|police chase|crash\\w*|Tesla|truck)\\b",
+  "coverededit": ".",
+  "privatehoroscope": "\\b(horoscopes?|zodiac|astrolog\\w*|retrograde|full moon|new moon|eclipse|Aries|Taurus|Gemini|Cancer|Leo|Virgo|Libra|Scorpio|Sagittarius|Capricorn|Aquarius|Pisces)\\b",
+  "spottedhollywood": "\\b(Hollywood|movies?|films?|actors?|actress\\w*|box office|trailer|premiere|Oscars?|Golden Globes?|Netflix|sitcom|celebrit\\w*|Marvel|Disney)\\b",
+  "rocksfalls": "\\b(landslides?|rock ?falls?|rock ?slides?|mudslides?|avalanches?|glaciers?|sinkholes?|volcan\\w*|erupt\\w*|earthquakes?|quakes?|cliffs?|boulders?|floods?)\\b",
+  "dangerconstruction": "\\b(construction|cranes?|scaffold\\w*|skyscrapers?|bridges?|tunnels?|collapse\\w*|demolition|OSHA|building site|workers?|dam)\\b",
+  "basketballmomentsus": "\\b(NBA|basketball|Lakers|Celtics|Bulls|Knicks|Warriors|Nets|Heat|Bucks|Suns|Mavericks|Nuggets|Clippers|Sixers|76ers|Spurs|Thunder|Pistons|LeBron|Curry|dunk)\\b",
+  "wrestlingmomentsus": "\\b(WWE|AEW|wrestl\\w*|Raw|SmackDown|WrestleMania|Royal Rumble|Undertaker|Cena|Rock|Rhodes|Reigns)\\b",
+  "foodservicecrash": "\\b(restaurants?|waiters?|waitress\\w*|servers?|diners?|customers?|tips?|fast food|drive-?thru|McDonald'?s|Burger King|Wendy'?s|Taco Bell|KFC|Chipotle|Starbucks|pizza)\\b",
+  "firstandlastdrink": "\\b(bars?|bartenders?|whisk(e)?y|bourbon|tequila|vodka|beers?|wines?|cocktails?|brewer\\w*|distiller\\w*|alcohol|liquor|pubs?|drinks?)\\b",
+  "monstrousmovies": "\\b(horror|slasher|haunt\\w*|scream|zombie\\w*|vampire\\w*|Stephen King|A24|Blumhouse|exorcis\\w*|Conjuring|Halloween|Saw|Terrifier|Nosferatu)\\b",
+  "cookskillchief": "\\b(chefs?|cook\\w*|recipes?|kitchens?|restaurants?|Michelin|dish\\w*|food|bak\\w*|Gordon Ramsay)\\b",
+  "anesthesiareactiontopeople": "\\b(anesthe\\w*|anaesthe\\w*|surger\\w*|surgeons?|patients?|hospitals?|operating room|sedat\\w*|ICU|doctors?|nurses?)\\b"
+ },
+ "not": {
+  "americanfootballfights": "\\b(boxing|UFC|MMA|Fury|Joshua|soccer|Premier League|Champions League|FIFA|rugby|NBA|NHL)\\b",
+  "rockclimbermoments": "\\b(stocks?|price|prices|ranks?|rankings?|charts?|polls?|inflation|rates?)\\b",
+  "spottedhollywood": "\\b(lawsuit|died|dies|death|obituary)\\b",
+  "rocksfalls": "\\b(election|vote[sd]?|voters?|polls?|win|wins|won|victory|landslide victory|stocks?|market|crypto)\\b",
+  "dangerconstruction": "\\b(market|stocks?|shares|earnings|economy)\\b",
+  "basketballmomentsus": "\\b(NFL|boxing|UFC|soccer|college football)\\b"
+ },
+ "niche": {
+  "nfl": [
+   "americanfootballfights"
+  ],
+  "nflonfox": [
+   "americanfootballfights"
+  ],
+  "bleacherreport": [
+   "americanfootballfights",
+   "basketballmomentsus"
+  ],
+  "espn": [
+   "americanfootballfights",
+   "basketballmomentsus"
+  ],
+  "barstoolsports": [
+   "americanfootballfights",
+   "basketballmomentsus"
+  ],
+  "nba": [
+   "basketballmomentsus"
+  ],
+  "houseofhighlights": [
+   "basketballmomentsus"
+  ],
+  "overtime": [
+   "basketballmomentsus"
+  ],
+  "wwe": [
+   "wrestlingmomentsus"
+  ],
+  "aew": [
+   "wrestlingmomentsus"
+  ],
+  "wrestlingnews": [
+   "wrestlingmomentsus"
+  ],
+  "natgeo": [
+   "rocksfalls",
+   "rockclimbermoments"
+  ],
+  "weatherchannel": [
+   "rocksfalls"
+  ],
+  "earthpix": [
+   "rocksfalls"
+  ],
+  "redbull": [
+   "rockclimbermoments",
+   "djtransitionsworlds"
+  ],
+  "climbing": [
+   "rockclimbermoments"
+  ],
+  "djmag": [
+   "djtransitionsworlds"
+  ],
+  "mixmag": [
+   "djtransitionsworlds"
+  ],
+  "tomorrowland": [
+   "djtransitionsworlds"
+  ],
+  "bloodydisgusting": [
+   "monstrousmovies"
+  ],
+  "horror": [
+   "monstrousmovies"
+  ],
+  "variety": [
+   "spottedhollywood"
+  ],
+  "popcrave": [
+   "spottedhollywood",
+   "coverededit"
+  ],
+  "hollywoodreporter": [
+   "spottedhollywood"
+  ],
+  "firstwefeast": [
+   "cookskillchief",
+   "foodservicecrash"
+  ],
+  "tasty": [
+   "cookskillchief"
+  ],
+  "foodinsider": [
+   "cookskillchief",
+   "foodservicecrash"
+  ],
+  "liquor": [
+   "firstandlastdrink"
+  ],
+  "punchdrink": [
+   "firstandlastdrink"
+  ],
+  "costar.app": [
+   "privatehoroscope"
+  ],
+  "astrology": [
+   "privatehoroscope"
+  ],
+  "engineering.explained": [
+   "dangerconstruction"
+  ],
+  "interestingengineering": [
+   "dangerconstruction"
+  ],
+  "carthrottle": [
+   "womandrivings"
+  ],
+  "supercarblondie": [
+   "womandrivings"
+  ],
+  "nowthisnews": [
+   "coverededit"
+  ],
+  "daquan": [
+   "coverededit"
+  ]
+ }
+}

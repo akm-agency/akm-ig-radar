@@ -1,0 +1,307 @@
+"""Облачный детектор трендов и новостей AKM (GitHub Actions, без ноутбука).
+11.12, владелец: «давай да, свой облачный детектор трендов и новостей» — тест «тренды день в день» (ТЗ 12–18.12 п. 5).
+
+Сигналы:
+  trend — пост конкурента моложе 24 ч, у которого лайки или комментарии в час ≥ ×3 к норме этой страницы
+          (норма — медиана постов 1–14 дней; поправка на возраст: к часу h пост набирает ≈ √(h/24) суточного).
+          Graph business_discovery с наших страниц (pub/igids.json), токены — секреты GRAPH_TOKENS/IG_TOKENS.
+  news  — Google News RSS за сутки по запросам ниш (pub/trends_sources.json → news).
+Страницы назначаются правилом темы (pub/topic_rule.py — копия ig_autopost/topic_rule.py): только «on» и «adjacent».
+
+Выход: pub/trends.json — [{id, kind, title, url, seen_at, src_at, source, accounts, why, score}] за последние 36 ч.
+Файл переписывается, только если изменился состав (id/страницы), чтобы не плодить коммиты.
+pub/trends_status.json — сводка прогона (пишется вместе с trends.json или при смене ошибок). Токены не печатаются.
+"""
+import hashlib
+import json
+import math
+import os
+import re
+import statistics
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+import xml.etree.ElementTree as ET
+from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+import topic_rule  # noqa: E402
+
+API = "https://graph.facebook.com/v21.0"
+UTC = timezone.utc
+OUT, STATUS = HERE / "trends.json", HERE / "trends_status.json"
+KEEP_H = 36
+TREND_X = 3.0
+USAGE_STOP = 60          # % лимита приложения Meta: дальше не идём — лимит общий с публикатором и graph-live (у него стоп 70)
+NEWS_PER_PAGE = 4
+TRENDS_PER_PAGE = 4
+
+TOKS = [t for t in re.split(r"[,\s]+", os.environ.get("GRAPH_TOKENS", "") + " " + os.environ.get("IG_TOKENS", "")) if t.strip()]
+TOKS = [p for t in TOKS for p in (re.findall(r"EAA[A-Za-z0-9_-]+?(?=EAA|$)", t) + [t] if t.startswith("EAA") else [t])]
+TOKS = list(dict.fromkeys(TOKS))
+ERR = []
+USAGE = [0]
+CALLS = [0]
+
+
+class Stop(Exception):
+    pass
+
+
+def gget(path, tok, **p):
+    if USAGE[0] >= USAGE_STOP:
+        raise Stop(f"лимит приложения {USAGE[0]}%")
+    p["access_token"] = tok
+    url = f"{API}/{path}?{urllib.parse.urlencode(p)}"
+    try:
+        with urllib.request.urlopen(url, timeout=40) as r:
+            CALLS[0] += 1
+            _usage(r.headers)
+            return json.load(r)
+    except urllib.error.HTTPError as e:
+        CALLS[0] += 1
+        _usage(e.headers)
+        try:
+            err = json.load(e).get("error", {})
+            return {"error": f"{err.get('code', e.code)}: {str(err.get('message', ''))[:120]}"}
+        except Exception:
+            return {"error": f"HTTP {e.code}"}
+    except Exception as e:
+        return {"error": type(e).__name__}
+
+
+def _usage(h):
+    keys = ("call_count", "total_cputime", "total_time")
+    try:
+        vals = [int(json.loads(h.get("x-app-usage") or "{}").get(k, 0)) for k in keys]
+        for items in json.loads(h.get("x-business-use-case-usage") or "{}").values():
+            vals += [int(x.get(k, 0)) for x in items for k in keys]
+        USAGE[0] = max(vals or [0])
+    except Exception:
+        pass
+
+
+def senders():
+    """(ig_id, токен) наших страниц, с которых проходит business_discovery — запросы раскладываются по ним по кругу."""
+    ids = json.loads((HERE / "igids.json").read_text(encoding="utf-8"))
+    out = []
+    for acc, ig in ids.items():
+        for t in TOKS:
+            r = gget(ig, t, fields="username")
+            if r.get("username"):
+                out.append((ig, t))
+                break
+        if len(out) >= 6:
+            break
+    return out
+
+
+def ts(s):
+    return datetime.strptime(s, "%Y-%m-%dT%H:%M:%S%z").astimezone(UTC)
+
+
+def words(t):
+    return {w for w in re.findall(r"[a-z0-9]+", (t or "").lower()) if len(w) > 3}
+
+
+def clean_cap(c):
+    c = re.sub(r"\s+", " ", c or "").strip()
+    return c
+
+
+AD = re.compile(r"(?i)promo code|link in (my )?bio|use code|sponsored|#ad\b|giveaway|crownri|vavada|casino")
+
+
+SRC = {}
+
+
+def assign(cover, caption, pages, niche_of=None):
+    """Страницы, которым подходит находка (правило темы): [(acc, 'on'|'adjacent', причина)].
+    Кроме topic_rule — строгий якорь ниши (must/not из trends_sources.json), если источник не нишевый для этой страницы."""
+    out = []
+    for acc in pages:
+        if acc not in (niche_of or []):
+            t = f"{cover} {(caption or '')[:300]}"
+            if not re.search(SRC["must"].get(acc, "."), t, re.I) or (SRC["not"].get(acc) and re.search(SRC["not"][acc], t, re.I)):
+                continue
+        cls, why = topic_rule.classify(acc, cover, caption)
+        if cls in ("on", "adjacent"):
+            out.append((acc, cls, why))
+    return out
+
+
+def competitor_trends(src, now):
+    comps = src["competitors"]
+    snd = senders()
+    if not snd:
+        ERR.append("нет токена с business_discovery")
+        return [], 0
+    found, seen_ok = [], 0
+    fields = ("followers_count,media.limit(30){id,caption,like_count,comments_count,timestamp,permalink,media_product_type,media_type}")
+    for i, (u, meta) in enumerate(sorted(comps.items())):
+        ig, tok = snd[i % len(snd)]
+        try:
+            r = gget(ig, tok, fields=f"business_discovery.username({u}){{{fields}}}")
+        except Stop as e:
+            ERR.append(f"конкуренты: остановлено на {i}/{len(comps)} — {e}")
+            break
+        bd = r.get("business_discovery")
+        if not bd:
+            if len(ERR) < 25:
+                ERR.append(f"@{u}: {str(r.get('error'))[:70]}")
+            continue
+        seen_ok += 1
+        media = (bd.get("media") or {}).get("data") or []
+        old = [m for m in media if m.get("timestamp") and 24 <= (now - ts(m["timestamp"])).total_seconds() / 3600 <= 14 * 24]
+        ml = [m.get("like_count") or 0 for m in old if m.get("like_count")]
+        mc = [m.get("comments_count") or 0 for m in old if m.get("comments_count") is not None]
+        if len(ml) < 5:
+            continue
+        nl, nc = max(1.0, statistics.median(ml)), max(1.0, statistics.median(mc) if mc else 1.0)
+        for m in media:
+            if not m.get("timestamp"):
+                continue
+            h = (now - ts(m["timestamp"])).total_seconds() / 3600
+            if not 1.5 <= h <= 24:
+                continue
+            f = math.sqrt(h / 24)
+            xl = (m.get("like_count") or 0) / (nl * f)
+            xc = (m.get("comments_count") or 0) / (nc * f) if (m.get("comments_count") or 0) >= 20 else 0
+            x = max(xl, xc)
+            if x < TREND_X:
+                continue
+            cap = clean_cap(m.get("caption"))
+            if AD.search(cap):
+                continue
+            cover = cap[:160]
+            acc = assign(cover, cap, meta["pages"], SRC["niche"].get(u))
+            if not acc:
+                continue
+            what = "лайки" if xl >= xc else "комментарии"
+            found.append({
+                "id": "t-" + str(m["id"]), "kind": "trend", "title": cover[:140] or f"@{u} {m.get('media_product_type', '')}",
+                "url": m.get("permalink"), "src_at": ts(m["timestamp"]).isoformat(timespec="minutes"), "source": "@" + u,
+                "accounts": [a for a, _, _ in acc], "fit": {a: c for a, c, _ in acc},
+                "why": f"@{u}: {what} в час ×{x:.1f} к норме страницы за {h:.0f} ч ({m.get('like_count')} лайков, "
+                       f"{m.get('comments_count')} комм.; медиана {int(nl)}), {m.get('media_product_type', '').lower() or 'post'}",
+                "score": round(x, 1)})
+    return found, seen_ok
+
+
+def gnews(q):
+    url = "https://news.google.com/rss/search?" + urllib.parse.urlencode({"q": q + " when:1d", "hl": "en-US", "gl": "US", "ceid": "US:en"})
+    try:
+        with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (akm-trends)"}), timeout=30) as r:
+            root = ET.fromstring(r.read())
+    except Exception as e:
+        ERR.append(f"news «{q}»: {type(e).__name__}")
+        return []
+    out = []
+    for it in root.iter("item"):
+        title = (it.findtext("title") or "").strip()
+        srcname = (it.findtext("source") or "").strip()
+        if srcname and title.endswith(" - " + srcname):
+            title = title[: -len(srcname) - 3].strip()
+        try:
+            at = parsedate_to_datetime(it.findtext("pubDate")).astimezone(UTC)
+        except Exception:
+            continue
+        out.append({"title": title, "url": (it.findtext("link") or "").strip(), "at": at, "source": srcname})
+    return out
+
+
+def news(src, now):
+    clusters = []      # [{items, pages}]
+    for acc, qs in src["news"].items():
+        for q in qs:
+            for n in gnews(q)[:40]:
+                if now - n["at"] > timedelta(hours=26):
+                    continue
+                W = words(n["title"])
+                if len(W) < 3:
+                    continue
+                for c in clusters:
+                    if len(W & c["w"]) / len(W | c["w"]) >= 0.35:
+                        break
+                else:
+                    c = {"w": W, "items": [], "pages": set()}
+                    clusters.append(c)
+                if all(x["url"] != n["url"] for x in c["items"]):
+                    c["items"].append(n)
+                c["pages"].add(acc)
+            time.sleep(0.5)
+    out = []
+    for c in clusters:
+        lead = max(c["items"], key=lambda x: (len(x["title"]) < 140, x["at"]))
+        srcs = sorted({x["source"] for x in c["items"] if x["source"]})
+        acc = assign(lead["title"], " ".join(x["title"] for x in c["items"][:5]), sorted(c["pages"]))
+        if not acc:
+            continue
+        first = min(x["at"] for x in c["items"])
+        out.append({
+            "id": "n-" + hashlib.md5(re.sub(r"[^a-z0-9]", "", lead["title"].lower()).encode()).hexdigest()[:10],
+            "kind": "news", "title": lead["title"][:160], "url": lead["url"], "src_at": first.isoformat(timespec="minutes"),
+            "source": ", ".join(srcs[:4]), "accounts": [a for a, _, _ in acc], "fit": {a: k for a, k, _ in acc},
+            "why": f"Google News за сутки: {len(srcs) or 1} изд. ({', '.join(srcs[:3])})",
+            "score": round(len(srcs) + (0.5 if any(k == "on" for _, k, _ in acc) else 0), 1)})
+    return out
+
+
+def cap_per_page(items, per):
+    items.sort(key=lambda x: -x["score"])
+    cnt, out = {}, []
+    for x in items:
+        acc = [a for a in x["accounts"] if cnt.get(a, 0) < per]
+        if not acc:
+            continue
+        for a in acc:
+            cnt[a] = cnt.get(a, 0) + 1
+        x["accounts"] = acc
+        x["fit"] = {a: x["fit"][a] for a in acc}
+        out.append(x)
+    return out
+
+
+def main():
+    now = datetime.now(UTC)
+    src = json.loads((HERE / "trends_sources.json").read_text(encoding="utf-8"))
+    SRC.update(src)
+    old = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else []
+    prev = {x["id"]: x for x in old}
+    tr, ok = [], 0
+    if TOKS:
+        tr, ok = competitor_trends(src, now)
+    else:
+        ERR.append("нет секретов GRAPH_TOKENS/IG_TOKENS")
+    nw = news(src, now)
+    fresh = cap_per_page(tr, TRENDS_PER_PAGE) + cap_per_page([x for x in nw if x["score"] >= 2], NEWS_PER_PAGE)
+    for x in fresh:
+        x["seen_at"] = prev.get(x["id"], {}).get("seen_at") or now.isoformat(timespec="minutes")
+        if x["id"] in prev:   # страницы, назначенные раньше, не теряем (ноутбук мог уже поставить задание)
+            x["accounts"] = sorted(set(x["accounts"]) | set(prev[x["id"]].get("accounts") or []))
+    ids = {x["id"] for x in fresh}
+    keep = [x for x in old if x["id"] not in ids and now - datetime.fromisoformat(x["seen_at"]) <= timedelta(hours=KEEP_H)]
+    res = sorted(fresh + keep, key=lambda x: x["seen_at"], reverse=True)
+    res = [x for x in res if now - datetime.fromisoformat(x["seen_at"]) <= timedelta(hours=KEEP_H)]
+    sig = lambda L: sorted((x["id"], tuple(sorted(x["accounts"]))) for x in L)
+    changed = sig(res) != sig(old)
+    st = {"at": now.isoformat(timespec="minutes"), "competitors_seen": ok, "competitors": len(src["competitors"]),
+          "graph_calls": CALLS[0], "usage_pct": USAGE[0], "trends": sum(x["kind"] == "trend" for x in res),
+          "news": sum(x["kind"] == "news" for x in res), "new": len(ids - set(prev)), "errors": ERR[:25]}
+    old_st = json.loads(STATUS.read_text(encoding="utf-8")) if STATUS.exists() else {}
+    if changed:
+        OUT.write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
+    if changed or sorted(old_st.get("errors") or []) != sorted(st["errors"]) or not old_st:
+        STATUS.write_text(json.dumps(st, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(json.dumps({k: v for k, v in st.items() if k != "errors"}, ensure_ascii=False), "| ошибок", len(ERR), "| изменено" if changed else "| без изменений")
+    for e in ERR[:10]:
+        print("  ", e)
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,54 @@
+name: IG trends (cloud detector)
+# 11.12, владелец: «давай да, свой облачный детектор трендов и новостей» (ТЗ 12–18.12 п. 5, тренды день в день).
+# pub/trends.py: тренды конкурентов (Graph business_discovery) + Google News по нишам → pub/trends.json (последние 36 ч).
+# Cron в этом репозитории GitHub почти не запускает, поэтому задание крутится само: прогон каждые 90 мин ~5,5 ч, затем перезапуск себя.
+# Коммит — только если trends.json изменился по составу (каждый коммит в main отменяет сборку Pages).
+on:
+  schedule:
+    - cron: "37 */3 * * *"
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ["pub/trends_kick.txt", ".github/workflows/trends.yml"]
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: akm-ig-trends
+  cancel-in-progress: false
+jobs:
+  detect:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v5
+        with: {ref: main, fetch-depth: 1, sparse-checkout: pub}
+      - name: Detect loop
+        env:
+          GRAPH_TOKENS: ${{ secrets.GRAPH_TOKENS }}
+          IG_TOKENS: ${{ secrets.IG_TOKENS }}
+        run: |
+          set +e
+          git config user.name "AKM trends"; git config user.email "akm-trends@users.noreply.github.com"
+          end=$(( $(date +%s) + 320*60 ))
+          while [ "$(date +%s)" -lt "$end" ]; do
+            git fetch -q --depth=1 origin main && git reset -q --hard origin/main
+            python pub/trends.py || true
+            for i in 1 2 3 4; do
+              git add pub/trends.json pub/trends_status.json 2>/dev/null
+              git diff --cached --quiet && break
+              git commit -q -m "IG trends: $(TZ=Europe/Moscow date +'%d.%m %H:%M')"
+              git push -q origin HEAD:main && break
+              # main двигают публикатор и пульт — берём свежий и переносим наши два файла
+              cp pub/trends.json /tmp/t.json 2>/dev/null; cp pub/trends_status.json /tmp/s.json 2>/dev/null
+              git fetch -q --depth=1 origin main && git reset -q --hard origin/main
+              cp /tmp/t.json pub/trends.json 2>/dev/null; cp /tmp/s.json pub/trends_status.json 2>/dev/null
+              sleep 5
+            done
+            left=$(( end - $(date +%s) )); [ $left -gt 5400 ] && left=5400; [ $left -gt 0 ] && sleep $left || true
+          done
+      - name: Restart chain
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run trends.yml --ref main -R ${{ github.repository }}
