@@ -5997,7 +5997,7 @@
   "account": "americanfootballfights",
   "ig_id": "17841473395733989",
   "slot_msk": "2026-12-12 15:55",
-  "status": "scheduled",
+  "status": "failed",
   "caption": "Six football moments that blew past the whistle and left fans stunned.\n\nFrom 1986 cheap shots to modern ejections, each clip shows how fast tempers snapped on the field and what punishment followed.\n\nWhich of these six blowups surprised you most when it happened?\n\nFollow → @americanfootballfights",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/main/m/n1206/a8-americanfo-1323-eff52a/01.jpg",
@@ -6009,7 +6009,7 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/main/m/n1206/a8-americanfo-1323-eff52a/07.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/main/m/n1206/a8-americanfo-1323-eff52a/08.jpg"
   ],
-  "errors": 2,
+  "errors": 3,
   "error": "GErr: 4/None: (#4) Application request limit reached"
  },
  {
@@ -6789,7 +6789,7 @@
   "account": "spottedhollywood",
   "ig_id": "17841411666472880",
   "slot_msk": "2026-12-12 15:55",
-  "status": "scheduled",
+  "status": "failed",
   "caption": "Remember when movie marketing actually tricked us? 🎬\n\nBefore the premiere of Tropic Thunder (2008), Ben Stiller and Paramount didn't just drop standard ads. They created full fake trailers for Tugg Speedman, Kirk Lazarus, and Jeff Portnoy that played in real theaters like actual upcoming releases.\n\nFans started arguing online about when these ridiculous action flicks were hitting cinemas, completely unaware it was all an elaborate setup for the ultimate Hollywood satire.\n\nDid you catch these trailers in theaters back in 2008? Let us know below!\n\nFollow → @spottedhollywood",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/main/m/n1206/a8-spottedhol-1318-c55976/01.jpg",
@@ -6801,7 +6801,7 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/main/m/n1206/a8-spottedhol-1318-c55976/07.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/main/m/n1206/a8-spottedhol-1318-c55976/08.jpg"
   ],
-  "errors": 2,
+  "errors": 3,
   "error": "GErr: 4/None: (#4) Application request limit reached"
  },
  {
