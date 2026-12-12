@@ -7037,7 +7037,9 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/main/m/n1206/a8-coverededi-1318-913886/06.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/main/m/n1206/a8-coverededi-1318-913886/07.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/main/m/n1206/a8-coverededi-1318-913886/08.jpg"
-  ]
+  ],
+  "errors": 1,
+  "error": "GErr: 9004/2207052: Only photo or video can be accepted as media type."
  },
  {
   "key": "a8-coverededi-1322-913748",
