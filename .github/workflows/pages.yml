@@ -12,6 +12,7 @@ on:
 
 permissions:
   contents: read
+  pages: read
 
 concurrency:
   group: radar-pages
@@ -41,8 +42,15 @@ jobs:
         id: check
         env:
           EVENT: ${{ github.event_name }}
+          GH_TOKEN: ${{ github.token }}
           SITE: https://akm-agency.github.io/akm-ig-radar
         run: |
+          mode=$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq .build_type)
+          if [[ "$mode" != workflow ]]; then
+            echo "::notice::Select GitHub Actions as the Pages source to enable this deployment."
+            echo "publish=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
           if [[ "$EVENT" == workflow_run ]]; then
             current=$(mktemp)
             trap 'rm -f "$current"' EXIT

@@ -8,6 +8,7 @@ on:
     paths: [".github/cloud-clock.json"]
 permissions:
   contents: write
+  pages: write
 concurrency:
   group: akm-radar-cloud-relay
   cancel-in-progress: false
@@ -29,3 +30,22 @@ jobs:
           git config user.name "AKM Radar relay"
           git config user.email "akm-radar-relay@users.noreply.github.com"
           python .github/scripts/akm_cloud/relay.py
+
+      - name: Request a build while Pages still publishes from a branch
+        if: always() && !cancelled()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          endpoint="repos/$GITHUB_REPOSITORY/pages"
+          mode=$(gh api "$endpoint" --jq .build_type)
+          if [[ "$mode" != legacy ]]; then
+            exit 0
+          fi
+          latest=$(gh api "$endpoint/builds/latest")
+          head=$(git ls-remote origin refs/heads/main | cut -f1)
+          previous=$(jq -r .commit <<< "$latest")
+          phase=$(jq -r .status <<< "$latest")
+          if [[ "$head" != "$previous" || "$phase" == errored ]]; then
+            gh api -X POST "$endpoint/builds" --silent
+          fi
