@@ -7026,7 +7026,7 @@
   "account": "coverededit",
   "ig_id": "17841406824605519",
   "slot_msk": "2026-12-12 20:35",
-  "status": "scheduled",
+  "status": "failed",
   "caption": "Subscribe to → @coverededit to be the first to receive useful information every day.\n\nSix real rules from around the world that sound made up at first glance.\n\nFrom quiet-hour apartment norms in Switzerland to strict name and currency rules elsewhere, everyday life looks different depending on the map.\n\nWhich of these six surprised you most, and which rule would trip you up first?\n\nFollow → @coverededit",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/main/m/n1206/a8-coverededi-1318-913886/01.jpg",
@@ -7038,7 +7038,7 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/main/m/n1206/a8-coverededi-1318-913886/07.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/main/m/n1206/a8-coverededi-1318-913886/08.jpg"
   ],
-  "errors": 2,
+  "errors": 3,
   "error": "GErr: 9004/2207052: Only photo or video can be accepted as media type."
  },
  {
