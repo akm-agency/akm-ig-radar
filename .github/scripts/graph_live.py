@@ -160,8 +160,10 @@ API_EVERY_MIN = 50      # без почасового графика — не ч
 
 def forced_run() -> bool:
     """Запуск руками (кнопка или run-now.txt в main) — делаем сразу и письмо не откладываем."""
-    ev = os.environ.get("GITHUB_EVENT_NAME")
-    return ev == "workflow_dispatch" or (ev == "push" and os.environ.get("GITHUB_REF_NAME") == "main")
+    event = os.environ.get("GITHUB_EVENT_NAME")
+    if event == "workflow_dispatch":
+        return os.environ.get("GRAPH_BACKGROUND") != "true"
+    return event == "push" and os.environ.get("GITHUB_REF_NAME") == "main"
 
 
 def age_min(get, now: datetime) -> float:
@@ -231,9 +233,7 @@ def main() -> int:
         return 1
 
     now = datetime.now(MSK)
-    ev = os.environ.get("GITHUB_EVENT_NAME")
-    # кнопка или run-now.txt в main — принудительно; пинок с ПК (ветка graph-kick) и расписание — по правилам ниже
-    forced = ev == "workflow_dispatch" or (ev == "push" and os.environ.get("GITHUB_REF_NAME") == "main")
+    forced = forced_run()
     server_age = age_min(lambda: load("health", k)["at"], now)
     missing = None if forced else hour_missing(net, users, now)
     if not forced and server_age < SERVER_FRESH_MIN and missing == []:
