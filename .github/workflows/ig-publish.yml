@@ -25,13 +25,29 @@ jobs:
         env:
           GRAPH_TOKENS: ${{ secrets.GRAPH_TOKENS }}
           IG_TOKENS: ${{ secrets.IG_TOKENS }}
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "AKM publisher"; git config user.email "akm-publisher@users.noreply.github.com"
           end=$(( $(date +%s) + 330*60 ))
+          graph_check_at=0
           while [ "$(date +%s)" -lt "$end" ]; do
             git fetch -q --depth=1 origin main && git reset -q --hard origin/main
             python pub/publish.py || true
             bash pub/save.sh || true
+
+            # Подстраховка на случай пропуска cron и остановки graph-kick на ПК.
+            now=$(date +%s)
+            if (( now >= graph_check_at )); then
+              graph_check_at=$((now + 600))
+              since=$(date -u -d "@$((now - 1200))" +'%Y-%m-%dT%H:%M:%SZ')
+              recent=$(timeout 20s gh run list --repo "$GITHUB_REPOSITORY" --workflow graph-live.yml \
+                --created ">=$since" --limit 1 --json databaseId --jq length) || recent=
+              if [[ "$recent" == 0 ]]; then
+                timeout 20s gh workflow run graph-live.yml --repo "$GITHUB_REPOSITORY" \
+                  --ref main -f background=true || echo "::warning::Не удалось запустить graph-live"
+              fi
+            fi
+
             sleep 120
           done
       - name: Restart chain

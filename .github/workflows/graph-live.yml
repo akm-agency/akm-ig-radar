@@ -6,7 +6,12 @@ on:
     # GitHub запускает по расписанию «по возможности» (08.11 — раз в 3–4 ч при "раз в час"), поэтому каждые 15 мин,
     # а скрипт сам решает: сервер выгружал < 70 мин назад или цифры API свежее 50 мин — ничего не делает
     - cron: "5,20,35,50 * * * *"
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      background:
+        description: "Облачный запуск с обычными проверками свежести замеров"
+        type: boolean
+        default: false
   push:
     # main + run-now.txt — запуск «прямо сейчас» (принудительно);
     # тег graph-kick — пинок с ПК (graph_kick.py, раз в 15 мин): расписание GitHub 08.11 не срабатывало часами
@@ -41,6 +46,7 @@ jobs:
         env:
           GRAPH_TOKENS: ${{ secrets.GRAPH_TOKENS }}
           AKM_SITE_PIN: ${{ secrets.AKM_SITE_PIN }}
+          GRAPH_BACKGROUND: ${{ inputs.background }}
         run: |
           git config user.name "AKM graph-live"
           git config user.email "graph-live@users.noreply.github.com"
