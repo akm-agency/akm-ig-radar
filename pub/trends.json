@@ -1,122 +1,52 @@
 [
  {
-  "id": "t-18122914973087168",
-  "kind": "trend",
-  "title": "Stella Lefty tells Pop Crave her favorite song to perform and shares she has a lot coming up that she can’t tease yet. #stellalefty #jingleb",
-  "url": "https://www.instagram.com/reel/Dg3Ul-uxPz0/",
-  "src_at": "2026-12-12T21:58+00:00",
-  "source": "@popcrave",
-  "accounts": [
-   "coverededit"
-  ],
-  "fit": {
-   "coverededit": "on"
-  },
-  "why": "@popcrave: комментарии в час ×59.7 к норме страницы за 5 ч (256 лайков, 27 комм.; медиана 87), reels",
-  "score": 59.7,
-  "seen_at": "2026-12-13T02:53+00:00"
- },
- {
-  "id": "t-17974301652240423",
-  "kind": "trend",
-  "title": "She had to tell the ref it was broken 🥴 Watch live on paramountplus #UFC335 #ufc #mma #mixedmartialarts",
-  "url": "https://www.instagram.com/reel/Dg3l0ERONyr/",
-  "src_at": "2026-12-13T00:32+00:00",
-  "source": "@bleacherreport",
-  "accounts": [
-   "americanfootballfights",
-   "basketballmomentsus"
-  ],
-  "fit": {
-   "americanfootballfights": "on",
-   "basketballmomentsus": "on"
-  },
-  "why": "@bleacherreport: лайки в час ×6.0 к норме страницы за 2 ч (105116 лайков, 1049 комм.; медиана 55735), reels",
-  "score": 6.0,
-  "seen_at": "2026-12-13T02:53+00:00"
- },
- {
-  "id": "t-17898779364437966",
-  "kind": "trend",
-  "title": "KENTUCKY ALMOST SOLD THE GAME 😳 Louisville’s coach couldn’t believe that miss 😭",
-  "url": "https://www.instagram.com/p/Dg3gdnhJSKL/",
-  "src_at": "2026-12-12T23:41+00:00",
-  "source": "@bleacherreport",
-  "accounts": [
-   "americanfootballfights"
-  ],
-  "fit": {
-   "americanfootballfights": "on"
-  },
-  "why": "@bleacherreport: комментарии в час ×3.3 к норме страницы за 3 ч (34457 лайков, 705 комм.; медиана 55735), feed",
-  "score": 3.3,
-  "seen_at": "2026-12-13T02:53+00:00"
- },
- {
-  "id": "n-c3d0c6d23d",
+  "id": "n-cb75558141",
   "kind": "news",
-  "title": "Browns' Quinshon Judkins Fined $26,934 Combined for Two Plays in Week 13 Win Over Bengals",
-  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeWZLSk1zbWxVbS0yN210cURKMUtKZkpqWVpRdktJRnpkMHVKNzh4amdOQ0tKRkR6SXFTcElFZ0UwbXJQT3VpekwwWWpMdW4yUTBlMXlqTkd0SGJIRXJZa0lxTzlKcnFtOG5IX2prOHpRd1BzZE5Sc3BVeDEzLWlmRTFPZk5WdXJidDRQSnRDcWNwSWMz?oc=5",
-  "src_at": "2026-12-12T23:28+00:00",
-  "source": "Cincy Jungle, Wisevoter, Yahoo Sports",
+  "title": "State of Emergency declared in Elko County after crash affects Carlin Tunnel (Courtesy: NDOT)",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcUpSX2l4VzlJN2M5RTAyVEVScm93SXJZaVZmd084SFVNZzJ6MzZsSUNUSVFfTHFMQ1ZOckl5QldjektVZnRqR1R1SzVPMzhmSC1xanAxVXdweGNJSHZHemJGOXZYS0pVamhGYzdjazlJaWhkeERLNTZLZDBhVEpDSGpYdmdhS1I3UlFqZWRR?oc=5",
+  "src_at": "2026-12-12T23:39+00:00",
+  "source": "KSNV, KTNV Las Vegas, Yahoo",
   "accounts": [
-   "americanfootballfights"
+   "dangerconstruction"
   ],
   "fit": {
-   "americanfootballfights": "on"
+   "dangerconstruction": "on"
   },
-  "why": "Google News за сутки: 3 изд. (Cincy Jungle, Wisevoter, Yahoo Sports)",
+  "why": "Google News за сутки: 3 изд. (KSNV, KTNV Las Vegas, Yahoo)",
   "score": 3.5,
-  "seen_at": "2026-12-13T02:53+00:00"
+  "seen_at": "2026-12-13T03:37+00:00"
+ },
+ {
+  "id": "n-397785c4ed",
+  "kind": "news",
+  "title": "Mercedes Moné’s Next AEW Women’s World Title Challenger Set for Worlds End",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE96QWJ2RkhaVkpiVWExMzlHam00SDJFQmR4WnNMQXRJMXFpYzlEY3hwLUxhZnkwZmw3eXkyOEFFcUtmNllld1VGdWtWX1dEdGtEaHE4eDZtX3hjZG9nMHQwQ0d4ejNIQk1QcVdFalQ5WkVLUnhDdlliTlVXYw?oc=5",
+  "src_at": "2026-12-13T01:42+00:00",
+  "source": "AOL.com, Fightful, POST Wrestling",
+  "accounts": [
+   "wrestlingmomentsus"
+  ],
+  "fit": {
+   "wrestlingmomentsus": "on"
+  },
+  "why": "Google News за сутки: 3 изд. (AOL.com, Fightful, POST Wrestling)",
+  "score": 3.5,
+  "seen_at": "2026-12-13T03:37+00:00"
  },
  {
   "id": "n-11d6604d0a",
   "kind": "news",
   "title": "AEW Collision: Winter Is Coming Live Coverage, Results & Highlights (Dec. 12, 2026)",
-  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUlRiaHpKd3hDaHJtT1BYS3Z1N3hKNUVKTDl3WUN3NnJaRWd3ZDg5bnRNYlVPMGZ0ZEJ2cmlKUXg5eVhKVHN3amRUeXg1ZnZ1bVhySmdMNktTY2lVVGZ5Wnp2WGlMSGFkMVBoYl9GTDZ6a2VKU2gtc2Z2YmpicGVlSlRB?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQXlaUFFCUEFxTEhCUGprYU5MMU11enNvRkR5Qlh6cnd0OTYtU0R3cHVRcWFHN2tEQkdwbE85dENLQnRIaE10TXVwY0NjRUktR0sxbjJ4R0RsQzcxOGg5Z0tYSVhmdEt3ZEs2dVVrNVdhd2VRSXYta1g3SVJWc3N1NXF1MVlsbWdiVV83dmN6TnNCQzZ0T2c?oc=5",
   "src_at": "2026-12-12T13:02+00:00",
-  "source": "AOL.com, All Elite Wrestling, Fightful",
+  "source": "All Elite Wrestling, Fightful, Yahoo Sports",
   "accounts": [
    "wrestlingmomentsus"
   ],
   "fit": {
    "wrestlingmomentsus": "on"
   },
-  "why": "Google News за сутки: 3 изд. (AOL.com, All Elite Wrestling, Fightful)",
-  "score": 3.5,
-  "seen_at": "2026-12-13T02:53+00:00"
- },
- {
-  "id": "n-554fed8e0c",
-  "kind": "news",
-  "title": "Mercedes Moné to defend AEW Women’s World Championship against Starlight Kid at Worlds End",
-  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTFdDRGg4alhKRUdUTTQwU0NYcjJoMno4azNKcnVZQm1UQS00czV4bjJySXhYT09EMnhnREJrRHhod0l0OVh3NFZhY2pCVk9xSWE2ZU15WU1xTVUwLW9wSEdFYVIxWHZqSjRvRF9GNFExMGJxcGJQWmdncjBXdkxEWW9WX0NFZGpWMk9USlRQU2hrS1d0bVRibHJ4QWt4ci0ybEd3NVZ1SGYxV1lNbDBmRktweHFmWUc2dTctdVNKN3N3Mm5RZDR2T1NoMA?oc=5",
-  "src_at": "2026-12-13T00:04+00:00",
-  "source": "Fightful, POST Wrestling, www.bodyslam.net",
-  "accounts": [
-   "wrestlingmomentsus"
-  ],
-  "fit": {
-   "wrestlingmomentsus": "on"
-  },
-  "why": "Google News за сутки: 3 изд. (Fightful, POST Wrestling, www.bodyslam.net)",
-  "score": 3.5,
-  "seen_at": "2026-12-13T02:53+00:00"
- },
- {
-  "id": "n-9f556f9fad",
-  "kind": "news",
-  "title": "AEW Files Trademark For Sickopalooza",
-  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWFRHaVNVaERsSnBnS184T25ldVYtQWpjRzA4TXBwMl9ySUpWdGJSeWUtbjBRVUNMYVpET1pLWGlJTkJsX1hidlBidlVZcTFtRlk4OFN2MzBMdS00d0UzY3pjYmlOZ0JsdnhlZ3NsNWtqelVielp4d24ycjJEUE1zaWxlSk4wSnBBX1lLY01SRWdEeVIxLU82a2pzclh6N05oWTlF?oc=5",
-  "src_at": "2026-12-12T14:12+00:00",
-  "source": "BodySlam.net, Fightful, NewsBreak: Local News & Alerts",
-  "accounts": [
-   "wrestlingmomentsus"
-  ],
-  "fit": {
-   "wrestlingmomentsus": "on"
-  },
-  "why": "Google News за сутки: 3 изд. (BodySlam.net, Fightful, NewsBreak: Local News & Alerts)",
+  "why": "Google News за сутки: 3 изд. (All Elite Wrestling, Fightful, Yahoo Sports)",
   "score": 3.5,
   "seen_at": "2026-12-13T02:53+00:00"
  },
@@ -138,23 +68,6 @@
   "seen_at": "2026-12-13T02:53+00:00"
  },
  {
-  "id": "n-03f3bc086f",
-  "kind": "news",
-  "title": "State of Emergency declared in Elko County after crash affects Carlin Tunnel",
-  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUWp1d0tkZVo0VkZmM0x3RkpVZU1fbzBRaVJRMmU0cV8xcGR0NnJqVnZHWjVqQW1VbUNRN2dMdlFrdGdYYU9wczZ6RkcwR1hBME1ZU05zSUUxTGNSVUxzQUkyUHUtVUJ2S3Vvb0I1azdHcDJWU09qSXdySlhTdmNMTm50WHZQY3BqVjZHUUs4WWZlU3ZFS1pRRnFiSXlhYnU5TDVvVw?oc=5",
-  "src_at": "2026-12-12T23:39+00:00",
-  "source": "KSNV, KTNV Las Vegas",
-  "accounts": [
-   "dangerconstruction"
-  ],
-  "fit": {
-   "dangerconstruction": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (KSNV, KTNV Las Vegas)",
-  "score": 2.5,
-  "seen_at": "2026-12-13T02:53+00:00"
- },
- {
   "id": "n-40da179c34",
   "kind": "news",
   "title": "Cooper Flagg named to All-Tournament Team for NBA Cup",
@@ -168,23 +81,6 @@
    "basketballmomentsus": "on"
   },
   "why": "Google News за сутки: 2 изд. (NBA.com, Yahoo Sports)",
-  "score": 2.5,
-  "seen_at": "2026-12-13T02:53+00:00"
- },
- {
-  "id": "n-5dc650bd76",
-  "kind": "news",
-  "title": "WWE Wrestlepalooza 2026 Results, Hits And Misses",
-  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR0o2RW1lTjE1ZzBDMi1uMENZNnVHRWJhQ1FDNFpvTUtUcDhkZFBYQTBEcW9OdDhyZkJNUnktelZlNTBtR21JOUlwbnV2REI5SmU3aHZQbjdPM0syVVBhNF9HYjZYcDFZU05lSktDa05yVW5JWExZeG1Wa0VENXZHVm1ZU1FpME5yRi1rU1U1aXJjeDAxZ1NLdTBXSTVEWkNWTDJjNDNMa2Q?oc=5",
-  "src_at": "2026-12-12T20:27+00:00",
-  "source": "Forbes, Yahoo Sports",
-  "accounts": [
-   "wrestlingmomentsus"
-  ],
-  "fit": {
-   "wrestlingmomentsus": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (Forbes, Yahoo Sports)",
   "score": 2.5,
   "seen_at": "2026-12-13T02:53+00:00"
  },
@@ -257,6 +153,161 @@
   "seen_at": "2026-12-13T02:53+00:00"
  },
  {
+  "id": "t-18122914973087168",
+  "kind": "trend",
+  "title": "Stella Lefty tells Pop Crave her favorite song to perform and shares she has a lot coming up that she can’t tease yet. #stellalefty #jingleb",
+  "url": "https://www.instagram.com/reel/Dg3Ul-uxPz0/",
+  "src_at": "2026-12-12T21:58+00:00",
+  "source": "@popcrave",
+  "accounts": [
+   "coverededit"
+  ],
+  "fit": {
+   "coverededit": "on"
+  },
+  "why": "@popcrave: комментарии в час ×59.7 к норме страницы за 5 ч (256 лайков, 27 комм.; медиана 87), reels",
+  "score": 59.7,
+  "seen_at": "2026-12-13T02:53+00:00"
+ },
+ {
+  "id": "t-17974301652240423",
+  "kind": "trend",
+  "title": "She had to tell the ref it was broken 🥴 Watch live on paramountplus #UFC335 #ufc #mma #mixedmartialarts",
+  "url": "https://www.instagram.com/reel/Dg3l0ERONyr/",
+  "src_at": "2026-12-13T00:32+00:00",
+  "source": "@bleacherreport",
+  "accounts": [
+   "americanfootballfights",
+   "basketballmomentsus"
+  ],
+  "fit": {
+   "americanfootballfights": "on",
+   "basketballmomentsus": "on"
+  },
+  "why": "@bleacherreport: лайки в час ×6.0 к норме страницы за 2 ч (105116 лайков, 1049 комм.; медиана 55735), reels",
+  "score": 6.0,
+  "seen_at": "2026-12-13T02:53+00:00"
+ },
+ {
+  "id": "t-17898779364437966",
+  "kind": "trend",
+  "title": "KENTUCKY ALMOST SOLD THE GAME 😳 Louisville’s coach couldn’t believe that miss 😭",
+  "url": "https://www.instagram.com/p/Dg3gdnhJSKL/",
+  "src_at": "2026-12-12T23:41+00:00",
+  "source": "@bleacherreport",
+  "accounts": [
+   "americanfootballfights"
+  ],
+  "fit": {
+   "americanfootballfights": "on"
+  },
+  "why": "@bleacherreport: комментарии в час ×3.3 к норме страницы за 3 ч (34457 лайков, 705 комм.; медиана 55735), feed",
+  "score": 3.3,
+  "seen_at": "2026-12-13T02:53+00:00"
+ },
+ {
+  "id": "n-c3d0c6d23d",
+  "kind": "news",
+  "title": "Browns' Quinshon Judkins Fined $26,934 Combined for Two Plays in Week 13 Win Over Bengals",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeWZLSk1zbWxVbS0yN210cURKMUtKZkpqWVpRdktJRnpkMHVKNzh4amdOQ0tKRkR6SXFTcElFZ0UwbXJQT3VpekwwWWpMdW4yUTBlMXlqTkd0SGJIRXJZa0lxTzlKcnFtOG5IX2prOHpRd1BzZE5Sc3BVeDEzLWlmRTFPZk5WdXJidDRQSnRDcWNwSWMz?oc=5",
+  "src_at": "2026-12-12T23:28+00:00",
+  "source": "Cincy Jungle, Wisevoter, Yahoo Sports",
+  "accounts": [
+   "americanfootballfights"
+  ],
+  "fit": {
+   "americanfootballfights": "on"
+  },
+  "why": "Google News за сутки: 3 изд. (Cincy Jungle, Wisevoter, Yahoo Sports)",
+  "score": 3.5,
+  "seen_at": "2026-12-13T02:53+00:00"
+ },
+ {
+  "id": "n-554fed8e0c",
+  "kind": "news",
+  "title": "Mercedes Moné to defend AEW Women’s World Championship against Starlight Kid at Worlds End",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTFdDRGg4alhKRUdUTTQwU0NYcjJoMno4azNKcnVZQm1UQS00czV4bjJySXhYT09EMnhnREJrRHhod0l0OVh3NFZhY2pCVk9xSWE2ZU15WU1xTVUwLW9wSEdFYVIxWHZqSjRvRF9GNFExMGJxcGJQWmdncjBXdkxEWW9WX0NFZGpWMk9USlRQU2hrS1d0bVRibHJ4QWt4ci0ybEd3NVZ1SGYxV1lNbDBmRktweHFmWUc2dTctdVNKN3N3Mm5RZDR2T1NoMA?oc=5",
+  "src_at": "2026-12-13T00:04+00:00",
+  "source": "Fightful, POST Wrestling, www.bodyslam.net",
+  "accounts": [
+   "wrestlingmomentsus"
+  ],
+  "fit": {
+   "wrestlingmomentsus": "on"
+  },
+  "why": "Google News за сутки: 3 изд. (Fightful, POST Wrestling, www.bodyslam.net)",
+  "score": 3.5,
+  "seen_at": "2026-12-13T02:53+00:00"
+ },
+ {
+  "id": "n-9f556f9fad",
+  "kind": "news",
+  "title": "AEW Files Trademark For Sickopalooza",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWFRHaVNVaERsSnBnS184T25ldVYtQWpjRzA4TXBwMl9ySUpWdGJSeWUtbjBRVUNMYVpET1pLWGlJTkJsX1hidlBidlVZcTFtRlk4OFN2MzBMdS00d0UzY3pjYmlOZ0JsdnhlZ3NsNWtqelVielp4d24ycjJEUE1zaWxlSk4wSnBBX1lLY01SRWdEeVIxLU82a2pzclh6N05oWTlF?oc=5",
+  "src_at": "2026-12-12T14:12+00:00",
+  "source": "BodySlam.net, Fightful, NewsBreak: Local News & Alerts",
+  "accounts": [
+   "wrestlingmomentsus"
+  ],
+  "fit": {
+   "wrestlingmomentsus": "on"
+  },
+  "why": "Google News за сутки: 3 изд. (BodySlam.net, Fightful, NewsBreak: Local News & Alerts)",
+  "score": 3.5,
+  "seen_at": "2026-12-13T02:53+00:00"
+ },
+ {
+  "id": "n-03f3bc086f",
+  "kind": "news",
+  "title": "State of Emergency declared in Elko County after crash affects Carlin Tunnel",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUWp1d0tkZVo0VkZmM0x3RkpVZU1fbzBRaVJRMmU0cV8xcGR0NnJqVnZHWjVqQW1VbUNRN2dMdlFrdGdYYU9wczZ6RkcwR1hBME1ZU05zSUUxTGNSVUxzQUkyUHUtVUJ2S3Vvb0I1azdHcDJWU09qSXdySlhTdmNMTm50WHZQY3BqVjZHUUs4WWZlU3ZFS1pRRnFiSXlhYnU5TDVvVw?oc=5",
+  "src_at": "2026-12-12T23:39+00:00",
+  "source": "KSNV, KTNV Las Vegas",
+  "accounts": [
+   "dangerconstruction"
+  ],
+  "fit": {
+   "dangerconstruction": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (KSNV, KTNV Las Vegas)",
+  "score": 2.5,
+  "seen_at": "2026-12-13T02:53+00:00"
+ },
+ {
+  "id": "n-5dc650bd76",
+  "kind": "news",
+  "title": "WWE Wrestlepalooza 2026 Results, Hits And Misses",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR0o2RW1lTjE1ZzBDMi1uMENZNnVHRWJhQ1FDNFpvTUtUcDhkZFBYQTBEcW9OdDhyZkJNUnktelZlNTBtR21JOUlwbnV2REI5SmU3aHZQbjdPM0syVVBhNF9HYjZYcDFZU05lSktDa05yVW5JWExZeG1Wa0VENXZHVm1ZU1FpME5yRi1rU1U1aXJjeDAxZ1NLdTBXSTVEWkNWTDJjNDNMa2Q?oc=5",
+  "src_at": "2026-12-12T20:27+00:00",
+  "source": "Forbes, Yahoo Sports",
+  "accounts": [
+   "wrestlingmomentsus"
+  ],
+  "fit": {
+   "wrestlingmomentsus": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (Forbes, Yahoo Sports)",
+  "score": 2.5,
+  "seen_at": "2026-12-13T02:53+00:00"
+ },
+ {
+  "id": "n-a34f58189d",
+  "kind": "news",
+  "title": "NFL fines Bengals’ Johnathan Allen for hit on Browns’ Shedeur Sanders; Quinshon Judkins also fined",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYV81Z1p3VGdNV0x6MlJKRkVfMlo4cVNVN1JURGtBcF9ZZlY3MlU3NF82Zmg1YkRqY0pmLW9fUVdVbS05ZDR0clJVQnlJaVI2dVhlTWJsMF8tdzVLV3ctOW9LSnlmbktMeHBUVEhEZExteHdPQU5QWmNIMVA0UlBNWmdHcWVUTEo3bXJyNXh4TUV2V0xBS3NOVnFpM25ySzJRTHIyQTgzbWk1Rm5ScGkweU5hZmRIWVIyWXdRR1A4NFVIM1lGRHc?oc=5",
+  "src_at": "2026-12-12T23:28+00:00",
+  "source": "Cincy Jungle, Wisevoter, Yahoo Sports",
+  "accounts": [
+   "americanfootballfights"
+  ],
+  "fit": {
+   "americanfootballfights": "on"
+  },
+  "why": "Google News за сутки: 3 изд. (Cincy Jungle, Wisevoter, Yahoo Sports)",
+  "score": 3.5,
+  "seen_at": "2026-12-13T01:21+00:00"
+ },
+ {
   "id": "n-c24fd110e0",
   "kind": "news",
   "title": "Quentin Tarantino Says It’s Hard to Find ‘Real Men’ in Hollywood Today: ‘I Could Throw Rocks All Day’ And Not Get One",
@@ -305,23 +356,6 @@
   },
   "why": "@aew: комментарии в час ×14.4 к норме страницы за 3 ч (3688 лайков, 134 комм.; медиана 2162), reels",
   "score": 14.4,
-  "seen_at": "2026-12-13T01:21+00:00"
- },
- {
-  "id": "n-a34f58189d",
-  "kind": "news",
-  "title": "NFL fines Bengals’ Johnathan Allen for hit on Browns’ Shedeur Sanders; Quinshon Judkins also fined",
-  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYV81Z1p3VGdNV0x6MlJKRkVfMlo4cVNVN1JURGtBcF9ZZlY3MlU3NF82Zmg1YkRqY0pmLW9fUVdVbS05ZDR0clJVQnlJaVI2dVhlTWJsMF8tdzVLV3ctOW9LSnlmbktMeHBUVEhEZExteHdPQU5QWmNIMVA0UlBNWmdHcWVUTEo3bXJyNXh4TUV2V0xBS3NOVnFpM25ySzJRTHIyQTgzbWk1Rm5ScGkweU5hZmRIWVIyWXdRR1A4NFVIM1lGRHc?oc=5",
-  "src_at": "2026-12-12T23:28+00:00",
-  "source": "Cincy Jungle, Yahoo Sports",
-  "accounts": [
-   "americanfootballfights"
-  ],
-  "fit": {
-   "americanfootballfights": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (Cincy Jungle, Yahoo Sports)",
-  "score": 2.5,
   "seen_at": "2026-12-13T01:21+00:00"
  },
  {
@@ -408,6 +442,91 @@
   "why": "Google News за сутки: 2 изд. (ABC News - Breaking News, Latest News and Videos, INQUIRER.net USA)",
   "score": 2,
   "seen_at": "2026-12-13T01:21+00:00"
+ },
+ {
+  "id": "n-f02695dcc5",
+  "kind": "news",
+  "title": "Sami Zayn vs. Kevin Owens WWE Title Match Winner & Top Highlights from Wrestlepalooza 2026",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUTNUREdtUWZQTlAwMXdnUVluOTliSGpOSHc5WjB3X1laTVdVNWthWUV6enYzUm9obDFjaGg2czZIT1dodkhOcEJnRlVoZjNReXd5YmYwNnpxaS1kV1RZaXViTHVVdm1pRWJNczBvYWh4ZmI5TFdWVVpXWDBPbEp0Skc5eEZac05ob25VRWQyLTdvaFFudUdNZnJ5cjFaWEExYVJiS1ozQkFOcEhHXzNZUzVJd0szdzVPQUZYeHBUX0t6bnlYYVE?oc=5",
+  "src_at": "2026-12-12T13:36+00:00",
+  "source": "Bleacher Report, Fox News, WWE",
+  "accounts": [
+   "wrestlingmomentsus"
+  ],
+  "fit": {
+   "wrestlingmomentsus": "on"
+  },
+  "why": "Google News за сутки: 3 изд. (Bleacher Report, Fox News, WWE)",
+  "score": 3.5,
+  "seen_at": "2026-12-12T23:49+00:00"
+ },
+ {
+  "id": "n-7a33e8cdc1",
+  "kind": "news",
+  "title": "CM Punk Kisses Seth Rollins, AJ Lee Reacts to Viral Video from WWE Wrestlepalooza",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxON0NqNEV6LWZrTnNqSmdLSjlPVnp5WUtyaHpKVWhVMWhCV2s3dk5aQzg2dVpqOG0tUmcwZWhheDZPcHVFaXY2WDMzWnVJbXNseEhJN3JRYnM5cnZNdm5UWXhOWDluMWYyMXNSUUdqWC00a1pZZU0wMkpuNkF1WlBxNXY4RXlKS21YQUY3MkFNSThRTTFQTk1uSG90b2NoRkxic0RzTElXTk90WUhaWk14RDlVSmVWOXpY?oc=5",
+  "src_at": "2026-12-12T11:52+00:00",
+  "source": "Bleacher Report, Yahoo Sports",
+  "accounts": [
+   "coverededit"
+  ],
+  "fit": {
+   "coverededit": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (Bleacher Report, Yahoo Sports)",
+  "score": 2.5,
+  "seen_at": "2026-12-12T23:49+00:00"
+ },
+ {
+  "id": "n-c4d46b76a0",
+  "kind": "news",
+  "title": "Moderately explosive eruption logged in Kanlaon Volcano on Dec. 13",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVHg0NldUcndFWFMwQzJqWFczeHBxSWpzbm05Q3dpQTJzRmpLbElrdHBWdlZuVGxsQkJFWndualFzRENhak45ek0tSGI4aWhOdWZuSVNxZFZ4cjMyUUh2Y1R3YTBtdzNpMU1QZHltRzE5eDRKRjVHN2pYWUJRM0VJSnhzM1daYTRYQXB0SFpFcG5CdzJBZjNndVpyQTJNcUVjMFZQcnJCaWRnUlBncjI5LW5ZNzRmM01JaEtoWmNkM2d5bHEzLU1LMmdEa9IB0AFBVV95cUxNSDVKTnRoYVhGclZxcEE2T1J3bVBOUnctdkJYZXdvbUxHeWVIYzdQMWpMUkdMaTdZYVM2cERBN0tENFBZT1FMUlZhZE0wdE1BNWF0TktlOGRjVmt4Wm1YUFBpQ3I5RnpiYmJQLXYyeHhoRTZIb0RPLTZsU21OWjZzcm9mdkJhSjdjangyYm84UnpIcm5meVJNREpYZnlNV20tSGx2NE9xSG9sVXF6VEplZEpoLVBHNGNYYk9FUWttSm5tRG0xUVVmeUhiY3U0eDdy?oc=5",
+  "src_at": "2026-12-12T23:17+00:00",
+  "source": "GMA Network, Manila Bulletin",
+  "accounts": [
+   "rocksfalls"
+  ],
+  "fit": {
+   "rocksfalls": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (GMA Network, Manila Bulletin)",
+  "score": 2.5,
+  "seen_at": "2026-12-12T23:49+00:00"
+ },
+ {
+  "id": "n-fa69ac319b",
+  "kind": "news",
+  "title": "Wembanyama Leads Tatum in Final NBA Cup MVP Rankings",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Na1IzQTk3MWZkSXZ2Z3prMG9oMWl3NHdIQlRXV1R3dmVwV0Jxb0otWGdqV1ItT1ZteE13Nmc5NS1hdDJXMFFLWVVKT24zcHZCYl94eEMzNElfUFpGYXNtbUtEYkNHYVhuUGN3?oc=5",
+  "src_at": "2026-12-12T04:03+00:00",
+  "source": "Limapagi, bsinews.id",
+  "accounts": [
+   "basketballmomentsus"
+  ],
+  "fit": {
+   "basketballmomentsus": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (Limapagi, bsinews.id)",
+  "score": 2.5,
+  "seen_at": "2026-12-12T23:49+00:00"
+ },
+ {
+  "id": "n-01b30630ce",
+  "kind": "news",
+  "title": "New Orland Park restaurant LAB 1860 combines Middle East roots with modern techniques",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9TVG1iZ21WRE11RVE3OVhXNzBwdm5URzJTQU9uOVVxcWdvR3VqX19TOVhTU0E4X0llUGNSTFR3c1p6OVIwRTZBQld2SXJKUzNDenZSc196ZU16NHhXWHd4b2IzT1dMQmp6a04zemx0a2diWmFFenVhYU9KMA?oc=5",
+  "src_at": "2026-12-12T11:02+00:00",
+  "source": "Chicago Tribune, Daily Herald",
+  "accounts": [
+   "cookskillchief"
+  ],
+  "fit": {
+   "cookskillchief": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (Chicago Tribune, Daily Herald)",
+  "score": 2.5,
+  "seen_at": "2026-12-12T23:49+00:00"
  },
  {
   "id": "t-18419152561088216",
@@ -498,91 +617,6 @@
   },
   "why": "@earthpix: лайки в час ×4.5 к норме страницы за 5 ч (16765 лайков, 177 комм.; медиана 8354), feed",
   "score": 4.5,
-  "seen_at": "2026-12-12T23:49+00:00"
- },
- {
-  "id": "n-7a33e8cdc1",
-  "kind": "news",
-  "title": "CM Punk Kisses Seth Rollins, AJ Lee Reacts to Viral Video from WWE Wrestlepalooza",
-  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxON0NqNEV6LWZrTnNqSmdLSjlPVnp5WUtyaHpKVWhVMWhCV2s3dk5aQzg2dVpqOG0tUmcwZWhheDZPcHVFaXY2WDMzWnVJbXNseEhJN3JRYnM5cnZNdm5UWXhOWDluMWYyMXNSUUdqWC00a1pZZU0wMkpuNkF1WlBxNXY4RXlKS21YQUY3MkFNSThRTTFQTk1uSG90b2NoRkxic0RzTElXTk90WUhaWk14RDlVSmVWOXpY?oc=5",
-  "src_at": "2026-12-12T11:52+00:00",
-  "source": "Bleacher Report, Fightful, Yahoo Sports",
-  "accounts": [
-   "coverededit"
-  ],
-  "fit": {
-   "coverededit": "on"
-  },
-  "why": "Google News за сутки: 3 изд. (Bleacher Report, Fightful, Yahoo Sports)",
-  "score": 3.5,
-  "seen_at": "2026-12-12T23:49+00:00"
- },
- {
-  "id": "n-c4d46b76a0",
-  "kind": "news",
-  "title": "Moderately explosive eruption logged in Kanlaon Volcano on Dec. 13",
-  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVHg0NldUcndFWFMwQzJqWFczeHBxSWpzbm05Q3dpQTJzRmpLbElrdHBWdlZuVGxsQkJFWndualFzRENhak45ek0tSGI4aWhOdWZuSVNxZFZ4cjMyUUh2Y1R3YTBtdzNpMU1QZHltRzE5eDRKRjVHN2pYWUJRM0VJSnhzM1daYTRYQXB0SFpFcG5CdzJBZjNndVpyQTJNcUVjMFZQcnJCaWRnUlBncjI5LW5ZNzRmM01JaEtoWmNkM2d5bHEzLU1LMmdEa9IB0AFBVV95cUxNSDVKTnRoYVhGclZxcEE2T1J3bVBOUnctdkJYZXdvbUxHeWVIYzdQMWpMUkdMaTdZYVM2cERBN0tENFBZT1FMUlZhZE0wdE1BNWF0TktlOGRjVmt4Wm1YUFBpQ3I5RnpiYmJQLXYyeHhoRTZIb0RPLTZsU21OWjZzcm9mdkJhSjdjangyYm84UnpIcm5meVJNREpYZnlNV20tSGx2NE9xSG9sVXF6VEplZEpoLVBHNGNYYk9FUWttSm5tRG0xUVVmeUhiY3U0eDdy?oc=5",
-  "src_at": "2026-12-12T23:17+00:00",
-  "source": "GMA Network, Manila Bulletin",
-  "accounts": [
-   "rocksfalls"
-  ],
-  "fit": {
-   "rocksfalls": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (GMA Network, Manila Bulletin)",
-  "score": 2.5,
-  "seen_at": "2026-12-12T23:49+00:00"
- },
- {
-  "id": "n-fa69ac319b",
-  "kind": "news",
-  "title": "Wembanyama Leads Tatum in Final NBA Cup MVP Rankings",
-  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Na1IzQTk3MWZkSXZ2Z3prMG9oMWl3NHdIQlRXV1R3dmVwV0Jxb0otWGdqV1ItT1ZteE13Nmc5NS1hdDJXMFFLWVVKT24zcHZCYl94eEMzNElfUFpGYXNtbUtEYkNHYVhuUGN3?oc=5",
-  "src_at": "2026-12-12T04:03+00:00",
-  "source": "Limapagi, bsinews.id",
-  "accounts": [
-   "basketballmomentsus"
-  ],
-  "fit": {
-   "basketballmomentsus": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (Limapagi, bsinews.id)",
-  "score": 2.5,
-  "seen_at": "2026-12-12T23:49+00:00"
- },
- {
-  "id": "n-01b30630ce",
-  "kind": "news",
-  "title": "New Orland Park restaurant LAB 1860 combines Middle East roots with modern techniques",
-  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9TVG1iZ21WRE11RVE3OVhXNzBwdm5URzJTQU9uOVVxcWdvR3VqX19TOVhTU0E4X0llUGNSTFR3c1p6OVIwRTZBQld2SXJKUzNDenZSc196ZU16NHhXWHd4b2IzT1dMQmp6a04zemx0a2diWmFFenVhYU9KMA?oc=5",
-  "src_at": "2026-12-12T11:02+00:00",
-  "source": "Chicago Tribune, Daily Herald",
-  "accounts": [
-   "cookskillchief"
-  ],
-  "fit": {
-   "cookskillchief": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (Chicago Tribune, Daily Herald)",
-  "score": 2.5,
-  "seen_at": "2026-12-12T23:49+00:00"
- },
- {
-  "id": "n-f02695dcc5",
-  "kind": "news",
-  "title": "Sami Zayn vs. Kevin Owens WWE Title Match Winner & Top Highlights from Wrestlepalooza 2026",
-  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUTNUREdtUWZQTlAwMXdnUVluOTliSGpOSHc5WjB3X1laTVdVNWthWUV6enYzUm9obDFjaGg2czZIT1dodkhOcEJnRlVoZjNReXd5YmYwNnpxaS1kV1RZaXViTHVVdm1pRWJNczBvYWh4ZmI5TFdWVVpXWDBPbEp0Skc5eEZac05ob25VRWQyLTdvaFFudUdNZnJ5cjFaWEExYVJiS1ozQkFOcEhHXzNZUzVJd0szdzVPQUZYeHBUX0t6bnlYYVE?oc=5",
-  "src_at": "2026-12-12T13:36+00:00",
-  "source": "Bleacher Report, Fox News, WWE",
-  "accounts": [
-   "wrestlingmomentsus"
-  ],
-  "fit": {
-   "wrestlingmomentsus": "on"
-  },
-  "why": "Google News за сутки: 3 изд. (Bleacher Report, Fox News, WWE)",
-  "score": 3.5,
   "seen_at": "2026-12-12T23:49+00:00"
  },
  {
@@ -790,23 +824,6 @@
   "seen_at": "2026-12-12T22:16+00:00"
  },
  {
-  "id": "t-18111775664109519",
-  "kind": "trend",
-  "title": "“Habibi’s House is all about celebrating diversity and cross-cultural connection on the dance floor. What better place to do that than the m",
-  "url": "https://www.instagram.com/p/Dg2ypXSgLCD/",
-  "src_at": "2026-12-12T17:00+00:00",
-  "source": "@mixmag",
-  "accounts": [
-   "djtransitionsworlds"
-  ],
-  "fit": {
-   "djtransitionsworlds": "on"
-  },
-  "why": "@mixmag: комментарии в час ×3.5 к норме страницы за 10 ч (None лайков, 74 комм.; медиана 2007), feed",
-  "score": 3.5,
-  "seen_at": "2026-12-12T21:32+00:00"
- },
- {
   "id": "n-fa9bb7c72e",
   "kind": "news",
   "title": "2027 NFL Draft: Oklahoma State’s Drew Mestemaker has the raw goods to end up as QB1",
@@ -828,15 +845,15 @@
   "kind": "news",
   "title": "When record-breaking 2027 NFL salary cap will be finalized",
   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONUp1b1NhVEZic2hzUFpueXZuT2l6Yy04YWp5aXhiRU9FaWY0WVE2YVVyb1BFQkdEQWt5eGxtOWVfcjdYX0o1ZDR0bVJWTEl3U1hCekNNejJNdUZ4S21sNi1lQWt3cjd2YmpJTEVOdlpMeTNfTTNkT09iaGJHOHlUNWpOOGtILWl3bTZsUg?oc=5",
-  "src_at": "2026-12-12T15:26+00:00",
-  "source": "ClutchPoints, The Big Lead, Yahoo Sports",
+  "src_at": "2026-12-12T15:25+00:00",
+  "source": "ClutchPoints, NewsBreak: Local News & Alerts, Yahoo Sports",
   "accounts": [
    "americanfootballfights"
   ],
   "fit": {
    "americanfootballfights": "on"
   },
-  "why": "Google News за сутки: 3 изд. (ClutchPoints, The Big Lead, Yahoo Sports)",
+  "why": "Google News за сутки: 3 изд. (ClutchPoints, NewsBreak: Local News & Alerts, Yahoo Sports)",
   "score": 3.5,
   "seen_at": "2026-12-12T21:32+00:00"
  },
@@ -872,6 +889,23 @@
   },
   "why": "Google News за сутки: 2 изд. (ANI News, MENAFN.com)",
   "score": 2.5,
+  "seen_at": "2026-12-12T21:32+00:00"
+ },
+ {
+  "id": "t-18111775664109519",
+  "kind": "trend",
+  "title": "“Habibi’s House is all about celebrating diversity and cross-cultural connection on the dance floor. What better place to do that than the m",
+  "url": "https://www.instagram.com/p/Dg2ypXSgLCD/",
+  "src_at": "2026-12-12T17:00+00:00",
+  "source": "@mixmag",
+  "accounts": [
+   "djtransitionsworlds"
+  ],
+  "fit": {
+   "djtransitionsworlds": "on"
+  },
+  "why": "@mixmag: комментарии в час ×3.5 к норме страницы за 10 ч (None лайков, 74 комм.; медиана 2007), feed",
+  "score": 3.5,
   "seen_at": "2026-12-12T21:32+00:00"
  },
  {
@@ -1421,23 +1455,6 @@
   "seen_at": "2026-12-12T16:56+00:00"
  },
  {
-  "id": "t-18175857454421602",
-  "kind": "trend",
-  "title": "Celtics feeling good after securing that NBA Cup Championship BAG 💰😂 #nba #basketball #celtics #druski",
-  "url": "https://www.instagram.com/reel/Dg1aQtuOJ9p/",
-  "src_at": "2026-12-12T04:08+00:00",
-  "source": "@bleacherreport",
-  "accounts": [
-   "basketballmomentsus"
-  ],
-  "fit": {
-   "basketballmomentsus": "on"
-  },
-  "why": "@bleacherreport: лайки в час ×4.8 к норме страницы за 23 ч (261824 лайков, 1881 комм.; медиана 55735), reels",
-  "score": 4.8,
-  "seen_at": "2026-12-12T16:12+00:00"
- },
- {
   "id": "n-8fae27236f",
   "kind": "news",
   "title": "Justin Jefferson Surpasses Calvin Johnson in NFL Receiving Record",
@@ -1451,6 +1468,23 @@
    "americanfootballfights": "on"
   },
   "why": "Google News за сутки: 3 изд. (BeritaJejaring.co.id, Limapagi, cwibc.co.id)",
+  "score": 3.5,
+  "seen_at": "2026-12-12T16:12+00:00"
+ },
+ {
+  "id": "n-5e7741f55f",
+  "kind": "news",
+  "title": "Tiffany Stratton retains WWE Women's Championship over Chelsea Green at Wrestlepalooza",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1QZmU3TWpZNDBLcUtQOE9sdUFJc1ZyNUExTkxrYjJGZkJMN3B0dEIycm9NeF9lbUVmcFBIQlplVVgtWWl6VWtSaWlCWnVBdGc?oc=5",
+  "src_at": "2026-12-12T14:01+00:00",
+  "source": "Bleacher Report, ESPN, 懂球帝",
+  "accounts": [
+   "wrestlingmomentsus"
+  ],
+  "fit": {
+   "wrestlingmomentsus": "on"
+  },
+  "why": "Google News за сутки: 3 изд. (Bleacher Report, ESPN, 懂球帝)",
   "score": 3.5,
   "seen_at": "2026-12-12T16:12+00:00"
  },
@@ -1489,20 +1523,20 @@
   "seen_at": "2026-12-12T16:12+00:00"
  },
  {
-  "id": "n-5e7741f55f",
-  "kind": "news",
-  "title": "Tiffany Stratton retains WWE Women's Championship over Chelsea Green at Wrestlepalooza",
-  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1QZmU3TWpZNDBLcUtQOE9sdUFJc1ZyNUExTkxrYjJGZkJMN3B0dEIycm9NeF9lbUVmcFBIQlplVVgtWWl6VWtSaWlCWnVBdGc?oc=5",
-  "src_at": "2026-12-12T14:01+00:00",
-  "source": "Bleacher Report, ESPN, 懂球帝",
+  "id": "t-18175857454421602",
+  "kind": "trend",
+  "title": "Celtics feeling good after securing that NBA Cup Championship BAG 💰😂 #nba #basketball #celtics #druski",
+  "url": "https://www.instagram.com/reel/Dg1aQtuOJ9p/",
+  "src_at": "2026-12-12T04:08+00:00",
+  "source": "@bleacherreport",
   "accounts": [
-   "wrestlingmomentsus"
+   "basketballmomentsus"
   ],
   "fit": {
-   "wrestlingmomentsus": "on"
+   "basketballmomentsus": "on"
   },
-  "why": "Google News за сутки: 3 изд. (Bleacher Report, ESPN, 懂球帝)",
-  "score": 3.5,
+  "why": "@bleacherreport: лайки в час ×4.8 к норме страницы за 23 ч (261824 лайков, 1881 комм.; медиана 55735), reels",
+  "score": 4.8,
   "seen_at": "2026-12-12T16:12+00:00"
  },
  {
