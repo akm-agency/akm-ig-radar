@@ -1,0 +1,60 @@
+name: AKM advertising Reels 11–12 December
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        options: [publish, check, import]
+        default: publish
+  schedule:
+    - cron: '3,13,23,33,43,53 * * * *'
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: akm-advertising-1212
+  cancel-in-progress: false
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: c4c1363c6972ba228f8c98dd5ab314d95097d7f1
+          persist-credentials: false
+      - name: Install runtime
+        run: python -m pip -q install requests cryptography
+      - name: Import encrypted media on GitHub
+        if: inputs.mode == 'import'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          LINKS: ${{ secrets.AD_IMPORT_1212 }}
+          BATCH_KEY: ${{ secrets.AD_BATCH_KEY_20261212 }}
+        run: python import_media.py
+      - name: Check active ledger
+        if: inputs.mode != 'import'
+        id: ledger
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/ad-ledger-20261212" > /dev/null; then
+            echo 'active=true' >> "$GITHUB_OUTPUT"
+          else
+            echo 'Waiting for campaign handoff'
+          fi
+      - uses: actions/checkout@v4
+        if: steps.ledger.outputs.active == 'true' && inputs.mode != 'check'
+        with:
+          ref: ad-assets-20261212
+          path: media
+          persist-credentials: false
+      - name: Reconcile Instagram feeds and release eligible Reels
+        if: inputs.mode == 'check' || steps.ledger.outputs.active == 'true'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          MODE: ${{ inputs.mode || 'publish' }}
+          BATCH_KEY: ${{ secrets.AD_BATCH_KEY_20261212 }}
+          GRAPH_TOKENS: ${{ secrets.GRAPH_TOKENS }}
+          IG_TOKENS: ${{ secrets.IG_TOKENS }}
+        run: python cloud_worker.py
