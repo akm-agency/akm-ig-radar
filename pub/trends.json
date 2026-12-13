@@ -1,5 +1,22 @@
 [
  {
+  "id": "n-cbacd6decd",
+  "kind": "news",
+  "title": "WWE RAW (December 14, 2026) – Preview, start time & where to watch",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9VbnRNWTREdEhvODhtWnBVOWlfbm1IMk8wUlhKWXk5SlhLTjd4NGE2MlhMNlU0R29SdmhRb01qaWd2ZXBrSVUwcHEwRFo3cGdRclBxZ19mWGR4OFFFTjd6R1RvQXdLYklOT2c?oc=5",
+  "src_at": "2026-12-12T20:04+00:00",
+  "source": "Khel Now, Yahoo Sports",
+  "accounts": [
+   "wrestlingmomentsus"
+  ],
+  "fit": {
+   "wrestlingmomentsus": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (Khel Now, Yahoo Sports)",
+  "score": 2.5,
+  "seen_at": "2026-12-13T14:17+00:00"
+ },
+ {
   "id": "n-c3eb959079",
   "kind": "news",
   "title": "Why Quentin Tarantino Says Modern Hollywood Lacks 'Real Men'",
@@ -13,23 +30,6 @@
    "spottedhollywood": "on"
   },
   "why": "Google News за сутки: 4 изд. (IMDb, Tempo.co English, TheWrap)",
-  "score": 4.5,
-  "seen_at": "2026-12-13T13:34+00:00"
- },
- {
-  "id": "n-4c4905ce71",
-  "kind": "news",
-  "title": "Philippines' Kanlaon volcano erupts for 17 minutes",
-  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZ0huZ1Fja0M3UFQzMW5VX0oteGJ6cklYWldsN0ZEWEZvUVZJUjAtdEpTa25PejItblhUbXU3OTdXanBqb0htcDJ5eFNjS3c5N1NaQkRDZWZkSl96Q0tzZkY2WmNNbTdqemI5b0NJOFBFUUF6cXlaSVBXUmE2TXZ5cV9qeHFNNENMU05pNnp0QQ?oc=5",
-  "src_at": "2026-12-13T05:20+00:00",
-  "source": "ABS-CBN, Gulf News, Report.az, The Manila Times",
-  "accounts": [
-   "rocksfalls"
-  ],
-  "fit": {
-   "rocksfalls": "on"
-  },
-  "why": "Google News за сутки: 4 изд. (ABS-CBN, Gulf News, Report.az)",
   "score": 4.5,
   "seen_at": "2026-12-13T13:34+00:00"
  },
@@ -55,7 +55,7 @@
   "kind": "news",
   "title": "NFL picks against the spread, Week 14 2026: Expert ATS picks, predictions, best bets, player props for Dec. 13",
   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPNHI2MkVCQ1EzT3FsRUZuTjA1T1dfS0VFOExrVlF3Vk9FcGFXVnB5a1FsRVJsOXJyWk1mRjVBdkxNeUFySHh3Y3lfWTVJMDNaNlN4ZFJFZ3JzQW52SEtrQWRTQ0JkWFEyWDNpeG5YZ1pUSU90cmdDNjFyeW8xbERleE0tUjNlVDZKUEo3R1plTVNqanNranhqNUJLSFRyTVpWTU5ESTVNQTR6T2JZWnpMQk5XVGs2c3htRkdDSWFPcHRuV3FWQlJmVTRtV2VuSUZERXg1SXVUb0RORnEt?oc=5",
-  "src_at": "2026-12-13T06:40+00:00",
+  "src_at": "2026-12-13T05:00+00:00",
   "source": "CBS Sports, New York Post, The New York Times",
   "accounts": [
    "americanfootballfights"
@@ -170,20 +170,37 @@
   "seen_at": "2026-12-13T13:34+00:00"
  },
  {
+  "id": "n-4c4905ce71",
+  "kind": "news",
+  "title": "Philippines' Kanlaon volcano erupts for 17 minutes",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZ0huZ1Fja0M3UFQzMW5VX0oteGJ6cklYWldsN0ZEWEZvUVZJUjAtdEpTa25PejItblhUbXU3OTdXanBqb0htcDJ5eFNjS3c5N1NaQkRDZWZkSl96Q0tzZkY2WmNNbTdqemI5b0NJOFBFUUF6cXlaSVBXUmE2TXZ5cV9qeHFNNENMU05pNnp0QQ?oc=5",
+  "src_at": "2026-12-13T05:20+00:00",
+  "source": "ABS-CBN, Gulf News, Report.az, The Manila Times",
+  "accounts": [
+   "rocksfalls"
+  ],
+  "fit": {
+   "rocksfalls": "on"
+  },
+  "why": "Google News за сутки: 4 изд. (ABS-CBN, Gulf News, Report.az)",
+  "score": 4.5,
+  "seen_at": "2026-12-13T13:34+00:00"
+ },
+ {
   "id": "n-2385555c35",
   "kind": "news",
   "title": "Jammu & Kashmir: 150m Cross-Border Tunnel Found in Samba",
   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQd1diY3NjVlJIcjVpLW90cVZGV3Q0QVpQUENodUpoUWVrQTUxQ0hHS3p5c3ZqSEhKbHFSdEc5c3lsYjE5cWJ5SGVZUWZNSjhZdHZuMFZXM2p0V19wQ2FWYXM5NkpjT0tXWmZTUm4zbUlqdlpEaGh4RFM4d05obV9NWGkwN2hnZEhqaFd1emlxNlpBazRkLWNXbFZ6T00tVVNhaGsxcHpsa3JhVDR4UFlZUG5ldjVSYXVLTk9aeXYyNnEtbC14Z2lNY2VKdFhNZzRaQjR4MFhR?oc=5",
   "src_at": "2026-12-13T07:07+00:00",
-  "source": "Dainik Jagran MP CG, Free Press Journal, India News Network, NDTV",
+  "source": "Free Press Journal, India News Network, NDTV, Outlook India",
   "accounts": [
    "dangerconstruction"
   ],
   "fit": {
    "dangerconstruction": "on"
   },
-  "why": "Google News за сутки: 7 изд. (Dainik Jagran MP CG, Free Press Journal, India News Network)",
-  "score": 7.5,
+  "why": "Google News за сутки: 6 изд. (Free Press Journal, India News Network, NDTV)",
+  "score": 6.5,
   "seen_at": "2026-12-13T12:01+00:00"
  },
  {
@@ -238,19 +255,19 @@
   "seen_at": "2026-12-13T12:01+00:00"
  },
  {
-  "id": "n-7a3d73e6ce",
+  "id": "n-e72bd7bf4a",
   "kind": "news",
-  "title": "One worker dead, another injured after falling into deep pit at Cheung Sha Wan construction site",
-  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRnZyQkVSbWcxR2EzeGdRLUpocHpuZzNBdmViWk4wOTREdlVycFhmRUFPRFJDWTQ1bVFVODBrb3BlUkk4eDNnY3RBZWE3b3hJbXpEeFk4VGxwTlVhWE83OUozbzljZFFObFhmQnUzRkN0WkdrMkMtVmlzeDBYYWZhbFJmLVhHbnFRUHJTX0sxUDN4b2FFT3RqZjV6NUw0SEpLWXNtWmJaMDNQanhSYU1wS09pR1BYdEl6TDVOQ2Z3M1RfdWRMRFNORXVpLVJmX2F3Vk5iSnM1dGEtb0ZFTVk0?oc=5",
-  "src_at": "2026-12-13T00:15+00:00",
-  "source": "South China Morning Post, The Standard (HK), The Times of India",
+  "title": "VIDEO: Entire police force resigns after woman tased, pepper-sprayed during traffic stop",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPX0ItRVllTXZIbHp2cERJTDJjRFhyVjl6QlM4Mzd4cDdWUkFtMnAtOHhUN1RqX2xaYk9yOTVWR284NHJhOWlYb3lyZmYzTFQ5Ym1wQTllclNEdEZ6OVAwb0Rxak5EUkhEX25PamMyUzJ6alZadUI5bE1iRU5VQU5FcFE3MklPaFI0LVdkMnJBdW4yanlSdkpV?oc=5",
+  "src_at": "2026-12-12T18:12+00:00",
+  "source": "Gulf Coast News and Weather, People.com, WBAL-TV",
   "accounts": [
-   "dangerconstruction"
+   "coverededit"
   ],
   "fit": {
-   "dangerconstruction": "on"
+   "coverededit": "on"
   },
-  "why": "Google News за сутки: 3 изд. (South China Morning Post, The Standard (HK), The Times of India)",
+  "why": "Google News за сутки: 3 изд. (Gulf Coast News and Weather, People.com, WBAL-TV)",
   "score": 3.5,
   "seen_at": "2026-12-13T12:01+00:00"
  },
@@ -289,23 +306,6 @@
   "seen_at": "2026-12-13T12:01+00:00"
  },
  {
-  "id": "n-e72bd7bf4a",
-  "kind": "news",
-  "title": "VIDEO: Entire police force resigns after woman tased, pepper-sprayed during traffic stop",
-  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdGhNcXdaWGFCcHl2WE94NkJ6WTZZUExlTV9oc05rWlA3OHBYSEFocllJenRHeTZRS1VoZVZIT3I4MGFGSUxIcXIzRFNBb0t4cm5CRlR1VjhpOFAyMkZ3NXFuY0xMRUdKLTdBaEZ0SWpmMzNUSHh3VXlLcGVBVGZqQ0I2Mk9FRXR5RlVKZnB6b2NEaXB3?oc=5",
-  "src_at": "2026-12-12T18:12+00:00",
-  "source": "People.com, WESH",
-  "accounts": [
-   "coverededit"
-  ],
-  "fit": {
-   "coverededit": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (People.com, WESH)",
-  "score": 2.5,
-  "seen_at": "2026-12-13T12:01+00:00"
- },
- {
   "id": "n-4decda0938",
   "kind": "news",
   "title": "Nagaland boy's viral video gives adults a lesson in cleanliness",
@@ -319,6 +319,23 @@
    "coverededit": "on"
   },
   "why": "Google News за сутки: 2 изд. (Inshorts, The Economic Times)",
+  "score": 2.5,
+  "seen_at": "2026-12-13T12:01+00:00"
+ },
+ {
+  "id": "n-584390d4a2",
+  "kind": "news",
+  "title": "Ashfall after Kanlaon Volcano erupts twice: Negros areas hit",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbkRSRjdSQUVVUHZnMXI5aFptZmRDbjdZZW5kTDRIR0pxbmlKVmM1c05lNnN5bFpmS0hoT3lPM0NCTXQ0Nktyb25pVnN5MlpXMm5sQTA2TVZkZEEzVzJ1U0JUYlRQakhFZ045NTZhN1V3MV9xNmZmUHh0RW9BdEZfYnIwdW5HTG10RU55QUhWaTlobGV4aXg2bHo4WkNqSVR3Z0RV0gGoAUFVX3lxTE5hZWd4QlAtR2FVZUNHS2QwNVFQWVdDb0F6ZGxta21zOW8ycEU2YmNWWDlEVTc5Nlhndl9QaWNfWEZOMlRrZmh4YlZ5WWZLN0swd0dLWWdaQW1tcXFwc2FwOG96dzBtZF9hTFI1WnRnTFh5VHZDLThQM2hGWmNzeW9QNU1KNWNSOHJKSy1zUmd5aFJsRllOYllRSk8tTWFiN2hzcjRmd3lQQQ?oc=5",
+  "src_at": "2026-12-13T01:15+00:00",
+  "source": "Cebu Daily News, Inquirer.net",
+  "accounts": [
+   "rocksfalls"
+  ],
+  "fit": {
+   "rocksfalls": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (Cebu Daily News, Inquirer.net)",
   "score": 2.5,
   "seen_at": "2026-12-13T12:01+00:00"
  },
@@ -354,6 +371,23 @@
   },
   "why": "Google News за сутки: 2 изд. (Cambridge News, Daily Express)",
   "score": 2.5,
+  "seen_at": "2026-12-13T12:01+00:00"
+ },
+ {
+  "id": "n-7a3d73e6ce",
+  "kind": "news",
+  "title": "One worker dead, another injured after falling into deep pit at Cheung Sha Wan construction site",
+  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRnZyQkVSbWcxR2EzeGdRLUpocHpuZzNBdmViWk4wOTREdlVycFhmRUFPRFJDWTQ1bVFVODBrb3BlUkk4eDNnY3RBZWE3b3hJbXpEeFk4VGxwTlVhWE83OUozbzljZFFObFhmQnUzRkN0WkdrMkMtVmlzeDBYYWZhbFJmLVhHbnFRUHJTX0sxUDN4b2FFT3RqZjV6NUw0SEpLWXNtWmJaMDNQanhSYU1wS09pR1BYdEl6TDVOQ2Z3M1RfdWRMRFNORXVpLVJmX2F3Vk5iSnM1dGEtb0ZFTVk0?oc=5",
+  "src_at": "2026-12-13T00:15+00:00",
+  "source": "South China Morning Post, The Standard (HK), The Times of India",
+  "accounts": [
+   "dangerconstruction"
+  ],
+  "fit": {
+   "dangerconstruction": "on"
+  },
+  "why": "Google News за сутки: 3 изд. (South China Morning Post, The Standard (HK), The Times of India)",
+  "score": 3.5,
   "seen_at": "2026-12-13T12:01+00:00"
  },
  {
@@ -438,23 +472,6 @@
    "womandrivings": "on"
   },
   "why": "Google News за сутки: 2 изд. (BBC, Daily Mail)",
-  "score": 2.5,
-  "seen_at": "2026-12-13T12:01+00:00"
- },
- {
-  "id": "n-584390d4a2",
-  "kind": "news",
-  "title": "Ashfall after Kanlaon Volcano erupts twice: Negros areas hit",
-  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbkRSRjdSQUVVUHZnMXI5aFptZmRDbjdZZW5kTDRIR0pxbmlKVmM1c05lNnN5bFpmS0hoT3lPM0NCTXQ0Nktyb25pVnN5MlpXMm5sQTA2TVZkZEEzVzJ1U0JUYlRQakhFZ045NTZhN1V3MV9xNmZmUHh0RW9BdEZfYnIwdW5HTG10RU55QUhWaTlobGV4aXg2bHo4WkNqSVR3Z0RV0gGoAUFVX3lxTE5hZWd4QlAtR2FVZUNHS2QwNVFQWVdDb0F6ZGxta21zOW8ycEU2YmNWWDlEVTc5Nlhndl9QaWNfWEZOMlRrZmh4YlZ5WWZLN0swd0dLWWdaQW1tcXFwc2FwOG96dzBtZF9hTFI1WnRnTFh5VHZDLThQM2hGWmNzeW9QNU1KNWNSOHJKSy1zUmd5aFJsRllOYllRSk8tTWFiN2hzcjRmd3lQQQ?oc=5",
-  "src_at": "2026-12-13T01:15+00:00",
-  "source": "Cebu Daily News, Inquirer.net",
-  "accounts": [
-   "rocksfalls"
-  ],
-  "fit": {
-   "rocksfalls": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (Cebu Daily News, Inquirer.net)",
   "score": 2.5,
   "seen_at": "2026-12-13T12:01+00:00"
  },
@@ -852,6 +869,23 @@
   "seen_at": "2026-12-13T06:41+00:00"
  },
  {
+  "id": "n-2d688b9809",
+  "kind": "news",
+  "title": "Lombardo declares state of emergency after fire damages Carlin Tunnel on I-80",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNM290dWlHdFZXMUpZcXpXTTl5ZlduRm1FMW1qazVtRkNCa1FGbHZqWXltaWx2LW92NFVKcTJVVEYzNkhqQl9EdGhvOTlPSzU0bUhXRmMzYnRHY0RFRUZuZmY4UDg4Tmd5MDBOeGRRWnNwcnBiT1BnbktYUk1qdlNGdThSMldoOEdPUG5MRFVHZ1B5Ui1NWkpRM0NrRmJnamQ1TWpIQTUtZlJ4djJTZEtkbndOTGxna2pKN2owMjR1X1YtUQ?oc=5",
+  "src_at": "2026-12-12T23:39+00:00",
+  "source": "KSNV, KTNV Las Vegas, Yahoo",
+  "accounts": [
+   "dangerconstruction"
+  ],
+  "fit": {
+   "dangerconstruction": "on"
+  },
+  "why": "Google News за сутки: 3 изд. (KSNV, KTNV Las Vegas, Yahoo)",
+  "score": 3.5,
+  "seen_at": "2026-12-13T05:08+00:00"
+ },
+ {
   "id": "t-18027652535723563",
   "kind": "trend",
   "title": "Desmond Bane was feeling himself 😅 #nba #basketball #lebron",
@@ -916,23 +950,6 @@
    "spottedhollywood": "on"
   },
   "why": "Google News за сутки: 3 изд. (IMDb, TheWrap, Variety Australia)",
-  "score": 3.5,
-  "seen_at": "2026-12-13T05:08+00:00"
- },
- {
-  "id": "n-2d688b9809",
-  "kind": "news",
-  "title": "Lombardo declares state of emergency after fire damages Carlin Tunnel on I-80",
-  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNM290dWlHdFZXMUpZcXpXTTl5ZlduRm1FMW1qazVtRkNCa1FGbHZqWXltaWx2LW92NFVKcTJVVEYzNkhqQl9EdGhvOTlPSzU0bUhXRmMzYnRHY0RFRUZuZmY4UDg4Tmd5MDBOeGRRWnNwcnBiT1BnbktYUk1qdlNGdThSMldoOEdPUG5MRFVHZ1B5Ui1NWkpRM0NrRmJnamQ1TWpIQTUtZlJ4djJTZEtkbndOTGxna2pKN2owMjR1X1YtUQ?oc=5",
-  "src_at": "2026-12-12T23:39+00:00",
-  "source": "KSNV, KTNV Las Vegas, Yahoo",
-  "accounts": [
-   "dangerconstruction"
-  ],
-  "fit": {
-   "dangerconstruction": "on"
-  },
-  "why": "Google News за сутки: 3 изд. (KSNV, KTNV Las Vegas, Yahoo)",
   "score": 3.5,
   "seen_at": "2026-12-13T05:08+00:00"
  },
@@ -1073,6 +1090,40 @@
   "seen_at": "2026-12-13T03:37+00:00"
  },
  {
+  "id": "n-5dc650bd76",
+  "kind": "news",
+  "title": "WWE Wrestlepalooza 2026 Results, Hits And Misses",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR0o2RW1lTjE1ZzBDMi1uMENZNnVHRWJhQ1FDNFpvTUtUcDhkZFBYQTBEcW9OdDhyZkJNUnktelZlNTBtR21JOUlwbnV2REI5SmU3aHZQbjdPM0syVVBhNF9HYjZYcDFZU05lSktDa05yVW5JWExZeG1Wa0VENXZHVm1ZU1FpME5yRi1rU1U1aXJjeDAxZ1NLdTBXSTVEWkNWTDJjNDNMa2Q?oc=5",
+  "src_at": "2026-12-12T20:27+00:00",
+  "source": "Forbes, Yahoo Sports",
+  "accounts": [
+   "wrestlingmomentsus"
+  ],
+  "fit": {
+   "wrestlingmomentsus": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (Forbes, Yahoo Sports)",
+  "score": 2.5,
+  "seen_at": "2026-12-13T02:53+00:00"
+ },
+ {
+  "id": "n-7e917febbe",
+  "kind": "news",
+  "title": "The Year ‘Alien’ Made Oscar Horror History",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZUUg0dHFwSjRUN1hkZk5Za2kxUFVuNGZrWktDM2xsNUctWGNuNlZxTGFvMHdKSEh0Z3NYNldMSGFnN2tGV0pZSWVESFU5SXZzZmlST1lmamJyMHlLQU1xN2hDVVlRUQ?oc=5",
+  "src_at": "2026-12-12T20:00+00:00",
+  "source": "IMDb, The Hollywood Reporter",
+  "accounts": [
+   "monstrousmovies"
+  ],
+  "fit": {
+   "monstrousmovies": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (IMDb, The Hollywood Reporter)",
+  "score": 2.5,
+  "seen_at": "2026-12-13T02:53+00:00"
+ },
+ {
   "id": "t-18122914973087168",
   "kind": "trend",
   "title": "Stella Lefty tells Pop Crave her favorite song to perform and shares she has a lot coming up that she can’t tease yet. #stellalefty #jingleb",
@@ -1123,40 +1174,6 @@
   },
   "why": "Google News за сутки: 3 изд. (Fightful, NewsBreak: Local News & Alerts, Yahoo Sports)",
   "score": 3.5,
-  "seen_at": "2026-12-13T02:53+00:00"
- },
- {
-  "id": "n-5dc650bd76",
-  "kind": "news",
-  "title": "WWE Wrestlepalooza 2026 Results, Hits And Misses",
-  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR0o2RW1lTjE1ZzBDMi1uMENZNnVHRWJhQ1FDNFpvTUtUcDhkZFBYQTBEcW9OdDhyZkJNUnktelZlNTBtR21JOUlwbnV2REI5SmU3aHZQbjdPM0syVVBhNF9HYjZYcDFZU05lSktDa05yVW5JWExZeG1Wa0VENXZHVm1ZU1FpME5yRi1rU1U1aXJjeDAxZ1NLdTBXSTVEWkNWTDJjNDNMa2Q?oc=5",
-  "src_at": "2026-12-12T20:27+00:00",
-  "source": "Forbes, Yahoo Sports",
-  "accounts": [
-   "wrestlingmomentsus"
-  ],
-  "fit": {
-   "wrestlingmomentsus": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (Forbes, Yahoo Sports)",
-  "score": 2.5,
-  "seen_at": "2026-12-13T02:53+00:00"
- },
- {
-  "id": "n-7e917febbe",
-  "kind": "news",
-  "title": "The Year ‘Alien’ Made Oscar Horror History",
-  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZUUg0dHFwSjRUN1hkZk5Za2kxUFVuNGZrWktDM2xsNUctWGNuNlZxTGFvMHdKSEh0Z3NYNldMSGFnN2tGV0pZSWVESFU5SXZzZmlST1lmamJyMHlLQU1xN2hDVVlRUQ?oc=5",
-  "src_at": "2026-12-12T20:00+00:00",
-  "source": "IMDb, The Hollywood Reporter",
-  "accounts": [
-   "monstrousmovies"
-  ],
-  "fit": {
-   "monstrousmovies": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (IMDb, The Hollywood Reporter)",
-  "score": 2.5,
   "seen_at": "2026-12-13T02:53+00:00"
  },
  {
@@ -1483,6 +1500,23 @@
   "seen_at": "2026-12-13T01:21+00:00"
  },
  {
+  "id": "n-7a33e8cdc1",
+  "kind": "news",
+  "title": "CM Punk Kisses Seth Rollins, AJ Lee Reacts to Viral Video from WWE Wrestlepalooza",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxON0NqNEV6LWZrTnNqSmdLSjlPVnp5WUtyaHpKVWhVMWhCV2s3dk5aQzg2dVpqOG0tUmcwZWhheDZPcHVFaXY2WDMzWnVJbXNseEhJN3JRYnM5cnZNdm5UWXhOWDluMWYyMXNSUUdqWC00a1pZZU0wMkpuNkF1WlBxNXY4RXlKS21YQUY3MkFNSThRTTFQTk1uSG90b2NoRkxic0RzTElXTk90WUhaWk14RDlVSmVWOXpY?oc=5",
+  "src_at": "2026-12-12T15:55+00:00",
+  "source": "Bleacher Report, Yahoo Sports",
+  "accounts": [
+   "coverededit"
+  ],
+  "fit": {
+   "coverededit": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (Bleacher Report, Yahoo Sports)",
+  "score": 2.5,
+  "seen_at": "2026-12-12T23:49+00:00"
+ },
+ {
   "id": "t-18419152561088216",
   "kind": "trend",
   "title": "Freya Skye talks Pop Crave, new music, and her dream holiday party celebrity guest list at Z100’s Jingle Ball in New York. #freyaskye #jingl",
@@ -1570,23 +1604,6 @@
   },
   "why": "@earthpix: лайки в час ×3.8 к норме страницы за 16 ч (26076 лайков, 247 комм.; медиана 8467), feed",
   "score": 3.8,
-  "seen_at": "2026-12-12T23:49+00:00"
- },
- {
-  "id": "n-7a33e8cdc1",
-  "kind": "news",
-  "title": "CM Punk Kisses Seth Rollins, AJ Lee Reacts to Viral Video from WWE Wrestlepalooza",
-  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxON0NqNEV6LWZrTnNqSmdLSjlPVnp5WUtyaHpKVWhVMWhCV2s3dk5aQzg2dVpqOG0tUmcwZWhheDZPcHVFaXY2WDMzWnVJbXNseEhJN3JRYnM5cnZNdm5UWXhOWDluMWYyMXNSUUdqWC00a1pZZU0wMkpuNkF1WlBxNXY4RXlKS21YQUY3MkFNSThRTTFQTk1uSG90b2NoRkxic0RzTElXTk90WUhaWk14RDlVSmVWOXpY?oc=5",
-  "src_at": "2026-12-12T15:55+00:00",
-  "source": "Bleacher Report, Yahoo Sports",
-  "accounts": [
-   "coverededit"
-  ],
-  "fit": {
-   "coverededit": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (Bleacher Report, Yahoo Sports)",
-  "score": 2.5,
   "seen_at": "2026-12-12T23:49+00:00"
  },
  {
