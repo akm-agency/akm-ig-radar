@@ -21,7 +21,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: c4c1363c6972ba228f8c98dd5ab314d95097d7f1
+          ref: 0efb61dadb62ab4c18e5d34f3a29cbc7194625c2
           persist-credentials: false
       - name: Install runtime
         run: python -m pip -q install requests cryptography
@@ -40,11 +40,12 @@ jobs:
         run: |
           if gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/ad-ledger-20261212" > /dev/null; then
             echo 'active=true' >> "$GITHUB_OUTPUT"
+            if gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/ad-assets-20261212" >/dev/null; then echo 'assets=true' >> "$GITHUB_OUTPUT"; fi
           else
             echo 'Waiting for campaign handoff'
           fi
       - uses: actions/checkout@v4
-        if: steps.ledger.outputs.active == 'true' && inputs.mode != 'check'
+        if: steps.ledger.outputs.assets == 'true' && inputs.mode != 'check'
         with:
           ref: ad-assets-20261212
           path: media
