@@ -21,7 +21,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: 0efb61dadb62ab4c18e5d34f3a29cbc7194625c2
+          ref: 13bfa0690db5d08a143e5feaaf0d6c8dd806d2ea
           persist-credentials: false
       - name: Install runtime
         run: python -m pip -q install requests cryptography
