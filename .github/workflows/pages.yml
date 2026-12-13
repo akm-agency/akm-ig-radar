@@ -6,6 +6,11 @@ on:
     paths-ignore:
       - 'pub/cloud_status.json'
   workflow_dispatch:
+    inputs:
+      collector_update:
+        description: "Check whether the collector data needs publishing"
+        type: boolean
+        default: false
   workflow_run:
     workflows: [graph-live, AKM cloud relay]
     types: [completed]
@@ -42,6 +47,7 @@ jobs:
         id: check
         env:
           EVENT: ${{ github.event_name }}
+          COLLECTOR_UPDATE: ${{ inputs.collector_update }}
           GH_TOKEN: ${{ github.token }}
           SITE: https://akm-agency.github.io/akm-ig-radar
         run: |
@@ -51,7 +57,7 @@ jobs:
             echo "publish=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
-          if [[ "$EVENT" == workflow_run ]]; then
+          if [[ "$EVENT" == workflow_run || "$COLLECTOR_UPDATE" == true ]]; then
             current=$(mktemp)
             trap 'rm -f "$current"' EXIT
             for file in data/{network,live,hourly-observations,hourly-backup-status}.enc pulse/{index,cloud}.html; do

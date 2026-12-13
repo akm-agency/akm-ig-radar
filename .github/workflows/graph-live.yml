@@ -23,6 +23,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: graph-live
@@ -71,3 +72,11 @@ jobs:
             echo "::error::$(cat "$RUNNER_TEMP/server_stale.txt")"
             exit 1
           fi
+
+      # Запуск от GITHUB_TOKEN не всегда создаёт событие workflow_run для Pages.
+      # Проверка нужна и без нового коммита, если предыдущая публикация не состоялась.
+      - name: Check Pages after dispatched collection
+        if: ${{ !cancelled() && github.event_name == 'workflow_dispatch' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pages.yml --repo "$GITHUB_REPOSITORY" --ref main -f collector_update=true
