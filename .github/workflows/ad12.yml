@@ -1,0 +1,51 @@
+name: Reels 12 Dec • handoff
+on:
+  push:
+    branches: [codex/reels-20261212]
+    paths: ['pub/ad12.stage', 'pub/ad_worker.py', 'pub/test_ad_worker.py', '.github/workflows/ad12.yml']
+permissions:
+  contents: read
+concurrency:
+  group: ad12-reels
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      staged: ${{ steps.check.outputs.staged }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: pub
+          persist-credentials: false
+      - id: check
+        run: |
+          python3 -m pip install -q PyNaCl==1.6.2 requests==2.32.5
+          python3 pub/test_ad_worker.py -v
+          if test -f pub/ad12.stage; then echo "staged=true" >> "$GITHUB_OUTPUT"; fi
+  publish:
+    needs: verify
+    if: needs.verify.outputs.staged == 'true'
+    permissions:
+      contents: write
+    runs-on: ubuntu-24.04
+    timeout-minutes: 330
+    strategy:
+      max-parallel: 1
+      fail-fast: false
+      matrix:
+        shift: [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: pub
+          persist-credentials: false
+      - run: python3 -m pip install -q PyNaCl==1.6.2 requests==2.32.5
+      - name: Verify handoff and process due placements
+        env:
+          GRAPH_TOKENS: ${{ secrets.GRAPH_TOKENS }}
+          IG_TOKENS: ${{ secrets.IG_TOKENS }}
+          GH_TOKEN: ${{ github.token }}
+          AD_KEY: ${{ secrets.AD12_MEDIA_KEY }}
+        run: python3 pub/ad_worker.py
