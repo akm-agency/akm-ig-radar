@@ -1,0 +1,22 @@
+name: Verify recent Reel links
+on:
+  push:
+    branches: [codex/reels-audit-20261212]
+    paths: ['pub/reels_audit.py', '.github/workflows/reels-audit.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inventory:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: pub
+      - name: Check published links
+        env:
+          GRAPH_TOKENS: ${{ secrets.GRAPH_TOKENS }}
+          IG_TOKENS: ${{ secrets.IG_TOKENS }}
+        run: python3 pub/reels_audit.py
