@@ -21,7 +21,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: 13bfa0690db5d08a143e5feaaf0d6c8dd806d2ea
+          ref: 48e0f78a00fc2087dd525482c24a305a7b2c0b7a
           persist-credentials: false
       - name: Install runtime
         run: python -m pip -q install requests cryptography
@@ -51,6 +51,7 @@ jobs:
           path: media
           persist-credentials: false
       - name: Reconcile Instagram feeds and release eligible Reels
+        id: release
         if: inputs.mode == 'check' || steps.ledger.outputs.active == 'true'
         env:
           GITHUB_TOKEN: ${{ github.token }}
@@ -59,3 +60,10 @@ jobs:
           GRAPH_TOKENS: ${{ secrets.GRAPH_TOKENS }}
           IG_TOKENS: ${{ secrets.IG_TOKENS }}
         run: python cloud_worker.py
+      - name: Continue campaign on a fresh GitHub-hosted runner
+        if: ${{ !cancelled() && steps.ledger.outputs.active == 'true' && steps.ledger.outputs.assets == 'true' && inputs.mode != 'check' && inputs.mode != 'import' && steps.release.outputs.finished != 'true' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sleep 180
+          gh workflow run advertising-reels-1212.yml -R "$GITHUB_REPOSITORY" --ref main -f mode=publish
