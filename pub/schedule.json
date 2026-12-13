@@ -6213,7 +6213,7 @@
   "account": "americanfootballfights",
   "ig_id": "17841473395733989",
   "slot_msk": "2026-12-14 02:05",
-  "status": "scheduled",
+  "status": "published",
   "caption": "The replacement referee disaster proved the NFL machine cannot run without its seasoned crew.\n\nSend this to the friend who still argues about the Fail Mary call.\n\nWhich blown call made you turn off the game?\n\nFollow → @americanfootballfights",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/main/m/n1206/a8-americanfo-1402-5868e1/01.jpg",
@@ -6226,7 +6226,12 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/main/m/n1206/a8-americanfo-1402-5868e1/08.jpg"
   ],
   "errors": 1,
-  "error": "GErr: 4/None: (#4) Application request limit reached"
+  "error": "GErr: 4/None: (#4) Application request limit reached",
+  "creation_id": "17930760288446525",
+  "media_id": "18206755687378303",
+  "permalink": "https://www.instagram.com/p/Dg6CNglj3MB/",
+  "by": "cloud",
+  "published_at": "2026-12-14T02:15:46+03:00"
  },
  {
   "key": "a8-americanfo-1423-3cac28",
