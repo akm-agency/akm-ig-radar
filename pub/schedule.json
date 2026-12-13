@@ -6616,7 +6616,7 @@
   "account": "basketballmomentsus",
   "ig_id": "17841466223781469",
   "slot_msk": "2026-12-13 23:05",
-  "status": "scheduled",
+  "status": "published",
   "caption": "The NBA rulebook wasn't written in a boardroom—it was forced onto paper by players who broke the game.\n\nWhen George Mikan dominated the paint in 1951, the league doubled key width from 6 to 12 feet. When Wilt Chamberlain arrived in 1964, they pushed it out to 18 feet.\n\nDarryl Dawkins shattered two glass backboards in 1979, forcing breakaway spring rims nationwide. Charles Barkley backed down defenders for 20 seconds, creating the 5-second backdown clock in 1999. Shaq forced defensive three-second rules in 2001, and Reggie Miller's leg kicks created new foul guidelines in 2012.\n\nWhich of these classic rule rewrites surprised you the most?\n\nFollow → @basketballmomentsus",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/main/m/n1206/a8-basketball-1323-66e65d/01.jpg",
@@ -6627,7 +6627,12 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/main/m/n1206/a8-basketball-1323-66e65d/06.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/main/m/n1206/a8-basketball-1323-66e65d/07.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/main/m/n1206/a8-basketball-1323-66e65d/08.jpg"
-  ]
+  ],
+  "creation_id": "17972538330207460",
+  "media_id": "18104467763551776",
+  "permalink": "https://www.instagram.com/p/Dg5srdkD_h9/",
+  "by": "cloud",
+  "published_at": "2026-12-13T23:06:40+03:00"
  },
  {
   "key": "a8-anesthesia-1214-918d34",
@@ -7308,7 +7313,7 @@
   "account": "americanfootballfights",
   "ig_id": "17841473395733989",
   "slot_msk": "2026-12-13 23:05",
-  "status": "scheduled",
+  "status": "published",
   "caption": "Coin flips used to decide whole Sundays in one drive.\n\nFrom 1974 sudden death to the 2025 regular-season possession update, the NFL kept rewriting extra time after angry finishes and overtime ties.\n\nWhich overtime rule change improved Sunday football the most?\n\nFollow → @americanfootballfights",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/main/m/n1206/a8-americanfo-1323-a3f3f5/01.jpg",
@@ -7319,7 +7324,12 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/main/m/n1206/a8-americanfo-1323-a3f3f5/06.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/main/m/n1206/a8-americanfo-1323-a3f3f5/07.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/main/m/n1206/a8-americanfo-1323-a3f3f5/08.jpg"
-  ]
+  ],
+  "creation_id": "17930748609446525",
+  "media_id": "18108910268527604",
+  "permalink": "https://www.instagram.com/p/Dg5szC6D3zC/",
+  "by": "cloud",
+  "published_at": "2026-12-13T23:08:38+03:00"
  },
  {
   "key": "a8-djtransiti-1400-812108",
@@ -8108,7 +8118,9 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/main/m/n1206/a8-spottedhol-1323-d689f6/06.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/main/m/n1206/a8-spottedhol-1323-d689f6/07.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/main/m/n1206/a8-spottedhol-1323-d689f6/08.jpg"
-  ]
+  ],
+  "errors": 1,
+  "error": "GErr: 4/None: (#4) Application request limit reached"
  },
  {
   "key": "a8-rocksfalls-1820-213ac4",
