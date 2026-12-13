@@ -1,16 +1,25 @@
 {
- "at": "2026-12-13T03:37+00:00",
- "competitors_seen": 1,
+ "at": "2026-12-13T05:08+00:00",
+ "competitors_seen": 40,
  "competitors": 103,
- "graph_calls": 1,
- "usage_pct": 87,
- "app_usage": 87,
+ "graph_calls": 50,
+ "usage_pct": 66,
+ "app_usage": 66,
  "buc_usage": {},
  "senders": 6,
- "trends": 57,
- "news": 225,
- "new": 2,
+ "trends": 58,
+ "news": 219,
+ "new": 11,
  "errors": [
-  "конкуренты: остановлено на 1/103 — лимит приложения 87%"
+  "@astrology: 110: Invalid user id",
+  "@bloodydisgusting: 110: Invalid user id",
+  "@climbing: 110: Invalid user id",
+  "@costar.app: 110: Invalid user id",
+  "@djmag: 110: Invalid user id",
+  "@foodinsider: 110: Invalid user id",
+  "@horror: 110: Invalid user id",
+  "@nowthisnews: 110: Invalid user id",
+  "@punchdrink: 110: Invalid user id",
+  "@wrestlingnews: 110: Invalid user id"
  ]
 }
