@@ -1,5 +1,175 @@
 [
  {
+  "id": "n-82540f8690",
+  "kind": "news",
+  "title": "Pit collapse kills three children in Katsina, eight injured",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBHNDFUbTNXU2NqVGRodDZmMGlyVmFVdzZGYWxEMjYxMVRIaFAxbVBLMDktOEVLZGc0blBhTkhnY3NPdG9yM0dHSHdhTGU5dGo1RC1pYy1KeWU3VVNTNmhOTVNaRlBZZ3VwbzV0eE1ZcG05QQ?oc=5",
+  "src_at": "2026-12-13T09:13+00:00",
+  "source": "3News, Channels Television, Daily Trust, The Guardian Nigeria News",
+  "accounts": [
+   "dangerconstruction"
+  ],
+  "fit": {
+   "dangerconstruction": "on"
+  },
+  "why": "Google News за сутки: 5 изд. (3News, Channels Television, Daily Trust)",
+  "score": 5.5,
+  "seen_at": "2026-12-14T07:49+00:00"
+ },
+ {
+  "id": "n-49339e79af",
+  "kind": "news",
+  "title": "Jammu and Kashmir: 150-Metre Cross-Border Tunnel Uncovered in Samba After Infiltration Attempt Foiled",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQd1diY3NjVlJIcjVpLW90cVZGV3Q0QVpQUENodUpoUWVrQTUxQ0hHS3p5c3ZqSEhKbHFSdEc5c3lsYjE5cWJ5SGVZUWZNSjhZdHZuMFZXM2p0V19wQ2FWYXM5NkpjT0tXWmZTUm4zbUlqdlpEaGh4RFM4d05obV9NWGkwN2hnZEhqaFd1emlxNlpBazRkLWNXbFZ6T00tVVNhaGsxcHpsa3JhVDR4UFlZUG5ldjVSYXVLTk9aeXYyNnEtbC14Z2lNY2VKdFhNZzRaQjR4MFhR?oc=5",
+  "src_at": "2026-12-13T10:06+00:00",
+  "source": "Free Press Journal, India News Network, The Chenab Times, Tupaki English",
+  "accounts": [
+   "dangerconstruction"
+  ],
+  "fit": {
+   "dangerconstruction": "on"
+  },
+  "why": "Google News за сутки: 4 изд. (Free Press Journal, India News Network, The Chenab Times)",
+  "score": 4.5,
+  "seen_at": "2026-12-14T07:49+00:00"
+ },
+ {
+  "id": "n-0ac65e49ca",
+  "kind": "news",
+  "title": "Josh Allen caps Bills' 17-point comeback to beat Packers 40-37",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeWNJYnN3REYxaVBodVBxcmpDcXZmaFMxSmpKZWZXcG9lUWpsaURtQTc5R2M4WXQwNE9QaXQ1V3Y2NjR3OEF1cVBqTzh2RWhoYThFWFQzZkthUXJvc3N4MEJqOXo5bkJ6NlQzalcydVYzN1dBdjlKU21rdVR2VWV0YUxMRXZUMlh4SU9xV2ppWjBTWmpRSE9SRHc2YU5Rdw?oc=5",
+  "src_at": "2026-12-14T05:01+00:00",
+  "source": "CBS Sports, Reuters, The New York Times",
+  "accounts": [
+   "americanfootballfights"
+  ],
+  "fit": {
+   "americanfootballfights": "on"
+  },
+  "why": "Google News за сутки: 3 изд. (CBS Sports, Reuters, The New York Times)",
+  "score": 3.5,
+  "seen_at": "2026-12-14T07:49+00:00"
+ },
+ {
+  "id": "n-88762b3a17",
+  "kind": "news",
+  "title": "Trick Williams Gives US Title Shot To Damian Priest On 12/18 WWE SmackDown",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMWNaMmd5MC1wS0ZWU0JPclpqY253dnN5VjZWUDlIU3RNcHZJVnlCM3pmMXhuZmhfaWpUakNraTRYYXYyZEZrSWFJeWl5WEtiLWEyTmJDV1lzUTF3eHI1YnBwSkNGaGVFZU1LekVTajdYN2hXc3JiVnRvbGM1N3lJZTBmRVNXUm1sU3Vr?oc=5",
+  "src_at": "2026-12-13T17:08+00:00",
+  "source": "Fightful, NY Fights, NewsBreak: Local News & Alerts",
+  "accounts": [
+   "wrestlingmomentsus"
+  ],
+  "fit": {
+   "wrestlingmomentsus": "on"
+  },
+  "why": "Google News за сутки: 3 изд. (Fightful, NY Fights, NewsBreak: Local News & Alerts)",
+  "score": 3.5,
+  "seen_at": "2026-12-14T07:49+00:00"
+ },
+ {
+  "id": "n-b7474e7f4b",
+  "kind": "news",
+  "title": "Charlotte Flair treating John Cena Classic like WrestleMania",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSnptQUFyR19xcnRldHpzVUNxYThHRkt3MlNBRFg4WFB3MTF4elRzWkhPNXp4Rm00dlVHdGJqVDhRdnptRjVwU2s4blp0OXdUT2JkbEU4aWxNMm0zLU51bXdmUTlVTjMzV1Rrak5hcnExU1didnc3TDhZZnEtZTFKcWdOQlk0ZlNCcWN2dXJMYTRwTjluVU1sUmw2eHlnNnhLYThF?oc=5",
+  "src_at": "2026-12-13T18:44+00:00",
+  "source": "Cageside Seats, Fightful, Sports Illustrated",
+  "accounts": [
+   "wrestlingmomentsus"
+  ],
+  "fit": {
+   "wrestlingmomentsus": "on"
+  },
+  "why": "Google News за сутки: 3 изд. (Cageside Seats, Fightful, Sports Illustrated)",
+  "score": 3.5,
+  "seen_at": "2026-12-14T07:49+00:00"
+ },
+ {
+  "id": "n-4bc874c1d2",
+  "kind": "news",
+  "title": "NFL playoff picture, standings, scores, updates: Bills rally, 49ers clinch",
+  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSnVnbjRYV2tNMmNhbTl0SGZtbS03VXlHaWpmQkdRWjNUelMxbl9wRlNjSHZlaVJDWVgwV3JoWGo2bktKOXBWRElHcm9sNDN3Yi15OUJZR2l2dFNpVFI0eW93TnVMQmRQZ0otbGpsSkdocHJRUjY4Y2dLVGktWVFqM1pnOUZxX3R5N00wVU84QmlzX2lvTW92aURyUG5YMEI0ajB3TjllZDE3eUFMWlUtTHRibTlFdEhNX1dfODFfRlFuRWlZTk1VeHk3R3BTU3lFeWNxMlJCdllwdlBIRWl4THNFTktZdw?oc=5",
+  "src_at": "2026-12-14T00:27+00:00",
+  "source": "Democrat and Chronicle, The Tennessean",
+  "accounts": [
+   "americanfootballfights"
+  ],
+  "fit": {
+   "americanfootballfights": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (Democrat and Chronicle, The Tennessean)",
+  "score": 2.5,
+  "seen_at": "2026-12-14T07:49+00:00"
+ },
+ {
+  "id": "n-d26754a2fd",
+  "kind": "news",
+  "title": "Kilauea volcano LIVE: Eruption in Hawaii",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOGpRWGQ3U29aVUh3eHprWnB6WVBHQ24xUXI4OVVBWG5uVjJpcHBneDJqdkRMZ3FTX3JRdmxpWl9Ub0RwUnpNand0Z0hLeTI2bG5rZDloVTh3dmRDZlBvT2hSYl9HbTUzMFl2TDZTdzhlQXphME5Db3FCdUJGTlpDYkhhOW5sLUE?oc=5",
+  "src_at": "2026-12-14T05:56+00:00",
+  "source": "Shoreline Media Group, swiowanewssource.com",
+  "accounts": [
+   "rocksfalls"
+  ],
+  "fit": {
+   "rocksfalls": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (Shoreline Media Group, swiowanewssource.com)",
+  "score": 2.5,
+  "seen_at": "2026-12-14T07:49+00:00"
+ },
+ {
+  "id": "n-bff6bc5987",
+  "kind": "news",
+  "title": "Labourer dies after falling from building in Gurugram",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcEY1N1NkLWtxTEZqQ0xsUzVCMHBGaUIxOWpZYVZiTDhmaTlCamlmU3plTy1yM0I5ODk1QmhvTXc0cGJKbXNZeVpUeE9JM1RJemY4ZXFfVW9IVFBJUS1CY2VTeDN2ZXozeVFianJqMDEtLUx6Uk9DRjhZSmROQ25wbG0xcWVzejRGNTZxMjF6S3JWdDdNWElQeUNuR0ZQZ9IBngFBVV95cUxOcEY1N1NkLWtxTEZqQ0xsUzVCMHBGaUIxOWpZYVZiTDhmaTlCamlmU3plTy1yM0I5ODk1QmhvTXc0cGJKbXNZeVpUeE9JM1RJemY4ZXFfVW9IVFBJUS1CY2VTeDN2ZXozeVFianJqMDEtLUx6Uk9DRjhZSmROQ25wbG0xcWVzejRGNTZxMjF6S3JWdDdNWElQeUNuR0ZQZw?oc=5",
+  "src_at": "2026-12-13T15:45+00:00",
+  "source": "The Tribune, The Week",
+  "accounts": [
+   "dangerconstruction"
+  ],
+  "fit": {
+   "dangerconstruction": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (The Tribune, The Week)",
+  "score": 2.5,
+  "seen_at": "2026-12-14T07:49+00:00"
+ },
+ {
+  "id": "n-3b9cfbf823",
+  "kind": "news",
+  "title": "Carlsberg seeks $2.65 billion valuation in India's fast-growing beer market",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQlViYzB4RmMyUHZOaDhKcnVWMmJ1M24tM2RoUEFSMjhRUnF2NXVHTm5Fa3ZMYWtJakkxT0R0bGhEWkpjRmg0UVpHQTNjakhuQlRtVGFWeG1JbGJQT29TQU5XaTBwLU41MUh4VGRQMVJ0UHoxOE1wdkhQSGJ3QXhCbHNfaC1ZckRXWDVMVkIxT3psNXZWTTFSaU1sRXBnRVoxRUFLM3cxU1hqWlkx?oc=5",
+  "src_at": "2026-12-14T03:05+00:00",
+  "source": "Reuters, TradingView",
+  "accounts": [
+   "firstandlastdrink"
+  ],
+  "fit": {
+   "firstandlastdrink": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (Reuters, TradingView)",
+  "score": 2.5,
+  "seen_at": "2026-12-14T07:49+00:00"
+ },
+ {
+  "id": "n-e01d62aea5",
+  "kind": "news",
+  "title": "Netflix’s 6-Part Horror Masterpiece With A Perfect Rotten Tomatoes Score Officially Leaves In 2 Days",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPODVxY25oeXZkT01LQjJLOXRzV2lyWHpoOHA5Umg5S3RIbUpQdGJ6U0RkczRpaDhsb1RUSURvZzVKT1pLekxXNV85UHlUZDFydmotQVdLU040OXJJT2dhTU51YkowZFlUYTBQWTJEdEZlYjVKcUhmbEZTZy1YcnR0TFQ5elJucWZqeWpPRjdlZWUtTllfa1hjUFpZR1pCdHc?oc=5",
+  "src_at": "2026-12-13T16:36+00:00",
+  "source": "ScreenRant, شبكة تواصل الإخبارية",
+  "accounts": [
+   "monstrousmovies"
+  ],
+  "fit": {
+   "monstrousmovies": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (ScreenRant, شبكة تواصل الإخبارية)",
+  "score": 2.5,
+  "seen_at": "2026-12-14T07:49+00:00"
+ },
+ {
   "id": "n-c76f50c92b",
   "kind": "news",
   "title": "Weekend Box Office: Angel Studios Scores a Win with Zero A.D.: The Birth of Christ",
@@ -12,8 +182,8 @@
   "fit": {
    "spottedhollywood": "on"
   },
-  "why": "Google News за сутки: 5 изд. (Deadline, Rotten Tomatoes, The Hollywood Reporter)",
-  "score": 5.5,
+  "why": "Google News за сутки: 4 изд. (Deadline, Rotten Tomatoes, The Hollywood Reporter)",
+  "score": 4.5,
   "seen_at": "2026-12-14T06:17+00:00"
  },
  {
@@ -21,49 +191,15 @@
   "kind": "news",
   "title": "NFL Playoff Bracket Picture 2026-27 and AFC, NFC Standings After Week 14 SNF",
   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeFR1Rk5Nc0p4cGp4OVdObXpHdm1hQmxnTkdBWXNuaHBRbDZpTFNCelF1dWItZkNzR0EtN1FqTTlvVGdaQ3FTTDRfNnJPTmd1RGxKT2VYTUliZFpHRnQ4OEdHcU05Y2o0dXpONTZSb0dsaXJRTU9aRWtIekdzUThpWFVKUTFWY3VaUFpwZ3hEMnlzT0ZKWll1WU5HdHpzNTBRaWxNRV9pdktJcDM1ektCUHRHVmYzMGlrNXpLSA?oc=5",
-  "src_at": "2026-12-14T00:27+00:00",
-  "source": "Bleacher Report, FanSided, NBC Sports, The Tennessean",
+  "src_at": "2026-12-14T03:25+00:00",
+  "source": "Bleacher Report, FOX Sports",
   "accounts": [
    "americanfootballfights"
   ],
   "fit": {
    "americanfootballfights": "on"
   },
-  "why": "Google News за сутки: 4 изд. (Bleacher Report, FanSided, NBC Sports)",
-  "score": 4.5,
-  "seen_at": "2026-12-14T06:17+00:00"
- },
- {
-  "id": "n-4281dc1ce2",
-  "kind": "news",
-  "title": "John Cena Praises NXT Competitors Ahead Of John Cena Classic",
-  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRXhNUWlST2h5b1BCczN0UlFxcDB1YXJEbHRFcEZraDRZTGE3Tld2ZHE0ZDdMMk44Q19jTGxxb0t0bTR6cjRBZVp5RTNBNVR4Y1NkVGV6bmlpNjdCV0JHR1pBdUE2U1kyci1FNmRCTFJGRjVZRWN5MVFkMXpTWE5LX0ZQZllCMlVqZVE?oc=5",
-  "src_at": "2026-12-13T18:44+00:00",
-  "source": "BodySlam.net, Cageside Seats, Sports Illustrated",
-  "accounts": [
-   "wrestlingmomentsus"
-  ],
-  "fit": {
-   "wrestlingmomentsus": "on"
-  },
-  "why": "Google News за сутки: 3 изд. (BodySlam.net, Cageside Seats, Sports Illustrated)",
-  "score": 3.5,
-  "seen_at": "2026-12-14T06:17+00:00"
- },
- {
-  "id": "n-c2c0606461",
-  "kind": "news",
-  "title": "2027 NFL Draft order: Dolphins take No. 1 spot after Chargers roll past Raiders for first win following split with OC Mike McDaniel",
-  "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPX2VScG1GSG1VaGpUZDFzZnVCdGYwektfaHFGMWdHTXZWRzU3Qy1HSkR1c3ZmZkJBYWduMmY2UDFVcFlOa1hkUzJDV2RtbUI0OGRDNFVhQzhlWVAtRkhrTE81bXVyWVZMa2oxbUhDbm81OFY2U3A3MmVnM2JFNnFWc2xQNjBjdk5VVHJMWTB3M1Fmd1lGMF9ZVFAxQWt4YWswZndTVmxtaWw4UnYyUEZrODNTMlJ2OVVLZk9CX1d3UjdlWHhrcGpETXRlUmtyTWhnUkNuUXpsc3FwM0FOZ0J6MGtvMlBsVk1YdEpOdnN2VEwwZDF3T1dTd3JIdUNuRzZnQi1DSXQwblQtX21mZFlld3lPMm5zVVRwc1RXRW1LX2I?oc=5",
-  "src_at": "2026-12-14T00:31+00:00",
-  "source": "Sports Illustrated, Yahoo Sports",
-  "accounts": [
-   "americanfootballfights"
-  ],
-  "fit": {
-   "americanfootballfights": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (Sports Illustrated, Yahoo Sports)",
+  "why": "Google News за сутки: 2 изд. (Bleacher Report, FOX Sports)",
   "score": 2.5,
   "seen_at": "2026-12-14T06:17+00:00"
  },
@@ -102,6 +238,57 @@
   "seen_at": "2026-12-14T06:17+00:00"
  },
  {
+  "id": "n-4281dc1ce2",
+  "kind": "news",
+  "title": "John Cena Praises NXT Competitors Ahead Of John Cena Classic",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRXhNUWlST2h5b1BCczN0UlFxcDB1YXJEbHRFcEZraDRZTGE3Tld2ZHE0ZDdMMk44Q19jTGxxb0t0bTR6cjRBZVp5RTNBNVR4Y1NkVGV6bmlpNjdCV0JHR1pBdUE2U1kyci1FNmRCTFJGRjVZRWN5MVFkMXpTWE5LX0ZQZllCMlVqZVE?oc=5",
+  "src_at": "2026-12-13T18:44+00:00",
+  "source": "BodySlam.net, Cageside Seats, Sports Illustrated",
+  "accounts": [
+   "wrestlingmomentsus"
+  ],
+  "fit": {
+   "wrestlingmomentsus": "on"
+  },
+  "why": "Google News за сутки: 3 изд. (BodySlam.net, Cageside Seats, Sports Illustrated)",
+  "score": 3.5,
+  "seen_at": "2026-12-14T06:17+00:00"
+ },
+ {
+  "id": "n-c2c0606461",
+  "kind": "news",
+  "title": "2027 NFL Draft order: Dolphins take No. 1 spot after Chargers roll past Raiders for first win following split with OC Mike McDaniel",
+  "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPX2VScG1GSG1VaGpUZDFzZnVCdGYwektfaHFGMWdHTXZWRzU3Qy1HSkR1c3ZmZkJBYWduMmY2UDFVcFlOa1hkUzJDV2RtbUI0OGRDNFVhQzhlWVAtRkhrTE81bXVyWVZMa2oxbUhDbm81OFY2U3A3MmVnM2JFNnFWc2xQNjBjdk5VVHJMWTB3M1Fmd1lGMF9ZVFAxQWt4YWswZndTVmxtaWw4UnYyUEZrODNTMlJ2OVVLZk9CX1d3UjdlWHhrcGpETXRlUmtyTWhnUkNuUXpsc3FwM0FOZ0J6MGtvMlBsVk1YdEpOdnN2VEwwZDF3T1dTd3JIdUNuRzZnQi1DSXQwblQtX21mZFlld3lPMm5zVVRwc1RXRW1LX2I?oc=5",
+  "src_at": "2026-12-14T00:31+00:00",
+  "source": "Sports Illustrated, Yahoo Sports",
+  "accounts": [
+   "americanfootballfights"
+  ],
+  "fit": {
+   "americanfootballfights": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (Sports Illustrated, Yahoo Sports)",
+  "score": 2.5,
+  "seen_at": "2026-12-14T06:17+00:00"
+ },
+ {
+  "id": "n-e197521707",
+  "kind": "news",
+  "title": "Pistons’ Ausar Thompson, Duncan Robinson Ejected, Face NBA Punishment",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRlpDeFd1dl9LN2ViNHBSUVVSbzlrdkw3MExIQW9BOUtuWFpzTG9JUEJBUDFpeFV6U1Vtbm9XQkJIU180WUk2enZERXF6YTUzejRPSXIzeTl1LVZfNk54bnpNTHY4MGZhckhWTkZyaHp0bm83a1BabDdKeVJudHczcGstMkZGb1pjTTZwZkZMNnc3UlZGbHc?oc=5",
+  "src_at": "2026-12-14T01:57+00:00",
+  "source": "Heavy.com, Yahoo Sports",
+  "accounts": [
+   "basketballmomentsus"
+  ],
+  "fit": {
+   "basketballmomentsus": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (Heavy.com, Yahoo Sports)",
+  "score": 2.5,
+  "seen_at": "2026-12-14T05:33+00:00"
+ },
+ {
   "id": "n-ed8d2c696a",
   "kind": "news",
   "title": "How 3 children died in Katsina pit collapse",
@@ -136,23 +323,6 @@
   "seen_at": "2026-12-14T05:33+00:00"
  },
  {
-  "id": "n-e197521707",
-  "kind": "news",
-  "title": "Pistons’ Ausar Thompson, Duncan Robinson Ejected, Face NBA Punishment",
-  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRlpDeFd1dl9LN2ViNHBSUVVSbzlrdkw3MExIQW9BOUtuWFpzTG9JUEJBUDFpeFV6U1Vtbm9XQkJIU180WUk2enZERXF6YTUzejRPSXIzeTl1LVZfNk54bnpNTHY4MGZhckhWTkZyaHp0bm83a1BabDdKeVJudHczcGstMkZGb1pjTTZwZkZMNnc3UlZGbHc?oc=5",
-  "src_at": "2026-12-14T01:57+00:00",
-  "source": "Heavy.com, Yahoo Sports",
-  "accounts": [
-   "basketballmomentsus"
-  ],
-  "fit": {
-   "basketballmomentsus": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (Heavy.com, Yahoo Sports)",
-  "score": 2.5,
-  "seen_at": "2026-12-14T05:33+00:00"
- },
- {
   "id": "n-21a584f792",
   "kind": "news",
   "title": "MJF Says AEW Surpassing WCW Nitro Has ‘Got To Be Kind Of A Bitter Pill To Swallow’ For Eric Bischoff",
@@ -183,23 +353,6 @@
    "basketballmomentsus": "on"
   },
   "why": "Google News за сутки: 3 изд. (Demokratis.co.id, Limapagi, Peradaban.id)",
-  "score": 3.5,
-  "seen_at": "2026-12-14T04:01+00:00"
- },
- {
-  "id": "n-6781c9bb3c",
-  "kind": "news",
-  "title": "Delhi Man, 21, Stabbed To Death In Delhi Over Beer Sharing At Wedding Function",
-  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOHlqVmVOVW1rMk5aUzhZejhiTVRYZ3dLVlVwUW1TZ2x5TkpnYWRxdVo1M0o3LWxoY092bzhSb0NNbFN3VmxBbFdjbHBCQ2hSUF95cHdWbDR0YVlWZ05EMWd4blE1VEVjOUNoUlR6akFJOUlObUtncHNNRU1DU0dLUG9oTy1VWm1mYjhDdGF0T3JpWWJLT2dOaWhDbGlKaENsck0zSEZkYTdUY2RBRjN1ekVCWjZvQk9Q0gHAAUFVX3lxTE54MzQ3NDhDdWFZazNFVzhyekt3eXVQSjlaOUtJT3N5NmlCa0JmMC1RTU5uRENabHU4R1hOUzd6cGw5aF8wNjlpOWNKVWFPWnFxazVfZzhhX21ONmE4UC14WXVCOUJmQThHb3hxcC1VVkNhT1hPdlRVMzBCbVJTYWtDeUJBbXhpVUpuVUIyekJES0N4dlVuWFpZdHUxRnMxT2VUVTZoRlFMNWxrLV9PSGJZY0w3Y1pqMUVBYXlhWlI0dQ?oc=5",
-  "src_at": "2026-12-13T12:14+00:00",
-  "source": "Hindustan Times, NDTV, Rediff.com",
-  "accounts": [
-   "firstandlastdrink"
-  ],
-  "fit": {
-   "firstandlastdrink": "on"
-  },
-  "why": "Google News за сутки: 3 изд. (Hindustan Times, NDTV, Rediff.com)",
   "score": 3.5,
   "seen_at": "2026-12-14T04:01+00:00"
  },
@@ -269,6 +422,23 @@
   },
   "why": "Google News за сутки: 2 изд. (NBA.com, Yahoo Sports)",
   "score": 2,
+  "seen_at": "2026-12-14T04:01+00:00"
+ },
+ {
+  "id": "n-6781c9bb3c",
+  "kind": "news",
+  "title": "Delhi Man, 21, Stabbed To Death In Delhi Over Beer Sharing At Wedding Function",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOHlqVmVOVW1rMk5aUzhZejhiTVRYZ3dLVlVwUW1TZ2x5TkpnYWRxdVo1M0o3LWxoY092bzhSb0NNbFN3VmxBbFdjbHBCQ2hSUF95cHdWbDR0YVlWZ05EMWd4blE1VEVjOUNoUlR6akFJOUlObUtncHNNRU1DU0dLUG9oTy1VWm1mYjhDdGF0T3JpWWJLT2dOaWhDbGlKaENsck0zSEZkYTdUY2RBRjN1ekVCWjZvQk9Q0gHAAUFVX3lxTE54MzQ3NDhDdWFZazNFVzhyekt3eXVQSjlaOUtJT3N5NmlCa0JmMC1RTU5uRENabHU4R1hOUzd6cGw5aF8wNjlpOWNKVWFPWnFxazVfZzhhX21ONmE4UC14WXVCOUJmQThHb3hxcC1VVkNhT1hPdlRVMzBCbVJTYWtDeUJBbXhpVUpuVUIyekJES0N4dlVuWFpZdHUxRnMxT2VUVTZoRlFMNWxrLV9PSGJZY0w3Y1pqMUVBYXlhWlI0dQ?oc=5",
+  "src_at": "2026-12-13T12:14+00:00",
+  "source": "Hindustan Times, NDTV, Rediff.com",
+  "accounts": [
+   "firstandlastdrink"
+  ],
+  "fit": {
+   "firstandlastdrink": "on"
+  },
+  "why": "Google News за сутки: 3 изд. (Hindustan Times, NDTV, Rediff.com)",
+  "score": 3.5,
   "seen_at": "2026-12-14T04:01+00:00"
  },
  {
@@ -362,15 +532,15 @@
   "title": "Lions' Chuck Clark ejected for punching Titans offensive lineman JC Latham",
   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcy1kRUZOWjFMMndTQ2F1dmpwODFJWGt2bnRHWTNsMl9vMklCNWlCLUwzcTdaaWxCZUNTNHNVVHoxbDJiVy1ZWTRhMGNab3RQelN4R3dwVk1sSFhaM09fM252RWhtd3FSVHlCZUNkcm12LWRKc0pVNHNFUk9yY0dPelBzaWlXXzdBMHZLYUtVR2JFdWUwSVlkWF9NWE1tYWJ4YXBRRzZQSnltOW96WWxyNXM5MA?oc=5",
   "src_at": "2026-12-13T19:14+00:00",
-  "source": "AOL.com, Bleacher Report, CBS Sports, ESPN",
+  "source": "AOL.com, Bleacher Report, Chicago Tribune, ESPN",
   "accounts": [
    "americanfootballfights"
   ],
   "fit": {
    "americanfootballfights": "on"
   },
-  "why": "Google News за сутки: 13 изд. (AOL.com, Bleacher Report, CBS Sports)",
-  "score": 13.5,
+  "why": "Google News за сутки: 12 изд. (AOL.com, Bleacher Report, Chicago Tribune)",
+  "score": 12.5,
   "seen_at": "2026-12-14T02:29+00:00"
  },
  {
@@ -379,14 +549,14 @@
   "title": "Universal Film Surpasses $2 Billion at the Domestic Box Office, Becoming First Studio to Reach Milestone in 2026",
   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQa2RpeGdlVEdKenRfVmRSbWhNRmdlcUgyMFc4VDBWVm5DMmpaR0o2TkFaRkpFNmdremRiTlY1ZDZqRnhDelJhVW5jTWJBUGdiUHo1M0hqRWozNkFvR0p4ZzF0RW1NUV9QRXotQmd6LTY4SmJjamNMUVd0NmMxZnh4dWtzZnVFbGxJMUVKVHdOMEpPaGVzUFM4OFFqaTlsanlYd3RQWWpFU3ptMmpBcF9peUNqcmpEbjdIM09YUG5DeGd4NVR6MURSdERRZE13cm8?oc=5",
   "src_at": "2026-12-13T16:00+00:00",
-  "source": "Deadline, IMDb, Pirates and Princesses, The Hollywood Reporter",
+  "source": "Deadline, KarloBag.eu, Pirates and Princesses, The Hollywood Reporter",
   "accounts": [
    "spottedhollywood"
   ],
   "fit": {
    "spottedhollywood": "on"
   },
-  "why": "Google News за сутки: 7 изд. (Deadline, IMDb, Pirates and Princesses)",
+  "why": "Google News за сутки: 7 изд. (Deadline, KarloBag.eu, Pirates and Princesses)",
   "score": 7.5,
   "seen_at": "2026-12-14T02:29+00:00"
  },
@@ -445,16 +615,16 @@
   "id": "n-d42ccc1124",
   "kind": "news",
   "title": "Quentin Tarantino Suggests There Are No ‘Real Men’ In Hollywood Today",
-  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeU5YWVlUdk05UnhTNTJMcnFaa0NPaG9wWUoyb2JIbU42cjVhUy0tQ3lxWDM2YlM1b3RUWVMyNS1xbjJFMmpoWDVCTTZORUQwT2FkNEpjWWNsdERfblRSYmdfRmtxMDlCSFpoZ2VzS2VZYldLUWxFRXNWeXRHWkNETkNlT0RYVW1fTDFES0F6VDRsTk43SDEzQjZJdzZmSThXQUQwa2xoa1NfYXPSAasBQVVfeXFMT3lOWFlZVHZNOVJ4UzUyTHJxWmtDT2hvcFlKMm9iSG1ONnI1YVMtLUN5cVgzNmJTNW90VFlTMjUtcW4yRTJqaFg1Qk02TkVEME9hZDRKY1ljbHREX25UUmJnX0ZrcTA5QkhaaGdlc0tlWWJXS1FsRUVzVnl0R1pDRE5DZU9EWFVtX0wxREtBelQ0bE5ON0gxM0I2SXc2Zkk4V0FEMGtsaGtTX2Fz?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNnEzQUNIWWV3Y3lOZkRoQU1tT0UyZ05oaXhMazN5UGh3Z3F6NndFNjhyMjh5RXptR2kwZy1TZl94SS1OaTNBMFZsVmdTRmZUZFByVVlueFlVQjZtS3dSeldKbFNuTmVYdl9GVFVrVWVtYnVDd3BlQTl0LUktZUxZM2JlTzlxNXQ1?oc=5",
   "src_at": "2026-12-13T12:37+00:00",
-  "source": "HuffPost, Tempo.co English",
+  "source": "Tempo.co English, Yahoo",
   "accounts": [
    "spottedhollywood"
   ],
   "fit": {
    "spottedhollywood": "on"
   },
-  "why": "Google News за сутки: 2 изд. (HuffPost, Tempo.co English)",
+  "why": "Google News за сутки: 2 изд. (Tempo.co English, Yahoo)",
   "score": 2.5,
   "seen_at": "2026-12-14T02:29+00:00"
  },
@@ -754,15 +924,15 @@
   "kind": "news",
   "title": "BSF unearths 150-metre cross-border tunnel in J-K’s Samba",
   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdGhrWlc2TzJqTVBlaEFGTm1uX2M2d1NGYXNwUlFYTFhEa1RfU3h6b2diUnI5dWJURk54eU9DTHp0ZWZwQ3h6T3ZWb2hRSTRsQ21MalBhQW1jMzdNUVFhWV9fSDlmU0JWVVNFX2p2Mk1SMmtoUmNHVGU4dmRoQjFaUC1TanhYRUVZNk1VMm1qV3JCVzF4WGhicEFaUmMtSUFad1NMdHhnNkZranZ1T2k0QW1OM3lTWGtESVdxdE5UbmxlQdIBxwFBVV95cUxOcmxtZDU0NHFVWmxuQkZlSHpDazg3ZUF4UjhFOUlST1NhakUtb0R4ODMwV1k5U012NV9TUEk4czhlemVGQVZWUHl6RUNzNkNfR3QwNWZvcENEOHJjVFBPcWdhRjY3LWMxY0JSaFVVczFDUUJzZUJBZG5GaVoxeE5vNW9mUkotUGQ3LWg4WDB6eHVnbEQ5VHFUVS1PQm5LbEpOcEdSaGZKd0tRcER6WHpIYjVQenFBajJXdEUxYUhjR0N4d2hVc2w4?oc=5",
-  "src_at": "2026-12-13T07:31+00:00",
-  "source": "Dailyhunt, Hindusthan Samachar English, India Today, News24Online",
+  "src_at": "2026-12-13T07:52+00:00",
+  "source": "Dailyhunt, Deccan Chronicle, Hindusthan Samachar English, India Today",
   "accounts": [
    "dangerconstruction"
   ],
   "fit": {
    "dangerconstruction": "on"
   },
-  "why": "Google News за сутки: 10 изд. (Dailyhunt, Hindusthan Samachar English, India Today)",
+  "why": "Google News за сутки: 10 изд. (Dailyhunt, Deccan Chronicle, Hindusthan Samachar English)",
   "score": 10.5,
   "seen_at": "2026-12-14T00:12+00:00"
  },
@@ -971,6 +1141,23 @@
   "seen_at": "2026-12-13T22:40+00:00"
  },
  {
+  "id": "n-078b34c137",
+  "kind": "news",
+  "title": "Two Nabbed After High-Speed Chase Ends in Crash Near Sniders Highway",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQczFEUFI1anVldWhOcklQR0t3WW14ZDZnbWZleHg1NXNCWVRNNTl1YTY0Si1rSmJaeUZWaE5OaDhtRWhpLURRSDZqQ1pVY2N6c21SMkZmaXY0ZnkySVQxRHRyTVlWcXphS1dnQ19fUnJxQnpTbEdDdjlqMTROQ1pIUHVLQjZURUtyZkl4ajhWZHlzQnhDeVBoUXpkNWlYb3JVZHpvc1BkalhIVzlsaGczeDNEYw?oc=5",
+  "src_at": "2026-12-13T13:50+00:00",
+  "source": "Hoodline, NewsBreak: Local News & Alerts",
+  "accounts": [
+   "womandrivings"
+  ],
+  "fit": {
+   "womandrivings": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (Hoodline, NewsBreak: Local News & Alerts)",
+  "score": 2.5,
+  "seen_at": "2026-12-13T21:09+00:00"
+ },
+ {
   "id": "n-9a8067538c",
   "kind": "news",
   "title": "Philippines: Kanlaon Volcano erupts twice, sends ash plumes 3,000 meters high",
@@ -1018,23 +1205,6 @@
    "wrestlingmomentsus": "on"
   },
   "why": "Google News за сутки: 2 изд. (Fightful, Sports Illustrated)",
-  "score": 2.5,
-  "seen_at": "2026-12-13T21:09+00:00"
- },
- {
-  "id": "n-078b34c137",
-  "kind": "news",
-  "title": "Two Nabbed After High-Speed Chase Ends in Crash Near Sniders Highway",
-  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQczFEUFI1anVldWhOcklQR0t3WW14ZDZnbWZleHg1NXNCWVRNNTl1YTY0Si1rSmJaeUZWaE5OaDhtRWhpLURRSDZqQ1pVY2N6c21SMkZmaXY0ZnkySVQxRHRyTVlWcXphS1dnQ19fUnJxQnpTbEdDdjlqMTROQ1pIUHVLQjZURUtyZkl4ajhWZHlzQnhDeVBoUXpkNWlYb3JVZHpvc1BkalhIVzlsaGczeDNEYw?oc=5",
-  "src_at": "2026-12-13T13:50+00:00",
-  "source": "Hoodline, NewsBreak: Local News & Alerts",
-  "accounts": [
-   "womandrivings"
-  ],
-  "fit": {
-   "womandrivings": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (Hoodline, NewsBreak: Local News & Alerts)",
   "score": 2.5,
   "seen_at": "2026-12-13T21:09+00:00"
  },
@@ -1617,23 +1787,6 @@
   "seen_at": "2026-12-13T17:20+00:00"
  },
  {
-  "id": "n-834c8c34be",
-  "kind": "news",
-  "title": "One dead, one rescued after construction accident",
-  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYmxUc1NKeEM3SDRZTndFYkgxbkdpRWstRkZUZ1hxTzdMN2lKNDNZWEF5SHBWVlBoaG9EVy0zS05LTTlRbmVhazAxN1A1THgzRy13aWc4empPaDZhQ2JlSVQ5RlJLUDhVTTJQQnJDd0Y0ejY2dzhqRDBSS2V4WC1VeEdFOElwZjBpcmdV?oc=5",
-  "src_at": "2026-12-13T06:25+00:00",
-  "source": "香港電台, 香港電台新聞網",
-  "accounts": [
-   "dangerconstruction"
-  ],
-  "fit": {
-   "dangerconstruction": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (香港電台, 香港電台新聞網)",
-  "score": 2.5,
-  "seen_at": "2026-12-13T15:48+00:00"
- },
- {
   "id": "n-26216e77ff",
   "kind": "news",
   "title": "John Cena Reflects on 1-Year Anniversary of WWE Retirement and Hypes Historic 'John Cena Classic'",
@@ -1664,6 +1817,23 @@
    "foodservicecrash": "on"
   },
   "why": "Google News за сутки: 2 изд. (Columbia Daily Herald, Parade Magazine)",
+  "score": 2.5,
+  "seen_at": "2026-12-13T15:48+00:00"
+ },
+ {
+  "id": "n-834c8c34be",
+  "kind": "news",
+  "title": "One dead, one rescued after construction accident",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYmxUc1NKeEM3SDRZTndFYkgxbkdpRWstRkZUZ1hxTzdMN2lKNDNZWEF5SHBWVlBoaG9EVy0zS05LTTlRbmVhazAxN1A1THgzRy13aWc4empPaDZhQ2JlSVQ5RlJLUDhVTTJQQnJDd0Y0ejY2dzhqRDBSS2V4WC1VeEdFOElwZjBpcmdV?oc=5",
+  "src_at": "2026-12-13T06:25+00:00",
+  "source": "香港電台, 香港電台新聞網",
+  "accounts": [
+   "dangerconstruction"
+  ],
+  "fit": {
+   "dangerconstruction": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (香港電台, 香港電台新聞網)",
   "score": 2.5,
   "seen_at": "2026-12-13T15:48+00:00"
  },
@@ -4055,161 +4225,5 @@
   "why": "Google News за сутки: 2 изд. (ClutchPoints, The Big Lead)",
   "score": 2.5,
   "seen_at": "2026-12-12T20:00+00:00"
- },
- {
-  "id": "n-1d7245ea7c",
-  "kind": "news",
-  "title": "RaKai Criticizes AI Realism After Fake Lamborghini Crash Video Goes Viral",
-  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVU5PVGNfcEdyZ1FkQ3MtcjZhT3VqS0RzYl9YSDVsWWxuTEJyYm9wRC0yX0cwUGFOUGU3SnlQSmZnY0pGbE9ZR2dtY285dkFoYWMyd01vM3pkbU1QQ3YxaUJyNG5TVWZUbEpKVnJFRUtnN19FS2RkY2JGWlRxMjcteWNKMk5JUQ?oc=5",
-  "src_at": "2026-12-12T12:56+00:00",
-  "source": "NDTV Sports, Wisevoter",
-  "accounts": [
-   "coverededit",
-   "womandrivings"
-  ],
-  "fit": {
-   "womandrivings": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (NDTV Sports, Wisevoter)",
-  "score": 2.5,
-  "seen_at": "2026-12-12T18:28+00:00"
- },
- {
-  "id": "n-2642423631",
-  "kind": "news",
-  "title": "Jaipur house roof collapses during construction, killing two labourers",
-  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTFJ5dHRhOXRDaGFfY3NId1Q2SFBkbWI3c3QzODhZb1hwNUs1WjFudVFnNlAwT1lTbDhEempCUTR0SUNlZzhZUHM4cEozY3FwRUowMTRSa3Fhb01VUktNNlNKLW4wdG94S1JSNlZIVDRZUC1GUHF4eEczN1doQ2lYT2JnRjFmVVU3bE5KRl9ReFlpMERGTEdrQktBSE9pVjd4U0ZhZVA3WTdnZFI3SjNZ0gGvAUFVX3lxTE5MUnl0dGE5dENoYV9jc0h3VDZIUGRtYjdzdDM4OFlvWHA1SzVaMW51UWc2UDBPWVNsOER6akJRNHRJQ2VnOFlQczhwSjNjcXBFSjAxNFJrcWFvTVVSS002U0otbjB0b3hLUlI2VkhUNFlQLUZQcXh4RzM3V2hDaVhPYmdGMWZVVTdsTkpGX1F4WWkwREZMR2tCS0FIT2lWN3hTRmFlUDdZN2dkUjdKM1k?oc=5",
-  "src_at": "2026-12-12T12:00+00:00",
-  "source": "Bhaskar English, India Today, The Pioneer",
-  "accounts": [
-   "dangerconstruction"
-  ],
-  "fit": {
-   "dangerconstruction": "on"
-  },
-  "why": "Google News за сутки: 3 изд. (Bhaskar English, India Today, The Pioneer)",
-  "score": 3.5,
-  "seen_at": "2026-12-12T18:28+00:00"
- },
- {
-  "id": "n-578be7ab3c",
-  "kind": "news",
-  "title": "Two workers killed, three injured as centring bars collapse at Bengaluru college",
-  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWW1nS1J4eXBKaXRHelluUlVoRmlXTVNsQUNvdDFOcTMzS3BEYV9CSDhPYl9jRk1ubHlQUkI1Sm1pR01GY3U0NDhNOXJ2UlIySzZKTkNWaVY4clMxeEFhRVg5bWl0VHpZcU8tLURZMU1JM1Z6UzRCRGJJMzRvaFFXWTJGNFRBcG91OXYyZVpOZjhIZERhamM5TEVHOHVTMW1MQnRPX0pHdHk0RDhYVDRvQUVkbUVyUW1kM1VjQVlBN0ZleUxCWWdXWnFtR2ZFR2FhT2ZWUno5djQzcHJIcWFVYUpR0gHoAUFVX3lxTE5BbW1IeFpUdlJFVy15NTR3eUZDVmhTeF8xekcxc0JmTERiNDZ5SEZpdURFQUJYV2VXdUV6MnUxWXo3RFdCSjJPUUtGYzVmSFRNdlhhWDU3SW1MT2VQWEdNb29pRlRlZnlmcF9XMFFWdHczNnpDSFlLR1RNNEdURjdnbEdsb1FmZkwxQ2NoZlM4cTNqNGlfNEk0NjlWRFBGTjRKSHFNQ0duYnZOMVp5dHJNZXc2YW1lYjJWRWdtMXYwejZWa0xfVEhwOHJ1bi1Kc1drbkpiNWprYjM0MUFmd0JvTWRDQlY5QTY?oc=5",
-  "src_at": "2026-12-12T16:12+00:00",
-  "source": "Deccan Herald, The Hindu",
-  "accounts": [
-   "dangerconstruction"
-  ],
-  "fit": {
-   "dangerconstruction": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (Deccan Herald, The Hindu)",
-  "score": 2.5,
-  "seen_at": "2026-12-12T18:28+00:00"
- },
- {
-  "id": "n-b53059d3af",
-  "kind": "news",
-  "title": "Kingsley Ben-Adir Joins ‘Occupant’ From the ‘River’ Director",
-  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTzBmYVNQb3ExSklnVV9OaUFoTm5Ib1Q1b1oxOGQ0c3ZiRC05cEVJakpYQ1k1eFhnNWc3ZHpHcnF2eF9jYkN6dmxva0NWZkdMT2VvZURWZmtBYXhjQmt3MUNRM0czdjBDbnRKXzRNQUZteWo2QWF6ZTVrNDVGWlQwNzFxbw?oc=5",
-  "src_at": "2026-12-12T15:34+00:00",
-  "source": "Creepy Catalog, iHorror",
-  "accounts": [
-   "monstrousmovies"
-  ],
-  "fit": {
-   "monstrousmovies": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (Creepy Catalog, iHorror)",
-  "score": 2.5,
-  "seen_at": "2026-12-12T18:28+00:00"
- },
- {
-  "id": "n-2338c33684",
-  "kind": "news",
-  "title": "Al Leong, Actor Who Played Henchman in ‘Die Hard’ and ‘Lethal Weapon,’ Dead at 74",
-  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeVZEZHFVSm0xM3VucHZYUXpncC1zZ3VmS1c1YktGa1NVTHJNeFNUa2ozamhvTll0UVJqZjVmM2RrYmJCenh2eTBoYkJYNy1CenVfTTFjLVQySUZHTFZCNlN3U3ExUEZoUGhzUzhGUzlHSWlkMzFPczhLZklwam5WUFZMaUxmMDVMQjZ5NHNlSUxVY3ZZX24zYm9pQ25ITnVWamdDVUU2ZUJMN2x1TnI3VzVsS3dSUTVEaXowcER3?oc=5",
-  "src_at": "2026-12-12T17:07+00:00",
-  "source": "Page Six, Rolling Stone",
-  "accounts": [
-   "spottedhollywood"
-  ],
-  "fit": {
-   "spottedhollywood": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (Page Six, Rolling Stone)",
-  "score": 2.5,
-  "seen_at": "2026-12-12T18:28+00:00"
- },
- {
-  "id": "n-5efe3ab8f9",
-  "kind": "news",
-  "title": "Something is happening at Hawaii’s most active volcano for the first time in centuries",
-  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVFNxbGI0cXBLeHlkWnlXdDdrTHR2WXRqSnNSVmtycHdrbjZFZENzb3JnODJieVhnZ0doTDN4TDBmRVA4dUFYUWw5bG5jdW51eTZfRlZpUWwxWlMwcG45Nm54LTQxMlowMjU4M3Z6TjdwMjh3cndhdFpTd1VzT25GTFVrcDFMeVhmbWlQTWI1U01rNDZqeloxOU5ncnYxOFNSTFhSU3Byb3JucUF3Ni1jWnAtamdPQWNxOWZWWjFadU0wUQ?oc=5",
-  "src_at": "2026-12-11T20:50+00:00",
-  "source": "FOX Weather, New York Post",
-  "accounts": [
-   "rocksfalls"
-  ],
-  "fit": {
-   "rocksfalls": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (FOX Weather, New York Post)",
-  "score": 2.5,
-  "seen_at": "2026-12-12T18:28+00:00"
- },
- {
-  "id": "n-4a757da82a",
-  "kind": "news",
-  "title": "CM Punk and Seth Rollins’ Unlikely Alliance Ends in Defeat at WWE WrestlePalooza",
-  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB2WUREUFM2NUZWV052Uno4aWhRdkt2Sm11b2dVMzVVNUdDckthYUFhRnZVdW00WlRlMXlTREFiYUY2S3kwcFBhdnZnRXdyR041ckkzamhicUExZ2hyNFkxeTAyRWlNQTZ5S1hPUUtrWVp2elNpLWZYM1V6OXlDdw?oc=5",
-  "src_at": "2026-12-12T11:30+00:00",
-  "source": "AOL.com, ESPN, Sports Illustrated",
-  "accounts": [
-   "wrestlingmomentsus"
-  ],
-  "fit": {
-   "wrestlingmomentsus": "on"
-  },
-  "why": "Google News за сутки: 3 изд. (AOL.com, ESPN, Sports Illustrated)",
-  "score": 3.5,
-  "seen_at": "2026-12-12T18:28+00:00"
- },
- {
-  "id": "n-3a8d7366a6",
-  "kind": "news",
-  "title": "Sagittarius: This week, finish what you started",
-  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZW16aFM0TXJlYVpWNzN4QThMNndUZTNSOFBRemtGaE9CZ3hvdmcwVEU5X0FiS0pLNnZsaXhZRWw3UTlIbzF6cF9KZFd5N3VVeTJKR0R5R0JCaHh1RkxTYmJ4WXR4RzA5WGwwNGxUOEVkbTRRa01rTUVWejlTcWxrdF9ac21FSWVkUWdhYjFyYVYzUXlRRDI5SU9RTEdpWDh4cnF1OWlidXBCX0dka1h3bF9aREUtRDVkVngtSFN1OA?oc=5",
-  "src_at": "2026-12-12T11:02+00:00",
-  "source": "SMH.com.au, The Tennessean",
-  "accounts": [
-   "americanfootballfights",
-   "privatehoroscope"
-  ],
-  "fit": {
-   "americanfootballfights": "adjacent",
-   "privatehoroscope": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (SMH.com.au, The Tennessean)",
-  "score": 2.5,
-  "seen_at": "2026-12-12T18:28+00:00"
- },
- {
-  "id": "n-5e430ba195",
-  "kind": "news",
-  "title": "Celtics’ Paul George Makes Major Admission After NBA Cup Win",
-  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQY0V6TkFuNzVXSXBWQVRGX0cwckl2T2dDLUJHajh2Qnd1QnFORmhmZGlxRWJuM0tOaTB6c2dMcFpqODFhcUxjUTZuSzBrNHhoSWhrMHpRejlPUWc5VGdJVlZienZxdGxXSjBwTXRhaFVmdlVZTXFjS19pM2hWNXpLOEJITVMwRTgzS2tvMA?oc=5",
-  "src_at": "2026-12-12T03:58+00:00",
-  "source": "NBA.com, Yahoo Sports",
-  "accounts": [
-   "basketballmomentsus"
-  ],
-  "fit": {
-   "basketballmomentsus": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (NBA.com, Yahoo Sports)",
-  "score": 2.5,
-  "seen_at": "2026-12-12T18:28+00:00"
  }
 ]
