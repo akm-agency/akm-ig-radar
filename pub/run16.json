@@ -439,13 +439,16 @@
    "status": "scheduled"
   },
   "rockclimbermoments_04_parking": {
+   "at": "2026-12-16T16:57:42+0000",
    "attempts": 1,
    "changed": 1797437787,
    "cid": "17973618525236381",
    "intent": "2026-12-16T16:57:36.677620+00:00",
+   "link": "https://www.instagram.com/reel/DhBAs3BK51F/",
+   "media_id": "18001444077115562",
    "note": "",
    "slot": "2026-12-16T18:57:00+02:00",
-   "status": "publishing"
+   "status": "published"
   },
   "rocksfalls_01_fishing": {
    "at": "2026-12-16T16:35:34+0000",
