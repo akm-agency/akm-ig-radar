@@ -427,11 +427,12 @@
    "status": "scheduled"
   },
   "rocksfalls_04_parking": {
-   "attempts": 1,
-   "changed": 1797438351,
-   "note": "upload 400",
+   "attempts": 2,
+   "changed": 1797438670,
+   "cid": "17956732959344963",
+   "note": "",
    "slot": "2026-12-16T23:17:00+02:00",
-   "status": "retry"
+   "status": "processing"
   },
   "spottedhollywood_01_fishing": {
    "at": "2026-12-16T11:37:58+0000",
@@ -477,7 +478,7 @@
    "attempts": 1,
    "changed": 1797438510,
    "cid": "17958662778341771",
-   "note": "",
+   "note": "GErr",
    "slot": "2026-12-16T23:28:00+02:00",
    "status": "processing"
   },
@@ -517,7 +518,7 @@
    "attempts": 1,
    "changed": 1797438510,
    "cid": "17975278563194454",
-   "note": "",
+   "note": "GErr",
    "slot": "2026-12-16T23:30:00+02:00",
    "status": "processing"
   },
