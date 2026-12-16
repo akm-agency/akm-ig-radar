@@ -551,13 +551,16 @@
    "status": "published"
   },
   "spottedhollywood_03_umbrella": {
+   "at": "2026-12-16T18:31:36+0000",
    "attempts": 1,
    "changed": 1797437929,
    "cid": "18205000342388883",
    "intent": "2026-12-16T18:31:30.397356+00:00",
+   "link": "https://www.instagram.com/reel/DhBA-RXquRf/",
+   "media_id": "17919141753591096",
    "note": "",
    "slot": "2026-12-16T20:31:00+02:00",
-   "status": "publishing"
+   "status": "published"
   },
   "spottedhollywood_04_parking": {
    "attempts": 2,
