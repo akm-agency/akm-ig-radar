@@ -1,4 +1,4 @@
-name: Check Dec 16 remaining connections
+name: Check Dec 16 public Reel matches
 on:
   push:
     branches: [akm-reels-coverage-1216]
@@ -12,8 +12,10 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-          sparse-checkout: pub
-      - name: Match managed pages to remaining channels
+          sparse-checkout: |
+            pub
+            pulse
+      - name: Read recent public posts to prevent duplicate uploads
         env:
           GRAPH_TOKENS: ${{ secrets.GRAPH_TOKENS }}
           IG_TOKENS: ${{ secrets.IG_TOKENS }}
