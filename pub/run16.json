@@ -535,13 +535,16 @@
    "status": "scheduled"
   },
   "womandrivings_03_umbrella": {
+   "at": "2026-12-16T17:03:12+0000",
    "attempts": 1,
    "changed": 1797437788,
    "cid": "17958660537341771",
    "intent": "2026-12-16T17:03:07.457325+00:00",
+   "link": "https://www.instagram.com/reel/DhBAtDgq6cH/",
+   "media_id": "18133077691847130",
    "note": "",
    "slot": "2026-12-16T19:03:00+02:00",
-   "status": "publishing"
+   "status": "published"
   },
   "womandrivings_04_parking": {
    "attempts": 1,
