@@ -19,9 +19,12 @@
  ],
  "rows": {
   "americanfootballfights_01_fishing": {
-   "attempts": 0,
+   "attempts": 1,
+   "changed": 1797437696,
+   "cid": "17931074079446525",
+   "note": "",
    "slot": "2026-12-16T18:38:00+02:00",
-   "status": "queued"
+   "status": "processing"
   },
   "americanfootballfights_02_match": {
    "attempts": 0,
@@ -44,9 +47,12 @@
    "status": "queued"
   },
   "anesthesiareactiontopeople_02_match": {
-   "attempts": 0,
+   "attempts": 1,
+   "changed": 1797437696,
+   "cid": "17921115042498870",
+   "note": "",
    "slot": "2026-12-16T18:37:00+02:00",
-   "status": "queued"
+   "status": "processing"
   },
   "anesthesiareactiontopeople_03_umbrella": {
    "attempts": 0,
@@ -69,9 +75,12 @@
    "status": "queued"
   },
   "basketballmomentsus_03_umbrella": {
-   "attempts": 0,
+   "attempts": 1,
+   "changed": 1797437696,
+   "cid": "17973033318207460",
+   "note": "",
    "slot": "2026-12-16T18:39:00+02:00",
-   "status": "queued"
+   "status": "processing"
   },
   "basketballmomentsus_04_parking": {
    "attempts": 0,
@@ -94,14 +103,20 @@
    "status": "queued"
   },
   "cookskillchief_04_parking": {
-   "attempts": 0,
+   "attempts": 1,
+   "changed": 1797437721,
+   "cid": "17921438313514493",
+   "note": "",
    "slot": "2026-12-16T18:41:00+02:00",
-   "status": "queued"
+   "status": "processing"
   },
   "coverededit_01_fishing": {
-   "attempts": 0,
+   "attempts": 1,
+   "changed": 1797437723,
+   "cid": "18399823522227487",
+   "note": "",
    "slot": "2026-12-16T18:43:00+02:00",
-   "status": "queued"
+   "status": "processing"
   },
   "coverededit_02_match": {
    "attempts": 0,
@@ -124,9 +139,12 @@
    "status": "queued"
   },
   "dangerconstruction_02_match": {
-   "attempts": 0,
+   "attempts": 1,
+   "changed": 1797437723,
+   "cid": "17971836285235838",
+   "note": "",
    "slot": "2026-12-16T18:45:00+02:00",
-   "status": "queued"
+   "status": "processing"
   },
   "dangerconstruction_03_umbrella": {
    "attempts": 0,
@@ -149,9 +167,12 @@
    "status": "queued"
   },
   "djtransitionsworlds_03_umbrella": {
-   "attempts": 0,
+   "attempts": 1,
+   "changed": 1797437726,
+   "cid": "17943377850407743",
+   "note": "",
    "slot": "2026-12-16T18:47:00+02:00",
-   "status": "queued"
+   "status": "processing"
   },
   "djtransitionsworlds_04_parking": {
    "attempts": 0,
@@ -259,9 +280,12 @@
    "status": "queued"
   },
   "rocksfalls_01_fishing": {
-   "attempts": 0,
+   "attempts": 1,
+   "changed": 1797437696,
+   "cid": "17956730217344963",
+   "note": "",
    "slot": "2026-12-16T18:35:00+02:00",
-   "status": "queued"
+   "status": "processing"
   },
   "rocksfalls_02_match": {
    "attempts": 0,
