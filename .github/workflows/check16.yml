@@ -1,0 +1,20 @@
+name: Check Dec 16 remaining connections
+on:
+  push:
+    branches: [akm-reels-coverage-1216]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: pub
+      - name: Match managed pages to remaining channels
+        env:
+          GRAPH_TOKENS: ${{ secrets.GRAPH_TOKENS }}
+          IG_TOKENS: ${{ secrets.IG_TOKENS }}
+        run: python3 pub/check_coverage16.py
