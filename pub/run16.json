@@ -163,13 +163,16 @@
    "status": "published"
   },
   "coverededit_01_fishing": {
+   "at": "2026-12-16T16:43:08+0000",
    "attempts": 1,
    "changed": 1797437723,
    "cid": "18399823522227487",
    "intent": "2026-12-16T16:43:03.021370+00:00",
+   "link": "https://www.instagram.com/reel/DhBAlAjKkNq/",
+   "media_id": "18118123283155964",
    "note": "",
    "slot": "2026-12-16T18:43:00+02:00",
-   "status": "publishing"
+   "status": "published"
   },
   "coverededit_02_match": {
    "attempts": 1,
