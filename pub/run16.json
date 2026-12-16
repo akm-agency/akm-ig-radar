@@ -43,13 +43,16 @@
    "status": "published"
   },
   "americanfootballfights_03_umbrella": {
+   "at": "2026-12-16T19:10:40+0000",
    "attempts": 1,
    "changed": 1797437976,
    "cid": "17931075246446525",
    "intent": "2026-12-16T19:10:34.160975+00:00",
+   "link": "https://www.instagram.com/reel/DhBBD9DKnUM/",
+   "media_id": "18157299361552390",
    "note": "",
    "slot": "2026-12-16T21:10:00+02:00",
-   "status": "publishing"
+   "status": "published"
   },
   "americanfootballfights_04_parking": {
    "attempts": 1,
