@@ -614,9 +614,10 @@
    "attempts": 2,
    "changed": 1797438670,
    "cid": "17956732959344963",
+   "intent": "2026-12-16T21:17:07.064515+00:00",
    "note": "",
    "slot": "2026-12-16T23:17:00+02:00",
-   "status": "scheduled"
+   "status": "publishing"
   },
   "spottedhollywood_01_fishing": {
    "at": "2026-12-16T11:37:58+0000",
