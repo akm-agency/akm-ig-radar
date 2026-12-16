@@ -110,9 +110,10 @@
    "attempts": 2,
    "changed": 1797438318,
    "cid": "17973035094207460",
+   "intent": "2026-12-16T19:39:35.960545+00:00",
    "note": "",
    "slot": "2026-12-16T21:39:00+02:00",
-   "status": "scheduled"
+   "status": "publishing"
   },
   "basketballmomentsus_02_match": {
    "attempts": 1,
