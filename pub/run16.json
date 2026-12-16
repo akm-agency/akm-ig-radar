@@ -434,9 +434,10 @@
    "attempts": 1,
    "changed": 1797438319,
    "cid": "17950232790364228",
+   "intent": "2026-12-16T21:16:05.063821+00:00",
    "note": "",
    "slot": "2026-12-16T23:16:00+02:00",
-   "status": "scheduled"
+   "status": "publishing"
   },
   "monstrousmovies_01_fishing": {
    "attempts": 1,
