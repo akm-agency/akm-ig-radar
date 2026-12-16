@@ -110,9 +110,10 @@
    "attempts": 1,
    "changed": 1797437696,
    "cid": "17973033318207460",
+   "intent": "2026-12-16T16:39:35.685997+00:00",
    "note": "",
    "slot": "2026-12-16T18:39:00+02:00",
-   "status": "scheduled"
+   "status": "publishing"
   },
   "basketballmomentsus_04_parking": {
    "attempts": 1,
