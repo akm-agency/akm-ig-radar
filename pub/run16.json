@@ -126,9 +126,10 @@
    "attempts": 1,
    "changed": 1797438129,
    "cid": "17973034344207460",
+   "intent": "2026-12-16T21:04:35.489099+00:00",
    "note": "",
    "slot": "2026-12-16T23:04:00+02:00",
-   "status": "scheduled"
+   "status": "publishing"
   },
   "basketballmomentsus_03_umbrella": {
    "at": "2026-12-16T16:39:39+0000",
