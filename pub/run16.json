@@ -563,13 +563,16 @@
    "status": "published"
   },
   "rockclimbermoments_03_umbrella": {
+   "at": "2026-12-16T21:22:32+0000",
    "attempts": 1,
    "changed": 1797438351,
    "cid": "17973619614236381",
    "intent": "2026-12-16T21:22:27.209232+00:00",
+   "link": "https://www.instagram.com/reel/DhBBxXmKGYs/",
+   "media_id": "18135077227695831",
    "note": "",
    "slot": "2026-12-16T23:22:00+02:00",
-   "status": "publishing"
+   "status": "published"
   },
   "rockclimbermoments_04_parking": {
    "at": "2026-12-16T16:57:42+0000",
