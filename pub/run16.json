@@ -395,13 +395,16 @@
    "status": "published"
   },
   "monstrousmovies_03_umbrella": {
+   "at": "2026-12-16T18:23:16+0000",
    "attempts": 1,
    "changed": 1797437906,
    "cid": "17976273819193079",
    "intent": "2026-12-16T18:23:09.322004+00:00",
+   "link": "https://www.instagram.com/reel/DhBA7eYqiGP/",
+   "media_id": "18120945311136832",
    "note": "",
    "slot": "2026-12-16T20:23:00+02:00",
-   "status": "publishing"
+   "status": "published"
   },
   "monstrousmovies_04_parking": {
    "attempts": 1,
