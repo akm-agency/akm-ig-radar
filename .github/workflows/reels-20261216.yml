@@ -1,0 +1,23 @@
+name: AKM Reels • 16 Dec
+on:
+  push:
+    branches: [akm-reels-20261216]
+    paths: ['pub/evening.py', 'pub/evening_start.json']
+permissions:
+  contents: write
+concurrency:
+  group: akm-reels-20261216
+  cancel-in-progress: false
+jobs:
+  deliver:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: pub
+      - name: Verify account coverage and release approved videos
+        env:
+          GRAPH_TOKENS: ${{ secrets.GRAPH_TOKENS }}
+          IG_TOKENS: ${{ secrets.IG_TOKENS }}
+        run: python3 pub/evening.py
