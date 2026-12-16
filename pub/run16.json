@@ -510,9 +510,10 @@
    "attempts": 1,
    "changed": 1797438074,
    "cid": "17973618927236381",
+   "intent": "2026-12-16T19:57:35.008592+00:00",
    "note": "",
    "slot": "2026-12-16T21:57:00+02:00",
-   "status": "scheduled"
+   "status": "publishing"
   },
   "rockclimbermoments_03_umbrella": {
    "attempts": 1,
