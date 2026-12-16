@@ -446,9 +446,10 @@
    "attempts": 1,
    "changed": 1797437906,
    "cid": "18492545386114130",
+   "intent": "2026-12-16T18:25:40.488446+00:00",
    "note": "",
    "slot": "2026-12-16T20:25:00+02:00",
-   "status": "scheduled"
+   "status": "publishing"
   },
   "rockclimbermoments_01_fishing": {
    "attempts": 1,
