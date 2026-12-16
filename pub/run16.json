@@ -222,9 +222,10 @@
    "attempts": 1,
    "changed": 1797438004,
    "cid": "18399824281227487",
+   "intent": "2026-12-16T19:43:05.217092+00:00",
    "note": "",
    "slot": "2026-12-16T21:43:00+02:00",
-   "status": "scheduled"
+   "status": "publishing"
   },
   "coverededit_04_parking": {
    "attempts": 1,
