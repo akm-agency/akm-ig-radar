@@ -154,9 +154,10 @@
    "attempts": 1,
    "changed": 1797437721,
    "cid": "17921438313514493",
+   "intent": "2026-12-16T16:41:18.811096+00:00",
    "note": "",
    "slot": "2026-12-16T18:41:00+02:00",
-   "status": "scheduled"
+   "status": "publishing"
   },
   "coverededit_01_fishing": {
    "attempts": 1,
