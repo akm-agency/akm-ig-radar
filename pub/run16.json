@@ -254,9 +254,10 @@
    "attempts": 1,
    "changed": 1797437726,
    "cid": "17943377850407743",
+   "intent": "2026-12-16T16:47:19.375103+00:00",
    "note": "",
    "slot": "2026-12-16T18:47:00+02:00",
-   "status": "scheduled"
+   "status": "publishing"
   },
   "djtransitionsworlds_04_parking": {
    "attempts": 1,
