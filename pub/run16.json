@@ -387,13 +387,16 @@
    "status": "published"
   },
   "foodservicecrash_03_umbrella": {
+   "at": "2026-12-16T19:51:29+0000",
    "attempts": 1,
    "changed": 1797438048,
    "cid": "17950232424364228",
    "intent": "2026-12-16T19:51:24.482266+00:00",
+   "link": "https://www.instagram.com/reel/DhBBMqxKJsW/",
+   "media_id": "18111651823971748",
    "note": "",
    "slot": "2026-12-16T21:51:00+02:00",
-   "status": "publishing"
+   "status": "published"
   },
   "foodservicecrash_04_parking": {
    "attempts": 1,
