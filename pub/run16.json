@@ -242,9 +242,10 @@
    "attempts": 1,
    "changed": 1797437859,
    "cid": "17971837002235838",
+   "intent": "2026-12-16T18:15:24.738928+00:00",
    "note": "",
    "slot": "2026-12-16T20:15:00+02:00",
-   "status": "scheduled"
+   "status": "publishing"
   },
   "dangerconstruction_04_parking": {
    "attempts": 1,
