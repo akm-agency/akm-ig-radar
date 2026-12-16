@@ -1,20 +1,190 @@
 [
  {
-  "id": "t-18117450506621354",
+  "id": "t-18173921611417122",
   "kind": "trend",
-  "title": "Is your team in the playoff hunt? 👀",
-  "url": "https://www.instagram.com/p/Dg-zNqomL1U/",
-  "src_at": "2026-12-15T19:39+00:00",
-  "source": "@nfl",
+  "title": "During a severe drought in Kenya, a mother elephant and her five-month-old calf became trapped in deep mud while searching for water. For ne",
+  "url": "https://www.instagram.com/reel/Dg_f6_7K5XK/",
+  "src_at": "2026-12-16T02:11+00:00",
+  "source": "@blowingfact",
+  "accounts": [
+   "coverededit"
+  ],
+  "fit": {
+   "coverededit": "on"
+  },
+  "why": "@blowingfact: комментарии в час ×7.3 к норме страницы за 6 ч (4060 лайков, 46 комм.; медиана 1972), reels",
+  "score": 7.3,
+  "seen_at": "2026-12-16T07:52+00:00"
+ },
+ {
+  "id": "t-17923052454523647",
+  "kind": "trend",
+  "title": "These people do not feel like they belong in the same generation 🤯 Keanu Reeves and Boris Johnson were born 11 weeks apart in 1964. Martha S",
+  "url": "https://www.instagram.com/p/Dg_eaT_lygN/",
+  "src_at": "2026-12-16T01:57+00:00",
+  "source": "@blowingfact",
+  "accounts": [
+   "coverededit"
+  ],
+  "fit": {
+   "coverededit": "on"
+  },
+  "why": "@blowingfact: комментарии в час ×5.9 к норме страницы за 6 ч (2846 лайков, 38 комм.; медиана 1972), feed",
+  "score": 5.9,
+  "seen_at": "2026-12-16T07:52+00:00"
+ },
+ {
+  "id": "n-c50a6e9db1",
+  "kind": "news",
+  "title": "Robert Downey Jr. Honored with Hollywood Walk of Fame Star",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQ1JTNU1xWW1oRlJaS1U5OUV0UUhCYWl3ZXJ6eURmbElvWTA5eHljcXRCaWl2X0liR3ptcXc5TzU5UkNEcmVHaEw5QnZaWm13Qno0a28xRWo3dUFFY2VCOHpMbEJBQ0lLSDUtclVZdExKLURaT1BJR041cU5fdno5TEt4N3lwZEpkb0NwZXNLZjFjX3lhOEZQeUVaQnlqbmVDNE1pTHNzWnJ0allrUDNQMVN6aFE4VXlveEt2dXFpcHk?oc=5",
+  "src_at": "2026-12-15T08:21+00:00",
+  "source": "7NEWS, Ada Derana, CBS News, FOX 11 Los Angeles",
+  "accounts": [
+   "spottedhollywood"
+  ],
+  "fit": {
+   "spottedhollywood": "on"
+  },
+  "why": "Google News за сутки: 16 изд. (7NEWS, Ada Derana, CBS News)",
+  "score": 16.5,
+  "seen_at": "2026-12-16T07:52+00:00"
+ },
+ {
+  "id": "n-dc310af753",
+  "kind": "news",
+  "title": "Nikola Jokic vs Ja Morant ejected after starting on-court brawl",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTnh4ZnJNbWtVZGtSNEl6R2JCbXdCTDcxRm9VblRlYUd3TXg2LWstU25aYVBEWjJ1R3IyRlFpdEVTOUcwQjVRbnl1aVhCQVQ1QTJtanliQmNBeGZqNnktOHc5NXpYYjF3WkQ5QWdqUzVGZWZHUEkzRkpYeXVoX2NKWlVPMkh4Y09QbjQwalNYNmNBSU9KeVFadWNiZlpWZ0FkSEN2VUxnSDI5T2VQVzVjSjlraw?oc=5",
+  "src_at": "2026-12-16T07:07+00:00",
+  "source": "NBC Sports, Sky Sports, Sportsnet.ca, The Denver Post",
+  "accounts": [
+   "basketballmomentsus"
+  ],
+  "fit": {
+   "basketballmomentsus": "on"
+  },
+  "why": "Google News за сутки: 4 изд. (NBC Sports, Sky Sports, Sportsnet.ca)",
+  "score": 4.5,
+  "seen_at": "2026-12-16T07:52+00:00"
+ },
+ {
+  "id": "n-b0e03c871c",
+  "kind": "news",
+  "title": "DJ Raiden Concludes Historic Tomorrowland Thailand Debut",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMHA3cG1iQlY2WTVoRlc0SjZQZ2E0MkdkUndfWGR4eFg1VGl2ZURXTVk1WFFQRXVOV1RNUEFVLWdjSlpLdzQ4dEJ6V3lTbDJnWk04aUN4dTNBUGU2MGFWMWRMVTM0Nko2NVBkZzF6akNXTGRYb3k0REw4ZlZWRHhLNXBSS1NMRkFQcjRKcUZn?oc=5",
+  "src_at": "2026-12-15T08:29+00:00",
+  "source": "Newswav, world of buzz, 조선일보",
+  "accounts": [
+   "djtransitionsworlds"
+  ],
+  "fit": {
+   "djtransitionsworlds": "on"
+  },
+  "why": "Google News за сутки: 3 изд. (Newswav, world of buzz, 조선일보)",
+  "score": 3.5,
+  "seen_at": "2026-12-16T07:52+00:00"
+ },
+ {
+  "id": "n-cfa0c88b80",
+  "kind": "news",
+  "title": "Chicago Bears Dealt Bad News on Week 15 NFL Power Rankings",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOM21nZXc0ajJtM1V2XzgwTTdLNjRQaU1yMTZhbDV6Ynd3UkdCZURMNGd0bWhoQlRsaG5IVkM4bzhpSWNYZGF1ZWgyWElQc2FXTWdoUG9YbWdRSzJqMm93Zy0wQnBRRXJJaEIxV3FPTjVjQUowYnlaa09CMHVEUkFWWXpGUkxHeS1i?oc=5",
+  "src_at": "2026-12-15T16:33+00:00",
+  "source": "Atlanta Falcons, Jacksonville Jaguars, Yahoo Sports",
   "accounts": [
    "americanfootballfights"
   ],
   "fit": {
    "americanfootballfights": "on"
   },
-  "why": "@nfl: комментарии в час ×3.1 к норме страницы за 11 ч (71368 лайков, 820 комм.; медиана 52503), feed",
-  "score": 3.1,
-  "seen_at": "2026-12-16T06:19+00:00"
+  "why": "Google News за сутки: 3 изд. (Atlanta Falcons, Jacksonville Jaguars, Yahoo Sports)",
+  "score": 3.5,
+  "seen_at": "2026-12-16T07:52+00:00"
+ },
+ {
+  "id": "n-dc07806927",
+  "kind": "news",
+  "title": "The 20 Best Movie Performances of 2026",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00c1dmekR1NVlaZVBQWVFLMTU0eDBBdFNBczR5UGZqU2N1RVJDLXJXc2pPMzRUSXVscHd1SUpRWXNUMjZTeFdEb0NXRnJLSjBoR1B1bDZvZllmN01UaGlMRW1fSEpMOGRzMWc?oc=5",
+  "src_at": "2026-12-15T12:45+00:00",
+  "source": "RNZ, RTINGS.com, Silver Screen Riot",
+  "accounts": [
+   "djtransitionsworlds"
+  ],
+  "fit": {
+   "djtransitionsworlds": "adjacent"
+  },
+  "why": "Google News за сутки: 3 изд. (RNZ, RTINGS.com, Silver Screen Riot)",
+  "score": 3,
+  "seen_at": "2026-12-16T07:52+00:00"
+ },
+ {
+  "id": "n-acc85af91f",
+  "kind": "news",
+  "title": "Police Confirm 'Several' Fans Were Arrested After 49ers vs. Rams Game",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLXpFLTUwbmNmS1JNa1RoT2NiQWJ3bXNVcER3eVVlVWFBQ1RJUkw5dzJLMHplS0sxSTZ3YzVYNUlFOUp4LUxrdFo0d1VKZGNhVzl0ODEzb29hZ0ZpV2tMWkVtX2syaWE5T0VDRllqdXRJZW5pdHRIcXBxa19ObWNTb3ljMXhJdlkyNF94VEN3?oc=5",
+  "src_at": "2026-12-15T17:32+00:00",
+  "source": "New York Post, Yahoo Sports",
+  "accounts": [
+   "americanfootballfights"
+  ],
+  "fit": {
+   "americanfootballfights": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (New York Post, Yahoo Sports)",
+  "score": 2.5,
+  "seen_at": "2026-12-16T07:52+00:00"
+ },
+ {
+  "id": "n-34ef67cf76",
+  "kind": "news",
+  "title": "See meteor showers tonight in Mississippi. When is October full moon?",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9WS3lJeF9ZOXRnS1lRUEFfS3d4U0lVc3lIMjhrZnhNNjB1R0VTekJ1S0NXNXMzcF9SUHVaNFAtN1NETTBnWEUydGg5WFdKZThDU2h3MXBKbkFlVGN4WkJ6SHFsVFo?oc=5",
+  "src_at": "2026-12-15T12:39+00:00",
+  "source": "Ocala StarBanner, The Clarion-Ledger",
+  "accounts": [
+   "privatehoroscope"
+  ],
+  "fit": {
+   "privatehoroscope": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (Ocala StarBanner, The Clarion-Ledger)",
+  "score": 2.5,
+  "seen_at": "2026-12-16T07:52+00:00"
+ },
+ {
+  "id": "n-80f88e18bf",
+  "kind": "news",
+  "title": "Eetha Box Office Collection Day 12: Shraddha Kapoor's Dinesh Vijan Film Crosses Rs 100 Crore Nett, Eyes Massive Lifetime Run",
+  "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBQOHVIUDd1ZUEtWUdUZzdtTEIxUmVrMVFTTTJVQWFndk4yNGxaTEZNRzBwU0M1cUxtSFE4?oc=5",
+  "src_at": "2026-12-15T16:48+00:00",
+  "source": "Hindustan Times, Howl.Link",
+  "accounts": [
+   "spottedhollywood"
+  ],
+  "fit": {
+   "spottedhollywood": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (Hindustan Times, Howl.Link)",
+  "score": 2.5,
+  "seen_at": "2026-12-16T07:52+00:00"
+ },
+ {
+  "id": "n-63aa842046",
+  "kind": "news",
+  "title": "TKO Doubles Down on Orlando With Announcement of New Downtown WWE Performance Center",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQb1IydV9GNzZWT1BTSVJ2eWFiT1l5ak9OUWkyWTZNVWxIeDhqSjdIdVBVTDdseXpwdFFWUHEtTng4bU8ycTFrSWhoZEF4TlJNM2I3ZGlsQVZvLVA5ZURTZFRwS0NBVUxjS1liM3RPaDBYZ084Z0dwOFpaSWpoRXFDU2N2QXNmVjlvYWFjTDNDU1ZHd0hxclNyZTlhZHBiVWMyQWx0RjY4VjlwRGhmWU15NU1JdWllZw?oc=5",
+  "src_at": "2026-12-15T19:34+00:00",
+  "source": "Florida Politics, Orlando Economic Partnership",
+  "accounts": [
+   "wrestlingmomentsus"
+  ],
+  "fit": {
+   "wrestlingmomentsus": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (Florida Politics, Orlando Economic Partnership)",
+  "score": 2.5,
+  "seen_at": "2026-12-16T07:52+00:00"
  },
  {
   "id": "n-625f4b6804",
@@ -37,33 +207,16 @@
   "id": "n-211f8359a3",
   "kind": "news",
   "title": "Oba Femi Says WWE Creative Is Planning His Return In First Interview Since Bronson Reed's Death",
-  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5SZG9xUzdIVExwQklqbllUcmdTNk5PTzVTZklVMkh5VldSZVVrMTduVUZzNXNIXzBwLWx5YXFiQ2pTUU5oSUMtbGFDaXB3Z1Q1aWl5bmNISWtPSDY4OEI0VUkwU1pVZ1dORWsxdjVJZVB1cy1uZmc?oc=5",
-  "src_at": "2026-12-15T17:15+00:00",
-  "source": "CBS Sports, Yahoo News Singapore, Yahoo Sports",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUlJCUlN1X2J2WmxHcW1DYk5rbFpYeElRd0phQ0tyZ2ZfYVRKbTh5cUhzQ1lrOXdBcl80VXZCUVdOdkhRSTVla2gwaFJ5aXJPUGVUZm5uei0xZWRoVGpEUDdySmVzR29zLUNrZGVoUWtZRE1zRXdadWJNWmhLZGNRdlFpcm55XzAwTmFwaVln?oc=5",
+  "src_at": "2026-12-15T18:31+00:00",
+  "source": "CBS Sports, Yahoo Sports",
   "accounts": [
    "wrestlingmomentsus"
   ],
   "fit": {
    "wrestlingmomentsus": "on"
   },
-  "why": "Google News за сутки: 3 изд. (CBS Sports, Yahoo News Singapore, Yahoo Sports)",
-  "score": 3.5,
-  "seen_at": "2026-12-16T06:19+00:00"
- },
- {
-  "id": "n-f09c2f7aba",
-  "kind": "news",
-  "title": "Keke Palmer to Host SAG-AFTRA’s Actor Awards",
-  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYTV6SHZpTDZIczlVQnpXQWVTMjBKZ01WYXd4YnZ0NVZQZ0FHNW1wY05LZDNySDVfcHpwMG02TzhRbTlpZVVGM25tdVh3RzlBNmMwR2JGMlhSdXBSbUxzSFBPUzRoTG53dVRzblk3a1hvcUtpUWM3QXVrTlZhZ2EweU5hUUZpTVowekdWelhoc1lld3drOEtDUFBNc2lHb0JSSl9zODYyN1phUmNSSVJybHhB?oc=5",
-  "src_at": "2026-12-15T15:42+00:00",
-  "source": "AOL.com, The Hollywood Reporter",
-  "accounts": [
-   "spottedhollywood"
-  ],
-  "fit": {
-   "spottedhollywood": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (AOL.com, The Hollywood Reporter)",
+  "why": "Google News за сутки: 2 изд. (CBS Sports, Yahoo Sports)",
   "score": 2.5,
   "seen_at": "2026-12-16T06:19+00:00"
  },
@@ -85,6 +238,40 @@
   "seen_at": "2026-12-16T06:19+00:00"
  },
  {
+  "id": "t-18117450506621354",
+  "kind": "trend",
+  "title": "Is your team in the playoff hunt? 👀",
+  "url": "https://www.instagram.com/p/Dg-zNqomL1U/",
+  "src_at": "2026-12-15T19:39+00:00",
+  "source": "@nfl",
+  "accounts": [
+   "americanfootballfights"
+  ],
+  "fit": {
+   "americanfootballfights": "on"
+  },
+  "why": "@nfl: комментарии в час ×3.1 к норме страницы за 11 ч (71368 лайков, 820 комм.; медиана 52503), feed",
+  "score": 3.1,
+  "seen_at": "2026-12-16T06:19+00:00"
+ },
+ {
+  "id": "n-f09c2f7aba",
+  "kind": "news",
+  "title": "Keke Palmer to Host SAG-AFTRA’s Actor Awards",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYTV6SHZpTDZIczlVQnpXQWVTMjBKZ01WYXd4YnZ0NVZQZ0FHNW1wY05LZDNySDVfcHpwMG02TzhRbTlpZVVGM25tdVh3RzlBNmMwR2JGMlhSdXBSbUxzSFBPUzRoTG53dVRzblk3a1hvcUtpUWM3QXVrTlZhZ2EweU5hUUZpTVowekdWelhoc1lld3drOEtDUFBNc2lHb0JSSl9zODYyN1phUmNSSVJybHhB?oc=5",
+  "src_at": "2026-12-15T15:42+00:00",
+  "source": "AOL.com, The Hollywood Reporter",
+  "accounts": [
+   "spottedhollywood"
+  ],
+  "fit": {
+   "spottedhollywood": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (AOL.com, The Hollywood Reporter)",
+  "score": 2.5,
+  "seen_at": "2026-12-16T06:19+00:00"
+ },
+ {
   "id": "t-18117841568145705",
   "kind": "trend",
   "title": "#AEWDynamite/#AEWCollision, 3-Hours LIVE at 8/7c on TBS & HBO Max! TNT Title: DarbyAllin vs RealWardlow After throwing Darby off the #BLOODa",
@@ -97,8 +284,25 @@
   "fit": {
    "wrestlingmomentsus": "on"
   },
-  "why": "@aew: комментарии в час ×7.0 к норме страницы за 4 ч (3308 лайков, 70 комм.; медиана 4013), feed",
-  "score": 7.0,
+  "why": "@aew: комментарии в час ×6.3 к норме страницы за 5 ч (3688 лайков, 75 комм.; медиана 4023), feed",
+  "score": 6.3,
+  "seen_at": "2026-12-16T05:37+00:00"
+ },
+ {
+  "id": "t-17923147116499949",
+  "kind": "trend",
+  "title": "BREAKING NEWS: Women’s Intercontinental Champion iyo_sky⁣ was attacked at the WWE Performance Center 😱",
+  "url": "https://www.instagram.com/reel/Dg_fVFdPT_B/",
+  "src_at": "2026-12-16T02:06+00:00",
+  "source": "@wwe",
+  "accounts": [
+   "wrestlingmomentsus"
+  ],
+  "fit": {
+   "wrestlingmomentsus": "on"
+  },
+  "why": "@wwe: комментарии в час ×4.4 к норме страницы за 6 ч (56681 лайков, 1108 комм.; медиана 54314), reels",
+  "score": 4.4,
   "seen_at": "2026-12-16T05:37+00:00"
  },
  {
@@ -114,25 +318,8 @@
   "fit": {
    "americanfootballfights": "on"
   },
-  "why": "@nfl: комментарии в час ×4.2 к норме страницы за 12 ч (81787 лайков, 1171 комм.; медиана 52503), feed",
-  "score": 4.2,
-  "seen_at": "2026-12-16T05:37+00:00"
- },
- {
-  "id": "n-82635b9272",
-  "kind": "news",
-  "title": "Robert Downey Jr. feted with star on Hollywood Walk of Fame",
-  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNV1FRMGdZVDR2aG5kZkREM3p0WUk2aUZUUks0UEhSLTdNQk8tenZIaUVLeDZ3NTN1d2VxNm05RnRZNE44UmtvSDdzYTF1QmNMQkNDaVZKaWthSFlnSEJYRTFOWnpEUDZURmgwUGVqR2lIalU3eHB6aF9xSW5RNlp4amttT2hGc2xlMWRnV2dR?oc=5",
-  "src_at": "2026-12-15T07:47+00:00",
-  "source": "Ada Derana, CBS News, FOX 11 Los Angeles, IMDb",
-  "accounts": [
-   "spottedhollywood"
-  ],
-  "fit": {
-   "spottedhollywood": "on"
-  },
-  "why": "Google News за сутки: 13 изд. (Ada Derana, CBS News, FOX 11 Los Angeles)",
-  "score": 13.5,
+  "why": "@nfl: комментарии в час ×3.8 к норме страницы за 13 ч (82954 лайков, 1150 комм.; медиана 52767), feed",
+  "score": 3.8,
   "seen_at": "2026-12-16T05:37+00:00"
  },
  {
@@ -172,6 +359,23 @@
   "seen_at": "2026-12-16T05:37+00:00"
  },
  {
+  "id": "n-82635b9272",
+  "kind": "news",
+  "title": "Robert Downey Jr. feted with star on Hollywood Walk of Fame",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNV1FRMGdZVDR2aG5kZkREM3p0WUk2aUZUUks0UEhSLTdNQk8tenZIaUVLeDZ3NTN1d2VxNm05RnRZNE44UmtvSDdzYTF1QmNMQkNDaVZKaWthSFlnSEJYRTFOWnpEUDZURmgwUGVqR2lIalU3eHB6aF9xSW5RNlp4amttT2hGc2xlMWRnV2dR?oc=5",
+  "src_at": "2026-12-15T07:47+00:00",
+  "source": "Ada Derana, CBS News, FOX 11 Los Angeles, IMDb",
+  "accounts": [
+   "spottedhollywood"
+  ],
+  "fit": {
+   "spottedhollywood": "on"
+  },
+  "why": "Google News за сутки: 13 изд. (Ada Derana, CBS News, FOX 11 Los Angeles)",
+  "score": 13.5,
+  "seen_at": "2026-12-16T05:37+00:00"
+ },
+ {
   "id": "n-a4bda97e71",
   "kind": "news",
   "title": "WWE Saturday Night’s Main Event coming to Orlando’s Kia Center in March 2027",
@@ -186,23 +390,6 @@
   },
   "why": "Google News за сутки: 2 изд. (WWE, Yahoo Sports)",
   "score": 2.5,
-  "seen_at": "2026-12-16T05:37+00:00"
- },
- {
-  "id": "t-17923147116499949",
-  "kind": "trend",
-  "title": "BREAKING NEWS: Women’s Intercontinental Champion iyo_sky⁣ was attacked at the WWE Performance Center 😱",
-  "url": "https://www.instagram.com/reel/Dg_fVFdPT_B/",
-  "src_at": "2026-12-16T02:06+00:00",
-  "source": "@wwe",
-  "accounts": [
-   "wrestlingmomentsus"
-  ],
-  "fit": {
-   "wrestlingmomentsus": "on"
-  },
-  "why": "@wwe: комментарии в час ×5.1 к норме страницы за 4 ч (47067 лайков, 1010 комм.; медиана 53955), reels",
-  "score": 5.1,
   "seen_at": "2026-12-16T05:37+00:00"
  },
  {
@@ -291,23 +478,6 @@
   "seen_at": "2026-12-16T05:37+00:00"
  },
  {
-  "id": "t-18115345346229908",
-  "kind": "trend",
-  "title": "#AEWDynamite/#AEWCollision LIVE for 3-Hours at 8/7c on TBS & HBO Max TBS Title therealqueenaminata vs thunderrosa22 After winning as a team ",
-  "url": "https://www.instagram.com/p/Dg_blGEDRGh/",
-  "src_at": "2026-12-16T01:32+00:00",
-  "source": "@aew",
-  "accounts": [
-   "wrestlingmomentsus"
-  ],
-  "fit": {
-   "wrestlingmomentsus": "on"
-  },
-  "why": "@aew: комментарии в час ×3.4 к норме страницы за 5 ч (2005 лайков, 39 комм.; медиана 4013), feed",
-  "score": 3.4,
-  "seen_at": "2026-12-16T04:05+00:00"
- },
- {
   "id": "n-aba923151e",
   "kind": "news",
   "title": "Chicago restaurants' new Michelin stars, Bib Gourmand spots from 2026 awards",
@@ -322,23 +492,6 @@
   },
   "why": "Google News за сутки: 3 изд. (CBS News, Eater New York, The New York Times)",
   "score": 3.5,
-  "seen_at": "2026-12-16T04:05+00:00"
- },
- {
-  "id": "n-61e40ab77d",
-  "kind": "news",
-  "title": "NFL playoff scenarios: Bills, Bears among 7 teams that can clinch in Week 15",
-  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOanJxMVRpbUYzOGh0TnllN0JZQmh1RHhSSUJBQXNzMUFFdlpmdDRyNlZfbUhiamhUZzRMdG5jcW5KSWlrcnhKTm9Ld0EzQnk1OEJkRGlrWm1ob3oxVFAyWjVjRm1rN1hZckloSHl6Q0ZDNjd6by1vS2JDYTJ6dEpOM3hIYXVrTTl2blE?oc=5",
-  "src_at": "2026-12-15T21:28+00:00",
-  "source": "CBS Sports, The New York Times",
-  "accounts": [
-   "americanfootballfights"
-  ],
-  "fit": {
-   "americanfootballfights": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (CBS Sports, The New York Times)",
-  "score": 2.5,
   "seen_at": "2026-12-16T04:05+00:00"
  },
  {
@@ -389,6 +542,40 @@
    "cookskillchief": "on"
   },
   "why": "Google News за сутки: 2 изд. (Detroit Free Press, Facebook)",
+  "score": 2.5,
+  "seen_at": "2026-12-16T04:05+00:00"
+ },
+ {
+  "id": "t-18115345346229908",
+  "kind": "trend",
+  "title": "#AEWDynamite/#AEWCollision LIVE for 3-Hours at 8/7c on TBS & HBO Max TBS Title therealqueenaminata vs thunderrosa22 After winning as a team ",
+  "url": "https://www.instagram.com/p/Dg_blGEDRGh/",
+  "src_at": "2026-12-16T01:32+00:00",
+  "source": "@aew",
+  "accounts": [
+   "wrestlingmomentsus"
+  ],
+  "fit": {
+   "wrestlingmomentsus": "on"
+  },
+  "why": "@aew: комментарии в час ×3.4 к норме страницы за 5 ч (2005 лайков, 39 комм.; медиана 4013), feed",
+  "score": 3.4,
+  "seen_at": "2026-12-16T04:05+00:00"
+ },
+ {
+  "id": "n-61e40ab77d",
+  "kind": "news",
+  "title": "NFL playoff scenarios: Bills, Bears among 7 teams that can clinch in Week 15",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOanJxMVRpbUYzOGh0TnllN0JZQmh1RHhSSUJBQXNzMUFFdlpmdDRyNlZfbUhiamhUZzRMdG5jcW5KSWlrcnhKTm9Ld0EzQnk1OEJkRGlrWm1ob3oxVFAyWjVjRm1rN1hZckloSHl6Q0ZDNjd6by1vS2JDYTJ6dEpOM3hIYXVrTTl2blE?oc=5",
+  "src_at": "2026-12-15T21:28+00:00",
+  "source": "CBS Sports, The New York Times",
+  "accounts": [
+   "americanfootballfights"
+  ],
+  "fit": {
+   "americanfootballfights": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (CBS Sports, The New York Times)",
   "score": 2.5,
   "seen_at": "2026-12-16T04:05+00:00"
  },
@@ -473,8 +660,8 @@
   "fit": {
    "basketballmomentsus": "on"
   },
-  "why": "@bleacherreport: комментарии в час ×9.7 к норме страницы за 6 ч (136485 лайков, 3718 комм.; медиана 77453), reels",
-  "score": 9.7,
+  "why": "@bleacherreport: комментарии в час ×8.5 к норме страницы за 8 ч (145324 лайков, 3861 комм.; медиана 78174), reels",
+  "score": 8.5,
   "seen_at": "2026-12-16T02:32+00:00"
  },
  {
@@ -508,6 +695,23 @@
    "womandrivings": "on"
   },
   "why": "Google News за сутки: 2 изд. (Must Share News, Newcastle Herald)",
+  "score": 2.5,
+  "seen_at": "2026-12-16T02:32+00:00"
+ },
+ {
+  "id": "n-ca16842430",
+  "kind": "news",
+  "title": "The 26 Most Iconic Celebrity Beauty Looks of 2026, Ranked",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9VT0JiQkFlcVMzRXJjRmtMMS1aQlpRUklvMFhDVFNNeUxpWVZiNmRVcFlIRHRlTGJpR29uaTlSWU1ERzM3dlpuTkdrczFrcG14MzQ0?oc=5",
+  "src_at": "2026-12-15T18:15+00:00",
+  "source": "Cosmopolitan, شبكة تواصل الإخبارية",
+  "accounts": [
+   "spottedhollywood"
+  ],
+  "fit": {
+   "spottedhollywood": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (Cosmopolitan, شبكة تواصل الإخبارية)",
   "score": 2.5,
   "seen_at": "2026-12-16T02:32+00:00"
  },
@@ -597,23 +801,6 @@
   "seen_at": "2026-12-16T02:32+00:00"
  },
  {
-  "id": "n-ca16842430",
-  "kind": "news",
-  "title": "The 26 Most Iconic Celebrity Beauty Looks of 2026, Ranked",
-  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9VT0JiQkFlcVMzRXJjRmtMMS1aQlpRUklvMFhDVFNNeUxpWVZiNmRVcFlIRHRlTGJpR29uaTlSWU1ERzM3dlpuTkdrczFrcG14MzQ0?oc=5",
-  "src_at": "2026-12-15T18:15+00:00",
-  "source": "Cosmopolitan, شبكة تواصل الإخبارية",
-  "accounts": [
-   "spottedhollywood"
-  ],
-  "fit": {
-   "spottedhollywood": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (Cosmopolitan, شبكة تواصل الإخبارية)",
-  "score": 2.5,
-  "seen_at": "2026-12-16T02:32+00:00"
- },
- {
   "id": "n-84d9e30368",
   "kind": "news",
   "title": "WWE Legend The Rock Addresses Retirement Speculation With a Major Update",
@@ -665,20 +852,20 @@
   "seen_at": "2026-12-16T02:32+00:00"
  },
  {
-  "id": "t-18354892108250034",
+  "id": "t-18032407388699786",
   "kind": "trend",
-  "title": "Some of the biggest names around the NBA who are now eligible to be traded 👀 Could any of these players be on the move?",
-  "url": "https://www.instagram.com/p/Dg_Gb7nmN_-/",
-  "src_at": "2026-12-15T22:27+00:00",
-  "source": "@bleacherreport",
+  "title": "The shape of an animal's pupils is a clue to how it survives 👀 Researchers compared 214 land animals in 2015 and found a pattern. Vertical s",
+  "url": "https://www.instagram.com/p/Dg-vQ9MF214/",
+  "src_at": "2026-12-15T19:05+00:00",
+  "source": "@blowingfact",
   "accounts": [
-   "basketballmomentsus"
+   "coverededit"
   ],
   "fit": {
-   "basketballmomentsus": "on"
+   "coverededit": "on"
   },
-  "why": "@bleacherreport: комментарии в час ×5.4 к норме страницы за 8 ч (110655 лайков, 2313 комм.; медиана 77453), feed",
-  "score": 5.4,
+  "why": "@blowingfact: комментарии в час ×8.4 к норме страницы за 13 ч (4707 лайков, 80 комм.; медиана 1972), feed",
+  "score": 8.4,
   "seen_at": "2026-12-16T00:59+00:00"
  },
  {
@@ -694,8 +881,27 @@
   "fit": {
    "spottedhollywood": "on"
   },
-  "why": "@variety: комментарии в час ×5.6 к норме страницы за 9 ч (146590 лайков, 1223 комм.; медиана 59054), reels",
-  "score": 5.6,
+  "why": "@variety: комментарии в час ×7.0 к норме страницы за 12 ч (162468 лайков, 1301 комм.; медиана 62640), reels",
+  "score": 7.0,
+  "seen_at": "2026-12-16T00:59+00:00"
+ },
+ {
+  "id": "t-18085426145379881",
+  "kind": "trend",
+  "title": "Antoinette Rijpma-de Jong won Olympic gold in the 1,500 metres speed skating at the 2026 Winter Olympics. For the Dutch skater it was the en",
+  "url": "https://www.instagram.com/reel/Dg_D9bdvNfL/",
+  "src_at": "2026-12-15T22:06+00:00",
+  "source": "@blowingfact",
+  "accounts": [
+   "coverededit",
+   "womandrivings"
+  ],
+  "fit": {
+   "womandrivings": "on",
+   "coverededit": "on"
+  },
+  "why": "@blowingfact: лайки в час ×7.0 к норме страницы за 10 ч (8761 лайков, 28 комм.; медиана 1972), reels",
+  "score": 7.0,
   "seen_at": "2026-12-16T00:59+00:00"
  },
  {
@@ -711,8 +917,42 @@
   "fit": {
    "spottedhollywood": "on"
   },
-  "why": "@variety: лайки в час ×4.9 к норме страницы за 9 ч (173326 лайков, 807 комм.; медиана 59054), reels",
-  "score": 4.9,
+  "why": "@variety: комментарии в час ×5.1 к норме страницы за 11 ч (204906 лайков, 929 комм.; медиана 62640), reels",
+  "score": 5.1,
+  "seen_at": "2026-12-16T00:59+00:00"
+ },
+ {
+  "id": "t-18354892108250034",
+  "kind": "trend",
+  "title": "Some of the biggest names around the NBA who are now eligible to be traded 👀 Could any of these players be on the move?",
+  "url": "https://www.instagram.com/p/Dg_Gb7nmN_-/",
+  "src_at": "2026-12-15T22:27+00:00",
+  "source": "@bleacherreport",
+  "accounts": [
+   "basketballmomentsus"
+  ],
+  "fit": {
+   "basketballmomentsus": "on"
+  },
+  "why": "@bleacherreport: комментарии в час ×4.7 к норме страницы за 9 ч (114345 лайков, 2350 комм.; медиана 78174), feed",
+  "score": 4.7,
+  "seen_at": "2026-12-16T00:59+00:00"
+ },
+ {
+  "id": "t-18085900238376254",
+  "kind": "trend",
+  "title": "Your Body Knows the Difference Between Real Food and Everything Else 🥗✨ Iron, protein, hair nourishment, immunity — this carousel is a remin",
+  "url": "https://www.instagram.com/p/Dg-Vu0mD2Ll/",
+  "src_at": "2026-12-15T15:22+00:00",
+  "source": "@calories.tips",
+  "accounts": [
+   "cookskillchief"
+  ],
+  "fit": {
+   "cookskillchief": "on"
+  },
+  "why": "@calories.tips: лайки в час ×3.6 к норме страницы за 16 ч (1756 лайков, 1 комм.; медиана 581), feed",
+  "score": 3.6,
   "seen_at": "2026-12-16T00:59+00:00"
  },
  {
@@ -754,42 +994,6 @@
   "seen_at": "2026-12-16T00:59+00:00"
  },
  {
-  "id": "t-18085426145379881",
-  "kind": "trend",
-  "title": "Antoinette Rijpma-de Jong won Olympic gold in the 1,500 metres speed skating at the 2026 Winter Olympics. For the Dutch skater it was the en",
-  "url": "https://www.instagram.com/reel/Dg_D9bdvNfL/",
-  "src_at": "2026-12-15T22:06+00:00",
-  "source": "@blowingfact",
-  "accounts": [
-   "womandrivings",
-   "coverededit"
-  ],
-  "fit": {
-   "womandrivings": "on",
-   "coverededit": "on"
-  },
-  "why": "@blowingfact: лайки в час ×7.8 к норме страницы за 3 ч (5005 лайков, 20 комм.; медиана 1843), reels",
-  "score": 7.8,
-  "seen_at": "2026-12-16T00:59+00:00"
- },
- {
-  "id": "t-18032407388699786",
-  "kind": "trend",
-  "title": "The shape of an animal's pupils is a clue to how it survives 👀 Researchers compared 214 land animals in 2015 and found a pattern. Vertical s",
-  "url": "https://www.instagram.com/p/Dg-vQ9MF214/",
-  "src_at": "2026-12-15T19:05+00:00",
-  "source": "@blowingfact",
-  "accounts": [
-   "coverededit"
-  ],
-  "fit": {
-   "coverededit": "on"
-  },
-  "why": "@blowingfact: комментарии в час ×6.8 к норме страницы за 6 ч (2891 лайков, 44 комм.; медиана 1843), feed",
-  "score": 6.8,
-  "seen_at": "2026-12-16T00:59+00:00"
- },
- {
   "id": "t-18106072205428362",
   "kind": "trend",
   "title": "Everyone alive on July 19, 2013 is in this photo 🪐 NASA's Cassini spacecraft took it from the far side of Saturn, with the planet blocking t",
@@ -804,23 +1008,6 @@
   },
   "why": "@blowingfact: комментарии в час ×5.7 к норме страницы за 7 ч (4734 лайков, 41 комм.; медиана 1843), feed",
   "score": 5.7,
-  "seen_at": "2026-12-16T00:59+00:00"
- },
- {
-  "id": "t-18085900238376254",
-  "kind": "trend",
-  "title": "Your Body Knows the Difference Between Real Food and Everything Else 🥗✨ Iron, protein, hair nourishment, immunity — this carousel is a remin",
-  "url": "https://www.instagram.com/p/Dg-Vu0mD2Ll/",
-  "src_at": "2026-12-15T15:22+00:00",
-  "source": "@calories.tips",
-  "accounts": [
-   "cookskillchief"
-  ],
-  "fit": {
-   "cookskillchief": "on"
-  },
-  "why": "@calories.tips: лайки в час ×3.8 к норме страницы за 10 ч (1377 лайков, 1 комм.; медиана 579), feed",
-  "score": 3.8,
   "seen_at": "2026-12-16T00:59+00:00"
  },
  {
@@ -892,23 +1079,6 @@
   "seen_at": "2026-12-16T00:15+00:00"
  },
  {
-  "id": "n-f14526bab4",
-  "kind": "news",
-  "title": "DK Metcalf confronts Travis Hunter after Steelers' loss to Jaguars, gets blunt response",
-  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQXVCZGhxYW9xYnV2bWdNLXpubm13WWNvZUpmTkFKTFc2SW42bWQxSHNzdmYyaXBTd094OUxqb0tTb2ZYX0pmMlNDT3EySzlpVV81WnFuN0Etblc0aFBQckprYmczY1N6WWpCMVZQM2c2S0dOZzJuMGJHXy1KeUxxN1VsazMyaUlyRktTY2hVLWxoWGpSd2JwZF8zRWU?oc=5",
-  "src_at": "2026-12-15T07:05+00:00",
-  "source": "CBS Sports, Yahoo Sports",
-  "accounts": [
-   "americanfootballfights"
-  ],
-  "fit": {
-   "americanfootballfights": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (CBS Sports, Yahoo Sports)",
-  "score": 2.5,
-  "seen_at": "2026-12-16T00:15+00:00"
- },
- {
   "id": "n-925f975744",
   "kind": "news",
   "title": "Rich Paul addresses conspiracy theory that LeBron James’ viral hole-in-one was fake",
@@ -956,6 +1126,23 @@
    "foodservicecrash": "on"
   },
   "why": "Google News за сутки: 2 изд. (Moomoo, The Currency)",
+  "score": 2.5,
+  "seen_at": "2026-12-16T00:15+00:00"
+ },
+ {
+  "id": "n-f14526bab4",
+  "kind": "news",
+  "title": "DK Metcalf confronts Travis Hunter after Steelers' loss to Jaguars, gets blunt response",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQXVCZGhxYW9xYnV2bWdNLXpubm13WWNvZUpmTkFKTFc2SW42bWQxSHNzdmYyaXBTd094OUxqb0tTb2ZYX0pmMlNDT3EySzlpVV81WnFuN0Etblc0aFBQckprYmczY1N6WWpCMVZQM2c2S0dOZzJuMGJHXy1KeUxxN1VsazMyaUlyRktTY2hVLWxoWGpSd2JwZF8zRWU?oc=5",
+  "src_at": "2026-12-15T07:05+00:00",
+  "source": "CBS Sports, Yahoo Sports",
+  "accounts": [
+   "americanfootballfights"
+  ],
+  "fit": {
+   "americanfootballfights": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (CBS Sports, Yahoo Sports)",
   "score": 2.5,
   "seen_at": "2026-12-16T00:15+00:00"
  },
@@ -1168,32 +1355,15 @@
   "kind": "news",
   "title": "Playoff-clinching scenarios for Week 15 of 2026 NFL season",
   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNd2hEVjMwc3VyLXdBTVgzYVZLZDJoOG5ZOG1IcF9wTG83alY1QUpMVE9hb09XejYwbklGekFmb1B4Q3ZxaDBpX0VjYkpUblVwTWxzelg2WWZPTi1MVGcwbmJQV1gzNjJYTDl3TVR1elBVZVQ3dHZuQUE1Ukx4MjlJZXVR?oc=5",
-  "src_at": "2026-12-15T19:21+00:00",
-  "source": "Bleacher Report, ESPN, NFL.com",
+  "src_at": "2026-12-15T21:00+00:00",
+  "source": "ESPN, NFL.com",
   "accounts": [
    "americanfootballfights"
   ],
   "fit": {
    "americanfootballfights": "on"
   },
-  "why": "Google News за сутки: 3 изд. (Bleacher Report, ESPN, NFL.com)",
-  "score": 3.5,
-  "seen_at": "2026-12-15T22:43+00:00"
- },
- {
-  "id": "n-247663980d",
-  "kind": "news",
-  "title": "The best music of 2026",
-  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtQ1BRTkxudXUybFFnSHYzVDlYSFBLQU14b1hyVGpHZ3kteEk0Y3J4bEdQaWl0YmN6NXhfU2xlNk5JVVV1dUozN2xrc1ROdS11SW1UM1FDcGhvZVVpOWZkUzEzVS0yUQ?oc=5",
-  "src_at": "2026-12-15T12:45+00:00",
-  "source": "RNZ, RTINGS.com",
-  "accounts": [
-   "djtransitionsworlds"
-  ],
-  "fit": {
-   "djtransitionsworlds": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (RNZ, RTINGS.com)",
+  "why": "Google News за сутки: 2 изд. (ESPN, NFL.com)",
   "score": 2.5,
   "seen_at": "2026-12-15T22:43+00:00"
  },
@@ -1211,6 +1381,23 @@
    "privatehoroscope": "on"
   },
   "why": "Google News за сутки: 2 изд. (Nonstop Local News, Nonstop Local News Montana)",
+  "score": 2.5,
+  "seen_at": "2026-12-15T22:43+00:00"
+ },
+ {
+  "id": "n-247663980d",
+  "kind": "news",
+  "title": "The best music of 2026",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtQ1BRTkxudXUybFFnSHYzVDlYSFBLQU14b1hyVGpHZ3kteEk0Y3J4bEdQaWl0YmN6NXhfU2xlNk5JVVV1dUozN2xrc1ROdS11SW1UM1FDcGhvZVVpOWZkUzEzVS0yUQ?oc=5",
+  "src_at": "2026-12-15T12:45+00:00",
+  "source": "RNZ, RTINGS.com",
+  "accounts": [
+   "djtransitionsworlds"
+  ],
+  "fit": {
+   "djtransitionsworlds": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (RNZ, RTINGS.com)",
   "score": 2.5,
   "seen_at": "2026-12-15T22:43+00:00"
  },
@@ -1431,8 +1618,8 @@
   "fit": {
    "basketballmomentsus": "on"
   },
-  "why": "@overtime: комментарии в час ×10.1 к норме страницы за 13 ч (8902 лайков, 342 комм.; медиана 4744), feed",
-  "score": 10.1,
+  "why": "@overtime: комментарии в час ×9.6 к норме страницы за 15 ч (9124 лайков, 346 комм.; медиана 4757), feed",
+  "score": 9.6,
   "seen_at": "2026-12-15T21:11+00:00"
  },
  {
@@ -1448,8 +1635,8 @@
   "fit": {
    "americanfootballfights": "on"
   },
-  "why": "@nflonfox: комментарии в час ×4.8 к норме страницы за 13 ч (54383 лайков, 1018 комм.; медиана 24044), feed",
-  "score": 4.8,
+  "why": "@nflonfox: комментарии в час ×4.6 к норме страницы за 15 ч (55271 лайков, 1033 комм.; медиана 24072), feed",
+  "score": 4.6,
   "seen_at": "2026-12-15T21:11+00:00"
  },
  {
@@ -1975,8 +2162,8 @@
   "fit": {
    "basketballmomentsus": "on"
   },
-  "why": "@bleacherreport: комментарии в час ×6.3 к норме страницы за 15 ч (48266 лайков, 3762 комм.; медиана 77453), reels",
-  "score": 6.3,
+  "why": "@bleacherreport: комментарии в час ×5.8 к норме страницы за 17 ч (48990 лайков, 3796 комм.; медиана 78174), reels",
+  "score": 5.8,
   "seen_at": "2026-12-15T18:56+00:00"
  },
  {
@@ -1993,8 +2180,8 @@
   "fit": {
    "americanfootballfights": "on"
   },
-  "why": "@bleacherreport: комментарии в час ×4.3 к норме страницы за 15 ч (143395 лайков, 2603 комм.; медиана 77453), feed",
-  "score": 4.3,
+  "why": "@bleacherreport: комментарии в час ×4.0 к норме страницы за 17 ч (145528 лайков, 2628 комм.; медиана 78174), feed",
+  "score": 4.0,
   "seen_at": "2026-12-15T18:56+00:00"
  },
  {
@@ -2046,6 +2233,23 @@
   },
   "why": "Google News за сутки: 2 изд. (FinanceBuzz, NewsBreak: Local News & Alerts)",
   "score": 2.5,
+  "seen_at": "2026-12-15T18:56+00:00"
+ },
+ {
+  "id": "n-37bc061d93",
+  "kind": "news",
+  "title": "The Whole Shebang Named World's Leading Bourbon Distillery Tour for 2026",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQmw0U0NGOElLOVZvT19LRHJZS25ia2Q5YnY3cHV0YzUwZG1mUks1OUM1R1Rrd2NTdVBCWFIzLTEyMDBhSEFFUDFOY2lzRTZRZTFYcUQwM2VqQkUteEY0MF8yRUQ5a2ZTbnRscU43NWpuRHQ5NjZkTEFiTTVmMkkzWXJtVExOTDdlSEdsMnpsNmhYTFlST1UzSHBoOXJsQnNHZmstQXowZng5d2E1WFdMLWdkR2VMMU1hSUZ3czhBd3h0cDl1ak5jaDNB?oc=5",
+  "src_at": "2026-12-15T21:49+00:00",
+  "source": "Breaking Bourbon, Kentucky Distillers' Association",
+  "accounts": [
+   "firstandlastdrink"
+  ],
+  "fit": {
+   "firstandlastdrink": "adjacent"
+  },
+  "why": "Google News за сутки: 2 изд. (Breaking Bourbon, Kentucky Distillers' Association)",
+  "score": 2,
   "seen_at": "2026-12-15T18:56+00:00"
  },
  {
@@ -2114,23 +2318,6 @@
   },
   "why": "Google News за сутки: 2 изд. (Bleacher Report, https://latination.com/)",
   "score": 2.5,
-  "seen_at": "2026-12-15T18:56+00:00"
- },
- {
-  "id": "n-37bc061d93",
-  "kind": "news",
-  "title": "The Whole Shebang Named World's Leading Bourbon Distillery Tour for 2026",
-  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQmw0U0NGOElLOVZvT19LRHJZS25ia2Q5YnY3cHV0YzUwZG1mUks1OUM1R1Rrd2NTdVBCWFIzLTEyMDBhSEFFUDFOY2lzRTZRZTFYcUQwM2VqQkUteEY0MF8yRUQ5a2ZTbnRscU43NWpuRHQ5NjZkTEFiTTVmMkkzWXJtVExOTDdlSEdsMnpsNmhYTFlST1UzSHBoOXJsQnNHZmstQXowZng5d2E1WFdMLWdkR2VMMU1hSUZ3czhBd3h0cDl1ak5jaDNB?oc=5",
-  "src_at": "2026-12-15T21:49+00:00",
-  "source": "Breaking Bourbon, Kentucky Distillers' Association",
-  "accounts": [
-   "firstandlastdrink"
-  ],
-  "fit": {
-   "firstandlastdrink": "adjacent"
-  },
-  "why": "Google News за сутки: 2 изд. (Breaking Bourbon, Kentucky Distillers' Association)",
-  "score": 2,
   "seen_at": "2026-12-15T18:56+00:00"
  },
  {
@@ -2495,6 +2682,23 @@
   "seen_at": "2026-12-15T17:24+00:00"
  },
  {
+  "id": "n-5bb97890a8",
+  "kind": "news",
+  "title": "Landslide: Messi named MLS’s best player for the third time",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9UZkwybVV3TkZQT3hPS3YzLTlFc2xaSHdQSnJhWUhqMG9CNEs3VHFpejFQS1YzbVBCV0NaWGVxTHJpUzF5RDExT2ZobnJtX0hZbEdR?oc=5",
+  "src_at": "2026-12-15T15:44+00:00",
+  "source": "Goal.com, شبكة تواصل الإخبارية",
+  "accounts": [
+   "rocksfalls"
+  ],
+  "fit": {
+   "rocksfalls": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (Goal.com, شبكة تواصل الإخبارية)",
+  "score": 2.5,
+  "seen_at": "2026-12-15T15:51+00:00"
+ },
+ {
   "id": "n-1eae35e3ed",
   "kind": "news",
   "title": "3 Takeaways from Pistons Loss vs. Nets, Julius Randle Buzzer-Beater Steals Show",
@@ -2525,23 +2729,6 @@
    "spottedhollywood": "on"
   },
   "why": "Google News за сутки: 2 изд. (Howl.Link, 조선일보)",
-  "score": 2.5,
-  "seen_at": "2026-12-15T15:51+00:00"
- },
- {
-  "id": "n-5bb97890a8",
-  "kind": "news",
-  "title": "Landslide: Messi named MLS’s best player for the third time",
-  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9UZkwybVV3TkZQT3hPS3YzLTlFc2xaSHdQSnJhWUhqMG9CNEs3VHFpejFQS1YzbVBCV0NaWGVxTHJpUzF5RDExT2ZobnJtX0hZbEdR?oc=5",
-  "src_at": "2026-12-15T15:44+00:00",
-  "source": "Goal.com, شبكة تواصل الإخبارية",
-  "accounts": [
-   "rocksfalls"
-  ],
-  "fit": {
-   "rocksfalls": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (Goal.com, شبكة تواصل الإخبارية)",
   "score": 2.5,
   "seen_at": "2026-12-15T15:51+00:00"
  },
@@ -3362,6 +3549,23 @@
   "seen_at": "2026-12-15T10:31+00:00"
  },
  {
+  "id": "n-ec97e59e11",
+  "kind": "news",
+  "title": "At Least 19 Killed in East DR Congo Building Collapse",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeEZNOWtJTHA0QTlibWdsSmFqdjI0OVJsVG5rdnZxWEZUM2FXa09UN1VjYngxU3lMQm9IODRFOGlOQ2hxbE5BWWdNQVd2ODU2MWRLLVhCT2JwVUd2RzktTVhHdXA5b1BMNkFkTk5sLWdJeUNFZ3h5djRjRFV6eTlFQzI1UXMtMGVvNldEcUNvRUxTanFaU2V4M2tR?oc=5",
+  "src_at": "2026-12-15T08:22+00:00",
+  "source": "EWN, News of Bahrain",
+  "accounts": [
+   "dangerconstruction"
+  ],
+  "fit": {
+   "dangerconstruction": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (EWN, News of Bahrain)",
+  "score": 2.5,
+  "seen_at": "2026-12-15T08:58+00:00"
+ },
+ {
   "id": "n-52f1ed3526",
   "kind": "news",
   "title": "Bubbles shoot to harbour surface above giant tunnel boring machine",
@@ -3410,23 +3614,6 @@
   },
   "why": "@hollywoodreporter: лайки в час ×7.8 к норме страницы за 19 ч (25733 лайков, 137 комм.; медиана 3732), reels",
   "score": 7.8,
-  "seen_at": "2026-12-15T08:58+00:00"
- },
- {
-  "id": "n-ec97e59e11",
-  "kind": "news",
-  "title": "At Least 19 Killed in East DR Congo Building Collapse",
-  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeEZNOWtJTHA0QTlibWdsSmFqdjI0OVJsVG5rdnZxWEZUM2FXa09UN1VjYngxU3lMQm9IODRFOGlOQ2hxbE5BWWdNQVd2ODU2MWRLLVhCT2JwVUd2RzktTVhHdXA5b1BMNkFkTk5sLWdJeUNFZ3h5djRjRFV6eTlFQzI1UXMtMGVvNldEcUNvRUxTanFaU2V4M2tR?oc=5",
-  "src_at": "2026-12-15T08:22+00:00",
-  "source": "EWN, News of Bahrain",
-  "accounts": [
-   "dangerconstruction"
-  ],
-  "fit": {
-   "dangerconstruction": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (EWN, News of Bahrain)",
-  "score": 2.5,
   "seen_at": "2026-12-15T08:58+00:00"
  },
  {
@@ -5425,226 +5612,5 @@
   "why": "Google News за сутки: 2 изд. (NewsBreak: Local News & Alerts, WWE)",
   "score": 2.5,
   "seen_at": "2026-12-14T20:02+00:00"
- },
- {
-  "id": "t-18143871520723843",
-  "kind": "trend",
-  "title": "#AEWWorldsEnd, THIS SAT 12/19, LIVE on PPV AEW World Title Ladder Match The_MJF vs KyleFletcherPro With WillOspreay forced to relinquish the",
-  "url": "https://www.instagram.com/p/Dg77SEtDurL/",
-  "src_at": "2026-12-14T16:52+00:00",
-  "source": "@aew",
-  "accounts": [
-   "wrestlingmomentsus"
-  ],
-  "fit": {
-   "wrestlingmomentsus": "on"
-  },
-  "why": "@aew: комментарии в час ×6.8 к норме страницы за 23 ч (14938 лайков, 119 комм.; медиана 2537), feed",
-  "score": 6.8,
-  "seen_at": "2026-12-14T18:30+00:00"
- },
- {
-  "id": "t-18122863274135462",
-  "kind": "trend",
-  "title": "Jack Black a legend Tenacious D started in 1994 when Jack Black and Kyle Gass came together to make music. What began with two guys playing ",
-  "url": "https://www.instagram.com/reel/Dg75cxWBjZl/",
-  "src_at": "2026-12-14T16:35+00:00",
-  "source": "@daquan",
-  "accounts": [
-   "coverededit"
-  ],
-  "fit": {
-   "coverededit": "on"
-  },
-  "why": "@daquan: лайки в час ×4.3 к норме страницы за 23 ч (135215 лайков, 231 комм.; медиана 31696), reels",
-  "score": 4.3,
-  "seen_at": "2026-12-14T18:30+00:00"
- },
- {
-  "id": "n-d668a21670",
-  "kind": "news",
-  "title": "5 Biggest Lessons Hollywood Learned From The 2026 Box Office",
-  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zOW5BSzhrM1dRTnpNR3VlX0h2NEN1YmlKZmUzbmc4aTREOUNvVVBJUEdmdWkxdFEyeGJVWmhGS2RFUzdFZWYwcFgwcGhDaHQtQTRuVS1pYUptLVZmNTZxcXpaWGFfUQ?oc=5",
-  "src_at": "2026-12-14T12:29+00:00",
-  "source": "98.1 KHAK, IMDb, SlashFilm",
-  "accounts": [
-   "spottedhollywood"
-  ],
-  "fit": {
-   "spottedhollywood": "on"
-  },
-  "why": "Google News за сутки: 3 изд. (98.1 KHAK, IMDb, SlashFilm)",
-  "score": 3.5,
-  "seen_at": "2026-12-14T18:30+00:00"
- },
- {
-  "id": "n-d30089d245",
-  "kind": "news",
-  "title": "Burger King is giving away 100,000 of its sold-out Snoopy beanies today. Here’s how to get one",
-  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORGswVWhmN3Y2SlprVEFHX190UFk1ejNFWEoxM3hONHhTb0JpbXdkM0YwaWhab0ZNUEVOUDYwNnpZLWZXdFNjcVd1VzZZdmxjMWhCak9kOW5uVV9HTE8xWWViaFZwemNfdVNZVjlhQnVtU2F4dDlmNkNKYjBtN0p0THV6NVNVQ1ZWYk9EOTBEVDk3dndQem42TjlVR1RjQURzb2JMamkzVGItWVpjd0J1REMtRXg3Rld0MkVzN2ZtZzhPX3JfVXlB?oc=5",
-  "src_at": "2026-12-14T14:48+00:00",
-  "source": "Fast Company, The Clarion-Ledger",
-  "accounts": [
-   "foodservicecrash"
-  ],
-  "fit": {
-   "foodservicecrash": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (Fast Company, The Clarion-Ledger)",
-  "score": 2.5,
-  "seen_at": "2026-12-14T18:30+00:00"
- },
- {
-  "id": "n-9176eae11e",
-  "kind": "news",
-  "title": "Celebrity Chef Rocco Dispirito Cooks Up A Delicious Holiday Meal",
-  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOM24wSVlNVFBnaThpLWM2OFpIR1hhQTdTMk9zTmRkNHRtdm9nRFRHOG1ZbEdLdm5NaTVHdnV4TENubDlsd0lIa1BILU9ESVNXVDBnZ3dLNFJQTllleE9qb0RPNjFVMm5ucEIxc1RzSlk3NUZ4N2xzdHI4VjRGM0xJTU1YLXdZazNNNXNRLUVsM1hHRDQ?oc=5",
-  "src_at": "2026-12-14T16:28+00:00",
-  "source": "News12 | Bronx, NewsBreak: Local News & Alerts",
-  "accounts": [
-   "cookskillchief"
-  ],
-  "fit": {
-   "cookskillchief": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (News12 | Bronx, NewsBreak: Local News & Alerts)",
-  "score": 2.5,
-  "seen_at": "2026-12-14T18:30+00:00"
- },
- {
-  "id": "n-9427e36cdf",
-  "kind": "news",
-  "title": "NFL reviewing Chuck Clark fight for potential suspension",
-  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYndHVVIydDVLTWx3bEl1Z0RyUDg5b0VPc3o1clVIUnU5bDhqNDc2MkNnd25qS3RUY0FYUGVWM0c1NW5PTndMSzRQQjJLV0NOQmpoR2cwSkR4TjdjWnNCVHc5bHFYazNnbDE0WGZLRnI4LXRfNGNIVG5YUHY0Y0FXcG1BM3F2STdZNzQzUlBuSzBtT2s5LXJhSjhXbnE3RWhZMHpyS2RTUDRtaHV3U1ZjZ3dzMTJFUQ?oc=5",
-  "src_at": "2026-12-13T21:50+00:00",
-  "source": "Detroit Free Press, Pride Of Detroit, Yahoo Sports",
-  "accounts": [
-   "americanfootballfights"
-  ],
-  "fit": {
-   "americanfootballfights": "on"
-  },
-  "why": "Google News за сутки: 3 изд. (Detroit Free Press, Pride Of Detroit, Yahoo Sports)",
-  "score": 3.5,
-  "seen_at": "2026-12-14T18:30+00:00"
- },
- {
-  "id": "n-40afb5b8fd",
-  "kind": "news",
-  "title": "Town's entire police force resigns amid traffic stop backlash",
-  "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOTFJvbDBmQ2tkNEpCOWZfTlA1TTZzTHFCSUNOSkRxZXZIdjVJajNCOWVZRGp3ak53Q1FyaXJKVXo0bHJwT2ZxcklQODZiU2NnUUtTUUZFNGpKdE1WZFJIVXEwM2RlX2NFSmJ1LWJuYmQ4VWdtOW1OTTZmemlXVlRMZWhWX1FFbmdZSXRrRmd1eFNhTzJwRWhrbUVxSndKY1Q0dENEWkZsVHl1Z3RKcFZnQjZFLVVDazBFYzE0YmFMemtMWFYxcDRwMFlGT1JxZGJMR0szWmNjTV9ZNXdfWVRKYjd6dDgtZVdZYWhzLVpBOW1mZUU?oc=5",
-  "src_at": "2026-12-14T17:11+00:00",
-  "source": "Central Oregon Daily, Police1",
-  "accounts": [
-   "womandrivings"
-  ],
-  "fit": {
-   "womandrivings": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (Central Oregon Daily, Police1)",
-  "score": 2.5,
-  "seen_at": "2026-12-14T18:30+00:00"
- },
- {
-  "id": "n-69a5e3d826",
-  "kind": "news",
-  "title": "WWE RAW Preview: The John Cena Classic (12-14-2026)",
-  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSUlrQ3ZKc1pSY1d6Qy1sLXhGQWEyWnFJclVsQmpxeEo1bGh3a0hVX0pGbjZwaUlRcWh1LW5Yc2dTaTN4cjNjdjZPdnFwQ0pfN3R4TTVkejNBQXpHY0tHSXE5T3ktZDdOVmxwOGJFY0tEbEY2QWZ3MF9ycExIX0h4UE5DSTMwbTA?oc=5",
-  "src_at": "2026-12-14T12:30+00:00",
-  "source": "ESPN, F4W/WON, Forbes, NewsBreak: Local News & Alerts",
-  "accounts": [
-   "wrestlingmomentsus"
-  ],
-  "fit": {
-   "wrestlingmomentsus": "on"
-  },
-  "why": "Google News за сутки: 5 изд. (ESPN, F4W/WON, Forbes)",
-  "score": 5.5,
-  "seen_at": "2026-12-14T18:30+00:00"
- },
- {
-  "id": "n-b543ae7a90",
-  "kind": "news",
-  "title": "Seahawks' Jaxon Smith-Njigba is back on pace to break NFL receiving record",
-  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa2dsOEY4RFNzdjBJZDdjVFdnN09uMUF4NjVKWElhZm42ekZvXy1oWUxQRVM0eWVRWnp3bE0tZU9oY2oyc3dMWjhTWUI3WjRIRjZLVEMtZmVlZXpFWmllNF9iM3pIeXlPM3JmSThKcGctc1pLV016VjlvamR1dlNkV2t6M19oV2wwb3liZWM2Q0lfREVxdWdNeU9vQkQycjVIQ01n?oc=5",
-  "src_at": "2026-12-14T01:32+00:00",
-  "source": "12th Man Rising, ESPN, Fox News",
-  "accounts": [
-   "americanfootballfights"
-  ],
-  "fit": {
-   "americanfootballfights": "on"
-  },
-  "why": "Google News за сутки: 3 изд. (12th Man Rising, ESPN, Fox News)",
-  "score": 3.5,
-  "seen_at": "2026-12-14T18:30+00:00"
- },
- {
-  "id": "n-5bd38c3c0e",
-  "kind": "news",
-  "title": "Lions' Chuck Clark ejected after throwing punches, flips chair in frustration",
-  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSkpfaDgxbmp1X0hWMml1MThrNUk5cTdtbDd0QjFXMG42TzNScHJzT05TMTNRWk8zVWR0WG9jZkY5OFFIdmFwaTBtZzhlUW1vZXg4NkV6cDMtWGFfd2oyMlpkdnpzdlZFR0JZZzBZMUt0Qk13NURqcWI0QzR2dUNCdGNhYVFqbHdsXzVmaXMyT0hTVjJIODR6MTJ6ZlhKdHNCSDNSUUJXek1uX0RZbWVmbHJn?oc=5",
-  "src_at": "2026-12-13T19:14+00:00",
-  "source": "ESPN, FOX Sports, Yahoo Sports",
-  "accounts": [
-   "americanfootballfights"
-  ],
-  "fit": {
-   "americanfootballfights": "on"
-  },
-  "why": "Google News за сутки: 3 изд. (ESPN, FOX Sports, Yahoo Sports)",
-  "score": 3.5,
-  "seen_at": "2026-12-14T18:30+00:00"
- },
- {
-  "id": "n-7def2e6cb3",
-  "kind": "news",
-  "title": "GES interdicts Oti Boateng SHS teacher over viral video involving female student",
-  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONjF1RFljSnJ3ZHN0b2hOX1h4UXR3MHdrcU9abjNBSUJDYlBkNTVnQUVDZnJBZU0xZ2pRTFpkSHM5NUxtcDFaaXNiU3FwMFFzOVNveVRzczh1NWpselVadXRfUnhDOUlrODU3YkZBclRPcXdNVTB3Q1VEdk1iaWRsendMU3RxWXJQUGlZNzR4OXF5WWFOWWEzcm9KNkJHSnZieXdWQUhkUzlaU0FmWTkwUFNfZllEd1NHamc?oc=5",
-  "src_at": "2026-12-14T13:33+00:00",
-  "source": "CitiNewsroom.com, Graphic Online",
-  "accounts": [
-   "coverededit"
-  ],
-  "fit": {
-   "coverededit": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (CitiNewsroom.com, Graphic Online)",
-  "score": 2.5,
-  "seen_at": "2026-12-14T18:30+00:00"
- },
- {
-  "id": "n-ce2077a06e",
-  "kind": "news",
-  "title": "WWE Raw Perth: Full Card, Special Start Time & What to Expect",
-  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWEswZzNRXzVEbk5ESDNpdzlIeTMxUTlnNjJjX0JMLW8xcWY4Q1VZMnUzSHl1VHZsSnBWblpfSld5X0w0YWZKSU5IWGpUMXZWZHpoRWVCZTVCRzZfTHY4cXlvYkFnaDNkZWk4dkxZaVlJQ091SGp0M1l3ZHotOU02eEFaNmdSSks0OXc?oc=5",
-  "src_at": "2026-12-13T23:38+00:00",
-  "source": "Athlon Sports, Yahoo Sports",
-  "accounts": [
-   "wrestlingmomentsus"
-  ],
-  "fit": {
-   "wrestlingmomentsus": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (Athlon Sports, Yahoo Sports)",
-  "score": 2.5,
-  "seen_at": "2026-12-14T18:30+00:00"
- },
- {
-  "id": "n-906a3b4728",
-  "kind": "news",
-  "title": "Stephen King's 13-Episode ABC Horror Series Is Almost Impossible To Watch Today",
-  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1DVy1zbHFZSTVvaWpQTG9pc3I3OXBOUHRIWHhxcHpSRmFTRlN3Z2lYWTk3Ukg3ekNtbm1fZVgzdjBuMVJGZ3VucVRTTHF3VWYtXzRuZW9Kb3BjcmRuV3RYYUVvRERBdw?oc=5",
-  "src_at": "2026-12-14T17:00+00:00",
-  "source": "IMDb, SlashFilm",
-  "accounts": [
-   "monstrousmovies"
-  ],
-  "fit": {
-   "monstrousmovies": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (IMDb, SlashFilm)",
-  "score": 2.5,
-  "seen_at": "2026-12-14T18:30+00:00"
  }
 ]
