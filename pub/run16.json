@@ -554,9 +554,10 @@
    "attempts": 1,
    "changed": 1797437929,
    "cid": "18205000342388883",
+   "intent": "2026-12-16T18:31:30.397356+00:00",
    "note": "",
    "slot": "2026-12-16T20:31:00+02:00",
-   "status": "scheduled"
+   "status": "publishing"
   },
   "spottedhollywood_04_parking": {
    "attempts": 2,
