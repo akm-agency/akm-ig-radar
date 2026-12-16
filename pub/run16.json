@@ -166,9 +166,10 @@
    "attempts": 1,
    "changed": 1797437723,
    "cid": "18399823522227487",
+   "intent": "2026-12-16T16:43:03.021370+00:00",
    "note": "",
    "slot": "2026-12-16T18:43:00+02:00",
-   "status": "scheduled"
+   "status": "publishing"
   },
   "coverededit_02_match": {
    "attempts": 1,
