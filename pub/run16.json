@@ -22,9 +22,10 @@
    "attempts": 1,
    "changed": 1797437696,
    "cid": "17931074079446525",
+   "intent": "2026-12-16T16:38:34.731877+00:00",
    "note": "",
    "slot": "2026-12-16T18:38:00+02:00",
-   "status": "scheduled"
+   "status": "publishing"
   },
   "americanfootballfights_02_match": {
    "attempts": 1,
