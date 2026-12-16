@@ -442,9 +442,10 @@
    "attempts": 1,
    "changed": 1797438049,
    "cid": "17976274113193079",
+   "intent": "2026-12-16T19:53:21.780052+00:00",
    "note": "",
    "slot": "2026-12-16T21:53:00+02:00",
-   "status": "scheduled"
+   "status": "publishing"
   },
   "privatehoroscope_01_fishing": {
    "attempts": 1,
