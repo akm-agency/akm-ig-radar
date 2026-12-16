@@ -27,9 +27,12 @@
    "status": "scheduled"
   },
   "americanfootballfights_02_match": {
-   "attempts": 0,
+   "attempts": 1,
+   "changed": 1797437831,
+   "cid": "17931074697446525",
+   "note": "",
    "slot": "2026-12-16T20:04:00+02:00",
-   "status": "queued"
+   "status": "processing"
   },
   "americanfootballfights_03_umbrella": {
    "attempts": 0,
@@ -55,9 +58,12 @@
    "status": "scheduled"
   },
   "anesthesiareactiontopeople_03_umbrella": {
-   "attempts": 0,
+   "attempts": 1,
+   "changed": 1797437832,
+   "cid": "17921115138498870",
+   "note": "",
    "slot": "2026-12-16T20:07:00+02:00",
-   "status": "queued"
+   "status": "processing"
   },
   "anesthesiareactiontopeople_04_parking": {
    "attempts": 0,
@@ -83,14 +89,19 @@
    "status": "scheduled"
   },
   "basketballmomentsus_04_parking": {
-   "attempts": 0,
+   "attempts": 1,
+   "changed": 1797437832,
+   "cid": "17973033399207460",
+   "note": "",
    "slot": "2026-12-16T20:09:00+02:00",
-   "status": "queued"
+   "status": "processing"
   },
   "cookskillchief_01_fishing": {
-   "attempts": 0,
+   "attempts": 1,
+   "changed": 1797437838,
+   "note": "upload 400",
    "slot": "2026-12-16T20:11:00+02:00",
-   "status": "queued"
+   "status": "retry"
   },
   "cookskillchief_02_match": {
    "attempts": 0,
@@ -119,9 +130,12 @@
    "status": "scheduled"
   },
   "coverededit_02_match": {
-   "attempts": 0,
+   "attempts": 1,
+   "changed": 1797437859,
+   "cid": "18399823906227487",
+   "note": "",
    "slot": "2026-12-16T20:13:00+02:00",
-   "status": "queued"
+   "status": "processing"
   },
   "coverededit_03_umbrella": {
    "attempts": 0,
@@ -147,9 +161,12 @@
    "status": "scheduled"
   },
   "dangerconstruction_03_umbrella": {
-   "attempts": 0,
+   "attempts": 1,
+   "changed": 1797437859,
+   "cid": "17971837002235838",
+   "note": "",
    "slot": "2026-12-16T20:15:00+02:00",
-   "status": "queued"
+   "status": "processing"
   },
   "dangerconstruction_04_parking": {
    "attempts": 0,
@@ -175,9 +192,12 @@
    "status": "scheduled"
   },
   "djtransitionsworlds_04_parking": {
-   "attempts": 0,
+   "attempts": 1,
+   "changed": 1797437862,
+   "cid": "17943378231407743",
+   "note": "",
    "slot": "2026-12-16T20:17:00+02:00",
-   "status": "queued"
+   "status": "processing"
   },
   "firstandlastdrink_01_fishing": {
    "attempts": 0,
@@ -200,7 +220,7 @@
    "cid": "17958300660359038",
    "note": "",
    "slot": "2026-12-16T18:49:00+02:00",
-   "status": "processing"
+   "status": "scheduled"
   },
   "foodservicecrash_01_fishing": {
    "attempts": 1,
@@ -208,7 +228,7 @@
    "cid": "17950231899364228",
    "note": "",
    "slot": "2026-12-16T18:51:00+02:00",
-   "status": "processing"
+   "status": "scheduled"
   },
   "foodservicecrash_02_match": {
    "attempts": 0,
@@ -236,7 +256,7 @@
    "cid": "17976272616193079",
    "note": "",
    "slot": "2026-12-16T18:53:00+02:00",
-   "status": "processing"
+   "status": "scheduled"
   },
   "monstrousmovies_03_umbrella": {
    "attempts": 0,
@@ -264,7 +284,7 @@
    "cid": "18492544945114130",
    "note": "",
    "slot": "2026-12-16T18:55:00+02:00",
-   "status": "processing"
+   "status": "scheduled"
   },
   "privatehoroscope_04_parking": {
    "attempts": 0,
@@ -292,7 +312,7 @@
    "cid": "17973618525236381",
    "note": "",
    "slot": "2026-12-16T18:57:00+02:00",
-   "status": "processing"
+   "status": "scheduled"
   },
   "rocksfalls_01_fishing": {
    "attempts": 1,
@@ -303,9 +323,12 @@
    "status": "scheduled"
   },
   "rocksfalls_02_match": {
-   "attempts": 0,
+   "attempts": 1,
+   "changed": 1797437867,
+   "cid": "17956730760344963",
+   "note": "",
    "slot": "2026-12-16T20:17:00+02:00",
-   "status": "queued"
+   "status": "processing"
   },
   "rocksfalls_03_umbrella": {
    "attempts": 0,
@@ -356,7 +379,7 @@
    "cid": "17958660537341771",
    "note": "",
    "slot": "2026-12-16T19:03:00+02:00",
-   "status": "processing"
+   "status": "scheduled"
   },
   "womandrivings_04_parking": {
    "attempts": 0,
@@ -384,7 +407,7 @@
    "cid": "17975276925194454",
    "note": "",
    "slot": "2026-12-16T19:05:00+02:00",
-   "status": "processing"
+   "status": "scheduled"
   }
  },
  "run": "49842919166",
