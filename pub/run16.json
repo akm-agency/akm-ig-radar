@@ -34,9 +34,10 @@
    "attempts": 1,
    "changed": 1797437831,
    "cid": "17931074697446525",
+   "intent": "2026-12-16T18:04:24.397904+00:00",
    "note": "",
    "slot": "2026-12-16T20:04:00+02:00",
-   "status": "scheduled"
+   "status": "publishing"
   },
   "americanfootballfights_03_umbrella": {
    "attempts": 1,
