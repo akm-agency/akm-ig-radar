@@ -43,14 +43,20 @@
    "status": "scheduled"
   },
   "americanfootballfights_04_parking": {
-   "attempts": 0,
+   "attempts": 1,
+   "changed": 1797438157,
+   "cid": "17931075381446525",
+   "note": "",
    "slot": "2026-12-16T23:14:00+02:00",
-   "status": "queued"
+   "status": "processing"
   },
   "anesthesiareactiontopeople_01_fishing": {
-   "attempts": 0,
+   "attempts": 1,
+   "changed": 1797438129,
+   "cid": "17921115573498870",
+   "note": "",
    "slot": "2026-12-16T23:02:00+02:00",
-   "status": "queued"
+   "status": "processing"
   },
   "anesthesiareactiontopeople_02_match": {
    "attempts": 1,
@@ -84,9 +90,12 @@
    "status": "retry"
   },
   "basketballmomentsus_02_match": {
-   "attempts": 0,
+   "attempts": 1,
+   "changed": 1797438129,
+   "cid": "17973034344207460",
+   "note": "",
    "slot": "2026-12-16T23:04:00+02:00",
-   "status": "queued"
+   "status": "processing"
   },
   "basketballmomentsus_03_umbrella": {
    "attempts": 1,
@@ -108,7 +117,7 @@
    "attempts": 2,
    "changed": 1797438047,
    "cid": "17921438883514493",
-   "note": "",
+   "note": "GErr",
    "slot": "2026-12-16T20:11:00+02:00",
    "status": "processing"
   },
@@ -121,9 +130,12 @@
    "status": "scheduled"
   },
   "cookskillchief_03_umbrella": {
-   "attempts": 0,
+   "attempts": 1,
+   "changed": 1797438129,
+   "cid": "17921439207514493",
+   "note": "",
    "slot": "2026-12-16T23:06:00+02:00",
-   "status": "queued"
+   "status": "processing"
   },
   "cookskillchief_04_parking": {
    "attempts": 1,
@@ -158,14 +170,20 @@
    "status": "scheduled"
   },
   "coverededit_04_parking": {
-   "attempts": 0,
+   "attempts": 1,
+   "changed": 1797438148,
+   "cid": "18399824620227487",
+   "note": "",
    "slot": "2026-12-16T23:08:00+02:00",
-   "status": "queued"
+   "status": "processing"
   },
   "dangerconstruction_01_fishing": {
-   "attempts": 0,
+   "attempts": 1,
+   "changed": 1797438156,
+   "cid": "17971837203235838",
+   "note": "",
    "slot": "2026-12-16T23:10:00+02:00",
-   "status": "queued"
+   "status": "processing"
   },
   "dangerconstruction_02_match": {
    "attempts": 1,
@@ -200,9 +218,12 @@
    "status": "scheduled"
   },
   "djtransitionsworlds_02_match": {
-   "attempts": 0,
+   "attempts": 1,
+   "changed": 1797438156,
+   "cid": "17943379743407743",
+   "note": "",
    "slot": "2026-12-16T23:12:00+02:00",
-   "status": "queued"
+   "status": "processing"
   },
   "djtransitionsworlds_03_umbrella": {
    "attempts": 1,
@@ -269,7 +290,7 @@
    "attempts": 1,
    "changed": 1797438048,
    "cid": "17950232424364228",
-   "note": "",
+   "note": "GErr",
    "slot": "2026-12-16T21:51:00+02:00",
    "status": "processing"
   },
@@ -303,7 +324,7 @@
    "attempts": 1,
    "changed": 1797438049,
    "cid": "17976274113193079",
-   "note": "",
+   "note": "GErr",
    "slot": "2026-12-16T21:53:00+02:00",
    "status": "processing"
   },
@@ -313,7 +334,7 @@
    "cid": "18492545923114130",
    "note": "",
    "slot": "2026-12-16T21:55:00+02:00",
-   "status": "processing"
+   "status": "scheduled"
   },
   "privatehoroscope_02_match": {
    "attempts": 0,
@@ -350,7 +371,7 @@
    "cid": "17973618927236381",
    "note": "",
    "slot": "2026-12-16T21:57:00+02:00",
-   "status": "processing"
+   "status": "scheduled"
   },
   "rockclimbermoments_03_umbrella": {
    "attempts": 0,
@@ -385,7 +406,7 @@
    "attempts": 1,
    "changed": 1797438048,
    "cid": "17956731897344963",
-   "note": "",
+   "note": "GErr",
    "slot": "2026-12-16T21:51:00+02:00",
    "status": "processing"
   },
@@ -428,7 +449,7 @@
    "cid": "17958661071341771",
    "note": "",
    "slot": "2026-12-16T22:03:00+02:00",
-   "status": "processing"
+   "status": "scheduled"
   },
   "womandrivings_02_match": {
    "attempts": 0,
@@ -460,9 +481,12 @@
    "status": "scheduled"
   },
   "wrestlingmomentsus_02_match": {
-   "attempts": 0,
+   "attempts": 1,
+   "changed": 1797438125,
+   "cid": "17975277990194454",
+   "note": "",
    "slot": "2026-12-16T22:05:00+02:00",
-   "status": "queued"
+   "status": "processing"
   },
   "wrestlingmomentsus_03_umbrella": {
    "attempts": 0,
