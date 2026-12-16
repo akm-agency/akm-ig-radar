@@ -458,9 +458,10 @@
    "attempts": 1,
    "changed": 1797437909,
    "cid": "17973618753236381",
+   "intent": "2026-12-16T18:27:28.206941+00:00",
    "note": "",
    "slot": "2026-12-16T20:27:00+02:00",
-   "status": "scheduled"
+   "status": "publishing"
   },
   "rockclimbermoments_02_match": {
    "attempts": 1,
