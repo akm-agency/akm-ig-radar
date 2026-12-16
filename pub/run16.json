@@ -246,9 +246,10 @@
    "attempts": 1,
    "changed": 1797438148,
    "cid": "18399824620227487",
+   "intent": "2026-12-16T21:08:03.867087+00:00",
    "note": "",
    "slot": "2026-12-16T23:08:00+02:00",
-   "status": "scheduled"
+   "status": "publishing"
   },
   "dangerconstruction_01_fishing": {
    "attempts": 1,
