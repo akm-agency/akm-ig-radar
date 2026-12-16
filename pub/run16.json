@@ -506,9 +506,10 @@
    "attempts": 1,
    "changed": 1797438351,
    "cid": "18492547036114130",
+   "intent": "2026-12-16T21:20:37.577947+00:00",
    "note": "",
    "slot": "2026-12-16T23:20:00+02:00",
-   "status": "scheduled"
+   "status": "publishing"
   },
   "privatehoroscope_03_umbrella": {
    "at": "2026-12-16T16:55:12+0000",
