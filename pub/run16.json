@@ -406,9 +406,10 @@
    "attempts": 1,
    "changed": 1797437696,
    "cid": "17956730217344963",
+   "intent": "2026-12-16T16:35:28.394335+00:00",
    "note": "",
    "slot": "2026-12-16T18:35:00+02:00",
-   "status": "scheduled"
+   "status": "publishing"
   },
   "rocksfalls_02_match": {
    "attempts": 1,
