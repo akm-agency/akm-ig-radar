@@ -66,9 +66,10 @@
    "attempts": 1,
    "changed": 1797438129,
    "cid": "17921115573498870",
+   "intent": "2026-12-16T21:02:05.888747+00:00",
    "note": "",
    "slot": "2026-12-16T23:02:00+02:00",
-   "status": "scheduled"
+   "status": "publishing"
   },
   "anesthesiareactiontopeople_02_match": {
    "at": "2026-12-16T16:37:40+0000",
