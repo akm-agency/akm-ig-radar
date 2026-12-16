@@ -403,13 +403,16 @@
    "status": "scheduled"
   },
   "rocksfalls_01_fishing": {
+   "at": "2026-12-16T16:35:34+0000",
    "attempts": 1,
    "changed": 1797437696,
    "cid": "17956730217344963",
    "intent": "2026-12-16T16:35:28.394335+00:00",
+   "link": "https://www.instagram.com/reel/DhBAhp6KUxR/",
+   "media_id": "18197592700409838",
    "note": "",
    "slot": "2026-12-16T18:35:00+02:00",
-   "status": "publishing"
+   "status": "published"
   },
   "rocksfalls_02_match": {
    "attempts": 1,
