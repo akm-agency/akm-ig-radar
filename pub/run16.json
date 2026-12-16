@@ -354,9 +354,10 @@
    "attempts": 1,
    "changed": 1797437766,
    "cid": "17976272616193079",
+   "intent": "2026-12-16T16:53:20.175118+00:00",
    "note": "",
    "slot": "2026-12-16T18:53:00+02:00",
-   "status": "scheduled"
+   "status": "publishing"
   },
   "monstrousmovies_03_umbrella": {
    "attempts": 1,
