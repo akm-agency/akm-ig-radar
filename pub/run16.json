@@ -251,13 +251,16 @@
    "status": "scheduled"
   },
   "djtransitionsworlds_03_umbrella": {
+   "at": "2026-12-16T16:47:25+0000",
    "attempts": 1,
    "changed": 1797437726,
    "cid": "17943377850407743",
    "intent": "2026-12-16T16:47:19.375103+00:00",
+   "link": "https://www.instagram.com/reel/DhBAlWIqTkq/",
+   "media_id": "18229288753340068",
    "note": "",
    "slot": "2026-12-16T18:47:00+02:00",
-   "status": "publishing"
+   "status": "published"
   },
   "djtransitionsworlds_04_parking": {
    "attempts": 1,
