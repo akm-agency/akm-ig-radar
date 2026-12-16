@@ -566,9 +566,10 @@
    "attempts": 1,
    "changed": 1797438351,
    "cid": "17973619614236381",
+   "intent": "2026-12-16T21:22:27.209232+00:00",
    "note": "",
    "slot": "2026-12-16T23:22:00+02:00",
-   "status": "scheduled"
+   "status": "publishing"
   },
   "rockclimbermoments_04_parking": {
    "at": "2026-12-16T16:57:42+0000",
