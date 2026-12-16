@@ -688,9 +688,10 @@
    "attempts": 1,
    "changed": 1797438510,
    "cid": "17958662778341771",
+   "intent": "2026-12-16T21:28:41.644399+00:00",
    "note": "",
    "slot": "2026-12-16T23:28:00+02:00",
-   "status": "scheduled"
+   "status": "publishing"
   },
   "womandrivings_03_umbrella": {
    "at": "2026-12-16T17:03:12+0000",
