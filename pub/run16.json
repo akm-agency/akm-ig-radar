@@ -443,13 +443,16 @@
    "status": "published"
   },
   "monstrousmovies_01_fishing": {
+   "at": "2026-12-16T21:18:12+0000",
    "attempts": 1,
    "changed": 1797438351,
    "cid": "17976274923193079",
    "intent": "2026-12-16T21:18:06.833428+00:00",
+   "link": "https://www.instagram.com/reel/DhBBxR8qre4/",
+   "media_id": "18151692517561836",
    "note": "",
    "slot": "2026-12-16T23:18:00+02:00",
-   "status": "publishing"
+   "status": "published"
   },
   "monstrousmovies_02_match": {
    "at": "2026-12-16T16:53:26+0000",
