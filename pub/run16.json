@@ -451,13 +451,16 @@
    "status": "published"
   },
   "privatehoroscope_01_fishing": {
+   "at": "2026-12-16T19:55:09+0000",
    "attempts": 1,
    "changed": 1797438072,
    "cid": "18492545923114130",
    "intent": "2026-12-16T19:55:05.157548+00:00",
+   "link": "https://www.instagram.com/reel/DhBBPymqQyZ/",
+   "media_id": "18088869626710875",
    "note": "",
    "slot": "2026-12-16T21:55:00+02:00",
-   "status": "publishing"
+   "status": "published"
   },
   "privatehoroscope_02_match": {
    "attempts": 1,
