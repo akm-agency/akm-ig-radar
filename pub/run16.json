@@ -538,9 +538,10 @@
    "attempts": 1,
    "changed": 1797437788,
    "cid": "17958660537341771",
+   "intent": "2026-12-16T17:03:07.457325+00:00",
    "note": "",
    "slot": "2026-12-16T19:03:00+02:00",
-   "status": "scheduled"
+   "status": "publishing"
   },
   "womandrivings_04_parking": {
    "attempts": 1,
