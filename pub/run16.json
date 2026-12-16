@@ -1,4 +1,22 @@
 {
+ "active": [
+  "americanfootballfights",
+  "anesthesiareactiontopeople",
+  "basketballmomentsus",
+  "cookskillchief",
+  "coverededit",
+  "dangerconstruction",
+  "djtransitionsworlds",
+  "firstandlastdrink",
+  "foodservicecrash",
+  "monstrousmovies",
+  "privatehoroscope",
+  "rockclimbermoments",
+  "rocksfalls",
+  "spottedhollywood",
+  "womandrivings",
+  "wrestlingmomentsus"
+ ],
  "rows": {
   "americanfootballfights_01_fishing": {
    "attempts": 0,
@@ -322,5 +340,5 @@
   }
  },
  "run": "49842919166",
- "status": "checking access"
+ "status": "running"
 }
