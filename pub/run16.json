@@ -680,9 +680,10 @@
    "attempts": 1,
    "changed": 1797438125,
    "cid": "17975277990194454",
+   "intent": "2026-12-16T20:05:36.490323+00:00",
    "note": "",
    "slot": "2026-12-16T22:05:00+02:00",
-   "status": "scheduled"
+   "status": "publishing"
   },
   "wrestlingmomentsus_03_umbrella": {
    "attempts": 1,
