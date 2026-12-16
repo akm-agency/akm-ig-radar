@@ -151,13 +151,16 @@
    "status": "scheduled"
   },
   "cookskillchief_04_parking": {
+   "at": "2026-12-16T16:41:22+0000",
    "attempts": 1,
    "changed": 1797437721,
    "cid": "17921438313514493",
    "intent": "2026-12-16T16:41:18.811096+00:00",
+   "link": "https://www.instagram.com/reel/DhBAk1Kqdls/",
+   "media_id": "18110936762202493",
    "note": "",
    "slot": "2026-12-16T18:41:00+02:00",
-   "status": "publishing"
+   "status": "published"
   },
   "coverededit_01_fishing": {
    "attempts": 1,
