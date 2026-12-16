@@ -290,9 +290,10 @@
    "attempts": 1,
    "changed": 1797437862,
    "cid": "17943378231407743",
+   "intent": "2026-12-16T18:17:08.476193+00:00",
    "note": "",
    "slot": "2026-12-16T20:17:00+02:00",
-   "status": "scheduled"
+   "status": "publishing"
   },
   "firstandlastdrink_01_fishing": {
    "at": "2026-12-16T11:42:51+0000",
