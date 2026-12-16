@@ -142,9 +142,10 @@
    "attempts": 2,
    "changed": 1797438047,
    "cid": "17921438883514493",
+   "intent": "2026-12-16T18:11:09.937381+00:00",
    "note": "",
    "slot": "2026-12-16T20:11:00+02:00",
-   "status": "scheduled"
+   "status": "publishing"
   },
   "cookskillchief_02_match": {
    "attempts": 1,
