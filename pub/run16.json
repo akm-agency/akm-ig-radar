@@ -454,9 +454,10 @@
    "attempts": 1,
    "changed": 1797438072,
    "cid": "18492545923114130",
+   "intent": "2026-12-16T19:55:05.157548+00:00",
    "note": "",
    "slot": "2026-12-16T21:55:00+02:00",
-   "status": "scheduled"
+   "status": "publishing"
   },
   "privatehoroscope_02_match": {
    "attempts": 1,
