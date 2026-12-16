@@ -494,9 +494,10 @@
    "attempts": 1,
    "changed": 1797437867,
    "cid": "17956730760344963",
+   "intent": "2026-12-16T18:17:21.542390+00:00",
    "note": "",
    "slot": "2026-12-16T20:17:00+02:00",
-   "status": "scheduled"
+   "status": "publishing"
   },
   "rocksfalls_03_umbrella": {
    "attempts": 1,
