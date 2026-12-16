@@ -46,7 +46,7 @@
    "attempts": 1,
    "changed": 1797438157,
    "cid": "17931075381446525",
-   "note": "",
+   "note": "GErr",
    "slot": "2026-12-16T23:14:00+02:00",
    "status": "processing"
   },
@@ -56,7 +56,7 @@
    "cid": "17921115573498870",
    "note": "",
    "slot": "2026-12-16T23:02:00+02:00",
-   "status": "processing"
+   "status": "scheduled"
   },
   "anesthesiareactiontopeople_02_match": {
    "attempts": 1,
@@ -83,11 +83,12 @@
    "status": "scheduled"
   },
   "basketballmomentsus_01_fishing": {
-   "attempts": 1,
-   "changed": 1797437986,
-   "note": "upload 400",
+   "attempts": 2,
+   "changed": 1797438318,
+   "cid": "17973035094207460",
+   "note": "",
    "slot": "2026-12-16T21:39:00+02:00",
-   "status": "retry"
+   "status": "processing"
   },
   "basketballmomentsus_02_match": {
    "attempts": 1,
@@ -95,7 +96,7 @@
    "cid": "17973034344207460",
    "note": "",
    "slot": "2026-12-16T23:04:00+02:00",
-   "status": "processing"
+   "status": "scheduled"
   },
   "basketballmomentsus_03_umbrella": {
    "attempts": 1,
@@ -117,9 +118,9 @@
    "attempts": 2,
    "changed": 1797438047,
    "cid": "17921438883514493",
-   "note": "GErr",
+   "note": "",
    "slot": "2026-12-16T20:11:00+02:00",
-   "status": "processing"
+   "status": "scheduled"
   },
   "cookskillchief_02_match": {
    "attempts": 1,
@@ -135,7 +136,7 @@
    "cid": "17921439207514493",
    "note": "",
    "slot": "2026-12-16T23:06:00+02:00",
-   "status": "processing"
+   "status": "scheduled"
   },
   "cookskillchief_04_parking": {
    "attempts": 1,
@@ -175,7 +176,7 @@
    "cid": "18399824620227487",
    "note": "",
    "slot": "2026-12-16T23:08:00+02:00",
-   "status": "processing"
+   "status": "scheduled"
   },
   "dangerconstruction_01_fishing": {
    "attempts": 1,
@@ -183,7 +184,7 @@
    "cid": "17971837203235838",
    "note": "",
    "slot": "2026-12-16T23:10:00+02:00",
-   "status": "processing"
+   "status": "scheduled"
   },
   "dangerconstruction_02_match": {
    "attempts": 1,
@@ -223,7 +224,7 @@
    "cid": "17943379743407743",
    "note": "",
    "slot": "2026-12-16T23:12:00+02:00",
-   "status": "processing"
+   "status": "scheduled"
   },
   "djtransitionsworlds_03_umbrella": {
    "attempts": 1,
@@ -258,9 +259,12 @@
    "status": "published"
   },
   "firstandlastdrink_03_umbrella": {
-   "attempts": 0,
+   "attempts": 1,
+   "changed": 1797438318,
+   "cid": "17958301983359038",
+   "note": "",
    "slot": "2026-12-16T23:14:00+02:00",
-   "status": "queued"
+   "status": "processing"
   },
   "firstandlastdrink_04_parking": {
    "attempts": 1,
@@ -290,19 +294,25 @@
    "attempts": 1,
    "changed": 1797438048,
    "cid": "17950232424364228",
-   "note": "GErr",
+   "note": "",
    "slot": "2026-12-16T21:51:00+02:00",
-   "status": "processing"
+   "status": "scheduled"
   },
   "foodservicecrash_04_parking": {
-   "attempts": 0,
+   "attempts": 1,
+   "changed": 1797438319,
+   "cid": "17950232790364228",
+   "note": "",
    "slot": "2026-12-16T23:16:00+02:00",
-   "status": "queued"
+   "status": "processing"
   },
   "monstrousmovies_01_fishing": {
-   "attempts": 0,
+   "attempts": 1,
+   "changed": 1797438351,
+   "cid": "17976274923193079",
+   "note": "",
    "slot": "2026-12-16T23:18:00+02:00",
-   "status": "queued"
+   "status": "processing"
   },
   "monstrousmovies_02_match": {
    "attempts": 1,
@@ -324,9 +334,9 @@
    "attempts": 1,
    "changed": 1797438049,
    "cid": "17976274113193079",
-   "note": "GErr",
+   "note": "",
    "slot": "2026-12-16T21:53:00+02:00",
-   "status": "processing"
+   "status": "scheduled"
   },
   "privatehoroscope_01_fishing": {
    "attempts": 1,
@@ -337,9 +347,12 @@
    "status": "scheduled"
   },
   "privatehoroscope_02_match": {
-   "attempts": 0,
+   "attempts": 1,
+   "changed": 1797438351,
+   "cid": "18492547036114130",
+   "note": "",
    "slot": "2026-12-16T23:20:00+02:00",
-   "status": "queued"
+   "status": "processing"
   },
   "privatehoroscope_03_umbrella": {
    "attempts": 1,
@@ -374,9 +387,12 @@
    "status": "scheduled"
   },
   "rockclimbermoments_03_umbrella": {
-   "attempts": 0,
+   "attempts": 1,
+   "changed": 1797438351,
+   "cid": "17973619614236381",
+   "note": "",
    "slot": "2026-12-16T23:22:00+02:00",
-   "status": "queued"
+   "status": "processing"
   },
   "rockclimbermoments_04_parking": {
    "attempts": 1,
@@ -406,14 +422,16 @@
    "attempts": 1,
    "changed": 1797438048,
    "cid": "17956731897344963",
-   "note": "GErr",
+   "note": "",
    "slot": "2026-12-16T21:51:00+02:00",
-   "status": "processing"
+   "status": "scheduled"
   },
   "rocksfalls_04_parking": {
-   "attempts": 0,
+   "attempts": 1,
+   "changed": 1797438351,
+   "note": "upload 400",
    "slot": "2026-12-16T23:17:00+02:00",
-   "status": "queued"
+   "status": "retry"
   },
   "spottedhollywood_01_fishing": {
    "attempts": 0,
@@ -437,11 +455,12 @@
    "status": "scheduled"
   },
   "spottedhollywood_04_parking": {
-   "attempts": 1,
-   "changed": 1797438086,
-   "note": "upload 400",
+   "attempts": 2,
+   "changed": 1797438318,
+   "cid": "18205000762388883",
+   "note": "",
    "slot": "2026-12-16T22:01:00+02:00",
-   "status": "retry"
+   "status": "processing"
   },
   "womandrivings_01_fishing": {
    "attempts": 1,
@@ -486,7 +505,7 @@
    "cid": "17975277990194454",
    "note": "",
    "slot": "2026-12-16T22:05:00+02:00",
-   "status": "processing"
+   "status": "scheduled"
   },
   "wrestlingmomentsus_03_umbrella": {
    "attempts": 0,
