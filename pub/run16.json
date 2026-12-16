@@ -350,9 +350,10 @@
    "attempts": 1,
    "changed": 1797437906,
    "cid": "17950232190364228",
+   "intent": "2026-12-16T18:21:20.672358+00:00",
    "note": "",
    "slot": "2026-12-16T20:21:00+02:00",
-   "status": "scheduled"
+   "status": "publishing"
   },
   "foodservicecrash_03_umbrella": {
    "attempts": 1,
