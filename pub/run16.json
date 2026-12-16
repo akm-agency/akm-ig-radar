@@ -551,13 +551,16 @@
    "status": "published"
   },
   "rocksfalls_03_umbrella": {
+   "at": "2026-12-16T19:51:42+0000",
    "attempts": 1,
    "changed": 1797438048,
    "cid": "17956731897344963",
    "intent": "2026-12-16T19:51:37.669931+00:00",
+   "link": "https://www.instagram.com/reel/DhBBM2bqRJg/",
+   "media_id": "18135346048889768",
    "note": "",
    "slot": "2026-12-16T21:51:00+02:00",
-   "status": "publishing"
+   "status": "published"
   },
   "rocksfalls_04_parking": {
    "attempts": 2,
