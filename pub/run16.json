@@ -310,9 +310,10 @@
    "attempts": 1,
    "changed": 1797437766,
    "cid": "17950231899364228",
+   "intent": "2026-12-16T16:51:34.643650+00:00",
    "note": "",
    "slot": "2026-12-16T18:51:00+02:00",
-   "status": "scheduled"
+   "status": "publishing"
   },
   "foodservicecrash_02_match": {
    "attempts": 1,
