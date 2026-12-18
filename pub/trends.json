@@ -1,89 +1,87 @@
 [
  {
-  "id": "t-18080720405749379",
-  "kind": "trend",
-  "title": "Justin Timberlake says Britney Spears “weaponized” her abortion against him in her 2023 memoir ‘The Woman in Me’: “This is something that we",
-  "url": "https://www.instagram.com/p/DhGikgwmI2G/",
-  "src_at": "2026-12-18T19:48+00:00",
-  "source": "@popcrave",
-  "accounts": [
-   "coverededit"
-  ],
-  "fit": {
-   "coverededit": "on"
-  },
-  "why": "@popcrave: комментарии в час ×11.0 к норме страницы за 2 ч (366 лайков, 61 комм.; медиана 1393), feed",
-  "score": 11.0,
-  "seen_at": "2026-12-18T21:39+00:00"
- },
- {
-  "id": "t-18103987931218008",
-  "kind": "trend",
-  "title": "Asif Hasan spent decades as a children's heart surgeon at the Freeman Hospital in Newcastle. Over his career he performed hundreds of heart ",
-  "url": "https://www.instagram.com/reel/DhEZ8-lKOg3/",
-  "src_at": "2026-12-17T23:55+00:00",
-  "source": "@blowingfact",
-  "accounts": [
-   "coverededit",
-   "anesthesiareactiontopeople"
-  ],
-  "fit": {
-   "coverededit": "on",
-   "anesthesiareactiontopeople": "on"
-  },
-  "why": "@blowingfact: комментарии в час ×6.1 к норме страницы за 22 ч (9549 лайков, 143 комм.; медиана 3441), reels",
-  "score": 6.1,
-  "seen_at": "2026-12-18T21:39+00:00"
- },
- {
-  "id": "t-18168740470496183",
-  "kind": "trend",
-  "title": "Justin Timberlake reveals he was sexually abused at a daycare at the age of 3. In his Apple TV docuseries ‘Timberlake,’ the singer shares ho",
-  "url": "https://www.instagram.com/p/DhGfFh7GNKA/",
-  "src_at": "2026-12-18T19:17+00:00",
-  "source": "@popcrave",
-  "accounts": [
-   "coverededit"
-  ],
-  "fit": {
-   "coverededit": "on"
-  },
-  "why": "@popcrave: комментарии в час ×4.3 к норме страницы за 2 ч (466 лайков, 27 комм.; медиана 1393), feed",
-  "score": 4.3,
-  "seen_at": "2026-12-18T21:39+00:00"
- },
- {
-  "id": "t-18126150953058277",
-  "kind": "trend",
-  "title": "Live reports from the roadside are a staple of local television news, and they are famous for going wrong in small ways. One of the best-kno",
-  "url": "https://www.instagram.com/reel/DhGPlqPRgWW/",
-  "src_at": "2026-12-18T17:20+00:00",
-  "source": "@blowingfact",
-  "accounts": [
-   "womandrivings"
-  ],
-  "fit": {
-   "womandrivings": "adjacent"
-  },
-  "why": "@blowingfact: комментарии в час ×3.4 к норме страницы за 4 ч (1555 лайков, 35 комм.; медиана 3441), reels",
-  "score": 3.4,
-  "seen_at": "2026-12-18T21:39+00:00"
- },
- {
-  "id": "n-f65b5a83cd",
+  "id": "n-1ade6a7452",
   "kind": "news",
-  "title": "Jets' David Bailey is closing in on NFL's rookie sacks record but insists he isn't thinking about it",
-  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPb2FsWFZwUmZJOHhYYlVocUFGTVE5ajdIQ3NrSGNjSXBhYl8zcXlOVHBROG1LelFaZUVTUDZ2LVNITl9uYkhzTF9QcHdPOTFnVDFpZ0hndlZyTEFzZkFyWEQ4SVJFODZfWWVIYnoxR2pHVXBJQ3lnZjVER1gzdlhGOTQzRTloN0tVWjg4TkR1V3o3bzVaRzJVcVNNR2F1dzN5aTNMTTAyeGZCQ1dubWhVS0ozdmpjeTkyZWRvX3VXeDJubXNIcU40YlZIWQ?oc=5",
-  "src_at": "2026-12-18T15:32+00:00",
-  "source": "Corsicana Daily Sun, WDHA FM, iNFOnews.ca",
+  "title": "Kelley Jones, Mississippi State star CB, makes 2027 NFL Draft decision",
+  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZGx3NllkWFRraEVqTHhWcjlQQXQ0N01OaFpycHhxQUVwU2tBdE81LXpCeW44QXVRSHdzNndReHpwcDd5NzV5Y0pBaHA4Y2JHWXg1dEYxN0lHU0drWEtQcmpHYkp3QnRKbGkxVG16UzVibFdULWlCTEN3VjIwZngzdWhSczZZYkI0T2xHbkd3anBPdTFWT3V4SGk5ZDNYV01ObERndVNmVExFSmVzUjFROGNzd1lmelZvWEhYZjZ4dUttR0p2OV9GMlFsNDdMNjBVTmhLaG5xWmN2eERCWmc?oc=5",
+  "src_at": "2026-12-18T15:54+00:00",
+  "source": "ESPN, The Clarion-Ledger",
   "accounts": [
    "americanfootballfights"
   ],
   "fit": {
    "americanfootballfights": "on"
   },
-  "why": "Google News за сутки: 3 изд. (Corsicana Daily Sun, WDHA FM, iNFOnews.ca)",
-  "score": 3.5,
+  "why": "Google News за сутки: 2 изд. (ESPN, The Clarion-Ledger)",
+  "score": 2.5,
+  "seen_at": "2026-12-18T22:22+00:00"
+ },
+ {
+  "id": "n-3be2a80678",
+  "kind": "news",
+  "title": "Burna Boy video: Police invite Nigerian artiste Damini Ogulu ova alleged viral gun incident for Lagos",
+  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9lUWlya29GclF1TTltUVh5cVNhSW52aGF1SmhOc3hpN2FNQy12RDBQM1dFc1ctZlplb0tLQVVqeHh6WlFvTFhBVkZtYWFDRFpNX2lQMmU5c19pMnlEQUHSAWNBVV95cUxQWUdLcEExOTVnVUU3eHhQMUZvUXRBUmlXRDBaX1dFYTZnRFdvM0I5Q2FwRTZRUExTX01tdFAxcnkyc0JrMHh3VEVtU041ZHl4ZmxmMVJiVlNYSjhqbmhwUktuM0U?oc=5",
+  "src_at": "2026-12-18T14:53+00:00",
+  "source": "BBC, Galaxy Television",
+  "accounts": [
+   "coverededit"
+  ],
+  "fit": {
+   "coverededit": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (BBC, Galaxy Television)",
+  "score": 2.5,
+  "seen_at": "2026-12-18T22:22+00:00"
+ },
+ {
+  "id": "n-b09aa09b7c",
+  "kind": "news",
+  "title": "Ready-To-Drink Cocktails Make Hosting And Celebrating Easier Than Ever",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQb0JuSDNMMHVCTmZSelphTFJIdnVxektPeTFFaVRHWXVVZ011Z2wzRmNObkRNM2RYOG8xRUxsbWNyeU5xN1JkcFdxZDZGZVNHSkhUWkFFN1k2UEh0T21nSnVNOHVCVHhQd1poWEtwZmNHcWhzejcyY3RSQXZFRzJLZHdDZ3RBU2NhRmc?oc=5",
+  "src_at": "2026-12-18T17:00+00:00",
+  "source": "Essence, Food & Wine",
+  "accounts": [
+   "firstandlastdrink"
+  ],
+  "fit": {
+   "firstandlastdrink": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (Essence, Food & Wine)",
+  "score": 2.5,
+  "seen_at": "2026-12-18T22:22+00:00"
+ },
+ {
+  "id": "n-315538a37f",
+  "kind": "news",
+  "title": "Who is Connor Wilson from MasterChef: The Professionals 2026? The Northumberland pub chef",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPY2Nob2FrbnFQU3NhTE1pdkxOWWcydzliMFVYaGhodF9KaHBZYklVUHIxTHlSQVFnM3M5MkdFVUVKaElCVHFleE56UG5ZdDJ3NmdaR0c3Y2RsLW0wOEw5Z0t4MjRuanpKRjBVVkJicHpfWEJWZWhNSm9IQW5WaUNGV2EtVHFJQUdzaTB6SC1sNkJIcFV1dU04?oc=5",
+  "src_at": "2026-12-18T21:12+00:00",
+  "source": "Nacionale, cwibc.co.id",
+  "accounts": [
+   "cookskillchief"
+  ],
+  "fit": {
+   "cookskillchief": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (Nacionale, cwibc.co.id)",
+  "score": 2.5,
+  "seen_at": "2026-12-18T22:22+00:00"
+ },
+ {
+  "id": "n-f65b5a83cd",
+  "kind": "news",
+  "title": "Jets' David Bailey is closing in on NFL's rookie sacks record but insists he isn't thinking about it",
+  "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQNWU4S2dsZ0twdEYzVV9KYlZkNF9RcW1MRjhqcl9qbVNfMzhEXzI1ZW81SHpNLWRqcjZzVWVwanpCOFp0NTV5QVRIQ29jZmFYQ2l3LVRUS05FenZWLXpDSmI1QmxqQUF3M3QwNWI2NWhrVGV3ZjZ2UVp3WkFLdHdOMmtMMGhyUkNWSko0NllnekdxSmR4VmpmdU12X2ktdGZxN3FSWlp5cUV4ZEw4NjdESDhUcnBoMXQzYkNRRS03MzIyckdSUGtvU244VVFzRmRObjhwRXRYcW50c0dsWWs1b05mM1kwclB1NGJyTGNZWS1zZEFWQ09POWtBM0dwV1BPVUxWY0tsdEd4bVU?oc=5",
+  "src_at": "2026-12-18T15:32+00:00",
+  "source": "Bozeman Daily Chronicle, Oskaloosa Herald, WDHA FM, couriernews.com",
+  "accounts": [
+   "americanfootballfights"
+  ],
+  "fit": {
+   "americanfootballfights": "on"
+  },
+  "why": "Google News за сутки: 4 изд. (Bozeman Daily Chronicle, Oskaloosa Herald, WDHA FM)",
+  "score": 4.5,
   "seen_at": "2026-12-18T21:39+00:00"
  },
  {
@@ -189,6 +187,76 @@
   "seen_at": "2026-12-18T21:39+00:00"
  },
  {
+  "id": "t-18080720405749379",
+  "kind": "trend",
+  "title": "Justin Timberlake says Britney Spears “weaponized” her abortion against him in her 2023 memoir ‘The Woman in Me’: “This is something that we",
+  "url": "https://www.instagram.com/p/DhGikgwmI2G/",
+  "src_at": "2026-12-18T19:48+00:00",
+  "source": "@popcrave",
+  "accounts": [
+   "coverededit"
+  ],
+  "fit": {
+   "coverededit": "on"
+  },
+  "why": "@popcrave: комментарии в час ×11.0 к норме страницы за 2 ч (366 лайков, 61 комм.; медиана 1393), feed",
+  "score": 11.0,
+  "seen_at": "2026-12-18T21:39+00:00"
+ },
+ {
+  "id": "t-18103987931218008",
+  "kind": "trend",
+  "title": "Asif Hasan spent decades as a children's heart surgeon at the Freeman Hospital in Newcastle. Over his career he performed hundreds of heart ",
+  "url": "https://www.instagram.com/reel/DhEZ8-lKOg3/",
+  "src_at": "2026-12-17T23:55+00:00",
+  "source": "@blowingfact",
+  "accounts": [
+   "coverededit",
+   "anesthesiareactiontopeople"
+  ],
+  "fit": {
+   "coverededit": "on",
+   "anesthesiareactiontopeople": "on"
+  },
+  "why": "@blowingfact: комментарии в час ×6.1 к норме страницы за 22 ч (9549 лайков, 143 комм.; медиана 3441), reels",
+  "score": 6.1,
+  "seen_at": "2026-12-18T21:39+00:00"
+ },
+ {
+  "id": "t-18168740470496183",
+  "kind": "trend",
+  "title": "Justin Timberlake reveals he was sexually abused at a daycare at the age of 3. In his Apple TV docuseries ‘Timberlake,’ the singer shares ho",
+  "url": "https://www.instagram.com/p/DhGfFh7GNKA/",
+  "src_at": "2026-12-18T19:17+00:00",
+  "source": "@popcrave",
+  "accounts": [
+   "coverededit"
+  ],
+  "fit": {
+   "coverededit": "on"
+  },
+  "why": "@popcrave: комментарии в час ×4.3 к норме страницы за 2 ч (466 лайков, 27 комм.; медиана 1393), feed",
+  "score": 4.3,
+  "seen_at": "2026-12-18T21:39+00:00"
+ },
+ {
+  "id": "t-18126150953058277",
+  "kind": "trend",
+  "title": "Live reports from the roadside are a staple of local television news, and they are famous for going wrong in small ways. One of the best-kno",
+  "url": "https://www.instagram.com/reel/DhGPlqPRgWW/",
+  "src_at": "2026-12-18T17:20+00:00",
+  "source": "@blowingfact",
+  "accounts": [
+   "womandrivings"
+  ],
+  "fit": {
+   "womandrivings": "adjacent"
+  },
+  "why": "@blowingfact: комментарии в час ×3.4 к норме страницы за 4 ч (1555 лайков, 35 комм.; медиана 3441), reels",
+  "score": 3.4,
+  "seen_at": "2026-12-18T21:39+00:00"
+ },
+ {
   "id": "n-68f6514c5a",
   "kind": "news",
   "title": "Chinese chef who was fatally beaten in NYC subway station mourned by family and local leaders",
@@ -206,38 +274,20 @@
   "seen_at": "2026-12-18T21:39+00:00"
  },
  {
-  "id": "t-18122106149011849",
+  "id": "t-17983872452918687",
   "kind": "trend",
-  "title": "In winter, Poland's Karkonosze, also known as the Giant Mountains, turn into a frozen wonderland. Snow and ice cover everything from the roc",
-  "url": "https://www.instagram.com/p/DhGWXBDDp4R/",
-  "src_at": "2026-12-18T18:01+00:00",
-  "source": "@earthpix",
+  "title": "For the second consecutive year, #AEW has been named Promotion of the Year, taking home a total of 11 sportsillustrated Wrestling Awards in ",
+  "url": "https://www.instagram.com/p/DhGSwwtkcxD/",
+  "src_at": "2026-12-18T17:30+00:00",
+  "source": "@aew",
   "accounts": [
-   "rocksfalls"
+   "wrestlingmomentsus"
   ],
   "fit": {
-   "rocksfalls": "on"
+   "wrestlingmomentsus": "on"
   },
-  "why": "@earthpix: комментарии в час ×4.4 к норме страницы за 4 ч (6421 лайков, 123 комм.; медиана 4583), feed",
-  "score": 4.4,
-  "seen_at": "2026-12-18T20:06+00:00"
- },
- {
-  "id": "t-18150777253594607",
-  "kind": "trend",
-  "title": "Addison Rae was originally slated to appear in the first season of Netflix’s ‘The Body,’ according to star Jackson Kelly: “Addison Rae was s",
-  "url": "https://www.instagram.com/p/DhGZZ2amN0q/",
-  "src_at": "2026-12-18T18:28+00:00",
-  "source": "@popcrave",
-  "accounts": [
-   "coverededit",
-   "spottedhollywood"
-  ],
-  "fit": {
-   "spottedhollywood": "on"
-  },
-  "why": "@popcrave: комментарии в час ×3.8 к норме страницы за 3 ч (1914 лайков, 28 комм.; медиана 1393), feed",
-  "score": 3.8,
+  "why": "@aew: комментарии в час ×47.9 к норме страницы за 5 ч (17768 лайков, 572 комм.; медиана 2434), feed",
+  "score": 47.9,
   "seen_at": "2026-12-18T20:06+00:00"
  },
  {
@@ -262,7 +312,7 @@
   "kind": "news",
   "title": "Former Utah Server Says Her Tip-Free Restaurant Made Staff Hand Over Any Tips, Then the Owner Took Them to Target for Angel Tree Gifts",
   "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNSUxmUmxMWWdILXJ2VmJsSHhoM2pkT3lUVGRsRFMtTVdhTVNxcDFxS0VLbXd2X1RlV1JGaWlVZ0poTVNUVTdDaG5NSFh4bnFPS2pab0hfcEtBS3p6dDk5aE9aSHFnSVFVby1mUlRrSm5GLVo5TUFWVHhOZGdFSG83VHU2NUI4R2ZoMTI0aThUT1dGeEIzekpQaTZrTjZCNTRsWm0wUzlvT0FWbk5Eem9IRHBHUHJvMHRFT05uVGVzc1NSZnI3bGpLNHdIY3JEMC1jdTYwa2w4R0tXMGJNeTVGQktaVkh1R1FiOW12QU00bzhfd2c0eVBKM1VablRTYWlrYUk1TkFNaXoycjVKdmNHTTVzRnp3QnlpNXRkT0ZHNXBBMndMWUhfM2R4aUtudw?oc=5",
-  "src_at": "2026-12-17T21:46+00:00",
+  "src_at": "2026-12-18T13:30+00:00",
   "source": "AOL.com, FODMAP Everyday, NewsBreak: Local News & Alerts, Peradaban.id",
   "accounts": [
    "foodservicecrash"
@@ -326,23 +376,6 @@
   "seen_at": "2026-12-18T20:06+00:00"
  },
  {
-  "id": "n-7c90956dc1",
-  "kind": "news",
-  "title": "WWE SmackDown: Full Card, Location & What to Expect Tonight",
-  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMzhmcXlXSXoxQzhkSGpDemN1SlJEUElYQnNVZUJ0OHFtbU9qcjAxTExMVkM1UlZ4RnpLR3VwMEYySFB6SFRweWxYdm9acEk4UlVuZVVWZElUZ1ZrTS1wU2s3TUFKaExGUmgweUlackU5eUNtcnkzekRNT1A0blBzU25wMGttenJjVzJUZDVLOG5zMm5Uam5fSVV0VFcwXy00QjhLTVdDMlVHeXVhamlIcG5fTkIzRVR1eDY4?oc=5",
-  "src_at": "2026-12-18T03:40+00:00",
-  "source": "Athlon Sports, Last Word On Sports, Yardbarker",
-  "accounts": [
-   "wrestlingmomentsus"
-  ],
-  "fit": {
-   "wrestlingmomentsus": "on"
-  },
-  "why": "Google News за сутки: 3 изд. (Athlon Sports, Last Word On Sports, Yardbarker)",
-  "score": 3.5,
-  "seen_at": "2026-12-18T20:06+00:00"
- },
- {
   "id": "n-2b865a7b95",
   "kind": "news",
   "title": "Woman subject of viral video with El Paso County deputy to face charges",
@@ -356,40 +389,6 @@
    "coverededit": "on"
   },
   "why": "Google News за сутки: 2 изд. (CBS News, KRDO)",
-  "score": 2.5,
-  "seen_at": "2026-12-18T20:06+00:00"
- },
- {
-  "id": "n-649f95ad05",
-  "kind": "news",
-  "title": "Police invite Burna Boy over viral firearm video",
-  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZTV3S2RTc1FBOHQ2UVl2Y1VLRkoxOHlEYzlIUjhmaEJUWnhNckpnSkdvZTlQRFc4Z0VIQ1BIcDNvWUdEeVNWcmZnbTBTMkZUT0lERXBmWEVSY0hTdGpfdkpuWlgwRUNBQ1RWejFJbzlYdlViV3gtbE01QjJtVVpDUEplajJFRG0ybU1aMFNTSnl0eXk0Q0hyR1pnTER0M2N0VWdmQURQMHJYYmtLVXc?oc=5",
-  "src_at": "2026-12-18T14:19+00:00",
-  "source": "BBC, Galaxy Television",
-  "accounts": [
-   "coverededit"
-  ],
-  "fit": {
-   "coverededit": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (BBC, Galaxy Television)",
-  "score": 2.5,
-  "seen_at": "2026-12-18T20:06+00:00"
- },
- {
-  "id": "n-a8f9b9f848",
-  "kind": "news",
-  "title": "Largest full moon of 2026 arrives just before Christmas",
-  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOGZGanRYbm9qelpxcVJoX2lOZWx1X0RQdVYtaU5tS21SeXlNSC00eFlxNlBKVUQ0MnZHeVB5ckNILU9Xb3RldEZGNHppZTlQWUMtaUlJLUZPTVVjZlJ4MDlYZEtRV05IelVDVnpHNGk4bi1hZlU2OHJUUFVPVnNzeW1xQkw1TlF1OWRMcEZDYkx2LVc5TVJvdk5BSEdlUQ?oc=5",
-  "src_at": "2026-12-18T11:00+00:00",
-  "source": "DiscoverMooseJaw, The BayNet",
-  "accounts": [
-   "privatehoroscope"
-  ],
-  "fit": {
-   "privatehoroscope": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (DiscoverMooseJaw, The BayNet)",
   "score": 2.5,
   "seen_at": "2026-12-18T20:06+00:00"
  },
@@ -513,20 +512,89 @@
   "seen_at": "2026-12-18T20:06+00:00"
  },
  {
-  "id": "t-17983872452918687",
+  "id": "t-18122106149011849",
   "kind": "trend",
-  "title": "For the second consecutive year, #AEW has been named Promotion of the Year, taking home a total of 11 sportsillustrated Wrestling Awards in ",
-  "url": "https://www.instagram.com/p/DhGSwwtkcxD/",
-  "src_at": "2026-12-18T17:30+00:00",
-  "source": "@aew",
+  "title": "In winter, Poland's Karkonosze, also known as the Giant Mountains, turn into a frozen wonderland. Snow and ice cover everything from the roc",
+  "url": "https://www.instagram.com/p/DhGWXBDDp4R/",
+  "src_at": "2026-12-18T18:01+00:00",
+  "source": "@earthpix",
+  "accounts": [
+   "rocksfalls"
+  ],
+  "fit": {
+   "rocksfalls": "on"
+  },
+  "why": "@earthpix: комментарии в час ×4.4 к норме страницы за 4 ч (6421 лайков, 123 комм.; медиана 4583), feed",
+  "score": 4.4,
+  "seen_at": "2026-12-18T20:06+00:00"
+ },
+ {
+  "id": "t-18150777253594607",
+  "kind": "trend",
+  "title": "Addison Rae was originally slated to appear in the first season of Netflix’s ‘The Body,’ according to star Jackson Kelly: “Addison Rae was s",
+  "url": "https://www.instagram.com/p/DhGZZ2amN0q/",
+  "src_at": "2026-12-18T18:28+00:00",
+  "source": "@popcrave",
+  "accounts": [
+   "coverededit",
+   "spottedhollywood"
+  ],
+  "fit": {
+   "spottedhollywood": "on"
+  },
+  "why": "@popcrave: комментарии в час ×3.8 к норме страницы за 3 ч (1914 лайков, 28 комм.; медиана 1393), feed",
+  "score": 3.8,
+  "seen_at": "2026-12-18T20:06+00:00"
+ },
+ {
+  "id": "n-7c90956dc1",
+  "kind": "news",
+  "title": "WWE SmackDown: Full Card, Location & What to Expect Tonight",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMzhmcXlXSXoxQzhkSGpDemN1SlJEUElYQnNVZUJ0OHFtbU9qcjAxTExMVkM1UlZ4RnpLR3VwMEYySFB6SFRweWxYdm9acEk4UlVuZVVWZElUZ1ZrTS1wU2s3TUFKaExGUmgweUlackU5eUNtcnkzekRNT1A0blBzU25wMGttenJjVzJUZDVLOG5zMm5Uam5fSVV0VFcwXy00QjhLTVdDMlVHeXVhamlIcG5fTkIzRVR1eDY4?oc=5",
+  "src_at": "2026-12-18T03:40+00:00",
+  "source": "Athlon Sports, Last Word On Sports, Yardbarker",
   "accounts": [
    "wrestlingmomentsus"
   ],
   "fit": {
    "wrestlingmomentsus": "on"
   },
-  "why": "@aew: комментарии в час ×46.0 к норме страницы за 3 ч (14497 лайков, 471 комм.; медиана 2411), feed",
-  "score": 46.0,
+  "why": "Google News за сутки: 3 изд. (Athlon Sports, Last Word On Sports, Yardbarker)",
+  "score": 3.5,
+  "seen_at": "2026-12-18T20:06+00:00"
+ },
+ {
+  "id": "n-649f95ad05",
+  "kind": "news",
+  "title": "Police invite Burna Boy over viral firearm video",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZTV3S2RTc1FBOHQ2UVl2Y1VLRkoxOHlEYzlIUjhmaEJUWnhNckpnSkdvZTlQRFc4Z0VIQ1BIcDNvWUdEeVNWcmZnbTBTMkZUT0lERXBmWEVSY0hTdGpfdkpuWlgwRUNBQ1RWejFJbzlYdlViV3gtbE01QjJtVVpDUEplajJFRG0ybU1aMFNTSnl0eXk0Q0hyR1pnTER0M2N0VWdmQURQMHJYYmtLVXc?oc=5",
+  "src_at": "2026-12-18T14:19+00:00",
+  "source": "BBC, Galaxy Television",
+  "accounts": [
+   "coverededit"
+  ],
+  "fit": {
+   "coverededit": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (BBC, Galaxy Television)",
+  "score": 2.5,
+  "seen_at": "2026-12-18T20:06+00:00"
+ },
+ {
+  "id": "n-a8f9b9f848",
+  "kind": "news",
+  "title": "Largest full moon of 2026 arrives just before Christmas",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOGZGanRYbm9qelpxcVJoX2lOZWx1X0RQdVYtaU5tS21SeXlNSC00eFlxNlBKVUQ0MnZHeVB5ckNILU9Xb3RldEZGNHppZTlQWUMtaUlJLUZPTVVjZlJ4MDlYZEtRV05IelVDVnpHNGk4bi1hZlU2OHJUUFVPVnNzeW1xQkw1TlF1OWRMcEZDYkx2LVc5TVJvdk5BSEdlUQ?oc=5",
+  "src_at": "2026-12-18T11:00+00:00",
+  "source": "DiscoverMooseJaw, The BayNet",
+  "accounts": [
+   "privatehoroscope"
+  ],
+  "fit": {
+   "privatehoroscope": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (DiscoverMooseJaw, The BayNet)",
+  "score": 2.5,
   "seen_at": "2026-12-18T20:06+00:00"
  },
  {
@@ -768,6 +836,23 @@
   "seen_at": "2026-12-18T18:34+00:00"
  },
  {
+  "id": "n-573afb52be",
+  "kind": "news",
+  "title": "AEW World's End 2026: Match Card, Start Time, How To Watch",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRUpJU0E0ZGdpbFA2TnlpLUxZb2dTdF9PZzlPdFZWejFVLXhqVndvODJuai1fVWVVOGV4bU9VOEJ0QndUS1FaWmgwakdpbTBIcGlFeUZGblZhbkpXSzdXZUJPRU5WcVpSeXNtcXh2SHotYXZWY3dGR3VZRHVhSjE1ajIyYlhxMjl5SVIw?oc=5",
+  "src_at": "2026-12-18T11:00+00:00",
+  "source": "TheSportster, Yahoo Sports",
+  "accounts": [
+   "wrestlingmomentsus"
+  ],
+  "fit": {
+   "wrestlingmomentsus": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (TheSportster, Yahoo Sports)",
+  "score": 2.5,
+  "seen_at": "2026-12-18T17:02+00:00"
+ },
+ {
   "id": "n-e56e0fcd93",
   "kind": "news",
   "title": "‘Avengers: Doomsday’ Summons Record $75M in Previews, Besting ‘Spider-Man: Brand New Day’",
@@ -816,23 +901,6 @@
   },
   "why": "Google News за сутки: 4 изд. (Anadolu Ajansı, Reuters, StreetInsider)",
   "score": 4.5,
-  "seen_at": "2026-12-18T17:02+00:00"
- },
- {
-  "id": "n-573afb52be",
-  "kind": "news",
-  "title": "AEW World's End 2026: Match Card, Start Time, How To Watch",
-  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRUpJU0E0ZGdpbFA2TnlpLUxZb2dTdF9PZzlPdFZWejFVLXhqVndvODJuai1fVWVVOGV4bU9VOEJ0QndUS1FaWmgwakdpbTBIcGlFeUZGblZhbkpXSzdXZUJPRU5WcVpSeXNtcXh2SHotYXZWY3dGR3VZRHVhSjE1ajIyYlhxMjl5SVIw?oc=5",
-  "src_at": "2026-12-18T11:00+00:00",
-  "source": "Fightful, TheSportster, Yahoo Sports",
-  "accounts": [
-   "wrestlingmomentsus"
-  ],
-  "fit": {
-   "wrestlingmomentsus": "on"
-  },
-  "why": "Google News за сутки: 3 изд. (Fightful, TheSportster, Yahoo Sports)",
-  "score": 3.5,
   "seen_at": "2026-12-18T17:02+00:00"
  },
  {
@@ -921,6 +989,23 @@
   "seen_at": "2026-12-18T17:02+00:00"
  },
  {
+  "id": "t-18172752523466169",
+  "kind": "trend",
+  "title": "TOMORROW! #AEWWorldsEnd is LIVE on PPV from Minneapolis, MN at 8e/5p! Don't miss AEW's final PPV of the year 🔥",
+  "url": "https://www.instagram.com/p/DhF3V8CD3HN/",
+  "src_at": "2026-12-18T13:30+00:00",
+  "source": "@aew",
+  "accounts": [
+   "wrestlingmomentsus"
+  ],
+  "fit": {
+   "wrestlingmomentsus": "on"
+  },
+  "why": "@aew: лайки в час ×10.5 к норме страницы за 9 ч (15579 лайков, 160 комм.; медиана 2434), feed",
+  "score": 10.5,
+  "seen_at": "2026-12-18T16:18+00:00"
+ },
+ {
   "id": "n-7836681bf5",
   "kind": "news",
   "title": "NBA fines Nikola Jokic, Ja Morant $25,000 each for altercation",
@@ -986,23 +1071,6 @@
   },
   "why": "Google News за сутки: 2 изд. (Reuters, Taipei Times)",
   "score": 2.5,
-  "seen_at": "2026-12-18T16:18+00:00"
- },
- {
-  "id": "t-18172752523466169",
-  "kind": "trend",
-  "title": "TOMORROW! #AEWWorldsEnd is LIVE on PPV from Minneapolis, MN at 8e/5p! Don't miss AEW's final PPV of the year 🔥",
-  "url": "https://www.instagram.com/p/DhF3V8CD3HN/",
-  "src_at": "2026-12-18T13:30+00:00",
-  "source": "@aew",
-  "accounts": [
-   "wrestlingmomentsus"
-  ],
-  "fit": {
-   "wrestlingmomentsus": "on"
-  },
-  "why": "@aew: лайки в час ×11.5 к норме страницы за 7 ч (14495 лайков, 145 комм.; медиана 2411), feed",
-  "score": 11.5,
   "seen_at": "2026-12-18T16:18+00:00"
  },
  {
@@ -1159,23 +1227,6 @@
   "seen_at": "2026-12-18T16:18+00:00"
  },
  {
-  "id": "t-17955269034350066",
-  "kind": "trend",
-  "title": "dream cheese rotation ✨🧀 #hotones #florencepugh",
-  "url": "https://www.instagram.com/reel/DhEap7Hxj7u/",
-  "src_at": "2026-12-18T02:00+00:00",
-  "source": "@firstwefeast",
-  "accounts": [
-   "cookskillchief"
-  ],
-  "fit": {
-   "cookskillchief": "on"
-  },
-  "why": "@firstwefeast: комментарии в час ×3.5 к норме страницы за 20 ч (9441 лайков, 95 комм.; медиана 5534), reels",
-  "score": 3.5,
-  "seen_at": "2026-12-18T14:46+00:00"
- },
- {
   "id": "n-53694d5bd4",
   "kind": "news",
   "title": "At least 19 people have been killed in a landslide in Peru | DW News",
@@ -1224,6 +1275,23 @@
   },
   "why": "Google News за сутки: 2 изд. (AOL.com, Euronews)",
   "score": 2.5,
+  "seen_at": "2026-12-18T14:46+00:00"
+ },
+ {
+  "id": "t-17955269034350066",
+  "kind": "trend",
+  "title": "dream cheese rotation ✨🧀 #hotones #florencepugh",
+  "url": "https://www.instagram.com/reel/DhEap7Hxj7u/",
+  "src_at": "2026-12-18T02:00+00:00",
+  "source": "@firstwefeast",
+  "accounts": [
+   "cookskillchief"
+  ],
+  "fit": {
+   "cookskillchief": "on"
+  },
+  "why": "@firstwefeast: комментарии в час ×3.5 к норме страницы за 20 ч (9441 лайков, 95 комм.; медиана 5534), reels",
+  "score": 3.5,
   "seen_at": "2026-12-18T14:46+00:00"
  },
  {
@@ -1414,6 +1482,23 @@
   "seen_at": "2026-12-18T14:46+00:00"
  },
  {
+  "id": "n-9edc31ac16",
+  "kind": "news",
+  "title": "Christmas Eve supermoon is the closest full moon since 2018",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUTJkMDJ4cWZ5dlhUWHdBY3JmR2RmUm9Ld21NSk1ndGpTbktraHgzeXZ4S0dKTnlBaTFwNUstdW9UbW1Gbk8tNHBvZG5CbWhRNGI1a0dDakRaRUEycjNMQlV3dGVFVEZoeUZjcjNUZ1AydUlBWFM5eEQzU0g2ei1Ia1BSdzIxbjZBTnotOFk0Z0Y?oc=5",
+  "src_at": "2026-12-18T08:29+00:00",
+  "source": "Starlust.org, The Weather Channel",
+  "accounts": [
+   "privatehoroscope"
+  ],
+  "fit": {
+   "privatehoroscope": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (Starlust.org, The Weather Channel)",
+  "score": 2.5,
+  "seen_at": "2026-12-18T13:13+00:00"
+ },
+ {
   "id": "t-17912276490599463",
   "kind": "trend",
   "title": "Happy 46th birthday to the iconic Christina Aguilera! What’s your favorite song by the star? ✨ #christinaaguilera #xtina #popmusic",
@@ -1430,23 +1515,6 @@
   },
   "why": "@popcrave: комментарии в час ×5.0 к норме страницы за 10 ч (1165 лайков, 66 комм.; медиана 1393), feed",
   "score": 5.0,
-  "seen_at": "2026-12-18T13:13+00:00"
- },
- {
-  "id": "n-9edc31ac16",
-  "kind": "news",
-  "title": "Christmas Eve supermoon is the closest full moon since 2018",
-  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUTJkMDJ4cWZ5dlhUWHdBY3JmR2RmUm9Ld21NSk1ndGpTbktraHgzeXZ4S0dKTnlBaTFwNUstdW9UbW1Gbk8tNHBvZG5CbWhRNGI1a0dDakRaRUEycjNMQlV3dGVFVEZoeUZjcjNUZ1AydUlBWFM5eEQzU0g2ei1Ia1BSdzIxbjZBTnotOFk0Z0Y?oc=5",
-  "src_at": "2026-12-18T08:29+00:00",
-  "source": "Starlust.org, The Weather Channel",
-  "accounts": [
-   "privatehoroscope"
-  ],
-  "fit": {
-   "privatehoroscope": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (Starlust.org, The Weather Channel)",
-  "score": 2.5,
   "seen_at": "2026-12-18T13:13+00:00"
  },
  {
@@ -1588,23 +1656,6 @@
   "seen_at": "2026-12-18T11:41+00:00"
  },
  {
-  "id": "n-d4ba29e835",
-  "kind": "news",
-  "title": "First Milly Alcock, now a car crash: 'Superman' star David Corenswet proves again he's just like Clark Kent off camera",
-  "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQcFBqbE9CVzhhUjVLaUtfenNmQ0s1U3Zwd0RwZ2d4dk8tcjN4OG9FYXlNalUzLURrN21CSUI1cy0xVC11Y0Y5X1JfbG9KbUNSdHB5NUl5MGlMTm0xRGF5YWVZaFpkR3lzVHBvZVhvTE9qU0xMNW1tazhWTVdWb1I4MGVsMWppT1hlYllsWG5IYmkwYk82elM5YVlCVzNFWXZQTDNwbTZWTFFDdVozem1rWVVmVERBMHFnZ1lIdUM3VzZ6QnlNckx4Z1BxUXFxSFRkUlVwbnZ5cEpBb2RJYk9nZDdxTGcwb0lFcUNEaHdVYjRTOHZRY0ExVGw3YU9WM2tNa3pZQl9OTQ?oc=5",
-  "src_at": "2026-12-17T23:14+00:00",
-  "source": "NewsBreak: Local News & Alerts, primetimer.com",
-  "accounts": [
-   "womandrivings"
-  ],
-  "fit": {
-   "womandrivings": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (NewsBreak: Local News & Alerts, primetimer.com)",
-  "score": 2.5,
-  "seen_at": "2026-12-18T11:41+00:00"
- },
- {
   "id": "n-665670a17e",
   "kind": "news",
   "title": "Horoscopes Today, December 18, 2026",
@@ -1618,6 +1669,23 @@
    "privatehoroscope": "on"
   },
   "why": "Google News за сутки: 2 изд. (Daily Republic, USA Today)",
+  "score": 2.5,
+  "seen_at": "2026-12-18T11:41+00:00"
+ },
+ {
+  "id": "n-d4ba29e835",
+  "kind": "news",
+  "title": "First Milly Alcock, now a car crash: 'Superman' star David Corenswet proves again he's just like Clark Kent off camera",
+  "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQcFBqbE9CVzhhUjVLaUtfenNmQ0s1U3Zwd0RwZ2d4dk8tcjN4OG9FYXlNalUzLURrN21CSUI1cy0xVC11Y0Y5X1JfbG9KbUNSdHB5NUl5MGlMTm0xRGF5YWVZaFpkR3lzVHBvZVhvTE9qU0xMNW1tazhWTVdWb1I4MGVsMWppT1hlYllsWG5IYmkwYk82elM5YVlCVzNFWXZQTDNwbTZWTFFDdVozem1rWVVmVERBMHFnZ1lIdUM3VzZ6QnlNckx4Z1BxUXFxSFRkUlVwbnZ5cEpBb2RJYk9nZDdxTGcwb0lFcUNEaHdVYjRTOHZRY0ExVGw3YU9WM2tNa3pZQl9OTQ?oc=5",
+  "src_at": "2026-12-17T23:14+00:00",
+  "source": "NewsBreak: Local News & Alerts, primetimer.com",
+  "accounts": [
+   "womandrivings"
+  ],
+  "fit": {
+   "womandrivings": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (NewsBreak: Local News & Alerts, primetimer.com)",
   "score": 2.5,
   "seen_at": "2026-12-18T11:41+00:00"
  },
@@ -2484,16 +2552,16 @@
   "kind": "news",
   "title": "RED BANK: CRANE COLLAPSES AT PUBLIC WORKS FACILITY",
   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBaS2xGalJLMW9MdlU4MG02eEIxVHp1ZkM4bVdNd0tQNVB0WGpTc1VYS1FVeURpbVEtX1k5NmR4aFY1c1lCLWQzcXg4LVhVcnR3TVdnNzQtaUpGYlozZEpBVlVKV0VXcE5QclNYNkpR?oc=5",
-  "src_at": "2026-12-17T22:16+00:00",
-  "source": "News12 | New Jersey, NewsBreak: Local News & Alerts, Red Bank Green",
+  "src_at": "2026-12-17T23:04+00:00",
+  "source": "News12 | New Jersey, Red Bank Green",
   "accounts": [
    "dangerconstruction"
   ],
   "fit": {
    "dangerconstruction": "on"
   },
-  "why": "Google News за сутки: 3 изд. (News12 | New Jersey, NewsBreak: Local News & Alerts, Red Bank Green)",
-  "score": 3.5,
+  "why": "Google News за сутки: 2 изд. (News12 | New Jersey, Red Bank Green)",
+  "score": 2.5,
   "seen_at": "2026-12-18T04:05+00:00"
  },
  {
@@ -2637,7 +2705,7 @@
   "kind": "news",
   "title": "Heavy rains trigger landslide in Peru's Andes, killing at least 19",
   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRjZWbkxOT19mQ3JzcGhncXlNU0pIdThQa0xVX0t3TnNVVzBfLWRUazhXdWkzbzVaZ3ZERk0wSVBnSzdDRTV6bW5tUFF2bjFPVkxrWGZIMW9OX3l2RkZtSVlrM3RIOFFnLXI1Nk9lcHBsUG5NaV9IakFvVUxDR0hNSVphYnl6b0VyRC1UbTZRYTVMREtweXFFVUFiaVllYXRxOG9v?oc=5",
-  "src_at": "2026-12-17T21:57+00:00",
+  "src_at": "2026-12-18T02:53+00:00",
   "source": "Armenpress, Daily Maverick, Modern Ghana, NBC News",
   "accounts": [
    "rocksfalls"
@@ -2645,8 +2713,8 @@
   "fit": {
    "rocksfalls": "on"
   },
-  "why": "Google News за сутки: 10 изд. (Armenpress, Daily Maverick, Modern Ghana)",
-  "score": 10.5,
+  "why": "Google News за сутки: 9 изд. (Armenpress, Daily Maverick, Modern Ghana)",
+  "score": 9.5,
   "seen_at": "2026-12-18T02:33+00:00"
  },
  {
