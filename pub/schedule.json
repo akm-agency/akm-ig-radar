@@ -8479,7 +8479,7 @@
   "ig_id": "17841470348874856",
   "slot_msk": "2026-12-19 20:05",
   "status": "scheduled",
-  "caption": "It escalated from a mountain scar to a town-destroying flood two years later.\n\nOn June 23, 1925, heavy snowmelt lubricated tilted clay and sandstone layers on Sheep Mountain in Wyoming. Fifty million cubic yards of rock slid down in seconds, slamming across the valley floor to build a 225-foot-high natural dam.\n\nFor nearly two years, the newly formed Lower Slide Lake held behind the loose rubble. Then on May 18, 1927, warm weather triggered rapid runoff that overtopped the barrier, sending a massive flood wave into the town of Kelly and claiming six lives.\n\nWould you have trusted a natural rock dam holding back a five-mile lake? Follow → @rocksfalls",
+  "caption": "It escalated from a mountain scar to a town-destroying flood two years later.\n\nOn June 23, 1925, heavy snowmelt lubricated tilted clay and sandstone layers on Sheep Mountain in Wyoming. Fifty million cubic yards of rock slid down in seconds, slamming across the valley floor to build a 225-foot-high natural dam.\n\nFor nearly two years, the newly formed Lower Slide Lake held behind the loose rubble. Then on May 18, 1927, warm weather triggered rapid runoff that overtopped the barrier, sending a massive flood wave into the town of Kelly and claiming six lives.\n\nWould you have trusted a natural rock dam holding back a five-mile lake? Follow -> @rocksfalls\n\nFollow → @rocksfalls",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/main/m/n1206/a8-rocksfalls-1920-9f26dd/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/main/m/n1206/a8-rocksfalls-1920-9f26dd/02.jpg",
@@ -12262,6 +12262,24 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/main/m/n1206/a8-rocksfalls-2222-c6823c/06.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/main/m/n1206/a8-rocksfalls-2222-c6823c/07.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/main/m/n1206/a8-rocksfalls-2222-c6823c/08.jpg"
+  ]
+ },
+ {
+  "key": "a8-rocksfalls-2220-2ffb1c",
+  "account": "rocksfalls",
+  "ig_id": "17841470348874856",
+  "slot_msk": "2026-12-22 20:05",
+  "status": "scheduled",
+  "caption": "Nature does not negotiate with winter slopes. When heavy snowfall overloads weak subsurface crystal layers, entire mountainsides break loose with the force of an artillery strike.\n\nFrom the tragic Wellington railway tragedy in the Cascade Mountains to the devastating Alpine slides at Galtür, history proves that manmade defenses are often helpless against massive gravity-fed snow strikes.\n\nWhich of these historical disaster sites surprises you the most?\n\nFollow → @rocksfalls",
+  "urls": [
+   "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/main/m/n1206/a8-rocksfalls-2220-2ffb1c/01.jpg",
+   "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/main/m/n1206/a8-rocksfalls-2220-2ffb1c/02.jpg",
+   "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/main/m/n1206/a8-rocksfalls-2220-2ffb1c/03.jpg",
+   "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/main/m/n1206/a8-rocksfalls-2220-2ffb1c/04.jpg",
+   "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/main/m/n1206/a8-rocksfalls-2220-2ffb1c/05.jpg",
+   "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/main/m/n1206/a8-rocksfalls-2220-2ffb1c/06.jpg",
+   "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/main/m/n1206/a8-rocksfalls-2220-2ffb1c/07.jpg",
+   "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/main/m/n1206/a8-rocksfalls-2220-2ffb1c/08.jpg"
   ]
  }
 ]
