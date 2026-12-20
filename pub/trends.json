@@ -1,5 +1,196 @@
 [
  {
+  "id": "t-18136373879508846",
+  "kind": "trend",
+  "title": "Breaking: NBA has ruled that the Bucks are guilty of salary cap circumvention for an “improper contract” with Gary Trent Jr., per shams Pena",
+  "url": "https://www.instagram.com/p/DhJw52xOeRF/",
+  "src_at": "2026-12-20T01:55+00:00",
+  "source": "@bleacherreport",
+  "accounts": [
+   "americanfootballfights",
+   "basketballmomentsus"
+  ],
+  "fit": {
+   "americanfootballfights": "adjacent",
+   "basketballmomentsus": "on"
+  },
+  "why": "@bleacherreport: комментарии в час ×5.9 к норме страницы за 2 ч (53223 лайков, 896 комм.; медиана 30974), feed",
+  "score": 5.9,
+  "seen_at": "2026-12-20T04:06+00:00"
+ },
+ {
+  "id": "t-18163996975516034",
+  "kind": "trend",
+  "title": "#CurryBarker is shocked to learn that #ChrisRock is 61: Barker: “Holy cow. You look so young. What’s your secret?” Rock: “You know, a crack-",
+  "url": "https://www.instagram.com/reel/DhJA7k4BdRH/",
+  "src_at": "2026-12-19T18:52+00:00",
+  "source": "@variety",
+  "accounts": [
+   "spottedhollywood"
+  ],
+  "fit": {
+   "spottedhollywood": "adjacent"
+  },
+  "why": "@variety: комментарии в час ×3.2 к норме страницы за 9 ч (41658 лайков, 721 комм.; медиана 43340), reels",
+  "score": 3.2,
+  "seen_at": "2026-12-20T04:06+00:00"
+ },
+ {
+  "id": "n-0eea63804e",
+  "kind": "news",
+  "title": "UPDATE: ‘Avengers: Doomsday’ Shatters Opening Day Record With Projected $185M Haul",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOWZ4Ukh2TkYxSWoycVBYVFl6NVcteHJMTllSa2JpQWM2cHIzTGVGZWEzUUJhTEJsUjY3TzF1Z1dQRE0zZHBybWxXSVlFdElkLVFHWlZtYW5xd0RRX0pXZzNQaF9yWTAwNDdUeENEYk11SHdPdWRVMDlzSERfQXF3NG1nTEtFUHF3RW9jUG9WMzNVTFcxcXgtUEdn?oc=5",
+  "src_at": "2026-12-19T16:29+00:00",
+  "source": "ComicBook.com, Complex, IGN, Murphy's Multiverse",
+  "accounts": [
+   "spottedhollywood"
+  ],
+  "fit": {
+   "spottedhollywood": "adjacent"
+  },
+  "why": "Google News за сутки: 9 изд. (ComicBook.com, Complex, IGN)",
+  "score": 9,
+  "seen_at": "2026-12-20T04:06+00:00"
+ },
+ {
+  "id": "n-b0da53da13",
+  "kind": "news",
+  "title": "Bucks fined $15M, lose 2 first-round picks and GM Horst is suspended for salary cap circumvention",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMENRTkp3c3dYSF9zejZnb2pDdTN5aDRnRlJZQmY5R3VSTmdPdUQxMjVkWEgzeUlSSExQUmstTkFxZW1GOGlyc0xMN0tlNlp3ZWdqaEhRNlFyZUFJUXpxSFNicTNrWmpsSnl1Q2Z0cEdRNEVvSC1kT2p0YWQyS09GM0NpQ3RYQThzbTZlMW9nbGJFdFBDQ0Y4Uw?oc=5",
+  "src_at": "2026-12-20T01:47+00:00",
+  "source": "Chron, Los Angeles Times, NBC Sports, The Boston Globe",
+  "accounts": [
+   "basketballmomentsus"
+  ],
+  "fit": {
+   "basketballmomentsus": "adjacent"
+  },
+  "why": "Google News за сутки: 6 изд. (Chron, Los Angeles Times, NBC Sports)",
+  "score": 6,
+  "seen_at": "2026-12-20T04:06+00:00"
+ },
+ {
+  "id": "n-fde28e8e8b",
+  "kind": "news",
+  "title": "Bucks stripped of two first-round picks, fined $15 million over Gary Trent Jr. contract scandal",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRlZKeldJMFNkdGdkREpSWUhrZXNZZHRfNUY1bVZ5ellsRzdGc01PdDZhVUd0Rk9PM3ZIZGFwUG8tYnJpSFFSaldEUl9tQXlYTzdsV0VUT29vUXZpTkNRMUNKOEhzV09iOWxwam9HV3VjS3FwbnZ2OHB2Y0FoaFh5WUV6SXBNaDFGbkJr?oc=5",
+  "src_at": "2026-12-20T01:59+00:00",
+  "source": "CBS Sports, Dallas Hoops Journal, Heavy.com, The Guardian",
+  "accounts": [
+   "basketballmomentsus"
+  ],
+  "fit": {
+   "basketballmomentsus": "adjacent"
+  },
+  "why": "Google News за сутки: 5 изд. (CBS Sports, Dallas Hoops Journal, Heavy.com)",
+  "score": 5,
+  "seen_at": "2026-12-20T04:06+00:00"
+ },
+ {
+  "id": "n-18883e2517",
+  "kind": "news",
+  "title": "The super full moon on December 24 is the biggest in 9 years—here’s what it means for your zodiac sign",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOXgtZWJ6dEJfLTZhT2NGZGYxRkxVR0tOSFVlS25WM3ctQlM1eWFZR0JnUU9jTTIwVlN6bnEwZ3kwMkF4dlJPMkpSakdtVmpTUGxadFdwU2xhX01FZWp4bGVBSUVZZ0FRQ1haMFQ0ZmJtMnNJYUg3X2Z2OFJZbmxyNHU2SXd3ejY1UTNSQWo3N1VTa2QyV3F3bVRpMG1TckJnNVE?oc=5",
+  "src_at": "2026-12-19T16:48+00:00",
+  "source": "Geo News, Vogue India",
+  "accounts": [
+   "privatehoroscope"
+  ],
+  "fit": {
+   "privatehoroscope": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (Geo News, Vogue India)",
+  "score": 2.5,
+  "seen_at": "2026-12-20T04:06+00:00"
+ },
+ {
+  "id": "n-506876ed52",
+  "kind": "news",
+  "title": "'Dune: Part Three’ box office collection day 2: Timothée Chalamet and Zendaya's star crosses Rs 20 crore",
+  "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxOaERDTEh3YmtrdmZrNnc1SXZQRmVTSThEOTU3RW5KOEVIdDVzYWZOWFkyT2Z3S3dIN0tYTXg5MUE4WWFwRllzZm95Q0FZZTlocGNnb21YdnYtbEJtSTROd1psVjRQLXAyODJFSktSQmRkSWg4VC1nOVRuSU1ZNFRNUnlGbW5lUXppTmJRM3g2MXZQM0ZxZUs4Y0dtbVlwbzI1ZlVWN3pyOF9hNnoyYURRcXpJZ2ZZWDdFWk43cWFJN2NfenpnRHNFWGR2dngzaWE2YV9rZVVKaGg0LUtrandpTFUzU0YwMjFVVkpla3RRemRmczFSRktBS1hYV3FBczcwejdqNEp2dVkzc29pTzU4ZU5kSDlnUHNyYjRFZ1RITlVCRlVXV1VkSVFid2lwUEpQUmNyYTdqRERiaEpkZlptNk91b2Z4MWZ2dzRhSzd2VzJvamkxbUUyLU9RMTd3T3QzT2tjR05odHl4X0lqa01ZWGtpaWJCLUp4Z1QtY9IBggNBVV95cUxOZ0JxQ2I2WTdnS1NKTHpLYlNybjM4MnBSY19la1VuVWZQOUh2QWxVTnNTazBKSm91UlMwd29MRk9La0lORFk3aUR1TllEOGtoWkg1a0xCbXRkQnRNTlV5OFVPSFc2N2hZUTJUOWFhcjRsV1JPOC1PTVdBeXdBYldNZEdVdEk1Um9CZXR2STVESE1WTzFDel9sY0NjM3h6RFRKbGg2RUl6WGJEcGRrTDBrMl82aXlYT1RicFBwNUtXVFV5UTByOGoyOE11MDFuczRGQlRncm0tdTZQQmlYZTJNM3lBUWdsRmpTMnh4N3NjQUIzMHVsS0lzZjUtMklialRIRm94a3VROUFpRzlFSl9hRUlvVy1qMHlRQV9Qc3VyOVlDQklfaXhVMGxsRDhqZVQtbmpWVzFWU1d5ODE4eWpLMmJ0b2NYeG9mYVItclF4VTN0S3g1bVRtc1RKT1Btd3RPQXZGT3VNVjNma2pFbW5vdzIwNE9SZVNKaWhZblFuRTcxZw?oc=5",
+  "src_at": "2026-12-20T02:22+00:00",
+  "source": "Sacnilk, The Times of India",
+  "accounts": [
+   "spottedhollywood"
+  ],
+  "fit": {
+   "spottedhollywood": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (Sacnilk, The Times of India)",
+  "score": 2.5,
+  "seen_at": "2026-12-20T04:06+00:00"
+ },
+ {
+  "id": "n-0358ba832e",
+  "kind": "news",
+  "title": "In Photos: Two killed as building collapses at NYC construction site",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSnhSWVRuTXZLTVNaQmVLb0p0VDdlQi1WSmdPYnh6N2tHN096VnFSMmlVbDAzSF84OEVfUWhYblBtWUhMLWtYd3NwdkVDYzJRNzhMOVlyem5Zb0R3SFZXemF4ZHNNbC1OVUthNFI2blpKdk56RXNHOU1JVS1WNmRzaHJrYWhtNkpQcFIyUHRQZFlQZ1o3N0RmTUlfQ0ZmUnNVcnJCeFFKT0tFa0owd3V1SmhHSUtuMHVJZnZqNFc4TQ?oc=5",
+  "src_at": "2026-12-19T11:47+00:00",
+  "source": "Bangkok Post, Mid-Day",
+  "accounts": [
+   "dangerconstruction",
+   "rocksfalls"
+  ],
+  "fit": {
+   "dangerconstruction": "on",
+   "rocksfalls": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (Bangkok Post, Mid-Day)",
+  "score": 2.5,
+  "seen_at": "2026-12-20T04:06+00:00"
+ },
+ {
+  "id": "n-0e57f16331",
+  "kind": "news",
+  "title": "After Flatbush building collapse, families receive holiday help as business owner struggles to recover",
+  "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNX1lQZ3ZERnYyUDRjak9UVWxJM0NRTXNORzBPcUp3a3N2Mzl1RUdfa284SGdiY1hxZklMY05aMGZpcTVwLWgzeHVYc0kwZGsxVmhIU0hKczRSLVc5T09adUg5Q0pBZU5pc21aV1FNTjVMaTg0SnZWQUZxemJEWnFVRG8xSWNWRV9pM185TDVybWtjbEc1SmNYcW5KY1c4bFNBdkhqTXZwTXNzdnR0MFNoWlpZbEtCUVBDNmZuV19pcC1PQk1taE5VSmJsN2RISHlXTFRlRE51Qm1BODc4MmFMYW9ZbHBhZjRnSUdTU29B?oc=5",
+  "src_at": "2026-12-20T00:29+00:00",
+  "source": "News12 | Brooklyn, NewsBreak: Local News & Alerts",
+  "accounts": [
+   "dangerconstruction"
+  ],
+  "fit": {
+   "dangerconstruction": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (News12 | Brooklyn, NewsBreak: Local News & Alerts)",
+  "score": 2.5,
+  "seen_at": "2026-12-20T04:06+00:00"
+ },
+ {
+  "id": "n-ecf8214b74",
+  "kind": "news",
+  "title": "Bucks Punished by NBA Over Gary Trent Jr. Contract, Salary Cap Circumvention",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS1AxdkZPam1vT2hpVkVUWlBlOENDRkFEcFRIc1B1MElqU1RRRFZqN21xS0c5RGVpMU9fSlpkV1Bielh4b3Q0eERCY2MwWUFTQ3VTWXZhbG9lVkFrM1FSWGxnTmZUR0s3dDFlMDEzQkVTMWxfV2VmeXJRN0IwV29RX2RfSExpLUprb09XbW9MVVhNdHNSWV9FVHFmTHRjNE9NNFhOd0syaTk4MkliRWpseWxlWldzWms?oc=5",
+  "src_at": "2026-12-20T03:22+00:00",
+  "source": "Bleacher Report, The New York Times",
+  "accounts": [
+   "basketballmomentsus"
+  ],
+  "fit": {
+   "basketballmomentsus": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (Bleacher Report, The New York Times)",
+  "score": 2.5,
+  "seen_at": "2026-12-20T04:06+00:00"
+ },
+ {
+  "id": "n-50f99b8f43",
+  "kind": "news",
+  "title": "Stephen King's Forgotten '90s Horror Series Was His Answer To A Movie He Disliked",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8wU21ubTh5NUF4Ml9nZkFFYzRvZTVZUWNxeWhiNnYyTnBmcDhCc0ZTbGY3M0paOFA5aHdJRTRrMkc1VWlLWWRtQVIzQ09VZEpOLW9aTXRKcXhjRTRLNFFFZ2h2SldUQQ?oc=5",
+  "src_at": "2026-12-20T01:45+00:00",
+  "source": "IMDb, SlashFilm",
+  "accounts": [
+   "monstrousmovies"
+  ],
+  "fit": {
+   "monstrousmovies": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (IMDb, SlashFilm)",
+  "score": 2.5,
+  "seen_at": "2026-12-20T04:06+00:00"
+ },
+ {
   "id": "t-18667530472021824",
   "kind": "trend",
   "title": "NO. 8 BYU BEATS NO. 9 INDIANA TO WIN THEIR FIRST COLLEGE FOOTBALL PLAYOFF GAME EVER 🔥 Cougars will play No. 1 Georgia. 👀",
@@ -12,8 +203,8 @@
   "fit": {
    "americanfootballfights": "on"
   },
-  "why": "@bleacherreport: лайки в час ×3.3 к норме страницы за 22 ч (102997 лайков, 998 комм.; медиана 32133), feed",
-  "score": 3.3,
+  "why": "@bleacherreport: лайки в час ×3.4 к норме страницы за 24 ч (104081 лайков, 1000 комм.; медиана 30974), feed",
+  "score": 3.4,
   "seen_at": "2026-12-20T02:34+00:00"
  },
  {
@@ -22,66 +213,15 @@
   "title": "Object held by Burna Boy in viral video was taser gun — not firearm, say police",
   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZ1VXYUpnMWRESTJ5eFdVNWFJMXdYX2F2LWlEX0I3NHk1YmdzNUdQd1hTeF83dUVqV2pnNENIeDdGX0JDSy1aSnR6cXFEN2FKYks3S3ZGWjBLUmRPWVotTWRvM3lXQnpaNzhxWEVBeHRSZHlUaVlKdjFvc0pFUDVsSmkycjJESWpwdTdDWDQ1QXBFZmkwNHNqWVFWVmF2NVpwbEh6ZjQ2OG96SXc?oc=5",
   "src_at": "2026-12-19T09:04+00:00",
-  "source": "BeritaJejaring.co.id, Daily Trust, PM News Nigeria, Peoples Gazette Nigeria",
+  "source": "BeritaJejaring.co.id, PM News Nigeria, Peoples Gazette Nigeria, TVC News",
   "accounts": [
    "coverededit"
   ],
   "fit": {
    "coverededit": "on"
   },
-  "why": "Google News за сутки: 9 изд. (BeritaJejaring.co.id, Daily Trust, PM News Nigeria)",
-  "score": 9.5,
-  "seen_at": "2026-12-20T02:34+00:00"
- },
- {
-  "id": "n-103cf56600",
-  "kind": "news",
-  "title": "NBA fines Bucks $15 million, takes away two first-round picks over Gary Trent Jr. deal",
-  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTWZkbFdiY1lsSlJvMjJDcnBtNi1tdnR5Z2YtMUR6eXNqaGZBREY0Um51YmFycDl6WnBodVdxQWdaV1RqSWdTVWJqeEVnS0h0Y21hcHUyVWhiUFhBUS13WEVaOF9ZeTZvZElaU2Zxc0NuSWJUbU1KbEFIYm1ZaXpQblRia1ktdWctLWhhajhpNXFfTjRKTnp0enlhdTJ0MUdxU1E?oc=5",
-  "src_at": "2026-12-20T01:47+00:00",
-  "source": "Los Angeles Times, Ottumwa Courier, The New York Times, The Register-Herald",
-  "accounts": [
-   "basketballmomentsus"
-  ],
-  "fit": {
-   "basketballmomentsus": "on"
-  },
-  "why": "Google News за сутки: 5 изд. (Los Angeles Times, Ottumwa Courier, The New York Times)",
-  "score": 5.5,
-  "seen_at": "2026-12-20T02:34+00:00"
- },
- {
-  "id": "n-732732bba5",
-  "kind": "news",
-  "title": "Konosuke Takeshita Wins AEW Worlds End Casino Battle Royale",
-  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaWExZGlGOXNZLTY0Nk8xWlhXOXFiY2ZtdUtURG0yWGpQZDdLdVQ5Q255dDN6Q2MtbElpclRFbmotYXRpZGNzOWM4LVUxamg3LXd1WUp3VmZNUUFSZVp6RjlGdVZ0SGNwLVV2Z3RPbFZ1SWduYkdXTVRhUzJsZjNYVE01UDNraDAyOGpFTm5FalpKMXVhVHp1Z2ViVG9jNHJkSk9rYVAwNFZCd2Zob1R4Y0pYSVpYZw?oc=5",
-  "src_at": "2026-12-20T01:22+00:00",
-  "source": "AEW, F4W/WON, POST Wrestling, Wrestling Inc.",
-  "accounts": [
-   "wrestlingmomentsus"
-  ],
-  "fit": {
-   "wrestlingmomentsus": "on"
-  },
-  "why": "Google News за сутки: 4 изд. (AEW, F4W/WON, POST Wrestling)",
-  "score": 4.5,
-  "seen_at": "2026-12-20T02:34+00:00"
- },
- {
-  "id": "n-2055d0e7f1",
-  "kind": "news",
-  "title": "‘Avengers: Doomsday’ shatters box office record with $180M opening day",
-  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdFFRQW4xTmFWVm5BUUNvWWVPU0xvTXVoMnRwTXQ2NldwN1BGbC1kS253aTlWaFF5QlprRTk3azlUcTZROUtmUXQ0OXRlaUsxNEM3Y3JxZ1RxTm1TUWVXakZ0cU5LazM4ZllCS0NmODJOT0hMdEhMdFlyNUtDckg0N2tkLTV3N1dxYkM3SWFlc3VOZlQ3emp5NnRzUnVBLXVVQWxmOEttWFlDd3c3U21VeDRn?oc=5",
-  "src_at": "2026-12-19T16:29+00:00",
-  "source": "ComicBook.com, Page Six, ScreenRant, WDW News Today",
-  "accounts": [
-   "spottedhollywood"
-  ],
-  "fit": {
-   "spottedhollywood": "adjacent"
-  },
-  "why": "Google News за сутки: 4 изд. (ComicBook.com, Page Six, ScreenRant)",
-  "score": 4,
+  "why": "Google News за сутки: 7 изд. (BeritaJejaring.co.id, PM News Nigeria, Peoples Gazette Nigeria)",
+  "score": 7.5,
   "seen_at": "2026-12-20T02:34+00:00"
  },
  {
@@ -106,15 +246,32 @@
   "kind": "news",
   "title": "Why did the Bucks lose two first-round picks? A secret deal with Gary Trent Jr., the NBA says",
   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQlBSSjBrel8zTWp0UVdHc2FBNUtWSXUyMWhlcDRGbVNnZ2RfU1owVE9xbFBXcnk4Q21yMGZLTE1aX3FPejZGeVFNOFE1ZWNwR21yeFZPOTRWdmhIX2NUbjhyRzJFem02S083LVhvVjR2OXprTVpKTmNlZVpZRjdfR0pDdy1EeldzWlNEOUVNUFF5aW5KTEFIUk5pNmRIc1g1YTZDRVhxR1o3VlZWT29KcUtoNDV6Q2VsVWdCT3NHQ2M?oc=5",
-  "src_at": "2026-12-20T01:59+00:00",
-  "source": "CBS Sports, Dallas Hoops Journal, Nacionale",
+  "src_at": "2026-12-19T23:47+00:00",
+  "source": "ESPN, Front Office Sports, Nacionale",
   "accounts": [
    "basketballmomentsus"
   ],
   "fit": {
    "basketballmomentsus": "on"
   },
-  "why": "Google News за сутки: 3 изд. (CBS Sports, Dallas Hoops Journal, Nacionale)",
+  "why": "Google News за сутки: 3 изд. (ESPN, Front Office Sports, Nacionale)",
+  "score": 3.5,
+  "seen_at": "2026-12-20T02:34+00:00"
+ },
+ {
+  "id": "n-732732bba5",
+  "kind": "news",
+  "title": "Konosuke Takeshita Wins AEW Worlds End Casino Battle Royale",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaWExZGlGOXNZLTY0Nk8xWlhXOXFiY2ZtdUtURG0yWGpQZDdLdVQ5Q255dDN6Q2MtbElpclRFbmotYXRpZGNzOWM4LVUxamg3LXd1WUp3VmZNUUFSZVp6RjlGdVZ0SGNwLVV2Z3RPbFZ1SWduYkdXTVRhUzJsZjNYVE01UDNraDAyOGpFTm5FalpKMXVhVHp1Z2ViVG9jNHJkSk9rYVAwNFZCd2Zob1R4Y0pYSVpYZw?oc=5",
+  "src_at": "2026-12-20T01:27+00:00",
+  "source": "AEW, POST Wrestling, Wrestling Inc.",
+  "accounts": [
+   "wrestlingmomentsus"
+  ],
+  "fit": {
+   "wrestlingmomentsus": "on"
+  },
+  "why": "Google News за сутки: 3 изд. (AEW, POST Wrestling, Wrestling Inc.)",
   "score": 3.5,
   "seen_at": "2026-12-20T02:34+00:00"
  },
@@ -124,15 +281,83 @@
   "title": "Jaxon Smith-Njigba Breaks Seahawks' Single-Season Record For Receiving Touchdowns",
   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMjA1WllRVVY3a2dDYnZKdnFXTFdFMHpFN3BNQVpQSlY0SmRaNXFVLVpTRUtwRTY0SGhNcEd0WkhPYl9zdFFjNGNQU0c4N0xMQlRmSmswQjdDZktMT3QzS181dFZLbGJtSHZSNnhkdVE3Z00wd1FIQVE0b1ZmdzFkb0Zuelp3RDBQOE9uUkFQNUFLNVNMdFpmWWlpRDY5SFlLLWs2OU01NUt3LWtEaDRj?oc=5",
   "src_at": "2026-12-19T11:30+00:00",
-  "source": "Seattle Seahawks, USA Today, Yahoo",
+  "source": "ESPN, Seattle Seahawks, USA Today",
   "accounts": [
    "americanfootballfights"
   ],
   "fit": {
    "americanfootballfights": "adjacent"
   },
-  "why": "Google News за сутки: 3 изд. (Seattle Seahawks, USA Today, Yahoo)",
+  "why": "Google News за сутки: 3 изд. (ESPN, Seattle Seahawks, USA Today)",
   "score": 3,
+  "seen_at": "2026-12-20T02:34+00:00"
+ },
+ {
+  "id": "n-6998a0d4f1",
+  "kind": "news",
+  "title": "WWE's Chelsea Green Reportedly Injured, Will Miss Significant Time",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTEQ1WmdodTdtbGZCc1dFLWYxVUhha3U1dkhfckppOUpCc1VzaGtBbUNpUXF5NnBlZHhiQlA5RkVkeGZuZjZ1eFdsd3ppd0dyY2FlVUJIS1NDWlpDODBXRmx0TE5qLTlISVdrWHlRNFZiei1vRlI3V0lLdHF0eHZTMjZScnoyN1B2WXZZNEFQTW5iT2F6eWc?oc=5",
+  "src_at": "2026-12-19T18:26+00:00",
+  "source": "Sports Illustrated, Wrestling Inc.",
+  "accounts": [
+   "wrestlingmomentsus"
+  ],
+  "fit": {
+   "wrestlingmomentsus": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (Sports Illustrated, Wrestling Inc.)",
+  "score": 2.5,
+  "seen_at": "2026-12-20T02:34+00:00"
+ },
+ {
+  "id": "n-6630583b8f",
+  "kind": "news",
+  "title": "Jeff Goldblum's The Fly Is A Remake Of A '50s Vincent Price Horror Movie",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56aUtCTXNDRGhGZXhSMVFOLXhMajg3NW9INHdKQnVkN1B5bW5FWlFjTmJ3YXBmdVdhT0NtSlNUbFViZVJfQXpjRmtkZzk4ZHR0U3VGTUFicXdSOUFkNHE5SXE3WlNpYkU?oc=5",
+  "src_at": "2026-12-19T22:00+00:00",
+  "source": "IMDb, SlashFilm",
+  "accounts": [
+   "monstrousmovies"
+  ],
+  "fit": {
+   "monstrousmovies": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (IMDb, SlashFilm)",
+  "score": 2.5,
+  "seen_at": "2026-12-20T02:34+00:00"
+ },
+ {
+  "id": "n-103cf56600",
+  "kind": "news",
+  "title": "NBA fines Bucks $15 million, takes away two first-round picks over Gary Trent Jr. deal",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTWZkbFdiY1lsSlJvMjJDcnBtNi1tdnR5Z2YtMUR6eXNqaGZBREY0Um51YmFycDl6WnBodVdxQWdaV1RqSWdTVWJqeEVnS0h0Y21hcHUyVWhiUFhBUS13WEVaOF9ZeTZvZElaU2Zxc0NuSWJUbU1KbEFIYm1ZaXpQblRia1ktdWctLWhhajhpNXFfTjRKTnp0enlhdTJ0MUdxU1E?oc=5",
+  "src_at": "2026-12-20T01:47+00:00",
+  "source": "Los Angeles Times, Ottumwa Courier, The New York Times, The Register-Herald",
+  "accounts": [
+   "basketballmomentsus"
+  ],
+  "fit": {
+   "basketballmomentsus": "on"
+  },
+  "why": "Google News за сутки: 5 изд. (Los Angeles Times, Ottumwa Courier, The New York Times)",
+  "score": 5.5,
+  "seen_at": "2026-12-20T02:34+00:00"
+ },
+ {
+  "id": "n-2055d0e7f1",
+  "kind": "news",
+  "title": "‘Avengers: Doomsday’ shatters box office record with $180M opening day",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdFFRQW4xTmFWVm5BUUNvWWVPU0xvTXVoMnRwTXQ2NldwN1BGbC1kS253aTlWaFF5QlprRTk3azlUcTZROUtmUXQ0OXRlaUsxNEM3Y3JxZ1RxTm1TUWVXakZ0cU5LazM4ZllCS0NmODJOT0hMdEhMdFlyNUtDckg0N2tkLTV3N1dxYkM3SWFlc3VOZlQ3emp5NnRzUnVBLXVVQWxmOEttWFlDd3c3U21VeDRn?oc=5",
+  "src_at": "2026-12-19T16:29+00:00",
+  "source": "ComicBook.com, Page Six, ScreenRant, WDW News Today",
+  "accounts": [
+   "spottedhollywood"
+  ],
+  "fit": {
+   "spottedhollywood": "adjacent"
+  },
+  "why": "Google News за сутки: 4 изд. (ComicBook.com, Page Six, ScreenRant)",
+  "score": 4,
   "seen_at": "2026-12-20T02:34+00:00"
  },
  {
@@ -187,40 +412,6 @@
   "seen_at": "2026-12-20T02:34+00:00"
  },
  {
-  "id": "n-6998a0d4f1",
-  "kind": "news",
-  "title": "WWE's Chelsea Green Reportedly Injured, Will Miss Significant Time",
-  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTEQ1WmdodTdtbGZCc1dFLWYxVUhha3U1dkhfckppOUpCc1VzaGtBbUNpUXF5NnBlZHhiQlA5RkVkeGZuZjZ1eFdsd3ppd0dyY2FlVUJIS1NDWlpDODBXRmx0TE5qLTlISVdrWHlRNFZiei1vRlI3V0lLdHF0eHZTMjZScnoyN1B2WXZZNEFQTW5iT2F6eWc?oc=5",
-  "src_at": "2026-12-19T18:26+00:00",
-  "source": "Sports Illustrated, Wrestling Inc.",
-  "accounts": [
-   "wrestlingmomentsus"
-  ],
-  "fit": {
-   "wrestlingmomentsus": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (Sports Illustrated, Wrestling Inc.)",
-  "score": 2.5,
-  "seen_at": "2026-12-20T02:34+00:00"
- },
- {
-  "id": "n-6630583b8f",
-  "kind": "news",
-  "title": "Jeff Goldblum's The Fly Is A Remake Of A '50s Vincent Price Horror Movie",
-  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56aUtCTXNDRGhGZXhSMVFOLXhMajg3NW9INHdKQnVkN1B5bW5FWlFjTmJ3YXBmdVdhT0NtSlNUbFViZVJfQXpjRmtkZzk4ZHR0U3VGTUFicXdSOUFkNHE5SXE3WlNpYkU?oc=5",
-  "src_at": "2026-12-19T22:00+00:00",
-  "source": "IMDb, SlashFilm",
-  "accounts": [
-   "monstrousmovies"
-  ],
-  "fit": {
-   "monstrousmovies": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (IMDb, SlashFilm)",
-  "score": 2.5,
-  "seen_at": "2026-12-20T02:34+00:00"
- },
- {
   "id": "n-f868ec2e48",
   "kind": "news",
   "title": "Hornets vs Trail Blazers Gallery ‑ 12/19/26",
@@ -251,6 +442,23 @@
    "rocksfalls": "on"
   },
   "why": "Google News за сутки: 2 изд. (Hamro Patro, The Rising Nepal)",
+  "score": 2.5,
+  "seen_at": "2026-12-20T01:03+00:00"
+ },
+ {
+  "id": "n-b7279ee2e6",
+  "kind": "news",
+  "title": "7 Famous Fast-Food Chains With Unbelievably Humble Beginnings",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOFdaT1FGSWxUVlhQV2xvall0OE1hOFNabHJMNWdONkFxN0RUbWVZZ3pjQzRvRTVzQlh6ZndYWjJDa3FYOEZhN282QjU1ZVIwZzlhSEwyMWo2c1YzaXFZVlJLRE9GZWhfQ1BNdThrT3E0WEpDQ3Rnei1nYlFkd295SzVyTzlvR3JucE9CbmpQTFlvaWxoT0ZF?oc=5",
+  "src_at": "2026-12-19T05:18+00:00",
+  "source": "Yahoo, tandoorikitchen.com.au",
+  "accounts": [
+   "foodservicecrash"
+  ],
+  "fit": {
+   "foodservicecrash": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (Yahoo, tandoorikitchen.com.au)",
   "score": 2.5,
   "seen_at": "2026-12-20T01:03+00:00"
  },
@@ -306,23 +514,6 @@
   "seen_at": "2026-12-20T01:03+00:00"
  },
  {
-  "id": "n-b7279ee2e6",
-  "kind": "news",
-  "title": "7 Famous Fast-Food Chains With Unbelievably Humble Beginnings",
-  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOFdaT1FGSWxUVlhQV2xvall0OE1hOFNabHJMNWdONkFxN0RUbWVZZ3pjQzRvRTVzQlh6ZndYWjJDa3FYOEZhN282QjU1ZVIwZzlhSEwyMWo2c1YzaXFZVlJLRE9GZWhfQ1BNdThrT3E0WEpDQ3Rnei1nYlFkd295SzVyTzlvR3JucE9CbmpQTFlvaWxoT0ZF?oc=5",
-  "src_at": "2026-12-19T05:18+00:00",
-  "source": "Yahoo, tandoorikitchen.com.au",
-  "accounts": [
-   "foodservicecrash"
-  ],
-  "fit": {
-   "foodservicecrash": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (Yahoo, tandoorikitchen.com.au)",
-  "score": 2.5,
-  "seen_at": "2026-12-20T01:03+00:00"
- },
- {
   "id": "n-b9f5d94550",
   "kind": "news",
   "title": "Ja Morant and Nikola Jokic fined $25,000 each after bench-area scuffle",
@@ -352,8 +543,76 @@
   "fit": {
    "basketballmomentsus": "on"
   },
-  "why": "@barstoolsports: комментарии в час ×10.1 к норме страницы за 6 ч (24808 лайков, 380 комм.; медиана 5290), reels",
-  "score": 10.1,
+  "why": "@barstoolsports: лайки в час ×10.0 к норме страницы за 7 ч (26764 лайков, 406 комм.; медиана 4895), reels",
+  "score": 10.0,
+  "seen_at": "2026-12-20T00:17+00:00"
+ },
+ {
+  "id": "t-17972782551232033",
+  "kind": "trend",
+  "title": "Is anyone beating LeBron? 🐐 fanduel",
+  "url": "https://www.instagram.com/p/DhJaR7MGGoD/",
+  "src_at": "2026-12-19T22:33+00:00",
+  "source": "@overtime",
+  "accounts": [
+   "basketballmomentsus"
+  ],
+  "fit": {
+   "basketballmomentsus": "on"
+  },
+  "why": "@overtime: комментарии в час ×8.3 к норме страницы за 6 ч (None лайков, 476 комм.; медиана 22896), feed",
+  "score": 8.3,
+  "seen_at": "2026-12-20T00:17+00:00"
+ },
+ {
+  "id": "n-a8843e4f11",
+  "kind": "news",
+  "title": "JC Latham Fined by NFL for Chuck Clark Altercation in Titans' Week 14 Loss to Lions",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUFZkSFlXcm1ONmJMa0FUUmFJeVk3dy1FRzBtbHhqbU1RZS1LWWV5aHlfR0t5UUROM0IzNmR6UVVBam5SazItQWREYmZ5eFB3WGItQkVRODVwdExocnZtbnRDVzBvQXRQLXRDX2NxMnMzdFc1LWIxVjM3dURwYng4WWEzSElYeXA5UWE4RmhhUDFLc2lOLXloSHNKT0NvQ2Y5THlKU3M5WU5YVnhGSEtuVTV0dDg?oc=5",
+  "src_at": "2026-12-19T21:24+00:00",
+  "source": "AOL.com, Bleacher Report, Music City Miracles, NBC Sports",
+  "accounts": [
+   "americanfootballfights"
+  ],
+  "fit": {
+   "americanfootballfights": "on"
+  },
+  "why": "Google News за сутки: 7 изд. (AOL.com, Bleacher Report, Music City Miracles)",
+  "score": 7.5,
+  "seen_at": "2026-12-20T00:17+00:00"
+ },
+ {
+  "id": "n-b91b0611ac",
+  "kind": "news",
+  "title": "James Cook Chases NFL Touchdown Record Against Bears",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTLU8xejJfY0ZkNGlxd3dpYWYtUEVpRFpkd3Z3Q0VCSDhxOHFBa1NlZ2RzQzlidjk2YjF0RFUxV1JyNjZxWlRvNlZ2alZQOTZaRnJ1a2RFMWdGWGh5bzExYXVmTk5yb1hi?oc=5",
+  "src_at": "2026-12-19T08:00+00:00",
+  "source": "Democrat and Chronicle, Peradaban.id, Sports Illustrated",
+  "accounts": [
+   "americanfootballfights"
+  ],
+  "fit": {
+   "americanfootballfights": "on"
+  },
+  "why": "Google News за сутки: 3 изд. (Democrat and Chronicle, Peradaban.id, Sports Illustrated)",
+  "score": 3.5,
+  "seen_at": "2026-12-20T00:17+00:00"
+ },
+ {
+  "id": "n-7c95a6c9fb",
+  "kind": "news",
+  "title": "AEW Worlds End 2026 Final Betting Odds",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaUNuMUZpdFpaZTB4RlFBU1h6aFJ4RkpLS3V2ZTJudXI4dml4RmZZUHo3eHJHcjBKekZGdUFuMFJRbEpPMTNxd0ctN0tjMEFxdGNLel9xMTQ4cGxqNUw4akNhZ0lFcnhNS2ZvN3FCYl9feEtQRURORVVabnc0QmhGZnBVYUdibDBYX0FMNVplNTY4cnE5cGJkNjc3aFRoY3V0dGVTVlpR?oc=5",
+  "src_at": "2026-12-19T12:00+00:00",
+  "source": "NewsBreak: Local News & Alerts, Wrestling Inc., Yahoo Sports",
+  "accounts": [
+   "wrestlingmomentsus"
+  ],
+  "fit": {
+   "wrestlingmomentsus": "on"
+  },
+  "why": "Google News за сутки: 3 изд. (NewsBreak: Local News & Alerts, Wrestling Inc., Yahoo Sports)",
+  "score": 3.5,
   "seen_at": "2026-12-20T00:17+00:00"
  },
  {
@@ -373,40 +632,6 @@
   },
   "why": "@espn: лайки в час ×4.3 к норме страницы за 5 ч (132185 лайков, 792 комм.; медиана 63849), feed",
   "score": 4.3,
-  "seen_at": "2026-12-20T00:17+00:00"
- },
- {
-  "id": "n-a8843e4f11",
-  "kind": "news",
-  "title": "JC Latham Fined by NFL for Chuck Clark Altercation in Titans' Week 14 Loss to Lions",
-  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUFZkSFlXcm1ONmJMa0FUUmFJeVk3dy1FRzBtbHhqbU1RZS1LWWV5aHlfR0t5UUROM0IzNmR6UVVBam5SazItQWREYmZ5eFB3WGItQkVRODVwdExocnZtbnRDVzBvQXRQLXRDX2NxMnMzdFc1LWIxVjM3dURwYng4WWEzSElYeXA5UWE4RmhhUDFLc2lOLXloSHNKT0NvQ2Y5THlKU3M5WU5YVnhGSEtuVTV0dDg?oc=5",
-  "src_at": "2026-12-19T21:24+00:00",
-  "source": "AOL.com, Bleacher Report, Music City Miracles, NBC Sports",
-  "accounts": [
-   "americanfootballfights"
-  ],
-  "fit": {
-   "americanfootballfights": "on"
-  },
-  "why": "Google News за сутки: 6 изд. (AOL.com, Bleacher Report, Music City Miracles)",
-  "score": 6.5,
-  "seen_at": "2026-12-20T00:17+00:00"
- },
- {
-  "id": "n-b91b0611ac",
-  "kind": "news",
-  "title": "James Cook Chases NFL Touchdown Record Against Bears",
-  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTLU8xejJfY0ZkNGlxd3dpYWYtUEVpRFpkd3Z3Q0VCSDhxOHFBa1NlZ2RzQzlidjk2YjF0RFUxV1JyNjZxWlRvNlZ2alZQOTZaRnJ1a2RFMWdGWGh5bzExYXVmTk5yb1hi?oc=5",
-  "src_at": "2026-12-19T08:00+00:00",
-  "source": "Democrat and Chronicle, Peradaban.id, Sports Illustrated",
-  "accounts": [
-   "americanfootballfights"
-  ],
-  "fit": {
-   "americanfootballfights": "on"
-  },
-  "why": "Google News за сутки: 3 изд. (Democrat and Chronicle, Peradaban.id, Sports Illustrated)",
-  "score": 3.5,
   "seen_at": "2026-12-20T00:17+00:00"
  },
  {
@@ -444,23 +669,6 @@
   "seen_at": "2026-12-20T00:17+00:00"
  },
  {
-  "id": "n-7c95a6c9fb",
-  "kind": "news",
-  "title": "AEW Worlds End 2026 Final Betting Odds",
-  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaUNuMUZpdFpaZTB4RlFBU1h6aFJ4RkpLS3V2ZTJudXI4dml4RmZZUHo3eHJHcjBKekZGdUFuMFJRbEpPMTNxd0ctN0tjMEFxdGNLel9xMTQ4cGxqNUw4akNhZ0lFcnhNS2ZvN3FCYl9feEtQRURORVVabnc0QmhGZnBVYUdibDBYX0FMNVplNTY4cnE5cGJkNjc3aFRoY3V0dGVTVlpR?oc=5",
-  "src_at": "2026-12-19T13:58+00:00",
-  "source": "F4W/WON, NewsBreak: Local News & Alerts, Wrestling Inc.",
-  "accounts": [
-   "wrestlingmomentsus"
-  ],
-  "fit": {
-   "wrestlingmomentsus": "on"
-  },
-  "why": "Google News за сутки: 3 изд. (F4W/WON, NewsBreak: Local News & Alerts, Wrestling Inc.)",
-  "score": 3.5,
-  "seen_at": "2026-12-20T00:17+00:00"
- },
- {
   "id": "n-5a8c4560f9",
   "kind": "news",
   "title": "Viral Video: Police Recover Taser Gun From Burna Boy, Go After Alleged Attacker",
@@ -475,23 +683,6 @@
   },
   "why": "Google News за сутки: 2 изд. (Daily Trust, The Sun Nigeria)",
   "score": 2.5,
-  "seen_at": "2026-12-20T00:17+00:00"
- },
- {
-  "id": "t-17972782551232033",
-  "kind": "trend",
-  "title": "Is anyone beating LeBron? 🐐 fanduel",
-  "url": "https://www.instagram.com/p/DhJaR7MGGoD/",
-  "src_at": "2026-12-19T22:33+00:00",
-  "source": "@overtime",
-  "accounts": [
-   "basketballmomentsus"
-  ],
-  "fit": {
-   "basketballmomentsus": "on"
-  },
-  "why": "@overtime: комментарии в час ×10.2 к норме страницы за 2 ч (None лайков, 334 комм.; медиана 23966), feed",
-  "score": 10.2,
   "seen_at": "2026-12-20T00:17+00:00"
  },
  {
@@ -874,15 +1065,15 @@
   "title": "Closest Christmas Eve full moon in over 200 years to illuminate Welsh skies",
   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdGdESlQ4NVhLcEhCRkY4X18xWG14cVVJNzduOWR2V3pYcTdWZEhVUTdobUp1dmpuT0Q5b3dtWU1QSFV4eGFmTU8yMGV5bEFxR2pzdnE0LThtZ3JQUlN0enNYaS0tU0gzdUJOLXAzNUFSRmprRFZFenpFQWZQTVZaOFJCZ1hWSExVVjN0SG43UmQ5OS1Ld2R0aEN5dmpQV3AyS3hz?oc=5",
   "src_at": "2026-12-19T10:02+00:00",
-  "source": "Diario AS, Geo News, Nation.Cymru, SwiftCurrentOnline",
+  "source": "Diario AS, Nation.Cymru, SwiftCurrentOnline",
   "accounts": [
    "privatehoroscope"
   ],
   "fit": {
    "privatehoroscope": "on"
   },
-  "why": "Google News за сутки: 4 изд. (Diario AS, Geo News, Nation.Cymru)",
-  "score": 4.5,
+  "why": "Google News за сутки: 3 изд. (Diario AS, Nation.Cymru, SwiftCurrentOnline)",
+  "score": 3.5,
   "seen_at": "2026-12-19T19:42+00:00"
  },
  {
@@ -965,11 +1156,10 @@
    "basketballmomentsus"
   ],
   "fit": {
-   "americanfootballfights": "on",
-   "basketballmomentsus": "on"
+   "americanfootballfights": "on"
   },
-  "why": "@espn: лайки в час ×7.0 к норме страницы за 10 ч (293976 лайков, 1291 комм.; медиана 63849), reels",
-  "score": 7.0,
+  "why": "@espn: лайки в час ×5.2 к норме страницы за 12 ч (306540 лайков, 1330 комм.; медиана 83591), reels",
+  "score": 5.2,
   "seen_at": "2026-12-19T18:58+00:00"
  },
  {
@@ -1128,6 +1318,23 @@
   "seen_at": "2026-12-19T18:58+00:00"
  },
  {
+  "id": "n-478e8c1984",
+  "kind": "news",
+  "title": "Singer Burna Boy Appears Before Lagos Police Command Over Viral Video, Taser Gun Recovered",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMFVzWjFVXzJOSUswU3NKZi1CdUd2S1lteFVMOENnbUV0OUVQTE9kUW9RRjJsbUQtVS0xUzRJdjlySWJjaG9JRGhOQVMwdHN5VE9zYWpvMFFsb0lpSWNqX3dGcWF3Qk8zbnRjb0lDc0JJLXdyMzF1ZnVLcVhhM1JsbzRvdjg5c3BvdUF4N052T0VPS0h0R1V6Q2xvYzVNOTN6Y1ZBY3gxMFZ2c2RsOUR2RE9wMnhqam9hM0FRMTNR?oc=5",
+  "src_at": "2026-12-19T11:21+00:00",
+  "source": "DancehallMag, Modern Ghana, Sahara Reporters",
+  "accounts": [
+   "coverededit"
+  ],
+  "fit": {
+   "coverededit": "on"
+  },
+  "why": "Google News за сутки: 3 изд. (DancehallMag, Modern Ghana, Sahara Reporters)",
+  "score": 3.5,
+  "seen_at": "2026-12-19T17:26+00:00"
+ },
+ {
   "id": "n-12947365a0",
   "kind": "news",
   "title": "'Drunk' women create ruckus at Bengaluru pub; police register case after video goes viral",
@@ -1278,23 +1485,6 @@
   },
   "why": "Google News за сутки: 2 изд. (NewsBreak: Local News & Alerts, RadarOnline)",
   "score": 2.5,
-  "seen_at": "2026-12-19T17:26+00:00"
- },
- {
-  "id": "n-478e8c1984",
-  "kind": "news",
-  "title": "Singer Burna Boy Appears Before Lagos Police Command Over Viral Video, Taser Gun Recovered",
-  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMFVzWjFVXzJOSUswU3NKZi1CdUd2S1lteFVMOENnbUV0OUVQTE9kUW9RRjJsbUQtVS0xUzRJdjlySWJjaG9JRGhOQVMwdHN5VE9zYWpvMFFsb0lpSWNqX3dGcWF3Qk8zbnRjb0lDc0JJLXdyMzF1ZnVLcVhhM1JsbzRvdjg5c3BvdUF4N052T0VPS0h0R1V6Q2xvYzVNOTN6Y1ZBY3gxMFZ2c2RsOUR2RE9wMnhqam9hM0FRMTNR?oc=5",
-  "src_at": "2026-12-19T11:21+00:00",
-  "source": "DancehallMag, Modern Ghana, Sahara Reporters, TVC News",
-  "accounts": [
-   "coverededit"
-  ],
-  "fit": {
-   "coverededit": "on"
-  },
-  "why": "Google News за сутки: 4 изд. (DancehallMag, Modern Ghana, Sahara Reporters)",
-  "score": 4.5,
   "seen_at": "2026-12-19T17:26+00:00"
  },
  {
@@ -1881,16 +2071,16 @@
   "id": "n-6fcfd6d3db",
   "kind": "news",
   "title": "WWE SmackDown Results December 18, 2026: Damian Priest Wins United States Championship",
-  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaEdIdEg3M0dKdC1DQlBZeDhHV0ExR3hSeXpuaFZ4RjlXSE1OYjNsQlY0N0tzazg5U1VmQTRpSG1KbHlKYnAtM0lrU0gzanU5dTNNVzFEOXVrQkxuNmQ4dE04WUxiQ3VPNE0xNkNMTEZud1I3Q3NmY3Y0QktIalNzSXNpeWVBM0h4YWhPWGZJcXY4azdjU00yMDhFNnhYSHJtUW5wQzJSNHFvTjlyUjhLMUEwbEhHOE9UT1ZKR0VOSUQxRmR6NHBLYm9rMHgwUnNCZ0ZYUktycHEwcllrd21GZEVR?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1BYWdmaVlyMU54U1F4N1lEd241STdvX014b1dVMndmZjV0QzByRFFyYzVmZnZDTmZ5TmtORFBQRVl5aEpXcGg2Z2VEbGV4alpKZTVBQk5YUjJVakVnZlJLQ1puaWxuTmtqS1NpaEIzUDRBTGFKQ25zRkRMVTFxZw?oc=5",
   "src_at": "2026-12-19T04:52+00:00",
-  "source": "Bleacher Report, WWE, Yardbarker",
+  "source": "Bleacher Report, Stadium Rant, WWE",
   "accounts": [
    "wrestlingmomentsus"
   ],
   "fit": {
    "wrestlingmomentsus": "on"
   },
-  "why": "Google News за сутки: 3 изд. (Bleacher Report, WWE, Yardbarker)",
+  "why": "Google News за сутки: 3 изд. (Bleacher Report, Stadium Rant, WWE)",
   "score": 3.5,
   "seen_at": "2026-12-19T10:34+00:00"
  },
@@ -2018,16 +2208,16 @@
   "kind": "news",
   "title": "Road along Siddhababa Tunnel construction site to remain closed for seven hours daily from December 22",
   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMzhtSGI5VTR0MERaQ2pQSENzSWlHSW95andNWnVjLXZjTmdLX0J4VXFUQUU2aWpSODd3czM0aHNmUmxKY0ZPU0daQVpHYVM0YUIwZzRtNGwtQVhWam5mQnhXNFVDckZQb2ZLb2QwVDQ2bWlHNnBhaTBTbkxYVi04NXpkRk43T0JPX3N3SnZjWkZmWHhlaGJqazlIclRacTI4YlRIOHZWZjRMTmpvQ2JJMW9VVWhCeFZnWDI4ajUtMGNlTFRyMEZFR0haUTBnNWlMUHJWU3NvY2dFc2Ja?oc=5",
-  "src_at": "2026-12-19T06:24+00:00",
-  "source": "Hamro Patro, Khabarhub, Nepalnews.com, Ratopati",
+  "src_at": "2026-12-19T07:13+00:00",
+  "source": "Hamro Patro, Khabarhub, Nepalnews.com, myRepublica",
   "accounts": [
    "dangerconstruction"
   ],
   "fit": {
    "dangerconstruction": "on"
   },
-  "why": "Google News за сутки: 5 изд. (Hamro Patro, Khabarhub, Nepalnews.com)",
-  "score": 5.5,
+  "why": "Google News за сутки: 4 изд. (Hamro Patro, Khabarhub, Nepalnews.com)",
+  "score": 4.5,
   "seen_at": "2026-12-19T09:02+00:00"
  },
  {
@@ -2247,8 +2437,8 @@
   "fit": {
    "basketballmomentsus": "on"
   },
-  "why": "@bleacherreport: лайки в час ×8.2 к норме страницы за 20 ч (243531 лайков, 1788 комм.; медиана 32133), reels",
-  "score": 8.2,
+  "why": "@bleacherreport: лайки в час ×8.4 к норме страницы за 22 ч (249983 лайков, 1821 комм.; медиана 30974), reels",
+  "score": 8.4,
   "seen_at": "2026-12-19T08:18+00:00"
  },
  {
@@ -2400,8 +2590,8 @@
   "fit": {
    "americanfootballfights": "on"
   },
-  "why": "@bleacherreport: лайки в час ×6.3 к норме страницы за 22 ч (191004 лайков, 2083 комм.; медиана 32133), feed",
-  "score": 6.3,
+  "why": "@bleacherreport: лайки в час ×6.4 к норме страницы за 23 ч (193526 лайков, 2094 комм.; медиана 30974), feed",
+  "score": 6.4,
   "seen_at": "2026-12-19T06:46+00:00"
  },
  {
@@ -4467,260 +4657,5 @@
   "why": "Google News за сутки: 2 изд. (Farmers' Almanac, NJ.com)",
   "score": 2,
   "seen_at": "2026-12-18T16:18+00:00"
- },
- {
-  "id": "n-53694d5bd4",
-  "kind": "news",
-  "title": "At least 19 people have been killed in a landslide in Peru | DW News",
-  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Cb20yRUo2QmZaNUdRQnlkaGo1blRNbTFmdFZzWWtQSExSaEJCZUpaVVNEOTRxb2pMR19GWTdOTy1sZWJ4YkV0WF9VLW9ZS3paaGd3eF9JZ2R5VUt3clHSAVxBVV95cUxQNUlrRG9sUWR6NWYzeTR4eGJUZGFiazBoM210d0I3dUVrVXRsSVhqRTlrU0VIcjRhQVZnMFFCRVpQOVFrMTRmcXdKRGx0Y1VJbmVvdVRXaFFTa2lBNw?oc=5",
-  "src_at": "2026-12-18T06:31+00:00",
-  "source": "AP News, Anadolu Ajansı, Modern Ghana, Yahoo News Canada",
-  "accounts": [
-   "rocksfalls"
-  ],
-  "fit": {
-   "rocksfalls": "on"
-  },
-  "why": "Google News за сутки: 4 изд. (AP News, Anadolu Ajansı, Modern Ghana)",
-  "score": 4.5,
-  "seen_at": "2026-12-18T14:46+00:00"
- },
- {
-  "id": "n-786aabeb1c",
-  "kind": "news",
-  "title": "Aaron Donald admits NFL comeback hasn't gone as planned amid Rams' uneven season: 'Not what I expected'",
-  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYTVmeER5czNXS3NhY3ZLNm0wanRNWkduUUpLb0VBTkJReTZQTW9TR0c4TXUyZkFVdy11bWc1SnVMcTBMVnVsM0g0SVRaR3V5bDJ0Q1l2RE54RDcxdGh5bVlhZW9pc2o2WW9YWVF2RVJxRVVraHNoV2JjS09XWUtrNFRwR1dMSmdQNWREVzJtdnNjSno3T1g5VjRsckRWQVlrR3pJd18wZWt2bzVLMThMcmJuMXhPYVpRUWZCTnU0VkZpXzgtdkE?oc=5",
-  "src_at": "2026-12-18T06:27+00:00",
-  "source": "Fox News, theScore",
-  "accounts": [
-   "americanfootballfights"
-  ],
-  "fit": {
-   "americanfootballfights": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (Fox News, theScore)",
-  "score": 2.5,
-  "seen_at": "2026-12-18T14:46+00:00"
- },
- {
-  "id": "n-91c9e3cc9a",
-  "kind": "news",
-  "title": "Video. Deadly landslide buries homes in Peru's Andean region",
-  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVjZrc3NuRlNiUk1hSXI2M2h2WWdYTEcxSG00QlFtUndrajJndzJxUXFibnBWMzh4YjdQMzB1MDFRMUFZTWIwbzBRSWo2VEl2TnBuUjZLT0NycmY0M0ZaMzNmMUUzVU9waHU0aHBYZnpKQVg4ZTdlMGJlVzNHQW56QTFaUmozNERhTmdwc0JpQ3B1VHFGVE9DYzBR?oc=5",
-  "src_at": "2026-12-18T08:30+00:00",
-  "source": "Euronews, Newswav",
-  "accounts": [
-   "rocksfalls"
-  ],
-  "fit": {
-   "rocksfalls": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (Euronews, Newswav)",
-  "score": 2.5,
-  "seen_at": "2026-12-18T14:46+00:00"
- },
- {
-  "id": "t-17955269034350066",
-  "kind": "trend",
-  "title": "dream cheese rotation ✨🧀 #hotones #florencepugh",
-  "url": "https://www.instagram.com/reel/DhEap7Hxj7u/",
-  "src_at": "2026-12-18T02:00+00:00",
-  "source": "@firstwefeast",
-  "accounts": [
-   "cookskillchief"
-  ],
-  "fit": {
-   "cookskillchief": "on"
-  },
-  "why": "@firstwefeast: комментарии в час ×4.6 к норме страницы за 23 ч (10918 лайков, 113 комм.; медиана 5293), reels",
-  "score": 4.6,
-  "seen_at": "2026-12-18T14:46+00:00"
- },
- {
-  "id": "n-4bdc8414ef",
-  "kind": "news",
-  "title": "WWE star confirms SmackDown absence, claims will be ‘out for a while’",
-  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPM3JyTlVsR0w4d2JpWlQ0ME1zLU1kT1lTendpRV85dE1UR3pMZzF6Z3hVR2phdFFRclpsNzVMcWNTVTJZR2p2RnBJMGNXb0hTRUJQaEZNa1FwSmxwS3I2aV9hSVU4Ulk1ZmY0U2VmckM0V29jNXpzTFZoV2xLZGs5bHhaVTloaFhkdEU3RjF1UE1JbWZzZ0wxODk1a3BZV2MySkcxTnJPUVNnU3ZoWFBMWTlKa3FlaXlBUmZLcE4yU2p2azNJ?oc=5",
-  "src_at": "2026-12-18T11:02+00:00",
-  "source": "F4W/WON, NewsBreak: Local News & Alerts",
-  "accounts": [
-   "wrestlingmomentsus"
-  ],
-  "fit": {
-   "wrestlingmomentsus": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (F4W/WON, NewsBreak: Local News & Alerts)",
-  "score": 2.5,
-  "seen_at": "2026-12-18T14:46+00:00"
- },
- {
-  "id": "n-c8fa249c3d",
-  "kind": "news",
-  "title": "Sotheby’s announces most valuable American whiskey auction ever",
-  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRzhMQlR1cW94WmtrbV9oSTJFbzBpVVVqY29fc1RYVWI3eTh2ZVNWQlFta1FyQnB1Nnh1MVNMVjZXYjFORjRFV0RIZGYwbjVhMkxuVjBfUEVFcnN3bGxEV253S1VudzRRRS0wQmdpM0hrWndEd1RvclprdUJPU2FBaEFqUmdFQUxoZzV2aEZnLTBlQ2hpTHRnaFFpb2VQYmVpV3BpWg?oc=5",
-  "src_at": "2026-12-18T12:00+00:00",
-  "source": "Fred Minnick, Robb Report",
-  "accounts": [
-   "firstandlastdrink"
-  ],
-  "fit": {
-   "firstandlastdrink": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (Fred Minnick, Robb Report)",
-  "score": 2.5,
-  "seen_at": "2026-12-18T14:46+00:00"
- },
- {
-  "id": "n-af8826d528",
-  "kind": "news",
-  "title": "Big Update On Oba Femi’s WWE Return",
-  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZDB4TllIR2NMQkcxWjFDUWhxVXA0VjFTT1ZnUW16ejN0OS0zSW9sOEhoSG9PLVZFdVY0QmxET2dBdUtXVW9DM0xDM0dKTGpXZ2xMemhPQnU2Qkt6dXhNdHl5QW1mcFBVd3RvRW9OclpGekgxTEladnFrVWJWOERYNnp3b2hXVXlhaUE?oc=5",
-  "src_at": "2026-12-18T12:54+00:00",
-  "source": "F4W/WON, NewsBreak: Local News & Alerts, Yahoo Sports, Yardbarker",
-  "accounts": [
-   "wrestlingmomentsus"
-  ],
-  "fit": {
-   "wrestlingmomentsus": "on"
-  },
-  "why": "Google News за сутки: 4 изд. (F4W/WON, NewsBreak: Local News & Alerts, Yahoo Sports)",
-  "score": 4.5,
-  "seen_at": "2026-12-18T14:46+00:00"
- },
- {
-  "id": "n-4f44bf7909",
-  "kind": "news",
-  "title": "NBA fines Jokic, Morant $25,000 each for altercation",
-  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOVVFd2VOVWh4bDktb3hqNDNwZExWSVJvckE5VXJQb3NVQ3hEcG9Ba2YyRFNyUjhiVEVBYk1HU3Z4cWFxRzcza1ZXdXJacGFyRFgzVUs4cVFhcFpYY1ZoQVdrVVQtb0sxRmtRTkpyOWhxNFllMFdOMWJ4cXFwb2tfUE90aWRtUFg1eDNHaTR3ZkprU1c4SWpfMUtyUUc?oc=5",
-  "src_at": "2026-12-17T16:02+00:00",
-  "source": "Bleacher Report, Bozeman Daily Chronicle, ESPN, Heavy.com",
-  "accounts": [
-   "basketballmomentsus"
-  ],
-  "fit": {
-   "basketballmomentsus": "on"
-  },
-  "why": "Google News за сутки: 14 изд. (Bleacher Report, Bozeman Daily Chronicle, ESPN)",
-  "score": 14.5,
-  "seen_at": "2026-12-18T14:46+00:00"
- },
- {
-  "id": "n-4c9cb962f6",
-  "kind": "news",
-  "title": "‘Experienced’ Mountaineer Hospitalized with Serious Injuries After Falling 65 Feet from Mountain",
-  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNzlSS2VJTDZuR1ZtTlJSZWh6a1hwUVJmYlExTEZYbjEtdlZhNk52WGszYzJkU3J5WUVQWEFpMDRlOUpTamxybVJrOFUtTUQydl9POFhQSmtLQTZ4MDRuU3BXQnlPZHlKbDVHRndJR0dSNXdOSHFfQkZKTVNhNV80Rm9IdmQ0d0JlLWxCSGk0Tjc1QkMxTzI4S2dqVE05Zw?oc=5",
-  "src_at": "2026-12-17T15:41+00:00",
-  "source": "AOL.com, Wales Online",
-  "accounts": [
-   "rockclimbermoments"
-  ],
-  "fit": {
-   "rockclimbermoments": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (AOL.com, Wales Online)",
-  "score": 2.5,
-  "seen_at": "2026-12-18T14:46+00:00"
- },
- {
-  "id": "n-c8d8010350",
-  "kind": "news",
-  "title": "Burna Boy video: Police invite Damini Ogulu ova viral gun incident",
-  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9lUWlya29GclF1TTltUVh5cVNhSW52aGF1SmhOc3hpN2FNQy12RDBQM1dFc1ctZlplb0tLQVVqeHh6WlFvTFhBVkZtYWFDRFpNX2lQMmU5c19pMnlEQUHSAWNBVV95cUxQWUdLcEExOTVnVUU3eHhQMUZvUXRBUmlXRDBaX1dFYTZnRFdvM0I5Q2FwRTZRUExTX01tdFAxcnkyc0JrMHh3VEVtU041ZHl4ZmxmMVJiVlNYSjhqbmhwUktuM0U?oc=5",
-  "src_at": "2026-12-18T12:21+00:00",
-  "source": "BBC, Vanguard News",
-  "accounts": [
-   "coverededit"
-  ],
-  "fit": {
-   "coverededit": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (BBC, Vanguard News)",
-  "score": 2.5,
-  "seen_at": "2026-12-18T14:46+00:00"
- },
- {
-  "id": "n-e817ab1766",
-  "kind": "news",
-  "title": "Lagos police investigate viral video showing Burna Boy with firearm",
-  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTXk1cGozSWtPang2TW1TUk9WVjRmc1c3U0lWR2VJRFFnZ1F6YlhmVFFrZVcyWWt4dDM3YVltbUxiYWRUV0FFdE1USWxWTHpGR285Wm9hZDlxMVRIeXNObThTRFFpSDdwTlI3MU1TQnNTMHpjdXFpRHozem9QVTM4a050cUFuVFoxV3d0dU9jLUV6WkJCMkU3Q3dUT05lLUJQYlgwVEo5YkZWNTNxZ0Z2ekJlek5idVBvNlRiN2hrcmRlSVprTXVjb0p0b09kbG9vOWpqNQ?oc=5",
-  "src_at": "2026-12-18T12:30+00:00",
-  "source": "Legit.ng, Premium Times Nigeria",
-  "accounts": [
-   "coverededit"
-  ],
-  "fit": {
-   "coverededit": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (Legit.ng, Premium Times Nigeria)",
-  "score": 2.5,
-  "seen_at": "2026-12-18T14:46+00:00"
- },
- {
-  "id": "n-c2cd551a25",
-  "kind": "news",
-  "title": "Concert Review: ONEUS Celebrate Their Return as Five Members With Full-Circle 'FULL MOON' Tour",
-  "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQSDBacW1jbXN3UHI1OHNKYkZXQ1g5TklWTXh2cEoyNGlEdVdQTi1qMjBCR3d6LVZYZXhpekEtNlU4UndkZlFVY1I2dTcyY2Z6cmlIbWdncTNPRnBmUTVaSW9UQW5ZcDNiWTdkaF90Q0ZiWm5rRnp4Z0JhVXJ6ZjlfYjJleWlGVk1lOEZwVDMyMmFzVkUwVmltenBDTExMVVN2VmQ1STZjSlRKZDdSTWhDc1RNMTk3b2F4bGRLbzFiaml5WFhDbnF4aGpvSXhScmtkaXlPNG5wOXBSS0tJa0d5clVydkx2MzhYTHFv?oc=5",
-  "src_at": "2026-12-17T16:10+00:00",
-  "source": "BroadwayWorld, NewsBreak: Local News & Alerts",
-  "accounts": [
-   "privatehoroscope"
-  ],
-  "fit": {
-   "privatehoroscope": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (BroadwayWorld, NewsBreak: Local News & Alerts)",
-  "score": 2.5,
-  "seen_at": "2026-12-18T14:46+00:00"
- },
- {
-  "id": "n-9773983ca3",
-  "kind": "news",
-  "title": "Rare bourbon to hit Ohio liquor stores",
-  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5aWXVfbS0tc1dsR09pZWdOQWhKLWRpUzFIcVpXTnlrdm82YkIwN2ZxYUJNZVJaWVVUMVgwWEdiZDR4SDVRUURkb2VHRUJEb185ZGNkbWhvXzhhcjhoV18ydFljZ3VjaHFsclU0cnJJa3REaktLZTNrVC13bw?oc=5",
-  "src_at": "2026-12-18T10:41+00:00",
-  "source": "FOX 8 News, Yahoo",
-  "accounts": [
-   "firstandlastdrink"
-  ],
-  "fit": {
-   "firstandlastdrink": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (FOX 8 News, Yahoo)",
-  "score": 2.5,
-  "seen_at": "2026-12-18T14:46+00:00"
- },
- {
-  "id": "n-9d5bd0be87",
-  "kind": "news",
-  "title": "Werwulf North America Box Office: Can Robert Eggers’ New Horror Film Beat Nosferatu’s Christmas Debut?",
-  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ha0NzcW5KTVNHd0h1R09Bb0xpb2RxRE9SQlplT3g1Y2FhRUtIZ1RlNmUwUXhzQUNpUV9wMS03VkNvNHFvaUpoNGpmWTIxeTBiMVVzSUVMd1Rpa2NqYUt1SUszczRrbzA?oc=5",
-  "src_at": "2026-12-17T17:17+00:00",
-  "source": "IMDb, Koimoi",
-  "accounts": [
-   "monstrousmovies"
-  ],
-  "fit": {
-   "monstrousmovies": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (IMDb, Koimoi)",
-  "score": 2.5,
-  "seen_at": "2026-12-18T14:46+00:00"
- },
- {
-  "id": "n-dc4f1361d4",
-  "kind": "news",
-  "title": "The week’s best photos",
-  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE42NElQUWtMVWJuTXp3OW9RM3NsUVhMaFFydHh3cDFEYUlLazN5aFpraEg0OXRZYzBacjFoLXh4eklMY0Q5Q3hMM0w4RnFwMjVRSzZZYlhmU0d0SXNFRGkwNnlEUXpDUUM1d1R2bXVxRDl4Q0E?oc=5",
-  "src_at": "2026-12-17T17:04+00:00",
-  "source": "The Ringer, The Week",
-  "accounts": [
-   "americanfootballfights"
-  ],
-  "fit": {
-   "americanfootballfights": "adjacent"
-  },
-  "why": "Google News за сутки: 2 изд. (The Ringer, The Week)",
-  "score": 2,
-  "seen_at": "2026-12-18T14:46+00:00"
  }
 ]
