@@ -13767,8 +13767,13 @@
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/dd04e622f149d12db3fab8e3d22c9e27a5ce8924/m/n22-76fcd6ccfd/n22-h2/01.jpg"
   ],
-  "status": "scheduled",
-  "approved": true
+  "status": "published",
+  "approved": true,
+  "creation_id": "17972465616235838",
+  "media_id": "18083928359475601",
+  "permalink": "https://www.instagram.com/p/DhOrujljf_T/",
+  "by": "cloud",
+  "published_at": "2026-12-22T02:42:23+03:00"
  },
  {
   "key": "a8-firstandla-n22-j1-ffe754a",
@@ -13780,8 +13785,13 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/dd04e622f149d12db3fab8e3d22c9e27a5ce8924/m/n22-76fcd6ccfd/n22-j1/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/dd04e622f149d12db3fab8e3d22c9e27a5ce8924/m/n22-76fcd6ccfd/n22-j1/02.jpg"
   ],
-  "status": "scheduled",
-  "approved": true
+  "status": "published",
+  "approved": true,
+  "creation_id": "17959069032359038",
+  "media_id": "18129362842934154",
+  "permalink": "https://www.instagram.com/p/DhOrx56DcBW/",
+  "by": "cloud",
+  "published_at": "2026-12-22T02:42:52+03:00"
  },
  {
   "key": "a8-anesthesia-n22-f2-d668d6c",
@@ -13793,8 +13803,13 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/dd04e622f149d12db3fab8e3d22c9e27a5ce8924/m/n22-76fcd6ccfd/n22-f2/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/dd04e622f149d12db3fab8e3d22c9e27a5ce8924/m/n22-76fcd6ccfd/n22-f2/02.jpg"
   ],
-  "status": "scheduled",
-  "approved": true
+  "status": "published",
+  "approved": true,
+  "creation_id": "17921751801498870",
+  "media_id": "18026287598730425",
+  "permalink": "https://www.instagram.com/p/DhOr1g0F08I/",
+  "by": "cloud",
+  "published_at": "2026-12-22T02:43:22+03:00"
  },
  {
   "key": "a8-basketball-n22-d1-950cfe8",
@@ -13806,13 +13821,18 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/dd04e622f149d12db3fab8e3d22c9e27a5ce8924/m/n22-76fcd6ccfd/n22-d1/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/dd04e622f149d12db3fab8e3d22c9e27a5ce8924/m/n22-76fcd6ccfd/n22-d1/02.jpg"
   ],
-  "status": "scheduled",
+  "status": "published",
   "approved": true,
   "experiment": "ink-v1",
   "topic": "general",
   "ink_index": 1,
   "cover": "Little kid at the park called me “unc.”",
-  "mascot": "BM05"
+  "mascot": "BM05",
+  "creation_id": "17973851628207460",
+  "media_id": "18087371534561219",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DhOr4lIBtwu/",
+  "published_at": "2026-12-22T02:43:41+03:00"
  },
  {
   "key": "a8-rockclimbe-n22-m1-bb54de8",
