@@ -1,16 +1,1 @@
-{
- "at": "2026-12-21T19:44+00:00",
- "competitors_seen": 1,
- "competitors": 103,
- "graph_calls": 1,
- "usage_pct": 80,
- "app_usage": 80,
- "buc_usage": {},
- "senders": 6,
- "trends": 31,
- "news": 244,
- "new": 7,
- "errors": [
-  "конкуренты: остановлено на 1/103 — лимит приложения 80%"
- ]
-}
+{"at":"2026-12-21T21:16+00:00","competitors_seen":1,"competitors":103,"graph_calls":1,"usage_pct":80,"app_usage":80,"buc_usage":{},"senders":6,"trends":31,"news":248,"new":16,"errors":["конкуренты: остановлено на 1/103 — лимит приложения 80%"],"pulse":{"v":1,"turn":1,"at_msk":"2026-12-22T00:16+03:00","unique_read_24h":1,"unique_read_72h":1,"configured":103,"recent_posts_this_run":{"photo":3,"reel":18,"carousel":1},"skipped_invalid":0,"signals":[{"author":"aew","url":"https://www.instagram.com/reel/DhONEZKHCRY/","format":"reel","published_msk":"2026-12-21T22:14+03:00","first_msk":"2026-12-22T00:16+03:00","previous_msk":null,"sample_msk":"2026-12-22T00:16+03:00","expires_msk":"2026-12-22T22:14+03:00","status":"watch","likes":{"total":12159},"comments":{"total":273},"estimates_only":[{"metric":"likes","x":8.86,"n":5},{"metric":"comments","x":12.85,"n":5}]},{"author":"aew","url":"https://www.instagram.com/reel/DhOMje5kx_k/","format":"reel","published_msk":"2026-12-21T22:10+03:00","first_msk":"2026-12-22T00:16+03:00","previous_msk":null,"sample_msk":"2026-12-22T00:16+03:00","expires_msk":"2026-12-22T22:10+03:00","status":"watch","likes":{"total":3084},"comments":{"total":117},"estimates_only":[{"metric":"comments","x":5.42,"n":5}]},{"author":"aew","url":"https://www.instagram.com/reel/DhOL4p2nI3u/","format":"reel","published_msk":"2026-12-21T22:04+03:00","first_msk":"2026-12-22T00:16+03:00","previous_msk":null,"sample_msk":"2026-12-22T00:16+03:00","expires_msk":"2026-12-22T22:04+03:00","status":"watch","likes":{"total":18449},"comments":{"total":447},"estimates_only":[{"metric":"likes","x":12.93,"n":5},{"metric":"comments","x":20.22,"n":5}]}],"signals_truncated":0,"samples_truncated":0,"tried":{"aew":29964796},"read":{"aew":29964796},"again":{"aew":29965156},"samples":[["aew","58ffb37b8f9bd695",29964725,"photo",[[71,658,5]]],["aew","f1a8aa4ef2f9f29a",29964676,"reel",[[120,3845,49]]],["aew","6f68cedc475a1176",29964674,"reel",[[122,12159,273]]],["aew","04b457b978641365",29964672,"reel",[[124,1942,22]]],["aew","9d8e6ae7975d131f",29964670,"reel",[[126,3084,117]]],["aew","4d7f2cf275c35917",29964664,"reel",[[132,18449,447]]],["aew","3b8143e3bc3b3390",29964663,"reel",[[133,7621,139]]],["aew","89f14a89d886fd79",29964661,"reel",[[135,5254,61]]],["aew","cdd72c2cbd74dda6",29964658,"reel",[[138,4141,67]]],["aew","5e5ab0c994e3f126",29964653,"reel",[[143,3735,46]]],["aew","5e95b36aff308a4a",29964634,"reel",[[162,10801,240]]],["aew","eef12ab5579ddc30",29964607,"reel",[[189,1851,37]]],["aew","3751ef2eba37c110",29964546,"photo",[[250,4146,60]]],["aew","da42aaa1b4b7dc57",29964480,"reel",[[316,3058,60]]],["aew","ec341baf23627b8d",29964421,"reel",[[375,8440,132]]],["aew","b6806c91fa9e03c0",29964305,"carousel",[[491,2405,46]]],["aew","58b08dd640fba4d1",29964242,"photo",[[554,2123,45]]],["aew","15e342076e3cccb8",29963581,"reel",[[1215,8295,56]]],["aew","1c5f7889227e25f4",29963521,"reel",[[1275,7830,149]]],["aew","c76538aab563d682",29963461,"reel",[[1335,4961,34]]],["aew","2567e834106be1f3",29963416,"reel",[[1380,2755,47]]],["aew","5aba988537de6c6e",29963401,"reel",[[1395,9333,75]]]]}}
