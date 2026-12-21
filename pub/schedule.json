@@ -11165,7 +11165,7 @@
   "account": "anesthesiareactiontopeople",
   "ig_id": "17841474966080221",
   "slot_msk": "2026-12-21 06:50",
-  "status": "scheduled",
+  "status": "published",
   "caption": "Bring your list and ask for instructions. Don’t change medicines on your own before surgery.",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/124b71fe9b7e8a10c32d3910ced40e7c839009e2/m/akm320-r1/18-05_v0070_1/01.jpg",
@@ -11174,7 +11174,12 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/124b71fe9b7e8a10c32d3910ced40e7c839009e2/m/akm320-r1/18-05_v0070_1/04.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/124b71fe9b7e8a10c32d3910ced40e7c839009e2/m/akm320-r1/18-05_v0070_1/05.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/124b71fe9b7e8a10c32d3910ced40e7c839009e2/m/akm320-r1/18-05_v0070_1/06.jpg"
-  ]
+  ],
+  "creation_id": "17921663031498870",
+  "media_id": "18186656245435163",
+  "permalink": "https://www.instagram.com/p/DhMjkzpmQc7/",
+  "by": "cloud",
+  "published_at": "2026-12-21T06:52:35+03:00"
  },
  {
   "key": "a8-rockclimbe-r320-11-05-v0073-1-78b510d",
@@ -12834,7 +12839,7 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/4713b1de8f9aec57def01c24de67a1b566444dc0/m/akm400-201226-r1/akm400-08-10-v0075/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/4713b1de8f9aec57def01c24de67a1b566444dc0/m/akm400-201226-r1/akm400-08-10-v0075/02.jpg"
   ],
-  "status": "scheduled",
+  "status": "missed",
   "note": "облако: последний пост 109 мин назад — жду"
  },
  {
