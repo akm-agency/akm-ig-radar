@@ -13916,8 +13916,13 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/dd04e622f149d12db3fab8e3d22c9e27a5ce8924/m/n22-76fcd6ccfd/n22-l2/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/dd04e622f149d12db3fab8e3d22c9e27a5ce8924/m/n22-76fcd6ccfd/n22-l2/02.jpg"
   ],
-  "status": "scheduled",
-  "approved": true
+  "status": "published",
+  "approved": true,
+  "creation_id": "18493641400114130",
+  "media_id": "18174855352482695",
+  "permalink": "https://www.instagram.com/p/DhOsvNgjZxL/",
+  "by": "cloud",
+  "published_at": "2026-12-22T02:51:06+03:00"
  },
  {
   "key": "a8-wrestlingm-n22-p1-b1965ba",
@@ -13933,8 +13938,13 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/dd04e622f149d12db3fab8e3d22c9e27a5ce8924/m/n22-76fcd6ccfd/n22-p1/05.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/dd04e622f149d12db3fab8e3d22c9e27a5ce8924/m/n22-76fcd6ccfd/n22-p1/06.jpg"
   ],
-  "status": "scheduled",
-  "approved": true
+  "status": "published",
+  "approved": true,
+  "creation_id": "17975932536194454",
+  "media_id": "18420611314089237",
+  "permalink": "https://www.instagram.com/p/DhOszSqjQKh/",
+  "by": "cloud",
+  "published_at": "2026-12-22T02:51:47+03:00"
  },
  {
   "key": "a8-spottedhol-h11-660c56e",
