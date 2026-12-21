@@ -10,7 +10,7 @@
 
 Выход: pub/trends.json — [{id, kind, title, url, seen_at, src_at, source, accounts, why, score}] за последние 36 ч.
 Файл переписывается, только если изменился состав (id/страницы), чтобы не плодить коммиты.
-pub/trends_status.json — сводка прогона (пишется вместе с trends.json или при смене ошибок). Токены не печатаются.
+pub/trends_status.json — сводка прогона и независимый радар динамики pulse. Токены не печатаются.
 """
 import hashlib
 import json
@@ -38,7 +38,7 @@ OUT, STATUS = HERE / "trends.json", HERE / "trends_status.json"
 KEEP_H = 36
 TREND_X = 3.0
 USAGE_STOP = 75          # % лимита приложения Meta (11.12: фон graph-live держит 65–66%); выше — стоп, запас публикатору
-PER_RUN = 50             # конкурентов за прогон: все нишевые + часть общих по кругу (раз в 90 мин ≈ 35 вызовов в час)
+PER_RUN = 50             # конкурентов за прогон: по давности проверки + повторные замеры (раз в 90 мин ≈ 35 вызовов в час)
 BUC_STOP = 60            # % лимита страницы-отправителя (business use case) — она же публикует свои посты
 NEWS_PER_PAGE = 4
 TRENDS_PER_PAGE = 4
@@ -128,7 +128,10 @@ def senders():
 
 
 def ts(s):
-    return datetime.strptime(s, "%Y-%m-%dT%H:%M:%S%z").astimezone(UTC)
+    d = datetime.fromisoformat(s.replace("Z", "+00:00"))
+    if d.tzinfo is None:
+        raise ValueError("Timezone required")
+    return d.astimezone(UTC)
 
 
 def words(t):
@@ -161,7 +164,7 @@ def assign(cover, caption, pages, niche_of=None):
     return out
 
 
-def competitor_trends(src, now):
+def competitor_trends(src, now, observer=None):
     comps = src["competitors"]
     snd = senders()
     SND.extend(snd)
@@ -175,6 +178,8 @@ def competitor_trends(src, now):
     k = max(0, PER_RUN - len(niche))
     off = (int(now.timestamp() // 5400) * k) % max(1, len(gen))
     order = niche + (gen[off:] + gen[:off])[:k]
+    if observer is not None:
+        order = observer.order(PER_RUN)
     for i, (u, meta) in enumerate(order):
         free = [x for x in snd if BUC.get(x[0], 0) < BUC_STOP]
         if not free:
@@ -186,6 +191,8 @@ def competitor_trends(src, now):
         except Stop as e:
             ERR.append(f"конкуренты: остановлено на {i}/{len(comps)} — {e}")
             break
+        if observer is not None:
+            observer.tried(u)
         bd = r.get("business_discovery")
         if not bd:
             if len(ERR) < 25:
@@ -193,7 +200,20 @@ def competitor_trends(src, now):
             continue
         seen_ok += 1
         media = (bd.get("media") or {}).get("data") or []
-        old = [m for m in media if m.get("timestamp") and 24 <= (now - ts(m["timestamp"])).total_seconds() / 3600 <= 14 * 24]
+        if observer is not None:
+            try:
+                observer.observe(u, (bd.get("media") or {}).get("data"))
+            except Exception:
+                observer.bad += 1
+        valid = []
+        for m in media:
+            try:
+                ts(m["timestamp"])
+                valid.append(m)
+            except (TypeError, KeyError, ValueError, AttributeError, OverflowError):
+                continue
+        media = valid
+        old = [m for m in media if 24 <= (now - ts(m["timestamp"])).total_seconds() / 3600 <= 14 * 24]
         ml = [m.get("like_count") or 0 for m in old if m.get("like_count")]
         mc = [m.get("comments_count") or 0 for m in old if m.get("comments_count") is not None]
         if len(ml) < 5:
@@ -314,9 +334,16 @@ def main():
     SRC.update(src)
     old = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else []
     prev = {x["id"]: x for x in old}
+    old_st = json.loads(STATUS.read_text(encoding="utf-8")) if STATUS.exists() else {}
+    observer = None
+    try:
+        from pulse import Pulse
+        observer = Pulse(old_st.get("pulse"), src["competitors"], now)
+    except Exception:
+        ERR.append("pulse: initialization failed")
     tr, ok = [], 0
     if TOKS:
-        tr, ok = competitor_trends(src, now)
+        tr, ok = competitor_trends(src, now, observer)
     else:
         ERR.append("нет секретов GRAPH_TOKENS/IG_TOKENS")
     nw = news(src, now)
@@ -334,12 +361,23 @@ def main():
     st = {"at": now.isoformat(timespec="minutes"), "competitors_seen": ok, "competitors": len(src["competitors"]),
           "graph_calls": CALLS[0], "usage_pct": USAGE[0], "app_usage": APP[0], "buc_usage": BUC, "senders": len(SND), "trends": sum(x["kind"] == "trend" for x in res),
           "news": sum(x["kind"] == "news" for x in res), "new": len(ids - set(prev)), "errors": ERR[:25]}
-    old_st = json.loads(STATUS.read_text(encoding="utf-8")) if STATUS.exists() else {}
     if changed:
         OUT.write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
-    if changed or sorted(old_st.get("errors") or []) != sorted(st["errors"]) or not old_st:
-        STATUS.write_text(json.dumps(st, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(json.dumps({k: v for k, v in st.items() if k != "errors"}, ensure_ascii=False), "| ошибок", len(ERR), "| изменено" if changed else "| без изменений")
+    if observer is not None:
+        try:
+            st["pulse"] = observer.report()
+        except Exception:
+            ERR.append("pulse: summary failed")
+            st["errors"] = ERR[:25]
+    if "pulse" not in st:
+        st["pulse_stale"] = True
+        if "pulse" in old_st:
+            st["pulse"] = old_st["pulse"]
+    # Save the sample clock even when the legacy shortlist did not change.
+    temp = STATUS.with_suffix(".tmp")
+    temp.write_text(json.dumps(st, ensure_ascii=False, separators=(",",":")), encoding="utf-8")
+    temp.replace(STATUS)
+    print(json.dumps({k: v for k, v in st.items() if k not in ("errors","pulse")}, ensure_ascii=False), "| ошибок", len(ERR), "| изменено" if changed else "| без изменений")
     for e in ERR[:10]:
         print("  ", e)
 
