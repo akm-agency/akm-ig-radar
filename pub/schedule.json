@@ -11202,12 +11202,17 @@
   "account": "americanfootballfights",
   "ig_id": "17841473395733989",
   "slot_msk": "2026-12-21 05:50",
-  "status": "scheduled",
+  "status": "published",
   "caption": "The sideline gave it a ten. The offense got another down to think about it.",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/124b71fe9b7e8a10c32d3910ced40e7c839009e2/m/akm320-r1/19-03_v0069_2/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/124b71fe9b7e8a10c32d3910ced40e7c839009e2/m/akm320-r1/19-03_v0069_2/02.jpg"
-  ]
+  ],
+  "creation_id": "17931623376446525",
+  "media_id": "17996333366862314",
+  "permalink": "https://www.instagram.com/p/DhMcoSaDY0L/",
+  "by": "cloud",
+  "published_at": "2026-12-21T05:51:55+03:00"
  },
  {
   "key": "a8-foodservic-r320-04-05-v0071-1-f1b9ac6",
@@ -12820,7 +12825,7 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/4713b1de8f9aec57def01c24de67a1b566444dc0/m/akm400-201226-r1/akm400-08-10-v0075/02.jpg"
   ],
   "status": "scheduled",
-  "note": "облако: последний пост 48 мин назад — жду"
+  "note": "облако: последний пост 51 мин назад — жду"
  },
  {
   "key": "a8-cookskillc-akm400-04-03-v0078-c86b6a4",
