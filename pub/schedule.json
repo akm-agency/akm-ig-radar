@@ -13650,8 +13650,13 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/dd04e622f149d12db3fab8e3d22c9e27a5ce8924/m/n22-76fcd6ccfd/n22-n3/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/dd04e622f149d12db3fab8e3d22c9e27a5ce8924/m/n22-76fcd6ccfd/n22-n3/02.jpg"
   ],
-  "status": "scheduled",
-  "approved": true
+  "status": "published",
+  "approved": true,
+  "creation_id": "18205475983388883",
+  "media_id": "18123918589995978",
+  "permalink": "https://www.instagram.com/p/DhOq4syjaSf/",
+  "by": "cloud",
+  "published_at": "2026-12-22T02:35:00+03:00"
  },
  {
   "key": "a8-rocksfalls-n22-a2-4f5345b",
@@ -13663,8 +13668,13 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/dd04e622f149d12db3fab8e3d22c9e27a5ce8924/m/n22-76fcd6ccfd/n22-a2/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/dd04e622f149d12db3fab8e3d22c9e27a5ce8924/m/n22-76fcd6ccfd/n22-a2/02.jpg"
   ],
-  "status": "scheduled",
-  "approved": true
+  "status": "published",
+  "approved": true,
+  "creation_id": "17957547831344963",
+  "media_id": "17877156744641803",
+  "permalink": "https://www.instagram.com/p/DhOq8BNDbgv/",
+  "by": "cloud",
+  "published_at": "2026-12-22T02:35:29+03:00"
  },
  {
   "key": "a8-cookskillc-n22-g1-17cebb0",
@@ -13676,8 +13686,13 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/dd04e622f149d12db3fab8e3d22c9e27a5ce8924/m/n22-76fcd6ccfd/n22-g1/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/dd04e622f149d12db3fab8e3d22c9e27a5ce8924/m/n22-76fcd6ccfd/n22-g1/02.jpg"
   ],
-  "status": "scheduled",
-  "approved": true
+  "status": "published",
+  "approved": true,
+  "creation_id": "17922155463514493",
+  "media_id": "17926466646524790",
+  "permalink": "https://www.instagram.com/p/DhOq_U4jduY/",
+  "by": "cloud",
+  "published_at": "2026-12-22T02:35:55+03:00"
  },
  {
   "key": "a8-foodservic-n22-e1-9c6d177",
