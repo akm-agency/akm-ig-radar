@@ -83,12 +83,57 @@ ADJACENT = {
 NO_RELATIONS = set(ON) - {"privatehoroscope"} - GENERAL
 
 
-def classify(acc, cover, caption=""):
+# Editorial experiment. Existing untagged posts and other channels keep v0064.
+INK_ACCOUNTS = frozenset({"coverededit", "basketballmomentsus", "foodservicecrash"})
+INK_TOPICS = ("general", "adjacent", "general", "on", "general",
+              "adjacent", "general", "on", "adjacent", "general")
+
+
+def ink_plan(account, number):
+    """One-based per-account editorial sequence. Each 10 has 5/3/2 and 3 cameos."""
+    if account not in INK_ACCOUNTS or type(number) is not int or number < 1:
+        raise ValueError("invalid pilot account or sequence")
+    pos = (number - 1) % 10
+    return {"topic": INK_TOPICS[pos], "mascot": pos in (0, 3, 7), "daily": 4, "night": 3}
+
+
+def ink_check(row):
+    """Only opt-in, reviewed rows. A topical exception is not approval."""
+    if row.get("account") not in INK_ACCOUNTS:
+        return "ink-v1: account outside pilot"
+    if row.get("approved") is not True:
+        return "ink-v1: editorial approval missing"
+    if not str(row.get("cover") or "").strip() or not row.get("caption"):
+        return "ink-v1: missing cover or caption"
+    if row.get("topic") not in INK_TOPICS:
+        return "ink-v1: missing editorial topic"
+    try:
+        plan = ink_plan(row["account"], row.get("ink_index"))
+    except ValueError:
+        return "ink-v1: missing ordinal"
+    if row["topic"] != plan["topic"]:
+        return "ink-v1: topic differs from rotation"
+    prefix = {"coverededit": "CE", "basketballmomentsus": "BM", "foodservicecrash": "FS"}[row["account"]]
+    if plan["mascot"] or row.get("mascot"):
+        if not re.fullmatch(prefix + r"(?:0[1-9]|[12][0-9]|3[0-6])", str(row.get("mascot"))):
+            return "ink-v1: invalid mascot"
+    if STEREO.search(row["cover"] + " " + row["caption"]):
+        return "ink-v1: stereotype"
+    return None
+
+
+def classify(acc, cover, caption="", *, experiment=None, topic=None):
     """("on"|"adjacent"|"off"|"ban", причина)."""
     cover = cover or ""
     text = f"{cover}\n{(caption or '')[:600]}"
     if STEREO.search(cover) or STEREO.search((caption or "")[:300]):
         return "ban", "стереотип о поле/расе (ТЗ п. 6)"
+    if experiment == "ink-v1" and acc in INK_ACCOUNTS:
+        if STEREO.search(caption or ""):
+            return "ban", "стереотип"
+        if topic in INK_TOPICS:
+            return topic, "ink-v1: editorial"
+        return "off", "ink-v1: classify manually"
     if acc == "womandrivings" and SHE.search(cover):
         return "ban", "женщина за рулём на обложке — стереотип о поле (ТЗ п. 6)"
     if acc in NO_RELATIONS and (RELATIONS.search(cover) or PSYCH.search(cover)):
@@ -107,8 +152,15 @@ def classify(acc, cover, caption=""):
     return "off", "не по теме страницы"
 
 
-def share_ok(acc, recent_classes, new_class):
+def share_ok(acc, recent_classes, new_class, *, experiment=None):
     """Нишевая страница: среди последних WINDOW постов (включая новый) не больше 1 не «on». Возвращает причину отказа или None."""
+    if experiment == "ink-v1" and acc in INK_ACCOUNTS:
+        if new_class not in INK_TOPICS:
+            return "ink-v1: blocked or unclassified"
+        bucket = list(recent_classes)[-9:] + [new_class]
+        if len(bucket) == 10 and any(bucket.count(t) != INK_TOPICS.count(t) for t in set(INK_TOPICS)):
+            return "ink-v1: plan 5 general, 3 adjacent, 2 on"
+        return None
     if acc in GENERAL or new_class == "on":
         return None
     if new_class in ("ban", "off"):
