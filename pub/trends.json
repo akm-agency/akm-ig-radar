@@ -1,20 +1,107 @@
 [
  {
-  "id": "n-68e2703978",
+  "id": "n-fb77b599f4",
   "kind": "news",
-  "title": "Weekend Box Office: Avengers: Doomsday Scores the Biggest Opening Weekend of All Time",
-  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPM1ZBaWhJQkFma21zZzVEaTFCN3BxYlNObEVXdHdpbXZiRnRXYXprOFVNcE5WVFNvMGJvR1hKeVJqcVVQemxJcUZ0cGc1QWdFc1BvMTBESnlCazFDcWRVaUw2eldWQVZNR25IT2ZJdWszNFJTRWdyd1R6aTFvOG01X0RNeF9sWHZQMWFfMXJndjRnb2c?oc=5",
-  "src_at": "2026-12-20T16:18+00:00",
-  "source": "Entertainment Weekly, Flickering Myth, Forbes, JoBlo",
+  "title": "Christmas Eve full moon? When to see bigger, brighter December supermoon",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbHNWQkpFYzRXTnNjOW5BNjVXRnVMeUlNS0QzSm45Ykg5ZnVMU3I4WkthS2RvX05oMHNKU1g3ZDVFMWNkdHNYYXRyUjBZVlRwMXpEa1ZmWHdrNDlHaVo5bXpRMVl5SkJ6b0Q1ZXpKZU9tUmlWdlg1LVFnNWEyRHdHWnBIVUpIMEtkMGJUaG1OTWRfbzJFelFCVVdLVGUtUHE3RXNIZEd3Y0lETHp6ZUpHWFpxVVpPRnlteEF2N1M0R1R5ZjlESjRkU3ZiekprdTQ?oc=5",
+  "src_at": "2026-12-20T14:07+00:00",
+  "source": "AOL.com, Akron Beacon Journal, The Times of India",
   "accounts": [
-   "spottedhollywood"
+   "privatehoroscope"
   ],
   "fit": {
-   "spottedhollywood": "adjacent"
+   "privatehoroscope": "on"
   },
-  "why": "Google News за сутки: 9 изд. (Entertainment Weekly, Flickering Myth, Forbes)",
-  "score": 9,
-  "seen_at": "2026-12-21T08:20+00:00"
+  "why": "Google News за сутки: 3 изд. (AOL.com, Akron Beacon Journal, The Times of India)",
+  "score": 3.5,
+  "seen_at": "2026-12-21T09:04+00:00"
+ },
+ {
+  "id": "n-f1969db5f4",
+  "kind": "news",
+  "title": "India’s Astrology Apps Passed Dating; Dating Earns 74x More",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNc1VPUHRKam9LYVdJZlVFeU9kejVlZmlha0pVVjRVV1hRUHJTYWp0Ti1XdFgyY25iUEM5dXFLaUwyb0I5aXJENmkyU3AwVEhidTk5OXQxNjlTY3c4R2xJUHVOdmZSZ0VQVWwyckp1TUpfalNLWU51Sk95R0UxOHhwNm1MWXFwdVEzaW9xRmRB?oc=5",
+  "src_at": "2026-12-21T00:00+00:00",
+  "source": "FourWeekMBA, Startup Fortune, explainx.ai",
+  "accounts": [
+   "privatehoroscope"
+  ],
+  "fit": {
+   "privatehoroscope": "on"
+  },
+  "why": "Google News за сутки: 3 изд. (FourWeekMBA, Startup Fortune, explainx.ai)",
+  "score": 3.5,
+  "seen_at": "2026-12-21T09:04+00:00"
+ },
+ {
+  "id": "n-7ce1b16c97",
+  "kind": "news",
+  "title": "Death toll rises to 41 in Myanmar landslide",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOb0pVWnktaGlqNFl6Sk5PSVpfY2FYbkFNR1hTaE1MZ0xKWXNrWFRGT1ZxVml6RjF1RExDR0VLM2hBd1FGZ3RlZXJxc3V6VDhpYVRFQ3dmVnJaS3EzckFMQjRBd01yS01wdzZyNEwtTVRxMWxoTzI4TnRWZjl1Zk5zamlQcDlLcVJLR1E?oc=5",
+  "src_at": "2026-12-20T13:00+00:00",
+  "source": "TRT Afrika, ThePrint, Yeni Safak English",
+  "accounts": [
+   "dangerconstruction",
+   "rocksfalls"
+  ],
+  "fit": {
+   "dangerconstruction": "adjacent",
+   "rocksfalls": "on"
+  },
+  "why": "Google News за сутки: 3 изд. (TRT Afrika, ThePrint, Yeni Safak English)",
+  "score": 3.5,
+  "seen_at": "2026-12-21T09:04+00:00"
+ },
+ {
+  "id": "n-539b3f688b",
+  "kind": "news",
+  "title": "Indonesia seeds clouds hoping to limit floods, landslides",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWDZUeFVnMGhVVThramdFNExxMkJZaHd4djF4aXRrdUpXZUlHSDlJak90WnRhM0JKR3U5bW1iTk90Nk5SaUZGWVJnNW5kUTJJVXJtUmNmOVJQTW1GRnVqcHVBbnJFalhwZGcySWE0V3ZkenI3TWlWMHV1YnpPT1ZiUFg3cGhXX3lWNzlwTWRtNDJWTll4YXc?oc=5",
+  "src_at": "2026-12-21T08:37+00:00",
+  "source": "ASHARQ AL-AWSAT English, CNA",
+  "accounts": [
+   "rocksfalls"
+  ],
+  "fit": {
+   "rocksfalls": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (ASHARQ AL-AWSAT English, CNA)",
+  "score": 2.5,
+  "seen_at": "2026-12-21T09:04+00:00"
+ },
+ {
+  "id": "n-045a9b591a",
+  "kind": "news",
+  "title": "Rimini Maintains Landslide Alert as Heavy Rain Hits San Marino Border",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9wVG1vY1A1RGNwN2JOYk5GTmRRUTI2T1Z4TWt0Y0JDajQzZnJadktFN0lsS1lBX25PaGRmYUVuekl5Q1A5LTRhTjM2NlFrbFRiS0k0MDdlMUstNVo1cFFzc0tvYy02akZQQVowRVNBUQ?oc=5",
+  "src_at": "2026-12-20T13:52+00:00",
+  "source": "BeritaJejaring.co.id, Insider.sm",
+  "accounts": [
+   "rocksfalls"
+  ],
+  "fit": {
+   "rocksfalls": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (BeritaJejaring.co.id, Insider.sm)",
+  "score": 2.5,
+  "seen_at": "2026-12-21T09:04+00:00"
+ },
+ {
+  "id": "n-76a6581a1b",
+  "kind": "news",
+  "title": "Raley’s recalls fruit cocktail over possible lead risk",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQnlraFROa3RNQkgxQTZmbGhBd0V4U1NTd25XYVBkOUFsa0lLbEl3aXB3YjNsSWVWcVNXQW5HYm8wcGNKRE1rcFBfc0RnRjR0RHhwSUxIdEY5TGp2LXZfZ2hqSWNtaDVOZTNZS2ZFSW9nbHZBYkN4RGdsZzltdjN3LWQwY1laVzNsNVBiQWcwdnNhYzhNa3c?oc=5",
+  "src_at": "2026-12-20T18:11+00:00",
+  "source": "Albany Democrat-Herald, Around Prague",
+  "accounts": [
+   "firstandlastdrink"
+  ],
+  "fit": {
+   "firstandlastdrink": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (Albany Democrat-Herald, Around Prague)",
+  "score": 2.5,
+  "seen_at": "2026-12-21T09:04+00:00"
  },
  {
   "id": "n-8d32efe6d8",
@@ -48,6 +135,40 @@
   },
   "why": "Google News за сутки: 4 изд. (Kingstonist News, The Brockvilleist, The Lanarkist)",
   "score": 4.5,
+  "seen_at": "2026-12-21T08:20+00:00"
+ },
+ {
+  "id": "n-3d6657d045",
+  "kind": "news",
+  "title": "Korea University Guro Hospital Reaches 7,000 Robotic Surgeries, Expanding Complex Surgery Scope",
+  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGMl9WMm1faHYwX1cyd2pKc1BDNHI2ZTB6UEVqamQzaEx1VURtTzhLTno4ei03S0VvV3psMlNHUl9kZFJobVU0UlBpbzVXZVlSb25rN1RB?oc=5",
+  "src_at": "2026-12-21T00:53+00:00",
+  "source": "뉴스1, 헬스조선",
+  "accounts": [
+   "anesthesiareactiontopeople"
+  ],
+  "fit": {
+   "anesthesiareactiontopeople": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (뉴스1, 헬스조선)",
+  "score": 2.5,
+  "seen_at": "2026-12-21T08:20+00:00"
+ },
+ {
+  "id": "n-68e2703978",
+  "kind": "news",
+  "title": "Weekend Box Office: Avengers: Doomsday Scores the Biggest Opening Weekend of All Time",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPM1ZBaWhJQkFma21zZzVEaTFCN3BxYlNObEVXdHdpbXZiRnRXYXprOFVNcE5WVFNvMGJvR1hKeVJqcVVQemxJcUZ0cGc1QWdFc1BvMTBESnlCazFDcWRVaUw2eldWQVZNR25IT2ZJdWszNFJTRWdyd1R6aTFvOG01X0RNeF9sWHZQMWFfMXJndjRnb2c?oc=5",
+  "src_at": "2026-12-20T16:18+00:00",
+  "source": "Entertainment Weekly, Flickering Myth, Forbes, JoBlo",
+  "accounts": [
+   "spottedhollywood"
+  ],
+  "fit": {
+   "spottedhollywood": "adjacent"
+  },
+  "why": "Google News за сутки: 9 изд. (Entertainment Weekly, Flickering Myth, Forbes)",
+  "score": 9,
   "seen_at": "2026-12-21T08:20+00:00"
  },
  {
@@ -153,29 +274,12 @@
   "seen_at": "2026-12-21T08:20+00:00"
  },
  {
-  "id": "n-3d6657d045",
-  "kind": "news",
-  "title": "Korea University Guro Hospital Reaches 7,000 Robotic Surgeries, Expanding Complex Surgery Scope",
-  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGMl9WMm1faHYwX1cyd2pKc1BDNHI2ZTB6UEVqamQzaEx1VURtTzhLTno4ei03S0VvV3psMlNHUl9kZFJobVU0UlBpbzVXZVlSb25rN1RB?oc=5",
-  "src_at": "2026-12-21T00:53+00:00",
-  "source": "뉴스1, 헬스조선",
-  "accounts": [
-   "anesthesiareactiontopeople"
-  ],
-  "fit": {
-   "anesthesiareactiontopeople": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (뉴스1, 헬스조선)",
-  "score": 2.5,
-  "seen_at": "2026-12-21T08:20+00:00"
- },
- {
   "id": "n-4fdf661254",
   "kind": "news",
   "title": "Nscale Anthropic Data Centre: Partial Collapse, $45B",
   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMll1R2dpR3ZQenhoelBWTlVSeTNnNWdxUW04MWl3VDRwTlp0SHVaWUluUzl5TmNaR3dXb0psUVg5ekFrVElqUFpQX0JmSnIzNU1JMkRMU0E2VEdyV213ZU41eVk4bm16Vlh1Q3p3elBXX0tfRXZfSzBaUUh5cVc1T2V5Mms1eDA3dWhxbnZyYUZaUQ?oc=5",
   "src_at": "2026-12-21T05:00+00:00",
-  "source": "Financial Times, Reuters, Seeking Alpha, shattered.io",
+  "source": "Financial Times, Reuters, Seeking Alpha, TOKENPOST",
   "accounts": [
    "dangerconstruction"
   ],
@@ -184,40 +288,6 @@
   },
   "why": "Google News за сутки: 5 изд. (Financial Times, Reuters, Seeking Alpha)",
   "score": 5.5,
-  "seen_at": "2026-12-21T06:48+00:00"
- },
- {
-  "id": "n-4953469c02",
-  "kind": "news",
-  "title": "Christmas Eve Supermoon Will Be the Closest Full Moon Since 2018: How to See It",
-  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOd0NvY0hsN1AxQUd4ZnJiOW1xOU43MFpkQ3NXbkQ5ZDRWSmhpWTN3WVV4U1c3N0F1Z3FXWFc0QmxWVXlqOUI4NW1NSjRPM2syZ0VBMERJYjJoSnMwYjZSeThITzA1VzFaTjJOaXoyeEVMS2NVRU1ZQl9OWF9kRXZTUjBKai1qd25DbXFkUTBhMXVDa2h3TTBKa0N3d3NYaGMtOFpwSlVnRVBYd19ZWTRjamxIYTlrMHFJNlE?oc=5",
-  "src_at": "2026-12-20T19:34+00:00",
-  "source": "Around Prague, The Times of India, astig.ph",
-  "accounts": [
-   "privatehoroscope"
-  ],
-  "fit": {
-   "privatehoroscope": "on"
-  },
-  "why": "Google News за сутки: 3 изд. (Around Prague, The Times of India, astig.ph)",
-  "score": 3.5,
-  "seen_at": "2026-12-21T06:48+00:00"
- },
- {
-  "id": "n-b61cc1a72e",
-  "kind": "news",
-  "title": "At Least 19 killed in Ecuador floods, landslides",
-  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZlgyWHdLeEptTm42WE1yalJ2V056eUVadTNkMGowUlJ0ckYyY3dLT3pOZnRzSEZNakNubF9VVnIxdXNQdjVRc1ZpSVFxS1g2Y1ZYQ0l3R0gzRFFHNXpidy1KMjA4azFjRGw1S0VwOVFYOVlTU1BOcDVOY3AwTHdQejBoQm9Pdw?oc=5",
-  "src_at": "2026-12-21T04:00+00:00",
-  "source": "Pajhwok Afghan News, Report.az",
-  "accounts": [
-   "rocksfalls"
-  ],
-  "fit": {
-   "rocksfalls": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (Pajhwok Afghan News, Report.az)",
-  "score": 2.5,
   "seen_at": "2026-12-21T06:48+00:00"
  },
  {
@@ -272,6 +342,40 @@
   "seen_at": "2026-12-21T06:48+00:00"
  },
  {
+  "id": "n-4953469c02",
+  "kind": "news",
+  "title": "Christmas Eve Supermoon Will Be the Closest Full Moon Since 2018: How to See It",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOd0NvY0hsN1AxQUd4ZnJiOW1xOU43MFpkQ3NXbkQ5ZDRWSmhpWTN3WVV4U1c3N0F1Z3FXWFc0QmxWVXlqOUI4NW1NSjRPM2syZ0VBMERJYjJoSnMwYjZSeThITzA1VzFaTjJOaXoyeEVMS2NVRU1ZQl9OWF9kRXZTUjBKai1qd25DbXFkUTBhMXVDa2h3TTBKa0N3d3NYaGMtOFpwSlVnRVBYd19ZWTRjamxIYTlrMHFJNlE?oc=5",
+  "src_at": "2026-12-20T19:34+00:00",
+  "source": "Around Prague, The Times of India, astig.ph",
+  "accounts": [
+   "privatehoroscope"
+  ],
+  "fit": {
+   "privatehoroscope": "on"
+  },
+  "why": "Google News за сутки: 3 изд. (Around Prague, The Times of India, astig.ph)",
+  "score": 3.5,
+  "seen_at": "2026-12-21T06:48+00:00"
+ },
+ {
+  "id": "n-b61cc1a72e",
+  "kind": "news",
+  "title": "At Least 19 killed in Ecuador floods, landslides",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZlgyWHdLeEptTm42WE1yalJ2V056eUVadTNkMGowUlJ0ckYyY3dLT3pOZnRzSEZNakNubF9VVnIxdXNQdjVRc1ZpSVFxS1g2Y1ZYQ0l3R0gzRFFHNXpidy1KMjA4azFjRGw1S0VwOVFYOVlTU1BOcDVOY3AwTHdQejBoQm9Pdw?oc=5",
+  "src_at": "2026-12-21T04:00+00:00",
+  "source": "Pajhwok Afghan News, Report.az",
+  "accounts": [
+   "rocksfalls"
+  ],
+  "fit": {
+   "rocksfalls": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (Pajhwok Afghan News, Report.az)",
+  "score": 2.5,
+  "seen_at": "2026-12-21T06:48+00:00"
+ },
+ {
   "id": "n-fb0d31a078",
   "kind": "news",
   "title": "Global Box Office: 'Avengers: Doomsday' Assembles Second-Biggest Global Debut Ever With $975 Million",
@@ -301,8 +405,8 @@
   "fit": {
    "basketballmomentsus": "on"
   },
-  "why": "@bleacherreport: комментарии в час ×4.2 к норме страницы за 5 ч (73541 лайков, 1218 комм.; медиана 57370), reels",
-  "score": 4.2,
+  "why": "@bleacherreport: комментарии в час ×4.0 к норме страницы за 5 ч (76069 лайков, 1227 комм.; медиана 57419), reels",
+  "score": 4.0,
   "seen_at": "2026-12-21T05:16+00:00"
  },
  {
@@ -527,20 +631,20 @@
   "seen_at": "2026-12-21T05:16+00:00"
  },
  {
-  "id": "n-53416de873",
+  "id": "n-a07c8773c5",
   "kind": "news",
-  "title": "Broncos QB Bo Nix sets new NFL record with stunning comeback win vs. Raiders",
-  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdnd3S05yWTQzNzVsWkpFRy1pWEswREFRc000RkhYazdrckdXdHFuMWEtcXl0WnRYcTFQWVJoZzRYVFdZcDhFV3p1YnVnMGI1VXhxWHRBM050Y0JaTlAzanNjUEQzTFlRZE5kdVIzUkVYOHVZZ0JCWlM3MWwyLVdJMQ?oc=5",
-  "src_at": "2026-12-21T00:36+00:00",
-  "source": "Broncos Wire, Denver Gazette, Yahoo Sports",
+  "title": "2027 NFL Draft Order: Dolphins hold No. 1 pick after latest loss, Chargers jump Titans for No. 2",
+  "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPT0dQN3A2UDhUMThRbDJRRVk1LWx4bWhNV1ZoVlJHeWFudldjTDB6RWZKY2E1ZFhhRVdOSFZVdjZEN1VhR0Vxb3NOMGtPcExFUXZpMWVReFR2TVczVzlLMDJTeXVrTTd3NGpoaFFQQnpXOTg0OGJJM19VbExtRGJtcVVGcmhTb0RvZ3FKM2lkQWpJM1BOZ25hbUtkcVQycjY1M2Y3QTUyMFNhaXNWdk9ZV1JXNUM4WWt6WVVIUGZMNzVpWnA3YkpFTXc1U3ltV2ctamMwLUJkSVFqS2IxSlQzNjZIZF84SFdrellyLVd0UQ?oc=5",
+  "src_at": "2026-12-21T01:01+00:00",
+  "source": "CBS Sports, Yahoo Sports",
   "accounts": [
    "americanfootballfights"
   ],
   "fit": {
    "americanfootballfights": "on"
   },
-  "why": "Google News за сутки: 3 изд. (Broncos Wire, Denver Gazette, Yahoo Sports)",
-  "score": 3.5,
+  "why": "Google News за сутки: 2 изд. (CBS Sports, Yahoo Sports)",
+  "score": 2.5,
   "seen_at": "2026-12-21T03:44+00:00"
  },
  {
@@ -580,19 +684,19 @@
   "seen_at": "2026-12-21T03:44+00:00"
  },
  {
-  "id": "n-a07c8773c5",
+  "id": "n-53416de873",
   "kind": "news",
-  "title": "2027 NFL Draft Order: Dolphins hold No. 1 pick after latest loss, Chargers jump Titans for No. 2",
-  "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPT0dQN3A2UDhUMThRbDJRRVk1LWx4bWhNV1ZoVlJHeWFudldjTDB6RWZKY2E1ZFhhRVdOSFZVdjZEN1VhR0Vxb3NOMGtPcExFUXZpMWVReFR2TVczVzlLMDJTeXVrTTd3NGpoaFFQQnpXOTg0OGJJM19VbExtRGJtcVVGcmhTb0RvZ3FKM2lkQWpJM1BOZ25hbUtkcVQycjY1M2Y3QTUyMFNhaXNWdk9ZV1JXNUM4WWt6WVVIUGZMNzVpWnA3YkpFTXc1U3ltV2ctamMwLUJkSVFqS2IxSlQzNjZIZF84SFdrellyLVd0UQ?oc=5",
-  "src_at": "2026-12-21T00:27+00:00",
-  "source": "CBS Sports, The Tennessean, Yahoo Sports",
+  "title": "Broncos QB Bo Nix sets new NFL record with stunning comeback win vs. Raiders",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdnd3S05yWTQzNzVsWkpFRy1pWEswREFRc000RkhYazdrckdXdHFuMWEtcXl0WnRYcTFQWVJoZzRYVFdZcDhFV3p1YnVnMGI1VXhxWHRBM050Y0JaTlAzanNjUEQzTFlRZE5kdVIzUkVYOHVZZ0JCWlM3MWwyLVdJMQ?oc=5",
+  "src_at": "2026-12-21T00:36+00:00",
+  "source": "Broncos Wire, Denver Gazette, Yahoo Sports",
   "accounts": [
    "americanfootballfights"
   ],
   "fit": {
    "americanfootballfights": "on"
   },
-  "why": "Google News за сутки: 3 изд. (CBS Sports, The Tennessean, Yahoo Sports)",
+  "why": "Google News за сутки: 3 изд. (Broncos Wire, Denver Gazette, Yahoo Sports)",
   "score": 3.5,
   "seen_at": "2026-12-21T03:44+00:00"
  },
@@ -648,25 +752,6 @@
   "seen_at": "2026-12-21T03:44+00:00"
  },
  {
-  "id": "t-17918506539558663",
-  "kind": "trend",
-  "title": "Following Dallas’ loss to the Rams, they have been eliminated from playoff contention. This marks the third-straight season the Cowboys will",
-  "url": "https://www.instagram.com/p/DhMLN-IGNsl/",
-  "src_at": "2026-12-21T00:19+00:00",
-  "source": "@espn",
-  "accounts": [
-   "americanfootballfights",
-   "basketballmomentsus"
-  ],
-  "fit": {
-   "americanfootballfights": "on",
-   "basketballmomentsus": "on"
-  },
-  "why": "@espn: комментарии в час ×6.3 к норме страницы за 8 ч (184844 лайков, 3681 комм.; медиана 85946), feed",
-  "score": 6.3,
-  "seen_at": "2026-12-21T02:59+00:00"
- },
- {
   "id": "t-18208820764386779",
   "kind": "trend",
   "title": "Shedeur Sanders finished with 208 YDS and 2 INTs in the Browns loss to the Giants (Via shilosanders) #nfl #football #deionsanders #colorado",
@@ -679,8 +764,8 @@
   "fit": {
    "americanfootballfights": "on"
   },
-  "why": "@bleacherreport: комментарии в час ×4.0 к норме страницы за 10 ч (111784 лайков, 1660 комм.; медиана 57370), reels",
-  "score": 4.0,
+  "why": "@bleacherreport: комментарии в час ×3.9 к норме страницы за 10 ч (113065 лайков, 1668 комм.; медиана 57419), reels",
+  "score": 3.9,
   "seen_at": "2026-12-21T02:59+00:00"
  },
  {
@@ -696,8 +781,8 @@
   "fit": {
    "basketballmomentsus": "on"
   },
-  "why": "@bleacherreport: лайки в час ×4.0 к норме страницы за 17 ч (191065 лайков, 1205 комм.; медиана 57370), reels",
-  "score": 4.0,
+  "why": "@bleacherreport: лайки в час ×3.9 к норме страницы за 17 ч (192501 лайков, 1206 комм.; медиана 57419), reels",
+  "score": 3.9,
   "seen_at": "2026-12-21T02:59+00:00"
  },
  {
@@ -718,6 +803,23 @@
   "seen_at": "2026-12-21T02:59+00:00"
  },
  {
+  "id": "n-dd8cb9e19b",
+  "kind": "news",
+  "title": "Avengers: Doomsday scores the second biggest global box office opening of all time",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNT1NldlpUUDViSW1RZWdCeEVRMnZTWFdkR1BXMTZCUUdvM3ZzWnNfNXRiWTBWZXdaXzZEd2thQVF5RGxySnBZM21xRlE0b3hmVlZLMGFWamdGaEdMM0pqQkxac1hxUEExVllfMU1pdEhtUTR6VEFlZHM2U2phZXA0S1l6a0prRXNjSGhDV1I0QzE2a21lQTZmaUI4WlNNaExrUGdxbEVpTG5oLTJXMU1vbUQtYw?oc=5",
+  "src_at": "2026-12-20T17:31+00:00",
+  "source": "Flickering Myth, The Walt Disney Company, Variety Australia",
+  "accounts": [
+   "spottedhollywood"
+  ],
+  "fit": {
+   "spottedhollywood": "adjacent"
+  },
+  "why": "Google News за сутки: 3 изд. (Flickering Myth, The Walt Disney Company, Variety Australia)",
+  "score": 3,
+  "seen_at": "2026-12-21T02:59+00:00"
+ },
+ {
   "id": "n-195eaa05a8",
   "kind": "news",
   "title": "Madison County principal takes holiday to new heights in viral video | Dec. 20, 2026 | News 19 at 5:30 p.m. - Weekend",
@@ -731,23 +833,6 @@
    "coverededit": "on"
   },
   "why": "Google News за сутки: 2 изд. (WHNT.com, Yahoo)",
-  "score": 2.5,
-  "seen_at": "2026-12-21T02:59+00:00"
- },
- {
-  "id": "n-a0305fd85e",
-  "kind": "news",
-  "title": "Raley’s Fruit Cocktail Recall: One Lot of Canned Fruit Pulled for Lead",
-  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX0FPVkliUDE3bjRHVlp2NkxnZTFWM0F2ancySEZtUXVfVGN1QlZ2bm43UmR2VER2TUVzTHlaSTd3aDNwV0ttaHQ3QnV4enk2a1YwWUFSZHZudzg3TTdERkEydHVXRWR6bzUyT0pxdDlROVFkSGNMamwxX3B1TzQ1VHZZWEVfZzQ2U1BqRzF4eXFhSW50NTFJbFljTWxrUmU2dkk0V3BR?oc=5",
-  "src_at": "2026-12-20T14:11+00:00",
-  "source": "Albany Democrat-Herald, Around Prague",
-  "accounts": [
-   "firstandlastdrink"
-  ],
-  "fit": {
-   "firstandlastdrink": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (Albany Democrat-Herald, Around Prague)",
   "score": 2.5,
   "seen_at": "2026-12-21T02:59+00:00"
  },
@@ -769,6 +854,42 @@
   "seen_at": "2026-12-21T02:59+00:00"
  },
  {
+  "id": "t-17918506539558663",
+  "kind": "trend",
+  "title": "Following Dallas’ loss to the Rams, they have been eliminated from playoff contention. This marks the third-straight season the Cowboys will",
+  "url": "https://www.instagram.com/p/DhMLN-IGNsl/",
+  "src_at": "2026-12-21T00:19+00:00",
+  "source": "@espn",
+  "accounts": [
+   "americanfootballfights",
+   "basketballmomentsus"
+  ],
+  "fit": {
+   "americanfootballfights": "on",
+   "basketballmomentsus": "on"
+  },
+  "why": "@espn: комментарии в час ×6.3 к норме страницы за 8 ч (184844 лайков, 3681 комм.; медиана 85946), feed",
+  "score": 6.3,
+  "seen_at": "2026-12-21T02:59+00:00"
+ },
+ {
+  "id": "n-a0305fd85e",
+  "kind": "news",
+  "title": "Raley’s Fruit Cocktail Recall: One Lot of Canned Fruit Pulled for Lead",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX0FPVkliUDE3bjRHVlp2NkxnZTFWM0F2ancySEZtUXVfVGN1QlZ2bm43UmR2VER2TUVzTHlaSTd3aDNwV0ttaHQ3QnV4enk2a1YwWUFSZHZudzg3TTdERkEydHVXRWR6bzUyT0pxdDlROVFkSGNMamwxX3B1TzQ1VHZZWEVfZzQ2U1BqRzF4eXFhSW50NTFJbFljTWxrUmU2dkk0V3BR?oc=5",
+  "src_at": "2026-12-20T14:11+00:00",
+  "source": "Albany Democrat-Herald, Around Prague",
+  "accounts": [
+   "firstandlastdrink"
+  ],
+  "fit": {
+   "firstandlastdrink": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (Albany Democrat-Herald, Around Prague)",
+  "score": 2.5,
+  "seen_at": "2026-12-21T02:59+00:00"
+ },
+ {
   "id": "n-699525699d",
   "kind": "news",
   "title": "Avengers: Doomsday and Dune: Part Three Open to $1.16 Billion Worldwide as Domestic Box Office Breaks Records",
@@ -782,23 +903,6 @@
    "spottedhollywood": "adjacent"
   },
   "why": "Google News за сутки: 4 изд. (Boxoffice Pro, People.com, TODAY.com)",
-  "score": 4,
-  "seen_at": "2026-12-21T02:59+00:00"
- },
- {
-  "id": "n-dd8cb9e19b",
-  "kind": "news",
-  "title": "Avengers: Doomsday scores the second biggest global box office opening of all time",
-  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNT1NldlpUUDViSW1RZWdCeEVRMnZTWFdkR1BXMTZCUUdvM3ZzWnNfNXRiWTBWZXdaXzZEd2thQVF5RGxySnBZM21xRlE0b3hmVlZLMGFWamdGaEdMM0pqQkxac1hxUEExVllfMU1pdEhtUTR6VEFlZHM2U2phZXA0S1l6a0prRXNjSGhDV1I0QzE2a21lQTZmaUI4WlNNaExrUGdxbEVpTG5oLTJXMU1vbUQtYw?oc=5",
-  "src_at": "2026-12-20T17:31+00:00",
-  "source": "Flickering Myth, The Spokesman-Review, The Walt Disney Company, Variety Australia",
-  "accounts": [
-   "spottedhollywood"
-  ],
-  "fit": {
-   "spottedhollywood": "adjacent"
-  },
-  "why": "Google News за сутки: 4 изд. (Flickering Myth, The Spokesman-Review, The Walt Disney Company)",
   "score": 4,
   "seen_at": "2026-12-21T02:59+00:00"
  },
@@ -893,15 +997,15 @@
   "title": "‘Avengers: Doomsday’ shatters all-time opening weekend record in the U.S. with $365 million jubilee",
   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWHBGU3JoRTZ2SjMwUDZ4ZmNNWWl2OWpPaEllaUMyLVhZeUFaU0JnaFBTb3RHdkpSTUFEZThDR1dkWm9oR1BqRkM1LW1BZTBKbmY4dktsSkd0d21KRGQzc01TVGxHLU9fczN3cUJpOWUtOThHR1JLdW1ITzJ0WHFiT3psODJGQmdCVnVEeg?oc=5",
   "src_at": "2026-12-20T16:18+00:00",
-  "source": "Disney Tourist Blog, Entertainment Weekly, Forbes, JoBlo",
+  "source": "Entertainment Weekly, Forbes, JoBlo, TheWrap",
   "accounts": [
    "spottedhollywood"
   ],
   "fit": {
    "spottedhollywood": "adjacent"
   },
-  "why": "Google News за сутки: 6 изд. (Disney Tourist Blog, Entertainment Weekly, Forbes)",
-  "score": 6,
+  "why": "Google News за сутки: 5 изд. (Entertainment Weekly, Forbes, JoBlo)",
+  "score": 5,
   "seen_at": "2026-12-21T01:27+00:00"
  },
  {
@@ -990,6 +1094,23 @@
   "seen_at": "2026-12-21T01:27+00:00"
  },
  {
+  "id": "n-bf42d9816e",
+  "kind": "news",
+  "title": "Mike McCarthy, Steelers Extend NFL-Record Streak for Non-Losing Seasons After Tie vs. Ravens",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaC1icksxRUhveWxoUlRnTTFqMUpKQzdyNDI2TkxodUVTUTVRdndLbXBsTEFZOWVTSGVLX3NUc0pWeVRXTmY1T3NaWkpMNjVWRkpyTk5QNjZYSGFObWwxNTZfLWs4NkN4NlJZbThQaktFcFJFU1o1TEI5Q3RFQnV5MTlEOVJDTEVxZlVXMTlqU1p3dmJmaHE1Y0FHS3pFUWVfQjJmS1NsZjU3ZXFGeVczLVFNakk5TldmWG5vWXdpQmFETHhDNmNuZHVobw?oc=5",
+  "src_at": "2026-12-20T21:52+00:00",
+  "source": "Bleacher Report, NFL.com",
+  "accounts": [
+   "americanfootballfights"
+  ],
+  "fit": {
+   "americanfootballfights": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (Bleacher Report, NFL.com)",
+  "score": 2.5,
+  "seen_at": "2026-12-20T23:55+00:00"
+ },
+ {
   "id": "t-18020452904988653",
   "kind": "trend",
   "title": "Think lions and tigers are the ultimate heavy-hitting hunters? Think again. While the big cats usually hunt prey around five times their own",
@@ -1021,23 +1142,6 @@
   },
   "why": "@meme.ig: комментарии в час ×8.9 к норме страницы за 10 ч (24945 лайков, 389 комм.; медиана 15534), feed",
   "score": 8.9,
-  "seen_at": "2026-12-20T23:55+00:00"
- },
- {
-  "id": "n-bf42d9816e",
-  "kind": "news",
-  "title": "Mike McCarthy, Steelers Extend NFL-Record Streak for Non-Losing Seasons After Tie vs. Ravens",
-  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaC1icksxRUhveWxoUlRnTTFqMUpKQzdyNDI2TkxodUVTUTVRdndLbXBsTEFZOWVTSGVLX3NUc0pWeVRXTmY1T3NaWkpMNjVWRkpyTk5QNjZYSGFObWwxNTZfLWs4NkN4NlJZbThQaktFcFJFU1o1TEI5Q3RFQnV5MTlEOVJDTEVxZlVXMTlqU1p3dmJmaHE1Y0FHS3pFUWVfQjJmS1NsZjU3ZXFGeVczLVFNakk5TldmWG5vWXdpQmFETHhDNmNuZHVobw?oc=5",
-  "src_at": "2026-12-20T21:52+00:00",
-  "source": "Bleacher Report, NFL.com",
-  "accounts": [
-   "americanfootballfights"
-  ],
-  "fit": {
-   "americanfootballfights": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (Bleacher Report, NFL.com)",
-  "score": 2.5,
   "seen_at": "2026-12-20T23:55+00:00"
  },
  {
@@ -1165,15 +1269,15 @@
   "title": "Saints’ Kellen Moore Sets Potentially Unbreakable NFL Record",
   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeGx3VDhtZC1WU2dRaEN5MjF2LVFsQkN1a2lLT3I0NTdIdnQtdGJyQTFSNTBTcVNwYkJ6NDJlLWZCLTFEQXRLT1lUNU9adkdrYmlVeWoweXZoV2Q0cGE3NEJKM00yVUJUWTZHTWtkc2ZSWU93TFV2R2MzZFVHUHB4N0JtVHFNTGppSWc2cXFtRVE2NTA?oc=5",
   "src_at": "2026-12-20T19:01+00:00",
-  "source": "NOLA.com, SRN News, The Daily News | Texas' Oldest Newspaper, Yahoo Sports",
+  "source": "NOLA.com, SRN News, Yahoo Sports",
   "accounts": [
    "americanfootballfights"
   ],
   "fit": {
    "americanfootballfights": "on"
   },
-  "why": "Google News за сутки: 4 изд. (NOLA.com, SRN News, The Daily News | Texas' Oldest Newspaper)",
-  "score": 4.5,
+  "why": "Google News за сутки: 3 изд. (NOLA.com, SRN News, Yahoo Sports)",
+  "score": 3.5,
   "seen_at": "2026-12-20T22:23+00:00"
  },
  {
@@ -1228,23 +1332,6 @@
   "seen_at": "2026-12-20T22:23+00:00"
  },
  {
-  "id": "n-f08a4d1631",
-  "kind": "news",
-  "title": "Death toll from DRC building collapse rises to 28",
-  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9icHFSbVozYWtPSGRqLWZNeEN6bzNscFN2bThrLTJGRm9YZVRZa1JhM180Sm1PVU9mbVpRMkN4X3BCeUZsR1hLRGRVcHpWejVnenV2Mkd0bzZVTXcwbU96LVNqS28?oc=5",
-  "src_at": "2026-12-20T09:38+00:00",
-  "source": "Anadolu Ajansı, Latest news from Azerbaijan, TRT Afrika",
-  "accounts": [
-   "dangerconstruction"
-  ],
-  "fit": {
-   "dangerconstruction": "on"
-  },
-  "why": "Google News за сутки: 3 изд. (Anadolu Ajansı, Latest news from Azerbaijan, TRT Afrika)",
-  "score": 3.5,
-  "seen_at": "2026-12-20T21:39+00:00"
- },
- {
   "id": "n-4713bd0776",
   "kind": "news",
   "title": "Biggest, brightest full moon of 2026 happens this week",
@@ -1293,6 +1380,23 @@
   },
   "why": "Google News за сутки: 2 изд. (Far Out Magazine, Flickering Myth)",
   "score": 2.5,
+  "seen_at": "2026-12-20T21:39+00:00"
+ },
+ {
+  "id": "n-f08a4d1631",
+  "kind": "news",
+  "title": "Death toll from DRC building collapse rises to 28",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9icHFSbVozYWtPSGRqLWZNeEN6bzNscFN2bThrLTJGRm9YZVRZa1JhM180Sm1PVU9mbVpRMkN4X3BCeUZsR1hLRGRVcHpWejVnenV2Mkd0bzZVTXcwbU96LVNqS28?oc=5",
+  "src_at": "2026-12-20T09:38+00:00",
+  "source": "Anadolu Ajansı, Latest news from Azerbaijan, TRT Afrika",
+  "accounts": [
+   "dangerconstruction"
+  ],
+  "fit": {
+   "dangerconstruction": "on"
+  },
+  "why": "Google News за сутки: 3 изд. (Anadolu Ajansı, Latest news from Azerbaijan, TRT Afrika)",
+  "score": 3.5,
   "seen_at": "2026-12-20T21:39+00:00"
  },
  {
@@ -1521,7 +1625,7 @@
   "kind": "news",
   "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 15",
   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPV1RkLThBVS02S3pZRll1T1p1V3RxVmV1RDFJN29WVzBSQ3o0VU1Bai1sZ01EeGptZXA0WkhXdUcxaVc0WTRWZXpqS1pHOEZkZVNOR1ljRXlWc0NmSC05TVNwTmliNVJQbEFocDYwOEZqdDFiNTNjODZEYktZTUxnRHJCTVdYMnJlMmwtM2daR3VVb1RFRnJXWXVzQzVfTkdERkZ4QTBSdHhqTGs2OHB1QmQyT3BaSXg5SmJ1bFh5b0RMQUVPS2Jwb2JndkM5R2g4bzBwX2pLSWhpMnZaTU9TSU93?oc=5",
-  "src_at": "2026-12-21T01:24+00:00",
+  "src_at": "2026-12-21T01:28+00:00",
   "source": "Bleacher Report, NBC Sports",
   "accounts": [
    "americanfootballfights"
@@ -1735,8 +1839,8 @@
   "fit": {
    "basketballmomentsus": "on"
   },
-  "why": "@bleacherreport: комментарии в час ×9.8 к норме страницы за 16 ч (247396 лайков, 5143 комм.; медиана 57370), reels",
-  "score": 9.8,
+  "why": "@bleacherreport: комментарии в час ×9.6 к норме страницы за 16 ч (249379 лайков, 5177 комм.; медиана 57419), reels",
+  "score": 9.6,
   "seen_at": "2026-12-20T18:35+00:00"
  },
  {
@@ -2344,15 +2448,15 @@
   "kind": "news",
   "title": "28 killed in collapse of five-storey building in eastern Congo",
   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaFQyMDFMLXI2MFlZQ3hvbFNicFRweVZxdGFsNUs5Rnl1enNSUjZmMllFOThidTZMazdUdmQtak8zcE1EWVZFczJoSzUwRWxRN2FfbFZlUzRnbk54ZWRMN0UtY3lmbUdvclhlTEZjSEw2d1ZjNXNEd192Y0Y4OUdaRVJncU1NdkU0UThr?oc=5",
-  "src_at": "2026-12-20T12:30+00:00",
-  "source": "Johannesburg Sunday World, Latest news from Azerbaijan",
+  "src_at": "2026-12-20T09:30+00:00",
+  "source": "Latest news from Azerbaijan, US Muslims",
   "accounts": [
    "dangerconstruction"
   ],
   "fit": {
    "dangerconstruction": "on"
   },
-  "why": "Google News за сутки: 2 изд. (Johannesburg Sunday World, Latest news from Azerbaijan)",
+  "why": "Google News за сутки: 2 изд. (Latest news from Azerbaijan, US Muslims)",
   "score": 2.5,
   "seen_at": "2026-12-20T13:15+00:00"
  },
@@ -3139,6 +3243,23 @@
   "seen_at": "2026-12-20T06:23+00:00"
  },
  {
+  "id": "n-7f4556cf9f",
+  "kind": "news",
+  "title": "NBA strips Bucks of 2 picks, voids part of Gary Trent Jr. deal for salary-cap circumvention - The Athletic",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSzF3b25XaWx4VGVQejczUGdRMjd4VmtvS0E0QWk2aUdBenI1RXdCcGh6YmJVTkJjeHpKMzRPdTl4aEl5YThSOVhNTnVPTDVBOGExdFptckQxemNDTUlZTUJLeS15azlYcGZtU3hCdzF4RjVTWkdYQzI1aUxfcUxUSnd2SlJPYkFqQjJUaVprUWt2b3oy?oc=5",
+  "src_at": "2026-12-20T11:39+00:00",
+  "source": "Inquisitr, The New York Times",
+  "accounts": [
+   "basketballmomentsus"
+  ],
+  "fit": {
+   "basketballmomentsus": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (Inquisitr, The New York Times)",
+  "score": 2.5,
+  "seen_at": "2026-12-20T05:39+00:00"
+ },
+ {
   "id": "t-17922195828542234",
   "kind": "trend",
   "title": "Cooper Flagg was all smiles as fans chanted “We Want Coop” after his 48 point night 🤣 #nba #basketball #dallas #sports",
@@ -3305,23 +3426,6 @@
    "spottedhollywood": "on"
   },
   "why": "Google News за сутки: 2 изд. (DNA India, The Times of India)",
-  "score": 2.5,
-  "seen_at": "2026-12-20T05:39+00:00"
- },
- {
-  "id": "n-7f4556cf9f",
-  "kind": "news",
-  "title": "NBA strips Bucks of 2 picks, voids part of Gary Trent Jr. deal for salary cap circumvention - The Athletic",
-  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSzF3b25XaWx4VGVQejczUGdRMjd4VmtvS0E0QWk2aUdBenI1RXdCcGh6YmJVTkJjeHpKMzRPdTl4aEl5YThSOVhNTnVPTDVBOGExdFptckQxemNDTUlZTUJLeS15azlYcGZtU3hCdzF4RjVTWkdYQzI1aUxfcUxUSnd2SlJPYkFqQjJUaVprUWt2b3oy?oc=5",
-  "src_at": "2026-12-20T03:32+00:00",
-  "source": "Bleacher Report, The New York Times",
-  "accounts": [
-   "basketballmomentsus"
-  ],
-  "fit": {
-   "basketballmomentsus": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (Bleacher Report, The New York Times)",
   "score": 2.5,
   "seen_at": "2026-12-20T05:39+00:00"
  },
