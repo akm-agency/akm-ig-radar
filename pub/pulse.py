@@ -19,6 +19,13 @@ FORMATS = {"IMAGE": "photo", "CAROUSEL_ALBUM": "carousel", "VIDEO": "video"}
 ADS = re.compile(r"#(?:ad|sponsored|giveaway|partner)\b|paid partnership|promo code|link in (?:my )?bio|use code|sponsored|giveaway|crownri|vavada|casino", re.I)
 
 
+# Exclude sales copy, but keep editorial reporting about ticket prices.
+PROMO = re.compile(
+    r"\b(?:(?:buy|get|grab|secure|book) (?:your )?tickets?\b|tickets? (?:on sale|available now)"
+    r"|tickets? for .{1,100}? (?:are |go )?(?:on sale|available|on presale|live)"
+    r"|watch (?:the )?.{0,80}?\b(?:ppv|pay.per.view)\b)", re.I | re.S)
+
+
 def when(t):
     return datetime.fromtimestamp(t*60, MSK).isoformat(timespec="minutes")
 
@@ -35,7 +42,8 @@ def counter(n):
 
 
 def parse(m):
-    if ADS.search(str(m.get("caption") or "")):
+    caption = str(m.get("caption") or "")
+    if ADS.search(caption) or PROMO.search(caption):
         return
     fmt = ("reel" if m.get("media_product_type") == "REELS"
            else FORMATS.get(m.get("media_type")))

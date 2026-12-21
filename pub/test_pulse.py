@@ -54,6 +54,12 @@ class Check(unittest.TestCase):
         self.assertNotIn('discard',json.dumps(t))
         self.assertFalse(Pulse(t,one,T+timedelta(hours=7)).report()['signals'])
         self.assertFalse(Pulse(t,one,T+timedelta(days=15)).report()['samples'])
+    def test_sales_copy(self):
+        for caption in ("Tickets for #MainEvent are ON SALE now!", "Get your tickets now",
+                        "Watch the replay on PPV!", "Tickets available now"):
+            self.assertFalse(parse(media("sale1",T,cap=caption)))
+        self.assertTrue(parse(media("news1",T,cap="Prices of tickets for last night's game doubled.")))
+
     def test_skip(self):
         self.assertFalse(parse(media('xyzz',T,cap='#ad promo')))
         self.assertFalse(parse(media('xyzz',T,l=None,c=None)))
