@@ -13704,13 +13704,18 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/dd04e622f149d12db3fab8e3d22c9e27a5ce8924/m/n22-76fcd6ccfd/n22-e1/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/dd04e622f149d12db3fab8e3d22c9e27a5ce8924/m/n22-76fcd6ccfd/n22-e1/02.jpg"
   ],
-  "status": "scheduled",
+  "status": "published",
   "approved": true,
   "experiment": "ink-v1",
   "topic": "general",
   "ink_index": 1,
   "cover": "“No fries for me, babe. I’m good.”",
-  "mascot": "FS01"
+  "mascot": "FS01",
+  "creation_id": "17950880721364228",
+  "media_id": "18119830595171558",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DhOrVH2jUVK/",
+  "published_at": "2026-12-22T02:38:54+03:00"
  },
  {
   "key": "a8-americanfo-n22-b1-ef4a255",
@@ -13722,8 +13727,13 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/dd04e622f149d12db3fab8e3d22c9e27a5ce8924/m/n22-76fcd6ccfd/n22-b1/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/dd04e622f149d12db3fab8e3d22c9e27a5ce8924/m/n22-76fcd6ccfd/n22-b1/02.jpg"
   ],
-  "status": "scheduled",
-  "approved": true
+  "status": "published",
+  "approved": true,
+  "creation_id": "17931726561446525",
+  "media_id": "17923842615520312",
+  "permalink": "https://www.instagram.com/p/DhOrX97l3yv/",
+  "by": "cloud",
+  "published_at": "2026-12-22T02:39:17+03:00"
  },
  {
   "key": "a8-coverededi-n22-c1-3e75e8a",
@@ -13735,13 +13745,18 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/dd04e622f149d12db3fab8e3d22c9e27a5ce8924/m/n22-76fcd6ccfd/n22-c1/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/dd04e622f149d12db3fab8e3d22c9e27a5ce8924/m/n22-76fcd6ccfd/n22-c1/02.jpg"
   ],
-  "status": "scheduled",
+  "status": "published",
   "approved": true,
   "experiment": "ink-v1",
   "topic": "general",
   "ink_index": 1,
   "cover": "Dad took 800 photos on vacation.",
-  "mascot": "CE27"
+  "mascot": "CE27",
+  "creation_id": "18400624927227487",
+  "media_id": "18125003101968588",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DhOrassF9gN/",
+  "published_at": "2026-12-22T02:39:39+03:00"
  },
  {
   "key": "a8-dangercons-n22-h2-1dba1c6",
