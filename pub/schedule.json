@@ -11391,12 +11391,17 @@
   "account": "djtransitionsworlds",
   "ig_id": "17841472232283282",
   "slot_msk": "2026-12-21 06:10",
-  "status": "scheduled",
+  "status": "published",
   "caption": "A very small focus group with excellent taste.",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/124b71fe9b7e8a10c32d3910ced40e7c839009e2/m/akm320-r1/03-05_v0070_2/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/124b71fe9b7e8a10c32d3910ced40e7c839009e2/m/akm320-r1/03-05_v0070_2/02.jpg"
-  ]
+  ],
+  "creation_id": "17944293903407743",
+  "media_id": "18348253441262002",
+  "permalink": "https://www.instagram.com/p/DhMfEIjJJkx/",
+  "by": "cloud",
+  "published_at": "2026-12-21T06:13:11+03:00"
  },
  {
   "key": "a8-cookskillc-r320-17-06-v0070-2-227dd9a",
@@ -12825,7 +12830,7 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/4713b1de8f9aec57def01c24de67a1b566444dc0/m/akm400-201226-r1/akm400-08-10-v0075/02.jpg"
   ],
   "status": "scheduled",
-  "note": "облако: последний пост 70 мин назад — жду"
+  "note": "облако: последний пост 73 мин назад — жду"
  },
  {
   "key": "a8-cookskillc-akm400-04-03-v0078-c86b6a4",
