@@ -1,5 +1,107 @@
 [
  {
+  "id": "t-18043484027851528",
+  "kind": "trend",
+  "title": "It’s here: the 14th-generation Nissan Skyline, and we’re totally in love. Not only is it a brand-new saloon, but it’s powered by a 3.0-litre",
+  "url": "https://www.instagram.com/p/DhNR5fqB2w3/",
+  "src_at": "2026-12-21T10:37+00:00",
+  "source": "@carthrottle",
+  "accounts": [
+   "womandrivings"
+  ],
+  "fit": {
+   "womandrivings": "adjacent"
+  },
+  "why": "@carthrottle: лайки в час ×4.5 к норме страницы за 4 ч (869 лайков, 46 комм.; медиана 482), feed",
+  "score": 4.5,
+  "seen_at": "2026-12-21T14:24+00:00"
+ },
+ {
+  "id": "n-dac27ec3fd",
+  "kind": "news",
+  "title": "Nscale Investigates Partial Structural Collapse at West Virginia Data Centre Site for Anthropic",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQnZ4WS1NTnJ2V1ZRWmxDY3pHeUYzZzF1RV9zX3VjZkhLbGNUclloYndiVG5SU2w2NnBTR0U1VGpHZFhscXBaYjJoa09ZNUVxbXhaVnhhR0ZKX1FleldLczJYdlN2TXV1S2hRNDhWRlFab19MZFN2WldsOEhSaERKbG9uOXBGOHozV0NYRFZJdjVPejItZGxzaFNXRC0xXzBVVXVlZzdkTVNaX0dLYnByeg?oc=5",
+  "src_at": "2026-12-21T05:00+00:00",
+  "source": "BusinessCloud, Dealroom, ET CIO, Financial Times",
+  "accounts": [
+   "dangerconstruction"
+  ],
+  "fit": {
+   "dangerconstruction": "on"
+  },
+  "why": "Google News за сутки: 9 изд. (BusinessCloud, Dealroom, ET CIO)",
+  "score": 9.5,
+  "seen_at": "2026-12-21T14:24+00:00"
+ },
+ {
+  "id": "n-7910c1a7cb",
+  "kind": "news",
+  "title": "First special element immersed in Fehmarnbelt Tunnel",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZ204QlM4VVVUYnBlS1cyc2wyUHdiQnRJMm1sSlJfeWRyQ2hkQWlhLUJUMkE3blhMOUNZTnZFTGJuYWZnT0VXNUJFY3UzX3JWSFhGZklPNjdqckkxZ2laN0Vtd1Z0SUNzODg2bVdpQWZiVVVmS00yN20xTHdDMUlFZjU3MGdwZUFGRU9SaGVqaTFQRm5MRVNHUmV6TjNtTVRTQ3ltUFJhQ0xlWmxz?oc=5",
+  "src_at": "2026-12-21T09:44+00:00",
+  "source": "Construction Briefing, The Tunnelling Journal, https://www.facilitiesmanagement-now.com/",
+  "accounts": [
+   "dangerconstruction"
+  ],
+  "fit": {
+   "dangerconstruction": "on"
+  },
+  "why": "Google News за сутки: 3 изд. (Construction Briefing, The Tunnelling Journal, https://www.facilitiesmanagement-now.com/)",
+  "score": 3.5,
+  "seen_at": "2026-12-21T14:24+00:00"
+ },
+ {
+  "id": "n-89ed1dad0c",
+  "kind": "news",
+  "title": "Drivers warned Christmas TikTok trend could lead to £2,500 fine and driving ban",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYUE5OTZUNWtuX2owYXpaUVBxNGRGemlRWjlzUEhPMl9ldS0xUjRCY002U25KdERSTnluak5ob1ZDRnZLZmNJbXQ1akhaRExnM3haOUtkdk1yN193Q2cxNXdPS085dllsSURMSlNPaWFxcG8wMjBCVlR3bzh1am52aktXZlpuSWNoVnE4d29md015LXVIOUxVZXdPamcyeDhMZmxTeWlVaHh0WVZz?oc=5",
+  "src_at": "2026-12-21T09:56+00:00",
+  "source": "The Argus, www.eastkilbridetoday.co.uk",
+  "accounts": [
+   "womandrivings"
+  ],
+  "fit": {
+   "womandrivings": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (The Argus, www.eastkilbridetoday.co.uk)",
+  "score": 2.5,
+  "seen_at": "2026-12-21T14:24+00:00"
+ },
+ {
+  "id": "n-0c687a0212",
+  "kind": "news",
+  "title": "Avalanche hits Sonamarg’s Sarbal area amid heavy snowfall",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNX0UxMFFFSVRUVWhrWW13MDhGQlJWZnVxc0YweHRHd3FuajNjeDl0bzRQSkhZNmpQYmZVYy1mLWlmYjJvYXZ3VE9hTXY0dU1vcGl0QkYxdEF4UV9aUHI5Ql9HOVRGZTg5dHBHM1V0UE03ODJwSERSNlJxMUpZU0pMYjVzWVh5TXIydzgyMUJkZ0JmRkU?oc=5",
+  "src_at": "2026-12-21T08:03+00:00",
+  "source": "The News Mill, Times Now",
+  "accounts": [
+   "rocksfalls"
+  ],
+  "fit": {
+   "rocksfalls": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (The News Mill, Times Now)",
+  "score": 2.5,
+  "seen_at": "2026-12-21T14:24+00:00"
+ },
+ {
+  "id": "n-01fb4b12f9",
+  "kind": "news",
+  "title": "Which fast food chains are open on Christmas Day and Christmas Eve?",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1GeUk4dHZFRGgtQml5dnlpcUlocW1ZbDB5RGhKbHVNMVB0VmREckpjU1ViZ0hVbGNQdmVVT2VncXJhb1ZvNWtnbWZWOHoyYXROeWdEWEt0MXFUQVRKYXVzZjFCRzF1UUt5cmlxUmpodkVFUQ?oc=5",
+  "src_at": "2026-12-21T12:00+00:00",
+  "source": "Allrecipes, qz.com",
+  "accounts": [
+   "foodservicecrash"
+  ],
+  "fit": {
+   "foodservicecrash": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (Allrecipes, qz.com)",
+  "score": 2.5,
+  "seen_at": "2026-12-21T14:24+00:00"
+ },
+ {
   "id": "n-1e410b7b9a",
   "kind": "news",
   "title": "India Astrology App Downloads Beat Dating Apps in 2026",
@@ -64,40 +166,6 @@
    "americanfootballfights": "on"
   },
   "why": "Google News за сутки: 2 изд. (NFLTradeRumors.co, Sports Illustrated)",
-  "score": 2.5,
-  "seen_at": "2026-12-21T13:39+00:00"
- },
- {
-  "id": "n-ba03cc0148",
-  "kind": "news",
-  "title": "Warning to drivers as viral trend could lead to £2,500 fine and driving ban",
-  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMVJfdTBrUk8tdXd6TVp6cDZrQWZQMnBLNFpCY290WjZPWTFvMnhRLVJjalZUd3MybGJfN0YxLS1tWTkzaUtwdkZRWkZMT3BJbHFxVEl5TkU2bkdkYTBXX2l2WTh3NWhTQjBMU3k4dm9CYlZuQ09BVkZTd041OXNsTFNzU3ZVT2Q3eXhjRHZiZmRQXzR5a1NFQ1ZPcXpyR1RL?oc=5",
-  "src_at": "2026-12-21T08:09+00:00",
-  "source": "Stourbridge News, The Argus",
-  "accounts": [
-   "womandrivings"
-  ],
-  "fit": {
-   "womandrivings": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (Stourbridge News, The Argus)",
-  "score": 2.5,
-  "seen_at": "2026-12-21T13:39+00:00"
- },
- {
-  "id": "n-6adb7e9007",
-  "kind": "news",
-  "title": "Virat Kohli’s Hilarious Reaction To ‘Kohli-Kohli’ Chants In Ahmedabad Goes Viral",
-  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUUN0cGVtRmtRYURKVUN5amdOeVZrTmV1OFBLN0hrV3ZEU3pvRm9ud1lDTGZFNzZZOXZuNEhIY09UMW9jdkRMUks2R0Zpa2tRRldYbDlqT3JLZVlrYUYtMnU5QTJsY3YybDhuaUYzMTIwelkwMjVhRW5RalBUM1VLS1I2ZGNWQVltb0tOM0k4amlsaUpITkVBQkMwR1VNS2Qz?oc=5",
-  "src_at": "2026-12-20T14:06+00:00",
-  "source": "News18, RVCJ Media",
-  "accounts": [
-   "coverededit"
-  ],
-  "fit": {
-   "coverededit": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (News18, RVCJ Media)",
   "score": 2.5,
   "seen_at": "2026-12-21T13:39+00:00"
  },
@@ -204,38 +272,38 @@
   "seen_at": "2026-12-21T13:39+00:00"
  },
  {
-  "id": "n-2c16a43aed",
+  "id": "n-ba03cc0148",
   "kind": "news",
-  "title": "Nscale data centre for Anthropic suffered partial collapse in high winds, FT reports",
-  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUTBuR2xWUGtoOGdpQTRHZ1VnTGtTMjNTX3lDalZTbGlENlZQSUt6bDU4MDN4WTU4MGNQOThVbVgtTVhOVGItY0hDRHQ3M2JxZmx4NHRjd3RCQzdaWHl5WWI1LUMzRmVVLWlSWHZPNXpiR1dYZ1I2SXJWTUJHQUphdl8yUW9FcXQ0dmhnb3FzMUJWcHg2a1NlM0x5YzM3NUZhNmx2bnF5aWI3MHNSaTNTTElDczQ1NXhISGdQaWN0RdIBvwFBVV95cUxNUTBuR2xWUGtoOGdpQTRHZ1VnTGtTMjNTX3lDalZTbGlENlZQSUt6bDU4MDN4WTU4MGNQOThVbVgtTVhOVGItY0hDRHQ3M2JxZmx4NHRjd3RCQzdaWHl5WWI1LUMzRmVVLWlSWHZPNXpiR1dYZ1I2SXJWTUJHQUphdl8yUW9FcXQ0dmhnb3FzMUJWcHg2a1NlM0x5YzM3NUZhNmx2bnF5aWI3MHNSaTNTTElDczQ1NXhISGdQaWN0RQ?oc=5",
-  "src_at": "2026-12-21T05:00+00:00",
-  "source": "BusinessCloud, Dealroom, ET CIO, ET Telecom",
+  "title": "Warning to drivers as viral trend could lead to £2,500 fine and driving ban",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMVJfdTBrUk8tdXd6TVp6cDZrQWZQMnBLNFpCY290WjZPWTFvMnhRLVJjalZUd3MybGJfN0YxLS1tWTkzaUtwdkZRWkZMT3BJbHFxVEl5TkU2bkdkYTBXX2l2WTh3NWhTQjBMU3k4dm9CYlZuQ09BVkZTd041OXNsTFNzU3ZVT2Q3eXhjRHZiZmRQXzR5a1NFQ1ZPcXpyR1RL?oc=5",
+  "src_at": "2026-12-21T08:09+00:00",
+  "source": "Stourbridge News, The Argus",
   "accounts": [
-   "dangerconstruction"
+   "womandrivings"
   ],
   "fit": {
-   "dangerconstruction": "on"
+   "womandrivings": "on"
   },
-  "why": "Google News за сутки: 10 изд. (BusinessCloud, Dealroom, ET CIO)",
-  "score": 10.5,
-  "seen_at": "2026-12-21T12:07+00:00"
+  "why": "Google News за сутки: 2 изд. (Stourbridge News, The Argus)",
+  "score": 2.5,
+  "seen_at": "2026-12-21T13:39+00:00"
  },
  {
-  "id": "n-c88d90fd82",
+  "id": "n-6adb7e9007",
   "kind": "news",
-  "title": "Avengers: Doomsday opens to the biggest domestic box office opening weekend of all time, but one of the MCU's lowest CinemaScores",
-  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTHBnVUs0ZWNZc1pibFhwNnRROXY1bVdXM25NTm9XLUoxXy1oR0IzREJCU3d2MHFTcDVKVy1BMVBJdmxBSFlhQTVlYmdvLVBpWWxrVGpEYzkwZzVBM201ZG1NZGEwbkxDeXpnajlzcWFqVWJmUERGaGc1QkdYTWZiYkNXbXYySmVTV2RNeE5QU1NBNEl3ZGh2SDJGZWxoVmRXWnc?oc=5",
-  "src_at": "2026-12-20T17:15+00:00",
-  "source": "Entertainment Weekly, Flickering Myth, Forbes, GamesRadar+",
+  "title": "Virat Kohli’s Hilarious Reaction To ‘Kohli-Kohli’ Chants In Ahmedabad Goes Viral",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUUN0cGVtRmtRYURKVUN5amdOeVZrTmV1OFBLN0hrV3ZEU3pvRm9ud1lDTGZFNzZZOXZuNEhIY09UMW9jdkRMUks2R0Zpa2tRRldYbDlqT3JLZVlrYUYtMnU5QTJsY3YybDhuaUYzMTIwelkwMjVhRW5RalBUM1VLS1I2ZGNWQVltb0tOM0k4amlsaUpITkVBQkMwR1VNS2Qz?oc=5",
+  "src_at": "2026-12-20T14:06+00:00",
+  "source": "News18, RVCJ Media",
   "accounts": [
-   "spottedhollywood"
+   "coverededit"
   ],
   "fit": {
-   "spottedhollywood": "adjacent"
+   "coverededit": "on"
   },
-  "why": "Google News за сутки: 7 изд. (Entertainment Weekly, Flickering Myth, Forbes)",
-  "score": 7,
-  "seen_at": "2026-12-21T12:07+00:00"
+  "why": "Google News за сутки: 2 изд. (News18, RVCJ Media)",
+  "score": 2.5,
+  "seen_at": "2026-12-21T13:39+00:00"
  },
  {
   "id": "n-db178c5719",
@@ -243,15 +311,15 @@
   "title": "The Christmas Supermoon Will Be the Closest Full Moon to Earth Since 2018: When to Watch It",
   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNemZBTWRKT1hYbzl5S2MzeG14aVZWazh2ZEdxcndYcEJ6UnhIRGxzcXVFRDhLa3hia0Fjd1AxWGhoTS1Md0c4dDEyeGRUYWJzblE4QV9TRXRlcFNFUTFvWmYxeUhSUXNYc0FzWk1sOE9IUFZtYjBHcDdlOVhvZXJDelFOYVFpaVczVHN0RExrcnMyXzhQZkEycGlRVHBLT29hejQzNDBxTFNYQWJjcGFZQzdyY3pkYno0bThtbnc1YVFwTm9iSl9v0gHMAUFVX3lxTFBTTFhaRi1Scjdrd21VT2VUbVptUlpkQkFYWHlKQmQ2T0JjczUxZXhGLUlIdlUzTlJRTTNYd19mMG9TV0FTbUgtQjFSaUxqazdDTnByQ0t5bkNCWGJ2aTBCeW5Ub0hjdWRCaVlQNFRRTzBjZng5WlBKa3dXNzk2d2lxcTRIa0lYN1V3dWdBSEViaFNBTjZrR2hzNFRsdTgtM3BoWEtKZERQelJjd1dyaU5nb0J1SzdnaFkxS0xLNnl4M0V0TG9iY2E3ekR2WA?oc=5",
   "src_at": "2026-12-21T03:46+00:00",
-  "source": "Akron Beacon Journal, Democrat and Chronicle, LIGA.net, The Times of India",
+  "source": "Around Prague, LIGA.net, The Times of India",
   "accounts": [
    "privatehoroscope"
   ],
   "fit": {
    "privatehoroscope": "on"
   },
-  "why": "Google News за сутки: 4 изд. (Akron Beacon Journal, Democrat and Chronicle, LIGA.net)",
-  "score": 4.5,
+  "why": "Google News за сутки: 3 изд. (Around Prague, LIGA.net, The Times of India)",
+  "score": 3.5,
   "seen_at": "2026-12-21T12:07+00:00"
  },
  {
@@ -272,23 +340,6 @@
   "seen_at": "2026-12-21T12:07+00:00"
  },
  {
-  "id": "n-8cc4fc9f8d",
-  "kind": "news",
-  "title": "Nscale Reportedly Suffers Building Collapse at $45B Anthropic Data Center",
-  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQWNyX1Nfamp4SUFuQVVpOWFvUElQX0cwdGtHSER5RVR3Zy1SZUU3bk9XWGltSzNXS1JWcUtyVXJRVVVqMWRWTDhsYi1zV3hTVHVnT1NKSU9aZU52djdVbWJrT0d4cUVpUkVOWjJFdzZMdDhhUWJDSVpuRHcxdU5kZWRKTDVSM0hrdHdub3Mzbi1oaGNybEJ2WVlrdm4xMW90UFk4SA?oc=5",
-  "src_at": "2026-12-21T06:41+00:00",
-  "source": "Investing.com, NewsBytes, TipRanks",
-  "accounts": [
-   "dangerconstruction"
-  ],
-  "fit": {
-   "dangerconstruction": "on"
-  },
-  "why": "Google News за сутки: 3 изд. (Investing.com, NewsBytes, TipRanks)",
-  "score": 3.5,
-  "seen_at": "2026-12-21T12:07+00:00"
- },
- {
   "id": "n-c8c1504abc",
   "kind": "news",
   "title": "Shakeups, triumphs that changed Asheville's brewery scene in 2026",
@@ -303,6 +354,23 @@
   },
   "why": "Google News за сутки: 3 изд. (Hickory Daily Record, Mooresville Tribune, The Asheville Citizen Times)",
   "score": 3.5,
+  "seen_at": "2026-12-21T12:07+00:00"
+ },
+ {
+  "id": "n-c88d90fd82",
+  "kind": "news",
+  "title": "Avengers: Doomsday opens to the biggest domestic box office opening weekend of all time, but one of the MCU's lowest CinemaScores",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTHBnVUs0ZWNZc1pibFhwNnRROXY1bVdXM25NTm9XLUoxXy1oR0IzREJCU3d2MHFTcDVKVy1BMVBJdmxBSFlhQTVlYmdvLVBpWWxrVGpEYzkwZzVBM201ZG1NZGEwbkxDeXpnajlzcWFqVWJmUERGaGc1QkdYTWZiYkNXbXYySmVTV2RNeE5QU1NBNEl3ZGh2SDJGZWxoVmRXWnc?oc=5",
+  "src_at": "2026-12-20T17:31+00:00",
+  "source": "Flickering Myth, GamesRadar+, The Walt Disney Company",
+  "accounts": [
+   "spottedhollywood"
+  ],
+  "fit": {
+   "spottedhollywood": "adjacent"
+  },
+  "why": "Google News за сутки: 3 изд. (Flickering Myth, GamesRadar+, The Walt Disney Company)",
+  "score": 3,
   "seen_at": "2026-12-21T12:07+00:00"
  },
  {
@@ -327,7 +395,7 @@
   "kind": "news",
   "title": "“Artificial” Is a Horror Movie",
   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9aVndUWDZEVFIwd2V4RE1RZHVWVnpnVGJjUXJIM3d0eWVVVHRkWnpJS204dXZpTHp1anVBMVljOFlaS1lGb3RST3Zza3hQNHU2dVpMM2RNZ0VMQVZKZkt5Mm5JVnhKVXFWTzVVWHJ5YXVMVm42amNoUWJFNjA?oc=5",
-  "src_at": "2026-12-20T18:20+00:00",
+  "src_at": "2026-12-20T18:34+00:00",
   "source": "IMDb, The New Republic",
   "accounts": [
    "monstrousmovies"
@@ -337,6 +405,57 @@
   },
   "why": "Google News за сутки: 2 изд. (IMDb, The New Republic)",
   "score": 2.5,
+  "seen_at": "2026-12-21T12:07+00:00"
+ },
+ {
+  "id": "n-c88b936b94",
+  "kind": "news",
+  "title": "Exclusive: The top 14 biggest restaurant openings in Louisville in 2026",
+  "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQVzlEaXpQVTl6cXJDeFNPU3p3TWlxRGhhWGk4WEZTWUl3YlU3bS1HNEZNTjhkZ1o3TVBaT0VZUUFEeDE5SUdyTzE0eVdqcnNSSDNpcmRiYlo5cGoxUGxtU2xpbGZGMVVvMUNTZTlaZVFubzVoS3ZzQTVJQ2wxZTh4YWFveHg1VVptMjNnZEpWTzBWc1V5YTN1dHB1dWgtLVRVS0tlQW5TQzg1Tm5hVkRzUFlyekZmTHFZWGJ6MXlvUElmMHNtZ0xsQlByLWJYdHRycVJZSFF1VkhfZmRPSGhmYUI1bGdkSllraXc?oc=5",
+  "src_at": "2026-12-21T10:00+00:00",
+  "source": "Naples Daily News, The Courier-Journal",
+  "accounts": [
+   "cookskillchief"
+  ],
+  "fit": {
+   "cookskillchief": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (Naples Daily News, The Courier-Journal)",
+  "score": 2.5,
+  "seen_at": "2026-12-21T12:07+00:00"
+ },
+ {
+  "id": "n-2c16a43aed",
+  "kind": "news",
+  "title": "Nscale data centre for Anthropic suffered partial collapse in high winds, FT reports",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUTBuR2xWUGtoOGdpQTRHZ1VnTGtTMjNTX3lDalZTbGlENlZQSUt6bDU4MDN4WTU4MGNQOThVbVgtTVhOVGItY0hDRHQ3M2JxZmx4NHRjd3RCQzdaWHl5WWI1LUMzRmVVLWlSWHZPNXpiR1dYZ1I2SXJWTUJHQUphdl8yUW9FcXQ0dmhnb3FzMUJWcHg2a1NlM0x5YzM3NUZhNmx2bnF5aWI3MHNSaTNTTElDczQ1NXhISGdQaWN0RdIBvwFBVV95cUxNUTBuR2xWUGtoOGdpQTRHZ1VnTGtTMjNTX3lDalZTbGlENlZQSUt6bDU4MDN4WTU4MGNQOThVbVgtTVhOVGItY0hDRHQ3M2JxZmx4NHRjd3RCQzdaWHl5WWI1LUMzRmVVLWlSWHZPNXpiR1dYZ1I2SXJWTUJHQUphdl8yUW9FcXQ0dmhnb3FzMUJWcHg2a1NlM0x5YzM3NUZhNmx2bnF5aWI3MHNSaTNTTElDczQ1NXhISGdQaWN0RQ?oc=5",
+  "src_at": "2026-12-21T05:00+00:00",
+  "source": "BusinessCloud, Dealroom, ET CIO, ET Telecom",
+  "accounts": [
+   "dangerconstruction"
+  ],
+  "fit": {
+   "dangerconstruction": "on"
+  },
+  "why": "Google News за сутки: 10 изд. (BusinessCloud, Dealroom, ET CIO)",
+  "score": 10.5,
+  "seen_at": "2026-12-21T12:07+00:00"
+ },
+ {
+  "id": "n-8cc4fc9f8d",
+  "kind": "news",
+  "title": "Nscale Reportedly Suffers Building Collapse at $45B Anthropic Data Center",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQWNyX1Nfamp4SUFuQVVpOWFvUElQX0cwdGtHSER5RVR3Zy1SZUU3bk9XWGltSzNXS1JWcUtyVXJRVVVqMWRWTDhsYi1zV3hTVHVnT1NKSU9aZU52djdVbWJrT0d4cUVpUkVOWjJFdzZMdDhhUWJDSVpuRHcxdU5kZWRKTDVSM0hrdHdub3Mzbi1oaGNybEJ2WVlrdm4xMW90UFk4SA?oc=5",
+  "src_at": "2026-12-21T06:41+00:00",
+  "source": "Investing.com, NewsBytes, TipRanks",
+  "accounts": [
+   "dangerconstruction"
+  ],
+  "fit": {
+   "dangerconstruction": "on"
+  },
+  "why": "Google News за сутки: 3 изд. (Investing.com, NewsBytes, TipRanks)",
+  "score": 3.5,
   "seen_at": "2026-12-21T12:07+00:00"
  },
  {
@@ -425,37 +544,37 @@
   "seen_at": "2026-12-21T12:07+00:00"
  },
  {
-  "id": "n-c88b936b94",
+  "id": "n-b4b37c4c10",
   "kind": "news",
-  "title": "Exclusive: The top 14 biggest restaurant openings in Louisville in 2026",
-  "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQVzlEaXpQVTl6cXJDeFNPU3p3TWlxRGhhWGk4WEZTWUl3YlU3bS1HNEZNTjhkZ1o3TVBaT0VZUUFEeDE5SUdyTzE0eVdqcnNSSDNpcmRiYlo5cGoxUGxtU2xpbGZGMVVvMUNTZTlaZVFubzVoS3ZzQTVJQ2wxZTh4YWFveHg1VVptMjNnZEpWTzBWc1V5YTN1dHB1dWgtLVRVS0tlQW5TQzg1Tm5hVkRzUFlyekZmTHFZWGJ6MXlvUElmMHNtZ0xsQlByLWJYdHRycVJZSFF1VkhfZmRPSGhmYUI1bGdkSllraXc?oc=5",
-  "src_at": "2026-12-21T10:00+00:00",
-  "source": "Naples Daily News, The Courier-Journal",
+  "title": "Delhi comedian interrupts Bharatanatyam performance in Bengaluru, apologises after video goes viral",
+  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNYWdObjVnSGs3NzZ2ZHJ3TmNwQ29DYXZHNHp5MDNnbDY5Yllyb1VURUxJUjhaVzEtZnA1cVlNVDFJa0J3cW1kMW51akFUY1lZZDVmMXVWWFhWQlM2VHE3WVh5R3FRZHA3azlJVHN2aFdXdy16ZHVEUDl6SDNoMWdOQWlFblFCQnRrQjNaeVk1blQ1NF9pc2RaSF9zVmZrNmxCRk54ZlF6X0YtZVUwNlo0SHNiczNRcVhIUTRIbTE3ZXlFbXFtU255dTQ0WXU3ZDBWbWdFa2pOaHFCTFJxSlVWcWJPMNIB8AFBVV95cUxNYzN4c1hVMGo0TmZGT2xBWmVLVldSLUtMc09DTUd2LU4tbWc1LXliX0ZGckI1b0wxUE5CdWdKek01OTUzeWwtLTRaaDB0ajI0dFhBem9CRG9aMTY1WlRhMkR6REdybEYzN0R2SUJ4X2ozdTN4eDV6dE1OUVpBLTUyTnJad1g0THVQcWtoU2dZRjdlblpveG1TbjFfVW1KLThMTjhnLUpQMXpXamJNWEVHeUtUYnFpS1FFekg0RXJQTUM2cEJycHhvMWp1OEpZV2VsWTJnTUJ4LWd0RHhmWDduTTUybk93N3ZxejczaElVRVQ?oc=5",
+  "src_at": "2026-12-21T05:03+00:00",
+  "source": "Indulge Express, NDTV",
   "accounts": [
-   "cookskillchief"
+   "coverededit"
   ],
   "fit": {
-   "cookskillchief": "on"
+   "coverededit": "on"
   },
-  "why": "Google News за сутки: 2 изд. (Naples Daily News, The Courier-Journal)",
+  "why": "Google News за сутки: 2 изд. (Indulge Express, NDTV)",
   "score": 2.5,
-  "seen_at": "2026-12-21T12:07+00:00"
+  "seen_at": "2026-12-21T10:35+00:00"
  },
  {
-  "id": "n-53d6d6b576",
+  "id": "n-ccbf2bef7f",
   "kind": "news",
-  "title": "‘Avengers: Doomsday’ breaks box office records despite terrible reviews",
-  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWWpaY2JQM3kwNFI2akJkb1NoalppVERvam5GMWNVSWMzbHk4STdhQ202bmRrUGVyeWNQdnJzNm9sRXEzNnNwcE1RTXl0ZFlCTUdpRFVnaXZqOFRoaUlTOHNSYWN6aUVSU1YzY29SVER3MHZMT3hCWHE3VzNaQk9mbFp5VEZEajlBREI2WWNKS2dQZEc4S2hNckZSMC1fVFZVQkpFLVh5aw?oc=5",
-  "src_at": "2026-12-20T18:42+00:00",
-  "source": "CBC, Disney Tourist Blog, Euronews.com, KTLA",
+  "title": "When is the December 2026 full moon? Cold Moon is the year's final supermoon",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNN3lYQlhFVXFSeEpKYmk1MzFvV3FoN2JGSGFrTTE1OThrWklka2FlYkJkWEJPaHhqWWhHLTRTVG1mX2VCTUFmTlp5MEE2TTFGOUFmbkVRTEpZTEQ1bnotWVdqU3BzeHhXU0RVUXVxbW04eXhnTHFRMjJ0LWtxa3pjWVJkcm9VbzFSSEZzUmhqLXlwS0RnRjVMSkZKLTlpRF94SjU1N20weFBnS004SHJzdWR0TVZZZw?oc=5",
+  "src_at": "2026-12-21T08:22+00:00",
+  "source": "Akron Beacon Journal, Democrat and Chronicle",
   "accounts": [
-   "spottedhollywood"
+   "privatehoroscope"
   ],
   "fit": {
-   "spottedhollywood": "adjacent"
+   "privatehoroscope": "on"
   },
-  "why": "Google News за сутки: 6 изд. (CBC, Disney Tourist Blog, Euronews.com)",
-  "score": 6,
+  "why": "Google News за сутки: 2 изд. (Akron Beacon Journal, Democrat and Chronicle)",
+  "score": 2.5,
   "seen_at": "2026-12-21T10:35+00:00"
  },
  {
@@ -493,20 +612,20 @@
   "seen_at": "2026-12-21T10:35+00:00"
  },
  {
-  "id": "n-b4b37c4c10",
+  "id": "n-53d6d6b576",
   "kind": "news",
-  "title": "Delhi comedian interrupts Bharatanatyam performance in Bengaluru, apologises after video goes viral",
-  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNYWdObjVnSGs3NzZ2ZHJ3TmNwQ29DYXZHNHp5MDNnbDY5Yllyb1VURUxJUjhaVzEtZnA1cVlNVDFJa0J3cW1kMW51akFUY1lZZDVmMXVWWFhWQlM2VHE3WVh5R3FRZHA3azlJVHN2aFdXdy16ZHVEUDl6SDNoMWdOQWlFblFCQnRrQjNaeVk1blQ1NF9pc2RaSF9zVmZrNmxCRk54ZlF6X0YtZVUwNlo0SHNiczNRcVhIUTRIbTE3ZXlFbXFtU255dTQ0WXU3ZDBWbWdFa2pOaHFCTFJxSlVWcWJPMNIB8AFBVV95cUxNYzN4c1hVMGo0TmZGT2xBWmVLVldSLUtMc09DTUd2LU4tbWc1LXliX0ZGckI1b0wxUE5CdWdKek01OTUzeWwtLTRaaDB0ajI0dFhBem9CRG9aMTY1WlRhMkR6REdybEYzN0R2SUJ4X2ozdTN4eDV6dE1OUVpBLTUyTnJad1g0THVQcWtoU2dZRjdlblpveG1TbjFfVW1KLThMTjhnLUpQMXpXamJNWEVHeUtUYnFpS1FFekg0RXJQTUM2cEJycHhvMWp1OEpZV2VsWTJnTUJ4LWd0RHhmWDduTTUybk93N3ZxejczaElVRVQ?oc=5",
-  "src_at": "2026-12-21T05:03+00:00",
-  "source": "Indulge Express, NDTV",
+  "title": "‘Avengers: Doomsday’ breaks box office records despite terrible reviews",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWWpaY2JQM3kwNFI2akJkb1NoalppVERvam5GMWNVSWMzbHk4STdhQ202bmRrUGVyeWNQdnJzNm9sRXEzNnNwcE1RTXl0ZFlCTUdpRFVnaXZqOFRoaUlTOHNSYWN6aUVSU1YzY29SVER3MHZMT3hCWHE3VzNaQk9mbFp5VEZEajlBREI2WWNKS2dQZEc4S2hNckZSMC1fVFZVQkpFLVh5aw?oc=5",
+  "src_at": "2026-12-20T18:42+00:00",
+  "source": "CBC, Disney Tourist Blog, Euronews.com, KTLA",
   "accounts": [
-   "coverededit"
+   "spottedhollywood"
   ],
   "fit": {
-   "coverededit": "on"
+   "spottedhollywood": "adjacent"
   },
-  "why": "Google News за сутки: 2 изд. (Indulge Express, NDTV)",
-  "score": 2.5,
+  "why": "Google News за сутки: 6 изд. (CBC, Disney Tourist Blog, Euronews.com)",
+  "score": 6,
   "seen_at": "2026-12-21T10:35+00:00"
  },
  {
@@ -541,23 +660,6 @@
   },
   "why": "Google News за сутки: 7 изд. (BusinessCloud, Financial Times, Reuters)",
   "score": 7.5,
-  "seen_at": "2026-12-21T10:35+00:00"
- },
- {
-  "id": "n-ccbf2bef7f",
-  "kind": "news",
-  "title": "When is the December 2026 full moon? Cold Moon is the year's final supermoon",
-  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9sR2dHOWlLUHJDWXVzQjRuUkRNS3h2bVNITkZxMDVvOWNVU0xYdDhQTlpfTVZiZHBQOWxCbjd5Z0FiTnBMTEZVeDBoRm5LT1ZBeVZ4bnFIV3NIMTdFY0dyMmF2WXFtZkphQ2NVZ3d2MDBia3Z3NndVRTM2VmI?oc=5",
-  "src_at": "2026-12-21T03:46+00:00",
-  "source": "AOL.com, Akron Beacon Journal, The Times of India",
-  "accounts": [
-   "privatehoroscope"
-  ],
-  "fit": {
-   "privatehoroscope": "on"
-  },
-  "why": "Google News за сутки: 3 изд. (AOL.com, Akron Beacon Journal, The Times of India)",
-  "score": 3.5,
   "seen_at": "2026-12-21T10:35+00:00"
  },
  {
@@ -721,15 +823,15 @@
   "title": "Korea Box Office: ‘Avengers: Doomsday’ Captures 75% Market Share Ahead of ‘Dune: Part Three’",
   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNlRyU2VoMmhiYUUtZ2xRU004QmdMTUVYOEhjd1E5THNaRkl4T2tKTTN0NXlocm9QclBxQnBQbVZycGpzcEtITnlhdk9DRFFEa1MtNmRwT0M0R0N3U21WVlVHcWxuYU1iVDBmNnpkaU1XQXllNTA4YzJEZkQ5NFZCRExfWWt3RHUtdkctSEpEbzd4a2FzdHV0RUtQWlFZNlpsZWdDSEVVeGxkdHptc3RYMA?oc=5",
   "src_at": "2026-12-20T21:26+00:00",
-  "source": "Boxoffice Pro, TODAY.com, Variety, eCoustics",
+  "source": "Boxoffice Pro, TODAY.com, Variety",
   "accounts": [
    "spottedhollywood"
   ],
   "fit": {
    "spottedhollywood": "adjacent"
   },
-  "why": "Google News за сутки: 4 изд. (Boxoffice Pro, TODAY.com, Variety)",
-  "score": 4,
+  "why": "Google News за сутки: 3 изд. (Boxoffice Pro, TODAY.com, Variety)",
+  "score": 3,
   "seen_at": "2026-12-21T08:20+00:00"
  },
  {
@@ -988,6 +1090,23 @@
   "seen_at": "2026-12-21T06:48+00:00"
  },
  {
+  "id": "t-18024860408740115",
+  "kind": "trend",
+  "title": "JT had 14 PTS straight in the 4th 😱 Peep the celly 😭 #nba #basketball #celtics",
+  "url": "https://www.instagram.com/reel/DhMh2wJO8Gg/",
+  "src_at": "2026-12-21T03:38+00:00",
+  "source": "@bleacherreport",
+  "accounts": [
+   "basketballmomentsus"
+  ],
+  "fit": {
+   "basketballmomentsus": "on"
+  },
+  "why": "@bleacherreport: комментарии в час ×3.2 к норме страницы за 11 ч (95883 лайков, 1415 комм.; медиана 57861), reels",
+  "score": 3.2,
+  "seen_at": "2026-12-21T05:16+00:00"
+ },
+ {
   "id": "n-da8bace5b4",
   "kind": "news",
   "title": "Construction workers injured after scaffolding collapse in Waterbury",
@@ -1036,23 +1155,6 @@
   },
   "why": "Google News за сутки: 2 изд. (FOX4KC.com, Yahoo Sports)",
   "score": 2.5,
-  "seen_at": "2026-12-21T05:16+00:00"
- },
- {
-  "id": "t-18024860408740115",
-  "kind": "trend",
-  "title": "JT had 14 PTS straight in the 4th 😱 Peep the celly 😭 #nba #basketball #celtics",
-  "url": "https://www.instagram.com/reel/DhMh2wJO8Gg/",
-  "src_at": "2026-12-21T03:38+00:00",
-  "source": "@bleacherreport",
-  "accounts": [
-   "basketballmomentsus"
-  ],
-  "fit": {
-   "basketballmomentsus": "on"
-  },
-  "why": "@bleacherreport: комментарии в час ×3.6 к норме страницы за 7 ч (80783 лайков, 1258 комм.; медиана 57508), reels",
-  "score": 3.6,
   "seen_at": "2026-12-21T05:16+00:00"
  },
  {
@@ -1347,23 +1449,6 @@
   "seen_at": "2026-12-21T03:44+00:00"
  },
  {
-  "id": "n-195eaa05a8",
-  "kind": "news",
-  "title": "Madison County principal takes holiday to new heights in viral video | Dec. 20, 2026 | News 19 at 5:30 p.m. - Weekend",
-  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQN2k1LVpsR2REX0JjZll3ZmdHRl9hVkNRbWpQcGJGOE11MjM5Q3lsZV9HNzhtV3REUTBRY2E0SHdQZXVTM0RyWmRiR1ZJU0k4dVczX2lBOWRPWVA5bXFUcHhUVm4zWldMMThVb2VWdXBJeEtQSHpMS3hoUWhyRUg3QkpPeFl5WGd6SXRZY0Nuc21mUGRXd01pOENiMlBxd010YTh4U2NSektOdjA3VWhxaFNXTlU4TkRwS0p1V3JHU1dDenBNU0JLOU9SNy1WQ0pwUnlFYlh4UQ?oc=5",
-  "src_at": "2026-12-20T20:58+00:00",
-  "source": "WHNT.com, Yahoo",
-  "accounts": [
-   "coverededit"
-  ],
-  "fit": {
-   "coverededit": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (WHNT.com, Yahoo)",
-  "score": 2.5,
-  "seen_at": "2026-12-21T02:59+00:00"
- },
- {
   "id": "t-17918506539558663",
   "kind": "trend",
   "title": "Following Dallas’ loss to the Rams, they have been eliminated from playoff contention. This marks the third-straight season the Cowboys will",
@@ -1378,7 +1463,7 @@
    "americanfootballfights": "on",
    "basketballmomentsus": "on"
   },
-  "why": "@espn: комментарии в час ×5.7 к норме страницы за 10 ч (188469 лайков, 3746 комм.; медиана 86056), feed",
+  "why": "@espn: комментарии в час ×5.7 к норме страницы за 14 ч (198038 лайков, 3938 комм.; медиана 91140), feed",
   "score": 5.7,
   "seen_at": "2026-12-21T02:59+00:00"
  },
@@ -1395,8 +1480,8 @@
   "fit": {
    "basketballmomentsus": "on"
   },
-  "why": "@bleacherreport: лайки в час ×3.8 к норме страницы за 19 ч (195279 лайков, 1214 комм.; медиана 57508), reels",
-  "score": 3.8,
+  "why": "@bleacherreport: лайки в час ×3.6 к норме страницы за 23 ч (204321 лайков, 1241 комм.; медиана 57861), reels",
+  "score": 3.6,
   "seen_at": "2026-12-21T02:59+00:00"
  },
  {
@@ -1412,8 +1497,25 @@
   "fit": {
    "americanfootballfights": "on"
   },
-  "why": "@bleacherreport: комментарии в час ×3.7 к норме страницы за 12 ч (115320 лайков, 1686 комм.; медиана 57508), reels",
-  "score": 3.7,
+  "why": "@bleacherreport: комментарии в час ×3.4 к норме страницы за 16 ч (125489 лайков, 1792 комм.; медиана 57861), reels",
+  "score": 3.4,
+  "seen_at": "2026-12-21T02:59+00:00"
+ },
+ {
+  "id": "n-195eaa05a8",
+  "kind": "news",
+  "title": "Madison County principal takes holiday to new heights in viral video | Dec. 20, 2026 | News 19 at 5:30 p.m. - Weekend",
+  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQN2k1LVpsR2REX0JjZll3ZmdHRl9hVkNRbWpQcGJGOE11MjM5Q3lsZV9HNzhtV3REUTBRY2E0SHdQZXVTM0RyWmRiR1ZJU0k4dVczX2lBOWRPWVA5bXFUcHhUVm4zWldMMThVb2VWdXBJeEtQSHpMS3hoUWhyRUg3QkpPeFl5WGd6SXRZY0Nuc21mUGRXd01pOENiMlBxd010YTh4U2NSektOdjA3VWhxaFNXTlU4TkRwS0p1V3JHU1dDenBNU0JLOU9SNy1WQ0pwUnlFYlh4UQ?oc=5",
+  "src_at": "2026-12-20T20:58+00:00",
+  "source": "WHNT.com, Yahoo",
+  "accounts": [
+   "coverededit"
+  ],
+  "fit": {
+   "coverededit": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (WHNT.com, Yahoo)",
+  "score": 2.5,
   "seen_at": "2026-12-21T02:59+00:00"
  },
  {
@@ -1591,16 +1693,16 @@
   "kind": "news",
   "title": "‘Avengers: Doomsday’ shatters all-time opening weekend record in the U.S. with $365 million jubilee",
   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWHBGU3JoRTZ2SjMwUDZ4ZmNNWWl2OWpPaEllaUMyLVhZeUFaU0JnaFBTb3RHdkpSTUFEZThDR1dkWm9oR1BqRkM1LW1BZTBKbmY4dktsSkd0d21KRGQzc01TVGxHLU9fczN3cUJpOWUtOThHR1JLdW1ITzJ0WHFiT3psODJGQmdCVnVEeg?oc=5",
-  "src_at": "2026-12-20T16:18+00:00",
-  "source": "Entertainment Weekly, Forbes, JoBlo, TheWrap",
+  "src_at": "2026-12-20T16:38+00:00",
+  "source": "Entertainment Weekly, Forbes, JoBlo, Variety",
   "accounts": [
    "spottedhollywood"
   ],
   "fit": {
    "spottedhollywood": "adjacent"
   },
-  "why": "Google News за сутки: 5 изд. (Entertainment Weekly, Forbes, JoBlo)",
-  "score": 5,
+  "why": "Google News за сутки: 4 изд. (Entertainment Weekly, Forbes, JoBlo)",
+  "score": 4,
   "seen_at": "2026-12-21T01:27+00:00"
  },
  {
@@ -1927,23 +2029,6 @@
   "seen_at": "2026-12-20T22:23+00:00"
  },
  {
-  "id": "n-4713bd0776",
-  "kind": "news",
-  "title": "Biggest, brightest full moon of 2026 happens this week",
-  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcHZhcTd5aUM4T1lqT1podmJ2SFRmMHNEY1ZPQlhRMDUtUkFDTHM5NV9tNXljUmttdTBZMWJESWdEekQ5cmU2RXkwMXllWmd5TmxyM2JKeElUYU9CRE1uaTBSSVNsZEVQUm13V2x3ZDQ3cVIxMDZiMWs2bXFkSzJxc3BmRG91aUx4MUJETHQ3Z0hYYk9tREk3Ug?oc=5",
-  "src_at": "2026-12-20T16:29+00:00",
-  "source": "FOX 8 Local First, fox8live.com",
-  "accounts": [
-   "privatehoroscope"
-  ],
-  "fit": {
-   "privatehoroscope": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (FOX 8 Local First, fox8live.com)",
-  "score": 2.5,
-  "seen_at": "2026-12-20T21:39+00:00"
- },
- {
   "id": "n-64cf2bf00b",
   "kind": "news",
   "title": "When WWE Star Oba Femi Could Return To Raw",
@@ -1957,6 +2042,23 @@
    "wrestlingmomentsus": "on"
   },
   "why": "Google News за сутки: 2 изд. (Forbes, Yahoo Sports)",
+  "score": 2.5,
+  "seen_at": "2026-12-20T21:39+00:00"
+ },
+ {
+  "id": "n-4713bd0776",
+  "kind": "news",
+  "title": "Biggest, brightest full moon of 2026 happens this week",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcHZhcTd5aUM4T1lqT1podmJ2SFRmMHNEY1ZPQlhRMDUtUkFDTHM5NV9tNXljUmttdTBZMWJESWdEekQ5cmU2RXkwMXllWmd5TmxyM2JKeElUYU9CRE1uaTBSSVNsZEVQUm13V2x3ZDQ3cVIxMDZiMWs2bXFkSzJxc3BmRG91aUx4MUJETHQ3Z0hYYk9tREk3Ug?oc=5",
+  "src_at": "2026-12-20T16:29+00:00",
+  "source": "FOX 8 Local First, fox8live.com",
+  "accounts": [
+   "privatehoroscope"
+  ],
+  "fit": {
+   "privatehoroscope": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (FOX 8 Local First, fox8live.com)",
   "score": 2.5,
   "seen_at": "2026-12-20T21:39+00:00"
  },
@@ -2422,6 +2524,23 @@
   "seen_at": "2026-12-20T20:07+00:00"
  },
  {
+  "id": "t-18125666426516290",
+  "kind": "trend",
+  "title": "The group’s reaction when they opened the trunk 🤣 (via ds17_fg) #nba #basketball #hornets #prank #funny",
+  "url": "https://www.instagram.com/reel/DhLWu6_uReG/",
+  "src_at": "2026-12-20T16:41+00:00",
+  "source": "@bleacherreport",
+  "accounts": [
+   "basketballmomentsus"
+  ],
+  "fit": {
+   "basketballmomentsus": "on"
+  },
+  "why": "@bleacherreport: комментарии в час ×9.1 к норме страницы за 22 ч (267444 лайков, 5605 комм.; медиана 57861), reels",
+  "score": 9.1,
+  "seen_at": "2026-12-20T18:35+00:00"
+ },
+ {
   "id": "n-0032eb1c8c",
   "kind": "news",
   "title": "IYO SKY update, Ethan Page segment and Bloodline appearance set for WWE Raw",
@@ -2436,23 +2555,6 @@
   },
   "why": "Google News за сутки: 3 изд. (F4W/WON, NewsBreak: Local News & Alerts, POST Wrestling)",
   "score": 3.5,
-  "seen_at": "2026-12-20T18:35+00:00"
- },
- {
-  "id": "t-18125666426516290",
-  "kind": "trend",
-  "title": "The group’s reaction when they opened the trunk 🤣 (via ds17_fg) #nba #basketball #hornets #prank #funny",
-  "url": "https://www.instagram.com/reel/DhLWu6_uReG/",
-  "src_at": "2026-12-20T16:41+00:00",
-  "source": "@bleacherreport",
-  "accounts": [
-   "basketballmomentsus"
-  ],
-  "fit": {
-   "basketballmomentsus": "on"
-  },
-  "why": "@bleacherreport: комментарии в час ×9.3 к норме страницы за 18 ч (252982 лайков, 5227 комм.; медиана 57508), reels",
-  "score": 9.3,
   "seen_at": "2026-12-20T18:35+00:00"
  },
  {
