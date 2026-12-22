@@ -12372,7 +12372,7 @@
   "account": "djtransitionsworlds",
   "ig_id": "17841472232283282",
   "slot_msk": "2026-12-22 06:42",
-  "status": "scheduled",
+  "status": "published",
   "caption": "My favorite handoff sounds like two musicians who were actually listening to each other.",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/124b71fe9b7e8a10c32d3910ced40e7c839009e2/m/akm320-r1/03-10_v0070_1/01.jpg",
@@ -12381,7 +12381,12 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/124b71fe9b7e8a10c32d3910ced40e7c839009e2/m/akm320-r1/03-10_v0070_1/04.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/124b71fe9b7e8a10c32d3910ced40e7c839009e2/m/akm320-r1/03-10_v0070_1/05.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/124b71fe9b7e8a10c32d3910ced40e7c839009e2/m/akm320-r1/03-10_v0070_1/06.jpg"
-  ]
+  ],
+  "creation_id": "17944638633407743",
+  "media_id": "17915064480570785",
+  "permalink": "https://www.instagram.com/p/DhPHiokCfKB/",
+  "by": "cloud",
+  "published_at": "2026-12-22T06:45:27+03:00"
  },
  {
   "key": "a8-dangercons-r320-13-10-v0070-1-e88a939",
@@ -12995,7 +13000,7 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/4713b1de8f9aec57def01c24de67a1b566444dc0/m/akm400-201226-r1/akm400-08-15-v0077/06.jpg"
   ],
   "status": "scheduled",
-  "note": "облако: последний пост 100 мин назад — жду"
+  "note": "облако: последний пост 105 мин назад — жду"
  },
  {
   "key": "a8-cookskillc-akm400-04-06-v0075-e3144f7",
@@ -13429,7 +13434,12 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/4713b1de8f9aec57def01c24de67a1b566444dc0/m/akm400-201226-r1/akm400-10-03-v0077/05.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/4713b1de8f9aec57def01c24de67a1b566444dc0/m/akm400-201226-r1/akm400-10-03-v0077/06.jpg"
   ],
-  "status": "scheduled"
+  "status": "published",
+  "creation_id": "17976924270193079",
+  "media_id": "17899948368615850",
+  "permalink": "https://www.instagram.com/p/DhPHolhDa11/",
+  "by": "cloud",
+  "published_at": "2026-12-22T06:46:14+03:00"
  },
  {
   "key": "a8-rockclimbe-akm400-12-03-v0075-6d69b57",
@@ -14022,7 +14032,7 @@
   ],
   "status": "scheduled",
   "approved": true,
-  "note": "облако: последний пост 101 мин назад — жду"
+  "note": "облако: последний пост 106 мин назад — жду"
  },
  {
   "key": "a8-cookskillc-n22-g3-b9de2b4",
