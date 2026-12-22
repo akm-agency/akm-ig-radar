@@ -13169,7 +13169,12 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/4713b1de8f9aec57def01c24de67a1b566444dc0/m/akm400-201226-r1/akm400-13-15-v0075/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/4713b1de8f9aec57def01c24de67a1b566444dc0/m/akm400-201226-r1/akm400-13-15-v0075/02.jpg"
   ],
-  "status": "scheduled"
+  "status": "published",
+  "creation_id": "17957566041344963",
+  "media_id": "18104256596419563",
+  "permalink": "https://www.instagram.com/p/DhPEot4iWfO/",
+  "by": "cloud",
+  "published_at": "2026-12-22T06:20:03+03:00"
  },
  {
   "key": "a8-privatehor-akm400-11-04-v0079-dcc9e77",
@@ -13970,7 +13975,8 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/dd04e622f149d12db3fab8e3d22c9e27a5ce8924/m/n22-76fcd6ccfd/n22-n2/02.jpg"
   ],
   "status": "scheduled",
-  "approved": true
+  "approved": true,
+  "note": "облако: последний пост 80 мин назад — жду"
  },
  {
   "key": "a8-cookskillc-n22-g3-b9de2b4",
