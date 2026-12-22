@@ -84,17 +84,23 @@ NO_RELATIONS = set(ON) - {"privatehoroscope"} - GENERAL
 
 
 # Editorial experiment. Existing untagged posts and other channels keep v0064.
-INK_ACCOUNTS = frozenset({"coverededit", "basketballmomentsus", "foodservicecrash"})
+INK_ACCOUNTS = frozenset({"rocksfalls", "americanfootballfights", "coverededit", "basketballmomentsus", "foodservicecrash"})
 INK_TOPICS = ("general", "adjacent", "general", "on", "general",
               "adjacent", "general", "on", "adjacent", "general")
 
 
+def ink_topics_for(account):
+    if account == "americanfootballfights":
+        return ("on", "adjacent", "on", "on", "general", "on", "on", "adjacent", "on", "on")
+    return INK_TOPICS
+
+
 def ink_plan(account, number):
-    """One-based per-account editorial sequence. Each 10 has 5/3/2 and 3 cameos."""
+    """One-based per-account editorial sequence. Each 10 has a channel mix and 3 cameos."""
     if account not in INK_ACCOUNTS or type(number) is not int or number < 1:
         raise ValueError("invalid pilot account or sequence")
     pos = (number - 1) % 10
-    return {"topic": INK_TOPICS[pos], "mascot": pos in (0, 3, 7), "daily": 4, "night": 3}
+    return {"topic": ink_topics_for(account)[pos], "mascot": pos in (0, 3, 7), "daily": 4, "night": 3}
 
 
 def ink_check(row):
@@ -113,7 +119,7 @@ def ink_check(row):
         return "ink-v1: missing ordinal"
     if row["topic"] != plan["topic"]:
         return "ink-v1: topic differs from rotation"
-    prefix = {"coverededit": "CE", "basketballmomentsus": "BM", "foodservicecrash": "FS"}[row["account"]]
+    prefix = {"rocksfalls": "RF", "americanfootballfights": "AF", "coverededit": "CE", "basketballmomentsus": "BM", "foodservicecrash": "FS"}[row["account"]]
     if plan["mascot"] or row.get("mascot"):
         if not re.fullmatch(prefix + r"(?:0[1-9]|[12][0-9]|3[0-6])", str(row.get("mascot"))):
             return "ink-v1: invalid mascot"
@@ -158,8 +164,8 @@ def share_ok(acc, recent_classes, new_class, *, experiment=None):
         if new_class not in INK_TOPICS:
             return "ink-v1: blocked or unclassified"
         bucket = list(recent_classes)[-9:] + [new_class]
-        if len(bucket) == 10 and any(bucket.count(t) != INK_TOPICS.count(t) for t in set(INK_TOPICS)):
-            return "ink-v1: plan 5 general, 3 adjacent, 2 on"
+        if len(bucket) == 10 and any(bucket.count(t) != ink_topics_for(acc).count(t) for t in set(INK_TOPICS)):
+            return "ink-v1: incorrect topic mix for " + acc
         return None
     if acc in GENERAL or new_class == "on":
         return None
