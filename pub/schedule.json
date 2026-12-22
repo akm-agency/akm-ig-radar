@@ -12989,7 +12989,8 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/4713b1de8f9aec57def01c24de67a1b566444dc0/m/akm400-201226-r1/akm400-08-15-v0077/05.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/4713b1de8f9aec57def01c24de67a1b566444dc0/m/akm400-201226-r1/akm400-08-15-v0077/06.jpg"
   ],
-  "status": "scheduled"
+  "status": "scheduled",
+  "note": "облако: последний пост 93 мин назад — жду"
  },
  {
   "key": "a8-cookskillc-akm400-04-06-v0075-e3144f7",
@@ -13294,7 +13295,12 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/4713b1de8f9aec57def01c24de67a1b566444dc0/m/akm400-201226-r1/akm400-06-07-v0078/05.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/4713b1de8f9aec57def01c24de67a1b566444dc0/m/akm400-201226-r1/akm400-06-07-v0078/06.jpg"
   ],
-  "status": "scheduled"
+  "status": "published",
+  "creation_id": "17972482071235838",
+  "media_id": "17917818624596714",
+  "permalink": "https://www.instagram.com/p/DhPGNoqpMBI/",
+  "by": "cloud",
+  "published_at": "2026-12-22T06:33:45+03:00"
  },
  {
   "key": "a8-basketball-akm400-03-13-v0078-6dadba0",
@@ -13996,7 +14002,7 @@
   ],
   "status": "scheduled",
   "approved": true,
-  "note": "облако: последний пост 89 мин назад — жду"
+  "note": "облако: последний пост 93 мин назад — жду"
  },
  {
   "key": "a8-cookskillc-n22-g3-b9de2b4",
