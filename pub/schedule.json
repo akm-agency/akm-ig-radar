@@ -14662,7 +14662,7 @@
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/552abb9323e3579d6d4c043048dd643065792b68/m/n23b/n09-1.jpg"
   ],
-  "status": "scheduled",
+  "status": "publishing",
   "approved": true,
   "genre": "meme",
   "experiment": "ink-v1",
@@ -14672,7 +14672,9 @@
   "cover": "Two cameras. One blind spot.",
   "frame_ids": [
    "292a396bded6bd21305795cc"
-  ]
+  ],
+  "creation_id": "18400792108227487",
+  "intent": "2026-12-23T01:54:28+03:00"
  },
  {
   "key": "WHB-261222-C01-v2",
