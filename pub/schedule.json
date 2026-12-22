@@ -14404,8 +14404,9 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/36e73d14141ff0258aae187013b8833893a1cc16/m/r2-5d1c571f0a/h12/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/36e73d14141ff0258aae187013b8833893a1cc16/m/r2-5d1c571f0a/h12/02.jpg"
   ],
-  "status": "scheduled",
-  "approved": true
+  "status": "blocked",
+  "approved": true,
+  "note": "Media manual archive duplicate: no automatic release"
  },
  {
   "key": "a8-firstandla-d08-ec54f5d",
@@ -14417,8 +14418,9 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/dd04e622f149d12db3fab8e3d22c9e27a5ce8924/m/r2-5d1c571f0a/d08/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/dd04e622f149d12db3fab8e3d22c9e27a5ce8924/m/r2-5d1c571f0a/d08/02.jpg"
   ],
-  "status": "scheduled",
-  "approved": true
+  "status": "blocked",
+  "approved": true,
+  "note": "Media manual archive duplicate: no automatic release"
  },
  {
   "key": "INK-261222-BM-01-v1",
