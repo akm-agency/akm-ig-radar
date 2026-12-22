@@ -12094,7 +12094,7 @@
   "account": "anesthesiareactiontopeople",
   "ig_id": "17841474966080221",
   "slot_msk": "2026-12-23 02:50",
-  "status": "publishing",
+  "status": "published",
   "caption": "The recovery room is part of anesthesia care. Your team can explain what to expect after your own procedure.",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/124b71fe9b7e8a10c32d3910ced40e7c839009e2/m/akm320-r1/18-09_v0069_1/01.jpg",
@@ -12113,7 +12113,11 @@
    "1cb799483b5cd73ec7c18d02",
    "f148ede5ceb7a5fc0e42f44e",
    "95cf6cf373772ec2a5bb026b"
-  ]
+  ],
+  "media_id": "18100394786261650",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DhRRqPSCVC4/",
+  "published_at": "2026-12-23T02:52:23+03:00"
  },
  {
   "key": "a8-rockclimbe-r320-11-09-v0072-1-78696f1",
