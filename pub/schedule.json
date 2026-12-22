@@ -14464,7 +14464,7 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/552abb9323e3579d6d4c043048dd643065792b68/m/n23b/n02-4.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/552abb9323e3579d6d4c043048dd643065792b68/m/n23b/n02-5.jpg"
   ],
-  "status": "scheduled",
+  "status": "publishing",
   "approved": true,
   "genre": "story",
   "frame_ids": [
@@ -14473,7 +14473,9 @@
    "66a5ab37c4270b80a29ff54b",
    "18ae12872838fce78388404e",
    "b071fdd73369fc0ab313a3a0"
-  ]
+  ],
+  "creation_id": "17944824168407743",
+  "intent": "2026-12-23T01:09:34+03:00"
  },
  {
   "key": "WHB-261222-S01-v1",
