@@ -12963,7 +12963,12 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/4713b1de8f9aec57def01c24de67a1b566444dc0/m/akm400-201226-r1/akm400-04-14-v0078/05.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/4713b1de8f9aec57def01c24de67a1b566444dc0/m/akm400-201226-r1/akm400-04-14-v0078/06.jpg"
   ],
-  "status": "scheduled"
+  "status": "published",
+  "creation_id": "17922172005514493",
+  "media_id": "18117248528189958",
+  "permalink": "https://www.instagram.com/p/DhPFHeApNrw/",
+  "by": "cloud",
+  "published_at": "2026-12-22T06:24:09+03:00"
  },
  {
   "key": "a8-firstandla-akm400-08-15-v0077-b7d5f3a",
@@ -13141,7 +13146,12 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/4713b1de8f9aec57def01c24de67a1b566444dc0/m/akm400-201226-r1/akm400-09-03-v0077/05.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/4713b1de8f9aec57def01c24de67a1b566444dc0/m/akm400-201226-r1/akm400-09-03-v0077/06.jpg"
   ],
-  "status": "scheduled"
+  "status": "published",
+  "creation_id": "17950902399364228",
+  "media_id": "18345249082302393",
+  "permalink": "https://www.instagram.com/p/DhPFMHTDfZ5/",
+  "by": "cloud",
+  "published_at": "2026-12-22T06:24:53+03:00"
  },
  {
   "key": "a8-rockclimbe-akm400-12-01-v0078-97d09c7",
@@ -13976,7 +13986,7 @@
   ],
   "status": "scheduled",
   "approved": true,
-  "note": "облако: последний пост 80 мин назад — жду"
+  "note": "облако: последний пост 84 мин назад — жду"
  },
  {
   "key": "a8-cookskillc-n22-g3-b9de2b4",
