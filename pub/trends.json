@@ -1,5 +1,92 @@
 [
  {
+  "id": "t-18124770998095970",
+  "kind": "trend",
+  "title": "@clips FEED",
+  "url": "https://www.instagram.com/p/DhOd1fgkhiL/",
+  "src_at": "2026-12-21T21:40+00:00",
+  "source": "@clips",
+  "accounts": [
+   "coverededit"
+  ],
+  "fit": {
+   "coverededit": "on"
+  },
+  "why": "@clips: лайки в час ×3.4 к норме страницы за 10 ч (18673 лайков, 88 комм.; медиана 8499), feed",
+  "score": 3.4,
+  "seen_at": "2026-12-22T07:56+00:00"
+ },
+ {
+  "id": "n-56cdd40701",
+  "kind": "news",
+  "title": "10 of the best horror movies of 2026",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRjUyS0hTanBRZXpZcFRYZlBaaEFoeFVWN3Y0SkZiUkR3alBtVUEyVXp5X08yTU9PNFpRbzNHaE1LTHNuTGZydFk5bmc4MEpKc1hnRHpfdHVCREpZT05vT0NlRWxmSlp1NWJOSUJYQTdDTWhickljaXF3ZmVmbUJ2bnphUmFoRkZNaE02UWg1SzZPZw?oc=5",
+  "src_at": "2026-12-21T16:03+00:00",
+  "source": "Eater, Nialler9, Phoenix New Times, ScreenHub Australia",
+  "accounts": [
+   "cookskillchief",
+   "monstrousmovies"
+  ],
+  "fit": {
+   "cookskillchief": "adjacent",
+   "monstrousmovies": "on"
+  },
+  "why": "Google News за сутки: 4 изд. (Eater, Nialler9, Phoenix New Times)",
+  "score": 4.5,
+  "seen_at": "2026-12-22T07:56+00:00"
+ },
+ {
+  "id": "n-937018f24d",
+  "kind": "news",
+  "title": "Did Travis Kelce Break Jerry Rice's NFL Record? Yes, on Monday Night Football",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOXpEeVdCUnY4MUxidUI2bGxVaXFNNnRoTGZxQldPUjdPRWZGaXRGVWxObDh4ZWxlQlBqNWltXzFiTElTTVVrTnZyMFJNZzVQYlRoQ0tMcUR6YWV3ZE5IbDdaaFNDaEgtT2pjbGRDSjNnX3B4VjZXY2s4QzJrUThYdkVhQjFMTlJuLXRWZ2JGOUVBRXpDQzBtYkZJN29Sdko3Q0I2QWhwNy02WXhIZy1wMkFzcw?oc=5",
+  "src_at": "2026-12-22T02:05+00:00",
+  "source": "Around Prague, Kansas City Star, Yahoo Sports",
+  "accounts": [
+   "americanfootballfights"
+  ],
+  "fit": {
+   "americanfootballfights": "on"
+  },
+  "why": "Google News за сутки: 3 изд. (Around Prague, Kansas City Star, Yahoo Sports)",
+  "score": 3.5,
+  "seen_at": "2026-12-22T07:56+00:00"
+ },
+ {
+  "id": "n-7f6807b87c",
+  "kind": "news",
+  "title": "4 taken to hospital after building under construction collapses in Old Saybrook",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdDhyellfeWhLSzF1V2sxU19ucWxfNnNnX2wyYk91Nkx0WUgzenRVQ2NIV01BT0NEcUdMbEN3OVFPb2YzSnVrRlZsTDdJcG4zT0ctUnZBYThza3RxSE1haW1uSFVXdDdpVEJieG5CSWFpSXI4ZkJPWXlySlJzcURTTnJHdzI5MDJjTVNIVFNJS21UTlBwYzVLSnBRV0FuUF9kWWVaVkpDUVh1MzkyV2FiX1oyN2R0ODNkNlVibmx1RzZtSmdKdFU5ckRaa9IB0wFBVV95cUxPTTFybXhDd3U2Nk5FcHFPOVNvQWxHTzRveUxyZklSRmFmS0VVRGpVa05HQ3JHMUtETE1iNkw0aWhRTGhUQ0hjLVRncWhidVdDbjBub1NJWkFvM0FlN2RjNkY3Vjd1U3lFMEpFc21NbnpKalpndHd2bVktellNWDJnaElXMV9mLVY2R2JMeDcwWGstUnQweWV5dm4wWkNqN2hTVk1rT3BVNWIzUWlDSF9OV2J4ay1iNjlocEZnZnd5c0VJWXRWRXJTaktFOXpmenc2bDJF?oc=5",
+  "src_at": "2026-12-21T19:23+00:00",
+  "source": "NBC Connecticut, WFSB, WTNH.com",
+  "accounts": [
+   "dangerconstruction"
+  ],
+  "fit": {
+   "dangerconstruction": "on"
+  },
+  "why": "Google News за сутки: 3 изд. (NBC Connecticut, WFSB, WTNH.com)",
+  "score": 3.5,
+  "seen_at": "2026-12-22T07:56+00:00"
+ },
+ {
+  "id": "n-08c7af970a",
+  "kind": "news",
+  "title": "AEW Revolution 2027 Moves A Lukewarm 12,000 Tickets For SoFi Stadium Show",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObjluWVI2czllWFEzNDJPWF9ta2x3Q3dsUTFkdFdKVHhiYzlaTU02Z0lzRTFPYlB1LVZVMFVJRTZwMU91cGUybFRLZ0tXZllQZVdMWnlQOXo0bEN3dGNJQkpFbm9uWGFFeFhoRloyUFFwMkJEZFFoM0FQZ3FvdGh4WGI1NF9SZUJiWEJpTENzcHpfSjJfaVIyV0NIclRXRHhyNzF1aXYyX2RRMUFTN1BBazFTbUx0alFnamNvLWRSUUVTQ0pz?oc=5",
+  "src_at": "2026-12-21T15:00+00:00",
+  "source": "AEW, Forbes, Yahoo Sports",
+  "accounts": [
+   "wrestlingmomentsus"
+  ],
+  "fit": {
+   "wrestlingmomentsus": "on"
+  },
+  "why": "Google News за сутки: 3 изд. (AEW, Forbes, Yahoo Sports)",
+  "score": 3.5,
+  "seen_at": "2026-12-22T07:56+00:00"
+ },
+ {
   "id": "n-307174dd0c",
   "kind": "news",
   "title": "Culinary Class Wars Season 3 Unveils Restaurant Class War",
@@ -51,6 +138,23 @@
   "seen_at": "2026-12-22T06:25+00:00"
  },
  {
+  "id": "n-4e1805eb0c",
+  "kind": "news",
+  "title": "Phoenix Suns vs Minnesota Timberwolves Dec 21, 2026 NBA Blueprint",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vbGlvTmlsMHFINUtCRXNlUmM0VUtGZGhwYkRCWjZwdE81SjNaSmxOQWYxVl9SM3NodlU0M1pNWFdSQ25aUEdMM1l0LWkzYlVHS3NLZjZPcEhfVTFQU0ZJRG5SZDRZM2M?oc=5",
+  "src_at": "2026-12-21T15:29+00:00",
+  "source": "NBA.com, TNT Sports",
+  "accounts": [
+   "basketballmomentsus"
+  ],
+  "fit": {
+   "basketballmomentsus": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (NBA.com, TNT Sports)",
+  "score": 2.5,
+  "seen_at": "2026-12-22T06:25+00:00"
+ },
+ {
   "id": "n-48178f11be",
   "kind": "news",
   "title": "2027 NFL Draft order after Week 15: Dolphins-Chargers game in Week 16 could decide No. 1 overall pick",
@@ -85,23 +189,6 @@
   "seen_at": "2026-12-22T06:25+00:00"
  },
  {
-  "id": "n-4e1805eb0c",
-  "kind": "news",
-  "title": "Phoenix Suns vs Minnesota Timberwolves Dec 21, 2026 NBA Blueprint",
-  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vbGlvTmlsMHFINUtCRXNlUmM0VUtGZGhwYkRCWjZwdE81SjNaSmxOQWYxVl9SM3NodlU0M1pNWFdSQ25aUEdMM1l0LWkzYlVHS3NLZjZPcEhfVTFQU0ZJRG5SZDRZM2M?oc=5",
-  "src_at": "2026-12-21T15:29+00:00",
-  "source": "NBA.com, TNT Sports",
-  "accounts": [
-   "basketballmomentsus"
-  ],
-  "fit": {
-   "basketballmomentsus": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (NBA.com, TNT Sports)",
-  "score": 2.5,
-  "seen_at": "2026-12-22T06:25+00:00"
- },
- {
   "id": "n-a4528cb2c9",
   "kind": "news",
   "title": "Largo’s Corner Bar reopens, and a new steakhouse is on the way",
@@ -123,7 +210,7 @@
   "kind": "news",
   "title": "Avengers: Doomsday vs Dune Part Three box office: Timothee Chalamet's film crashes in its first week, whil",
   "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPR2VycVRlUktVYUJFUG5VLVMtWjZVYkZzZ0x1V0pwdXNuZzVDbkszYUhvbkd5NkpEQ095Y0FLUGQtWkxBLUQ5V1gyY3Q5d0xiVkVmdU5oVU9YYm9aNFVCVUc4QXFpVTZSQnpRaURKRjJWbVVRVmJwQk5oU0UyRENzQnVHQ182cDljcUFMNE1Bc2xhck1iQ21iOXVUdGtlQ29kdWlpbUJ4ZzJVZko3OHc5NFpLOXlDYVpoTHdSMnI0RG93RzJ5eFZJUWZUQ1JCVVhJd1IzUXZhU0pvVFJKTnF1bTJGaEJnbmozaDBGN2FYRG1MYmlqVGVZZi1DSkhGRzNoWkdkU2l5SFMtZ0tmVXdTdzF6VXVubzU4aDc4SWdZWFMxSG44aFp3Q1J1TE1Od2pBM1dUOVlyQTI2SERTckNvMDZfWEFEVFgwVk1sYXRR0gHTAkFVX3lxTE5ibDlZUGJFa2NVNkRmQkkyNUVMQ1BadGNOWGVjMXI5NDBGaFVjYmktQThzYmhFRnlPZklBbU1nTGtxZFVOLVRFRi1lZUx5VE5NdG9TRXpnRXlLQWlSRzcxWFRuMUJqdmxZMTZ2MnpoRzhLYmZfejZQZmEzZk9IeWpWbkxRcHNDM192QzJVWnJ2ME1aellqcWVlQ0pSbFQtWFIxTzcwa1NKWkI5QzNxdmFpUFRXazNrcFhNY0cyemsyTi1NNy13RGZVaWxnblpOSzc3MEtWRW5ucGh3SEdtQ2o0a1NkLUtTNDhmdnBKZGhqeHNmU1N3N0JRU3VkWmkyR244WFR6Z0hMU2JuTV9UcDJQelNMb2Z0bXR1YmNKc2U5THQ0NWg5d0Z6cGQwazJ3bTdKUEtYY0oxcEs1UVFoaEhmbGdxN1pUeDZqbHdJTjhuekhGSQ?oc=5",
-  "src_at": "2026-12-21T07:52+00:00",
+  "src_at": "2026-12-21T10:33+00:00",
   "source": "Bleeding Cool News, Entrevue.fr, FlickDirect, The Economic Times",
   "accounts": [
    "spottedhollywood"
@@ -131,8 +218,8 @@
   "fit": {
    "spottedhollywood": "on"
   },
-  "why": "Google News за сутки: 6 изд. (Bleeding Cool News, Entrevue.fr, FlickDirect)",
-  "score": 6.5,
+  "why": "Google News за сутки: 5 изд. (Bleeding Cool News, Entrevue.fr, FlickDirect)",
+  "score": 5.5,
   "seen_at": "2026-12-22T05:41+00:00"
  },
  {
@@ -150,6 +237,23 @@
   },
   "why": "Google News за сутки: 4 изд. (Allrecipes, Scripps News, qz.com)",
   "score": 4.5,
+  "seen_at": "2026-12-22T05:41+00:00"
+ },
+ {
+  "id": "n-42ec266ad5",
+  "kind": "news",
+  "title": "Chiefs Rookie Mansoor Delane Fined $11,941 After Bengals Loss",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcmFiVWd1UUc4VXU0VWQ5NXVWMV90YmhkQU9MUjVnWmVBMVluaXY1Z19GTlVlWFhyS1JxVXVnVDZGMjMtZFdlQkJhRlA1OHdpc3ZuWG9kdElJNk9lLUtxODkyYmhYQnJIclpXeG9odDFDV09XeHhIcTJsbEVMTkNwUjhQNHZqTTdBVzlxSG4wM2dKVnM?oc=5",
+  "src_at": "2026-12-21T17:23+00:00",
+  "source": "FourStatesHomepage.com, Yahoo Sports, gadget.qoo10.co.id",
+  "accounts": [
+   "americanfootballfights"
+  ],
+  "fit": {
+   "americanfootballfights": "on"
+  },
+  "why": "Google News за сутки: 3 изд. (FourStatesHomepage.com, Yahoo Sports, gadget.qoo10.co.id)",
+  "score": 3.5,
   "seen_at": "2026-12-22T05:41+00:00"
  },
  {
@@ -189,17 +293,17 @@
  {
   "id": "n-f11f457dad",
   "kind": "news",
-  "title": "'Into the unknown': German climber attempts Everest first",
-  "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB4UDZGVEhnckJ2TlB4bHV3N0p0QTJJRXJndUNhNDBOODhXV3hLU3JqZWJVZkE2UG5FT1FTaEFkNE15MGtfVDV6SVYzY2ZSdzV4d0lzalZkUQ?oc=5",
-  "src_at": "2026-12-22T03:35+00:00",
-  "source": "Bangladesh Sangbad Sangstha (BSS), Yahoo News UK",
+  "title": "‘Into the unknown’: German climber attempts Everest first",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNejdiNmV1OUxXWEdZeFRqVC1sNm9JUHZ5WjdZdGRkSzJTWmlmdDMtX1liWUJCNVA0TkExdTBybkxaM0ljUlpmQ2VWdDF0ZTA5clo0dVRUQ2xuZEJ6emVIVkd3TlVmdS1YMzdfZmEwczZoLUhkbFgzcnFNZDBHYWtZUnh2SUxpeEw5TVRjQjR3?oc=5",
+  "src_at": "2026-12-22T04:21+00:00",
+  "source": "Bangladesh Sangbad Sangstha (BSS), Borneo Bulletin",
   "accounts": [
    "rockclimbermoments"
   ],
   "fit": {
    "rockclimbermoments": "on"
   },
-  "why": "Google News за сутки: 2 изд. (Bangladesh Sangbad Sangstha (BSS), Yahoo News UK)",
+  "why": "Google News за сутки: 2 изд. (Bangladesh Sangbad Sangstha (BSS), Borneo Bulletin)",
   "score": 2.5,
   "seen_at": "2026-12-22T05:41+00:00"
  },
@@ -221,23 +325,6 @@
   "seen_at": "2026-12-22T05:41+00:00"
  },
  {
-  "id": "n-c11c07e692",
-  "kind": "news",
-  "title": "2 NBA Legends Join Carmelo Anthony in 2027 FIBA Hall of Fame",
-  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRFR3M1hpTUctYzllOHQ3TVRCd1FyZjNjQWQ1eVJXQlBMSW5SRkhEYXZfVGJsb2xNeTlkTG5kX3pEbVh2WXBMRUZyRHRxN1JUeERpU1dBVFE1T0RlYW02NG84eWJuVi1SNkY3YVVtRGFRWVhZaktJVmZRV1gtNHdKcFBUVzB0WnJ3Uk9zUEdGRjJjcXBHRDYxTWpKQllvNXRSWndZbXhSU3BpYmp3ckFURGxFREI2dHF3VWpTWWVybjhlQ2JhWVhXYg?oc=5",
-  "src_at": "2026-12-21T19:54+00:00",
-  "source": "NBA.com, NewsBreak: Local News & Alerts",
-  "accounts": [
-   "basketballmomentsus"
-  ],
-  "fit": {
-   "basketballmomentsus": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (NBA.com, NewsBreak: Local News & Alerts)",
-  "score": 2.5,
-  "seen_at": "2026-12-22T05:41+00:00"
- },
- {
   "id": "n-97fa6fbbc5",
   "kind": "news",
   "title": "WWE Announces Ladder Match to Crown New Women’s Intercontinental Champion",
@@ -251,6 +338,23 @@
    "wrestlingmomentsus": "on"
   },
   "why": "Google News за сутки: 2 изд. (WWE, Yahoo Sports)",
+  "score": 2.5,
+  "seen_at": "2026-12-22T05:41+00:00"
+ },
+ {
+  "id": "n-c11c07e692",
+  "kind": "news",
+  "title": "2 NBA Legends Join Carmelo Anthony in 2027 FIBA Hall of Fame",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRFR3M1hpTUctYzllOHQ3TVRCd1FyZjNjQWQ1eVJXQlBMSW5SRkhEYXZfVGJsb2xNeTlkTG5kX3pEbVh2WXBMRUZyRHRxN1JUeERpU1dBVFE1T0RlYW02NG84eWJuVi1SNkY3YVVtRGFRWVhZaktJVmZRV1gtNHdKcFBUVzB0WnJ3Uk9zUEdGRjJjcXBHRDYxTWpKQllvNXRSWndZbXhSU3BpYmp3ckFURGxFREI2dHF3VWpTWWVybjhlQ2JhWVhXYg?oc=5",
+  "src_at": "2026-12-21T19:54+00:00",
+  "source": "NBA.com, NewsBreak: Local News & Alerts",
+  "accounts": [
+   "basketballmomentsus"
+  ],
+  "fit": {
+   "basketballmomentsus": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (NBA.com, NewsBreak: Local News & Alerts)",
   "score": 2.5,
   "seen_at": "2026-12-22T05:41+00:00"
  },
@@ -374,23 +478,6 @@
   "seen_at": "2026-12-22T05:41+00:00"
  },
  {
-  "id": "n-42ec266ad5",
-  "kind": "news",
-  "title": "Chiefs Rookie Mansoor Delane Fined $11,941 After Bengals Loss",
-  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcmFiVWd1UUc4VXU0VWQ5NXVWMV90YmhkQU9MUjVnWmVBMVluaXY1Z19GTlVlWFhyS1JxVXVnVDZGMjMtZFdlQkJhRlA1OHdpc3ZuWG9kdElJNk9lLUtxODkyYmhYQnJIclpXeG9odDFDV09XeHhIcTJsbEVMTkNwUjhQNHZqTTdBVzlxSG4wM2dKVnM?oc=5",
-  "src_at": "2026-12-21T17:23+00:00",
-  "source": "FourStatesHomepage.com, Yahoo Sports, gadget.qoo10.co.id",
-  "accounts": [
-   "americanfootballfights"
-  ],
-  "fit": {
-   "americanfootballfights": "on"
-  },
-  "why": "Google News за сутки: 3 изд. (FourStatesHomepage.com, Yahoo Sports, gadget.qoo10.co.id)",
-  "score": 3.5,
-  "seen_at": "2026-12-22T05:41+00:00"
- },
- {
   "id": "n-0d799615aa",
   "kind": "news",
   "title": "Nscale’s Anthropic Data Centre Suffered Partial Collapse: FT",
@@ -412,15 +499,15 @@
   "kind": "news",
   "title": "Construction worker dies after scaffolding collapse in Waterbury: Police",
   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNVUdTOVVra0hIcGRGaEctQlBvYlcyQkp3b0J1eFhtQURySnVoajZqOEZxX0FROHpIYUtPN21jRFpidUNQZUd0NkJkVVdKV3JNbVNFaGFJYV9vRGM2WTVFMHNLLVhNdlRFTTNVc1BZbGM0WVFpWU93QjZMOE5HMTh5eVZHSzB5bWpRVW02eXp0dHdQenlnV0lNTHQycHF1MnJMLXFvbk42S0RQbElUOE1CTTl3VEQ5aUE0aXJUd18za2pyVWJhVTljWENfczBKUVFZcWpqUkNrRDNBTzNocFRReHNKa1ZsaXJBWllZUXptTUxfOVM2eUxkMzVPUTNtcUhRaGVQQWloTDRnUQ?oc=5",
-  "src_at": "2026-12-21T20:31+00:00",
-  "source": "Hartford Courant, Norwalk Hour, Yahoo, fox61.com",
+  "src_at": "2026-12-21T20:09+00:00",
+  "source": "Hartford Courant, News-Times, Yahoo, fox61.com",
   "accounts": [
    "dangerconstruction"
   ],
   "fit": {
    "dangerconstruction": "on"
   },
-  "why": "Google News за сутки: 4 изд. (Hartford Courant, Norwalk Hour, Yahoo)",
+  "why": "Google News за сутки: 4 изд. (Hartford Courant, News-Times, Yahoo)",
   "score": 4.5,
   "seen_at": "2026-12-22T04:09+00:00"
  },
@@ -447,15 +534,15 @@
   "title": "First ticket estimate for AEW Revolution at SoFi Stadium",
   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMEtTMTRpbnNPVWw0Ui1nOW1uZG5Yd0pZLUk0RDY2b3VuOG42aktFYVRaWjE5WE9DNnBhVlNSRVNVRUY4MXo5UmtmaDR6Mnk5YklmLUVmN1gydW45V2JNU1hXTjFEVXRWdE51T3hEYTlVT2o4TXFhVk5Sd2ZxZ1U1a1R5SWRiX1hsSUk2RUdnaFJ2OWhpajVSbmdKaGQtRDA?oc=5",
   "src_at": "2026-12-21T18:00+00:00",
-  "source": "AEW, Fightful, POST Wrestling",
+  "source": "AEW, POST Wrestling",
   "accounts": [
    "wrestlingmomentsus"
   ],
   "fit": {
    "wrestlingmomentsus": "on"
   },
-  "why": "Google News за сутки: 3 изд. (AEW, Fightful, POST Wrestling)",
-  "score": 3.5,
+  "why": "Google News за сутки: 2 изд. (AEW, POST Wrestling)",
+  "score": 2.5,
   "seen_at": "2026-12-22T04:09+00:00"
  },
  {
@@ -474,6 +561,23 @@
   "why": "Google News за сутки: 2 изд. (Cageside Seats, NewsBreak: Local News & Alerts)",
   "score": 2.5,
   "seen_at": "2026-12-22T04:09+00:00"
+ },
+ {
+  "id": "t-18214102624373842",
+  "kind": "trend",
+  "title": "Some questions are apparently better left unasked in class. A student was reportedly suspended for four days after asking her teacher why sh",
+  "url": "https://www.instagram.com/p/DhOV0LWlkcO/",
+  "src_at": "2026-12-21T20:30+00:00",
+  "source": "@meme.ig",
+  "accounts": [
+   "coverededit"
+  ],
+  "fit": {
+   "coverededit": "on"
+  },
+  "why": "@meme.ig: комментарии в час ×8.2 к норме страницы за 11 ч (28922 лайков, 455 комм.; медиана 16504), feed",
+  "score": 8.2,
+  "seen_at": "2026-12-22T02:37+00:00"
  },
  {
   "id": "n-94e20b5cb5",
@@ -595,23 +699,6 @@
   "seen_at": "2026-12-22T02:37+00:00"
  },
  {
-  "id": "t-18214102624373842",
-  "kind": "trend",
-  "title": "Some questions are apparently better left unasked in class. A student was reportedly suspended for four days after asking her teacher why sh",
-  "url": "https://www.instagram.com/p/DhOV0LWlkcO/",
-  "src_at": "2026-12-21T20:30+00:00",
-  "source": "@meme.ig",
-  "accounts": [
-   "coverededit"
-  ],
-  "fit": {
-   "coverededit": "on"
-  },
-  "why": "@meme.ig: комментарии в час ×9.0 к норме страницы за 6 ч (21705 лайков, 361 комм.; медиана 16362), feed",
-  "score": 9.0,
-  "seen_at": "2026-12-22T02:37+00:00"
- },
- {
   "id": "t-18493502413113062",
   "kind": "trend",
   "title": "You can love a rental car and still return it, but a QB? gronkandjules gronk edelman11",
@@ -663,6 +750,23 @@
   "seen_at": "2026-12-22T02:37+00:00"
  },
  {
+  "id": "n-3fd8842567",
+  "kind": "news",
+  "title": "US House passes Weather Act, with landslide funding, plans to close Charlotte weather radar gap",
+  "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNY2l2dVAzcTRGajh3TzRCTlNhVTRGVUhtdnYtVmlKRlBEbW9jX24zT2Z2ZENrZnhWWjU0WFZQZmVDTmFmWWV5ekRMWFd1Yl9zT0JySjdJVENMdll1ZnBXUEM0WVNaZlVwTXBDb3NBaEdieEdvTmx0dzdfRjBWWVFXQ1BmNERDRFVWal9LS3B6TjlNSWVEbUMxQXVUT1JaX2dvRFdRMWEzU0N0Z0JtYmpCc2xoRXBhMWEzZWRoMUZUaGNPRXlnV1RvN0JLeHc1TS1FRHM2STRLTlQwV19SbUxxd2ZZa3dzM0ZyOHBkYVpyV09oWGdPeVpTV1owWExmMkZLMUtTNGJvbzk3NGx0VWZOQmxwanU?oc=5",
+  "src_at": "2026-12-21T16:24+00:00",
+  "source": "WCNC, Yahoo",
+  "accounts": [
+   "rocksfalls"
+  ],
+  "fit": {
+   "rocksfalls": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (WCNC, Yahoo)",
+  "score": 2.5,
+  "seen_at": "2026-12-22T01:05+00:00"
+ },
+ {
   "id": "t-18136042339690964",
   "kind": "trend",
   "title": "Italian food taking the number one spot probably won’t surprise many people. But some of the other rankings might. Greece came in second, Po",
@@ -679,23 +783,6 @@
   },
   "why": "@elevatemindhq: комментарии в час ×5.9 к норме страницы за 7 ч (294 лайков, 41 комм.; медиана 1757), feed",
   "score": 5.9,
-  "seen_at": "2026-12-22T01:05+00:00"
- },
- {
-  "id": "n-3fd8842567",
-  "kind": "news",
-  "title": "US House passes Weather Act, with landslide funding, plans to close Charlotte weather radar gap",
-  "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNY2l2dVAzcTRGajh3TzRCTlNhVTRGVUhtdnYtVmlKRlBEbW9jX24zT2Z2ZENrZnhWWjU0WFZQZmVDTmFmWWV5ekRMWFd1Yl9zT0JySjdJVENMdll1ZnBXUEM0WVNaZlVwTXBDb3NBaEdieEdvTmx0dzdfRjBWWVFXQ1BmNERDRFVWal9LS3B6TjlNSWVEbUMxQXVUT1JaX2dvRFdRMWEzU0N0Z0JtYmpCc2xoRXBhMWEzZWRoMUZUaGNPRXlnV1RvN0JLeHc1TS1FRHM2STRLTlQwV19SbUxxd2ZZa3dzM0ZyOHBkYVpyV09oWGdPeVpTV1owWExmMkZLMUtTNGJvbzk3NGx0VWZOQmxwanU?oc=5",
-  "src_at": "2026-12-21T16:24+00:00",
-  "source": "WCNC, Yahoo",
-  "accounts": [
-   "rocksfalls"
-  ],
-  "fit": {
-   "rocksfalls": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (WCNC, Yahoo)",
-  "score": 2.5,
   "seen_at": "2026-12-22T01:05+00:00"
  },
  {
@@ -784,6 +871,25 @@
   "seen_at": "2026-12-22T01:05+00:00"
  },
  {
+  "id": "n-62f9d3b726",
+  "kind": "news",
+  "title": "We Asked Dallas Chefs: What Was the Best Dish You Ate This Year?",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWkZJZ0VtRVluc0R0cjBROHR1ZDJFemk1NUQ4YnplYWE3Wll3TTdtNUpSTC1tblBpazFCTDM3bzZNaUNMWFh0d1hGTExmM0FiQXBsU2hkNkJoVjc4ZFhIMDVUQTY4UkltN3pqVU8tS21Fa2JzakhqZ0tEWmUtSlVKZ0JPUm1iOGk4eDYtSnFoU0U?oc=5",
+  "src_at": "2026-12-21T15:00+00:00",
+  "source": "D Magazine, Eater",
+  "accounts": [
+   "cookskillchief",
+   "firstandlastdrink"
+  ],
+  "fit": {
+   "cookskillchief": "on",
+   "firstandlastdrink": "adjacent"
+  },
+  "why": "Google News за сутки: 2 изд. (D Magazine, Eater)",
+  "score": 2.5,
+  "seen_at": "2026-12-22T00:20+00:00"
+ },
+ {
   "id": "n-765224f05b",
   "kind": "news",
   "title": "2.576-km-long Digdol-Khooni Nallah tunnel opens to traffic",
@@ -817,25 +923,6 @@
   },
   "why": "Google News за сутки: 3 изд. (Eater, Nialler9, Phoenix New Times)",
   "score": 3,
-  "seen_at": "2026-12-22T00:20+00:00"
- },
- {
-  "id": "n-62f9d3b726",
-  "kind": "news",
-  "title": "We Asked Dallas Chefs: What Was the Best Dish You Ate This Year?",
-  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWkZJZ0VtRVluc0R0cjBROHR1ZDJFemk1NUQ4YnplYWE3Wll3TTdtNUpSTC1tblBpazFCTDM3bzZNaUNMWFh0d1hGTExmM0FiQXBsU2hkNkJoVjc4ZFhIMDVUQTY4UkltN3pqVU8tS21Fa2JzakhqZ0tEWmUtSlVKZ0JPUm1iOGk4eDYtSnFoU0U?oc=5",
-  "src_at": "2026-12-21T15:00+00:00",
-  "source": "D Magazine, Eater",
-  "accounts": [
-   "cookskillchief",
-   "firstandlastdrink"
-  ],
-  "fit": {
-   "cookskillchief": "on",
-   "firstandlastdrink": "adjacent"
-  },
-  "why": "Google News за сутки: 2 изд. (D Magazine, Eater)",
-  "score": 2.5,
   "seen_at": "2026-12-22T00:20+00:00"
  },
  {
@@ -956,6 +1043,42 @@
   "why": "Google News за сутки: 3 изд. (AOL.com, Bleacher Report, Wrestling Inc.)",
   "score": 3.5,
   "seen_at": "2026-12-22T00:20+00:00"
+ },
+ {
+  "id": "t-18112565776964475",
+  "kind": "trend",
+  "title": "🫩✌️",
+  "url": "https://www.instagram.com/p/DhOZ0uYyzdL/",
+  "src_at": "2026-12-21T21:06+00:00",
+  "source": "@clips",
+  "accounts": [
+   "coverededit"
+  ],
+  "fit": {
+   "coverededit": "on"
+  },
+  "why": "@clips: комментарии в час ×7.3 к норме страницы за 11 ч (4348 лайков, 318 комм.; медиана 8499), feed",
+  "score": 7.3,
+  "seen_at": "2026-12-21T22:48+00:00"
+ },
+ {
+  "id": "t-17961857181297684",
+  "kind": "trend",
+  "title": "Avengers: Doomsday started filming in April 2025 without a finished script, and a new Vulture report says production was then paused for sev",
+  "url": "https://www.instagram.com/p/DhOLgDrHneq/",
+  "src_at": "2026-12-21T19:00+00:00",
+  "source": "@clips",
+  "accounts": [
+   "coverededit",
+   "spottedhollywood"
+  ],
+  "fit": {
+   "coverededit": "on",
+   "spottedhollywood": "adjacent"
+  },
+  "why": "@clips: комментарии в час ×3.9 к норме страницы за 13 ч (14827 лайков, 184 комм.; медиана 8499), feed",
+  "score": 3.9,
+  "seen_at": "2026-12-21T22:48+00:00"
  },
  {
   "id": "n-b5bf9ac38f",
@@ -1179,23 +1302,6 @@
   "seen_at": "2026-12-21T22:48+00:00"
  },
  {
-  "id": "t-18112565776964475",
-  "kind": "trend",
-  "title": "🫩✌️",
-  "url": "https://www.instagram.com/p/DhOZ0uYyzdL/",
-  "src_at": "2026-12-21T21:06+00:00",
-  "source": "@clips",
-  "accounts": [
-   "coverededit"
-  ],
-  "fit": {
-   "coverededit": "on"
-  },
-  "why": "@clips: комментарии в час ×5.4 к норме страницы за 2 ч (1661 лайков, 125 комм.; медиана 8114), feed",
-  "score": 5.4,
-  "seen_at": "2026-12-21T22:48+00:00"
- },
- {
   "id": "t-17925052806497662",
   "kind": "trend",
   "title": "AEW Women’s World Champion mercedesmone is fired up for #AEWRevolution 2027 at SoFi Stadium! 🤑 Tickets for #AEWRevolution are ON SALE NOW!",
@@ -1210,23 +1316,6 @@
   },
   "why": "@aew: комментарии в час ×4.9 к норме страницы за 4 ч (4042 лайков, 147 комм.; медиана 7059), reels",
   "score": 4.9,
-  "seen_at": "2026-12-21T22:48+00:00"
- },
- {
-  "id": "t-17961857181297684",
-  "kind": "trend",
-  "title": "Avengers: Doomsday started filming in April 2025 without a finished script, and a new Vulture report says production was then paused for sev",
-  "url": "https://www.instagram.com/p/DhOLgDrHneq/",
-  "src_at": "2026-12-21T19:00+00:00",
-  "source": "@clips",
-  "accounts": [
-   "spottedhollywood"
-  ],
-  "fit": {
-   "spottedhollywood": "adjacent"
-  },
-  "why": "@clips: комментарии в час ×4.0 к норме страницы за 4 ч (9552 лайков, 137 комм.; медиана 8114), feed",
-  "score": 4.0,
   "seen_at": "2026-12-21T22:48+00:00"
  },
  {
@@ -1368,23 +1457,6 @@
   "seen_at": "2026-12-21T21:16+00:00"
  },
  {
-  "id": "n-8d384d3760",
-  "kind": "news",
-  "title": "B/R Experts Week 16 NFL Power Rankings",
-  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNHI1R0pKN2VxTUpDZU1ZWTZxQ01pV2dnQjlSWnpmRHVWaHcxbEUxeXFfdGItRHZtcjVFajBnUDBaWE1zSV9uUTBEVGYtVU9KdTkyY1BZQm1pMHdWSXU4d25DR29fSHhxZHpaT2Roc0pDa0Y2QjVPX19NS3FPYzBfdkNzYi05a0VST2c?oc=5",
-  "src_at": "2026-12-21T17:03+00:00",
-  "source": "Bleacher Report, NBA.com",
-  "accounts": [
-   "americanfootballfights"
-  ],
-  "fit": {
-   "americanfootballfights": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (Bleacher Report, NBA.com)",
-  "score": 2.5,
-  "seen_at": "2026-12-21T21:16+00:00"
- },
- {
   "id": "n-968f510c4e",
   "kind": "news",
   "title": "India’s Astrology Apps Beat Dating Downloads, but Not In Revenue",
@@ -1398,6 +1470,23 @@
    "privatehoroscope": "on"
   },
   "why": "Google News за сутки: 2 изд. (AI Weekly, Yahoo Finance)",
+  "score": 2.5,
+  "seen_at": "2026-12-21T21:16+00:00"
+ },
+ {
+  "id": "n-8d384d3760",
+  "kind": "news",
+  "title": "B/R Experts Week 16 NFL Power Rankings",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNHI1R0pKN2VxTUpDZU1ZWTZxQ01pV2dnQjlSWnpmRHVWaHcxbEUxeXFfdGItRHZtcjVFajBnUDBaWE1zSV9uUTBEVGYtVU9KdTkyY1BZQm1pMHdWSXU4d25DR29fSHhxZHpaT2Roc0pDa0Y2QjVPX19NS3FPYzBfdkNzYi05a0VST2c?oc=5",
+  "src_at": "2026-12-21T17:03+00:00",
+  "source": "Bleacher Report, NBA.com",
+  "accounts": [
+   "americanfootballfights"
+  ],
+  "fit": {
+   "americanfootballfights": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (Bleacher Report, NBA.com)",
   "score": 2.5,
   "seen_at": "2026-12-21T21:16+00:00"
  },
@@ -2550,23 +2639,6 @@
   "seen_at": "2026-12-21T14:24+00:00"
  },
  {
-  "id": "n-0c7bb1d13a",
-  "kind": "news",
-  "title": "This Week’s Christmas Eve Supermoon Will Be the Closest Dec. 24 Full Moon to Earth in Nearly 240 Years—What to Know",
-  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ0E1Y0Zla2FKZUJKbmluSzZYeDIyeXQtMlpNNFJ1ZXpVNFByZGpVOU5Lc29pdGJEeFlKTktINjN3NEtMWi1OY0x2eWpTMnNwVUVwODljMHZaVWluZ0o4SFl4YkJWV1ZkLTUzVURoNEUya05NVHFmQWpOdm9oVm9rOFFCZGZFM2VTdmdjbmhuaEh4Zw?oc=5",
-  "src_at": "2026-12-21T07:00+00:00",
-  "source": "Forbes, Travel + Leisure",
-  "accounts": [
-   "privatehoroscope"
-  ],
-  "fit": {
-   "privatehoroscope": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (Forbes, Travel + Leisure)",
-  "score": 2.5,
-  "seen_at": "2026-12-21T13:39+00:00"
- },
- {
   "id": "n-a43d26bf7b",
   "kind": "news",
   "title": "California Restaurant Closures Intensify as Business Costs Rise",
@@ -2580,6 +2652,23 @@
    "foodservicecrash": "on"
   },
   "why": "Google News за сутки: 2 изд. (BeritaJejaring.co.id, Demokratis.co.id)",
+  "score": 2.5,
+  "seen_at": "2026-12-21T13:39+00:00"
+ },
+ {
+  "id": "n-0c7bb1d13a",
+  "kind": "news",
+  "title": "This Week’s Christmas Eve Supermoon Will Be the Closest Dec. 24 Full Moon to Earth in Nearly 240 Years—What to Know",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ0E1Y0Zla2FKZUJKbmluSzZYeDIyeXQtMlpNNFJ1ZXpVNFByZGpVOU5Lc29pdGJEeFlKTktINjN3NEtMWi1OY0x2eWpTMnNwVUVwODljMHZaVWluZ0o4SFl4YkJWV1ZkLTUzVURoNEUya05NVHFmQWpOdm9oVm9rOFFCZGZFM2VTdmdjbmhuaEh4Zw?oc=5",
+  "src_at": "2026-12-21T07:00+00:00",
+  "source": "Forbes, Travel + Leisure",
+  "accounts": [
+   "privatehoroscope"
+  ],
+  "fit": {
+   "privatehoroscope": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (Forbes, Travel + Leisure)",
   "score": 2.5,
   "seen_at": "2026-12-21T13:39+00:00"
  },
@@ -4970,141 +5059,5 @@
   "why": "Google News за сутки: 2 изд. (Kingstonist News, The Quinteist)",
   "score": 2.5,
   "seen_at": "2026-12-20T20:07+00:00"
- },
- {
-  "id": "t-18125666426516290",
-  "kind": "trend",
-  "title": "The group’s reaction when they opened the trunk 🤣 (via ds17_fg) #nba #basketball #hornets #prank #funny",
-  "url": "https://www.instagram.com/reel/DhLWu6_uReG/",
-  "src_at": "2026-12-20T16:41+00:00",
-  "source": "@bleacherreport",
-  "accounts": [
-   "basketballmomentsus"
-  ],
-  "fit": {
-   "basketballmomentsus": "on"
-  },
-  "why": "@bleacherreport: комментарии в час ×9.1 к норме страницы за 23 ч (276692 лайков, 5814 комм.; медиана 58111), reels",
-  "score": 9.1,
-  "seen_at": "2026-12-20T18:35+00:00"
- },
- {
-  "id": "n-0032eb1c8c",
-  "kind": "news",
-  "title": "IYO SKY update, Ethan Page segment and Bloodline appearance set for WWE Raw",
-  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSFhKUnpLVE5GSFRNeTJOZ2ZITGY1THVodUNheWJiVmtES0tpZ2FQVzNCeFJYRUQ5eEUybWZ1bEpGV3FPODJaN19sMHhINVlYWTdwRGhCX0FUdnZsSkQ4ZVRGM2kzSWVYOHJzU2N2SXN0NXRKbXdrVkFHdllqMFB5NW5xV0ZDQnozNkNBSUdiU0p5RWcxT1lQWDdXVUt0X3Z5R3NsemVOMEdJQjMtWF9oSnpGeGtOT0U?oc=5",
-  "src_at": "2026-12-20T16:24+00:00",
-  "source": "F4W/WON, NewsBreak: Local News & Alerts, POST Wrestling",
-  "accounts": [
-   "wrestlingmomentsus"
-  ],
-  "fit": {
-   "wrestlingmomentsus": "on"
-  },
-  "why": "Google News за сутки: 3 изд. (F4W/WON, NewsBreak: Local News & Alerts, POST Wrestling)",
-  "score": 3.5,
-  "seen_at": "2026-12-20T18:35+00:00"
- },
- {
-  "id": "n-2ec77f4a00",
-  "kind": "news",
-  "title": "New tunnel opens to traffic on Jammu–Srinagar highway",
-  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMFM4Y21jVTE2N29qZVNwQ2FLMjlrX0RSaFRkWFc0M3dCbVJVOUEwLVhMU0NXeWo0bTVzbUdDeXhKRXdRTG1HSEpTVjVULWtYd2RyQk5iMmVCZ0dfcnVPcXZWQ3JiVUNtYlZzUno4UVNNb3E2THlPcTlOaURCc2RTdmdmdXFQdw?oc=5",
-  "src_at": "2026-12-20T07:04+00:00",
-  "source": "Goa Chronicle, Hindusthan Samachar English",
-  "accounts": [
-   "dangerconstruction"
-  ],
-  "fit": {
-   "dangerconstruction": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (Goa Chronicle, Hindusthan Samachar English)",
-  "score": 2.5,
-  "seen_at": "2026-12-20T18:35+00:00"
- },
- {
-  "id": "n-d3d54c0444",
-  "kind": "news",
-  "title": "Milwaukee Bucks Lose Picks, Fined $15 Million Over Gary Trent Jr. Contract",
-  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMXpDVEdmZW1sa3RIZjRnRWxoS2w3VTYya1Q0Rl9Wekw4cjM2RjIxd2pjRTV5aEkyWWZSM3RrMXoyaF9CYk1LRU45STVsRFozWGdLckhTQkJJTi1PTEhhamJMSGFGTGh0LThNLW5mUXgxZWtKSFNyNWU0cVM0eXZ5Vkp4Z3lOQjQyaG5rVg?oc=5",
-  "src_at": "2026-12-20T11:39+00:00",
-  "source": "Complex, Inquisitr",
-  "accounts": [
-   "basketballmomentsus"
-  ],
-  "fit": {
-   "basketballmomentsus": "adjacent"
-  },
-  "why": "Google News за сутки: 2 изд. (Complex, Inquisitr)",
-  "score": 2,
-  "seen_at": "2026-12-20T18:35+00:00"
- },
- {
-  "id": "n-6d982cda7a",
-  "kind": "news",
-  "title": "Angela Bassett Starred Alongside Chucky's Brad Dourif In A Forgotten '90s Horror Sequel",
-  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5qeTRobDRTX25BU1d2bTFxVm9fSENKSU1fTm5sM3JGMUpZU29wNFNrcDcwVDI5WEtCd3BEX05Dcngtd0xXUElDUFc2bUZodjBnMHNld1hPNkZKdUJOdnU2bQ?oc=5",
-  "src_at": "2026-12-20T14:00+00:00",
-  "source": "IMDb, SlashFilm",
-  "accounts": [
-   "monstrousmovies"
-  ],
-  "fit": {
-   "monstrousmovies": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (IMDb, SlashFilm)",
-  "score": 2.5,
-  "seen_at": "2026-12-20T18:35+00:00"
- },
- {
-  "id": "n-50f32d0083",
-  "kind": "news",
-  "title": "Star Trek icon's final film sticks it to haters with box office opening-weekend record",
-  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8ya0U3aExkNVNraDVReEpieFBtUHNsME5hVUpPUC1JSjZ2S3paRllhRTNNTlFTaTZaanJUVHl0Tl9uTTBwYmVPRzBVV0tEOWJ1Um9hbE5GNE5oS2ZBcEd4VmY3aXZuOHc?oc=5",
-  "src_at": "2026-12-20T17:45+00:00",
-  "source": "IMDb, Redshirts Always Die",
-  "accounts": [
-   "spottedhollywood"
-  ],
-  "fit": {
-   "spottedhollywood": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (IMDb, Redshirts Always Die)",
-  "score": 2.5,
-  "seen_at": "2026-12-20T18:35+00:00"
- },
- {
-  "id": "n-672fee489d",
-  "kind": "news",
-  "title": "‘Avengers: Doomsday’ Sets All-Time Domestic Opening Box Office Record With $365 Million",
-  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTnBKc0EtVGZ1dlE4N1FJU2Y5aGZBaG1SQ21YeFhNaXhXbW9LZGllcFliTU9oYTdDVGEzT1IwZXIxa3FkVS10TVJTNWhnMXBTbmJVUHFxcTRWSXlXV2ZLNDFuQU5CUWxQM05qelhzLXBWY0NoZmRrZzBJM0NSUVFfNXh0OEl0OVVIcjZ3NE92MXJuX3YtbnplOVc1VUNPM3hvN0p5alFESUhJWGtBXzNNZlFTS2g?oc=5",
-  "src_at": "2026-12-19T20:40+00:00",
-  "source": "IndieWire, Media Play News, Page Six, TheWrap",
-  "accounts": [
-   "spottedhollywood"
-  ],
-  "fit": {
-   "spottedhollywood": "on"
-  },
-  "why": "Google News за сутки: 6 изд. (IndieWire, Media Play News, Page Six)",
-  "score": 6.5,
-  "seen_at": "2026-12-20T18:35+00:00"
- },
- {
-  "id": "n-1220924330",
-  "kind": "news",
-  "title": "NFL picks against the spread, Week 15 2026: Expert ATS picks, predictions, best bets, player props for Dec. 20",
-  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSG03YmFwQUQwWXp4YUY2LXdiV2xvbTlWVi1vNXdOaTlZeGY3S0sxYk90SEt6MjhDM0Q2azFxQVpPeUxTRXJrcXpSMGhzQjdtWFhubWJXYU9WVVdmWjRtZUcyNGlGQ3lWRzV3ajVLVXV4ZEdqSzZsRTVPelA1b2lId1hJMjBjSE1wV3RZenMxd2NoX0NkSE1mS1hwY2tUT1IwQjdXT3dmdHV4VzBjcGMxd2NaN2xEN1RQeUt6ZVczekR5V01PbzVzRk85UUVaXy1kZXp5MHBfUy1zVENG?oc=5",
-  "src_at": "2026-12-20T16:38+00:00",
-  "source": "CBS Sports, NBC Sports",
-  "accounts": [
-   "americanfootballfights"
-  ],
-  "fit": {
-   "americanfootballfights": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (CBS Sports, NBC Sports)",
-  "score": 2.5,
-  "seen_at": "2026-12-20T18:35+00:00"
  }
 ]
