@@ -14587,7 +14587,7 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/552abb9323e3579d6d4c043048dd643065792b68/m/n23b/n06-2.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/552abb9323e3579d6d4c043048dd643065792b68/m/n23b/n06-3.jpg"
   ],
-  "status": "publishing",
+  "status": "published",
   "approved": true,
   "genre": "story",
   "frame_ids": [
@@ -14596,7 +14596,11 @@
    "ce23272caf7966ebce554c43"
   ],
   "creation_id": "17977013313193079",
-  "intent": "2026-12-23T01:33:38+03:00"
+  "intent": "2026-12-23T01:33:38+03:00",
+  "media_id": "18174813607487004",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DhRIqY0j_iN/",
+  "published_at": "2026-12-23T01:33:52+03:00"
  },
  {
   "key": "INK-261222-FS-01-v2",
