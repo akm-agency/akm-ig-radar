@@ -14563,12 +14563,14 @@
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/552abb9323e3579d6d4c043048dd643065792b68/m/n23b/n32-1.jpg"
   ],
-  "status": "scheduled",
+  "status": "publishing",
   "approved": true,
   "genre": "story",
   "frame_ids": [
    "703ad48dd680c6a97b84cd21"
-  ]
+  ],
+  "creation_id": "18493835542114130",
+  "intent": "2026-12-23T01:27:33+03:00"
  },
  {
   "key": "WHB-261222-M01-v1",
