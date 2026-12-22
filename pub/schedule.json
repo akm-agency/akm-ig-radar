@@ -14611,7 +14611,7 @@
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/552abb9323e3579d6d4c043048dd643065792b68/m/n23b/n07-1.jpg"
   ],
-  "status": "publishing",
+  "status": "published",
   "approved": true,
   "genre": "meme",
   "experiment": "ink-v1",
@@ -14623,7 +14623,11 @@
    "1645abcadc148c58f0b450c6"
   ],
   "creation_id": "17951006085364228",
-  "intent": "2026-12-23T01:36:58+03:00"
+  "intent": "2026-12-23T01:36:58+03:00",
+  "media_id": "18122126246336390",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DhRJCSWD0YW/",
+  "published_at": "2026-12-23T01:37:06+03:00"
  },
  {
   "key": "WHC-261222-V01-v1",
