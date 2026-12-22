@@ -14611,7 +14611,7 @@
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/552abb9323e3579d6d4c043048dd643065792b68/m/n23b/n07-1.jpg"
   ],
-  "status": "scheduled",
+  "status": "publishing",
   "approved": true,
   "genre": "meme",
   "experiment": "ink-v1",
@@ -14621,7 +14621,9 @@
   "cover": "“No fries for me. I’ll just steal one.”",
   "frame_ids": [
    "1645abcadc148c58f0b450c6"
-  ]
+  ],
+  "creation_id": "17951006085364228",
+  "intent": "2026-12-23T01:36:58+03:00"
  },
  {
   "key": "WHC-261222-V01-v1",
