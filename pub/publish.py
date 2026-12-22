@@ -6,6 +6,8 @@
 import json, os, re, sys, time, urllib.parse, urllib.request, urllib.error
 from datetime import datetime, timedelta, timezone
 
+import feed_guard as guard
+
 API = "https://graph.facebook.com/v21.0"
 MSK = timezone(timedelta(hours=3))
 LATE = timedelta(minutes=90)
@@ -27,7 +29,7 @@ def call(method, path, tok, *, once=False, **p):
         url += "?" + urllib.parse.urlencode(p)
     else:
         data = urllib.parse.urlencode(p).encode()
-    sending = once and method == "POST" and path.endswith("/media_publish")
+    sending = method == "POST" and path.endswith("/media_publish")
     for n in range(3):
         try:
             with urllib.request.urlopen(urllib.request.Request(url, data=data, method=method), timeout=60) as r:
@@ -87,7 +89,10 @@ def prepare_feed(ig, caption, urls, tok):
     return cont
 
 
-def publish(row, tok):
+def publish(row, tok, rows):
+    if not tok:
+        raise ValueError('нет доступа')
+    guard.unique(row, rows)
     ig, cap = row["ig_id"], row["caption"]
     pilot = row.get("experiment") == "ink-v1"
     if pilot:
@@ -99,44 +104,62 @@ def publish(row, tok):
         if row.get("expires_msk") and datetime.now(MSK) >= datetime.fromisoformat(row["expires_msk"]).astimezone(MSK):
             row.update(status="missed", note="срок актуальности прошёл")
             return "blocked"
-    now = datetime.now(timezone.utc)
-    for it in call("GET", f"{ig}/media", tok, fields="caption,timestamp,permalink,media_product_type", limit=10).get("data", []):
-        if (it.get("caption") or "")[:120].strip() == cap[:120].strip():
-            row.update(status="published" if it.get("permalink") or not pilot else "verify",
-                       permalink=it.get("permalink"), note="найдено совпадение в ленте")
-            return
-        ts = datetime.strptime(it["timestamp"][:19], "%Y-%m-%dT%H:%M:%S").replace(tzinfo=timezone.utc)
-        gap = timedelta(minutes=15) if it.get("media_product_type") == "REELS" else timedelta(hours=2) - timedelta(minutes=5)
-        if now - ts < gap:   # 06.12: карусель — 2 ч, рилс сети — 1 ч (3 поста за ночь между рилсами)
-            row["note"] = f"облако: последний пост {int((now - ts).total_seconds() // 60)} мин назад — жду"
-            return "wait"
+    recent, delay = guard.feed(call, row, tok)
+    if delay:
+        row["note"] = "жду интервал между публикациями"
+        return "wait"
+    # No public POST until both the real feed and the latest queue have been checked.
+    ids = guard.visual(call, row, tok, recent)
+    guard.unique(dict(row, frame_ids=ids), rows)
     cont = prepare_feed(ig, cap, row["urls"], tok)
-    if pilot and row.get("expires_msk") and datetime.now(MSK) >= datetime.fromisoformat(row["expires_msk"]).astimezone(MSK):
-        row.update(status="missed", note="срок актуальности прошёл при сборке")
+    fresh, delay = guard.feed(call, row, tok)
+    if delay or {i["id"] for i in fresh} != {i["id"] for i in recent}:
+        row["note"] = "лента изменилась во время сборки, отложено"
+        return "wait"
+    deadline = datetime.strptime(row['slot_msk'], '%Y-%m-%d %H:%M').replace(tzinfo=MSK) + LATE
+    if row.get('expires_msk'):
+        deadline = min(deadline,datetime.fromisoformat(row['expires_msk']).astimezone(MSK))
+    if datetime.now(MSK) >= deadline:
+        row.update(status="missed", note="срок прошёл при сборке")
         return "blocked"
-    row.update(status="publishing", creation_id=cont)
-    mid = call("POST", f"{ig}/media_publish", tok, once=pilot, creation_id=cont)["id"]
-    if pilot:
-        row.update(status="verify", media_id=mid, by="cloud")
-    link = call("GET", mid, tok, fields="permalink").get("permalink")
-    if pilot and not link:
-        row["note"] = "проверить ссылку по media_id без повторной отправки"
-        return
-    row.update(status="published", media_id=mid, permalink=link, by="cloud",
-               published_at=datetime.now(MSK).isoformat(timespec="seconds"))
+    reserved = dict(row, status="publishing", creation_id=cont,
+                    intent=datetime.now(MSK).isoformat(timespec="seconds"), frame_ids=ids)
+    reserved.pop('note',None)
+    guard.write_state(row, reserved, reserve=True)
+    row.clear()
+    row.update(reserved)
+    try:
+        # Another publisher may have posted during the reservation round trip.
+        last, delay = guard.feed(call, row, tok)
+        if delay or {i["id"] for i in last} != {i["id"] for i in fresh} or datetime.now(MSK) >= deadline:
+            row.update(status="verify", note="окно или лента изменились, отправка отменена")
+            return "blocked"
+        mid = call("POST", f"{ig}/media_publish", tok, once=True, creation_id=cont)["id"]
+        row.update(status="verify",media_id=mid,by="cloud")
+        link = call("GET", mid, tok, fields="permalink").get("permalink")
+        if not link:
+            row["note"] = "нет ссылки, сверить результат вручную"
+            return "blocked"
+        row.update(status="published", permalink=link,
+                   published_at=datetime.now(MSK).isoformat(timespec="seconds"))
+    except Exception:
+        row.update(status="verify",note="неоднозначный результат, без повторной отправки")
+        return "blocked"
+    finally:
+        guard.write_state(reserved, row)
 
 
 def main():
     rows = json.load(open(SCHED, encoding="utf-8"))
     now = datetime.now(MSK)
     covered = sorted({r["account"] for r in rows if token_for(r["ig_id"])})
-    json.dump({"heartbeat": now.isoformat(timespec="seconds"), "covered": covered, "tokens": len(TOKS)},
+    json.dump({"heartbeat": now.isoformat(timespec="seconds"), "covered": covered, "tokens": len(TOKS), "feed_guard": "once-v1"},
               open(STATUS, "w"), indent=1)
     changed = []
     for row in rows:
         if row.get("status") != "scheduled" or row["account"] not in covered:
             continue
-        if row.get("experiment") == "ink-v1" and any(row.get(k) for k in ("creation_id", "media_id", "intent", "attempt_id", "permalink")):
+        if guard.attempted(row):
             row.update(status="verify", note="сначала проверить прежнюю попытку")
             continue
         slot = datetime.strptime(row["slot_msk"], "%Y-%m-%d %H:%M").replace(tzinfo=MSK)
@@ -146,19 +169,22 @@ def main():
             row.update(status="missed"); changed.append(row["key"]); continue
         print("публикую", row["account"], row["key"], row["slot_msk"], flush=True)
         try:
-            if publish(row, token_for(row["ig_id"])) in ("wait", "blocked"):
+            if publish(row, token_for(row["ig_id"]), rows) in ("wait", "blocked"):
                 print("  ", row["note"])
             elif row.get("permalink"):
-                print("  ГОТОВО", row["permalink"])
+                print("  ГОТОВО")
             else:
                 print("  проверка выхода")
+        except guard.Unsafe as e:
+            row.update(status="verify" if guard.attempted(row) else "blocked", note=str(e))
+            print("  проверка:",row["note"])
         except Exception as e:
             row["errors"] = row.get("errors", 0) + 1
-            row["error"] = f"{type(e).__name__}: {str(e)[:200]}"
-            if row.get("experiment") == "ink-v1" and row.get("status") in ("publishing", "verify"):
+            row["error"] = type(e).__name__
+            if guard.attempted(row):
                 row["status"] = "verify"
             elif row["errors"] >= 3 or row.get("status") == "publishing":
-                row["status"] = "failed"
+                row["status"] = "blocked"
             print("  ОШИБКА", row["error"])
         changed.append(row["key"])
     json.dump(rows, open(SCHED, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
