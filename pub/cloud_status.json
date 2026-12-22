@@ -1,5 +1,5 @@
 {
- "heartbeat": "2026-12-23T00:51:27+03:00",
+ "heartbeat": "2026-12-23T00:54:13+03:00",
  "covered": [
   "americanfootballfights",
   "anesthesiareactiontopeople",
@@ -18,5 +18,6 @@
   "womandrivings",
   "wrestlingmomentsus"
  ],
- "tokens": 16
+ "tokens": 16,
+ "feed_guard": "once-v1"
 }
