@@ -1,20 +1,224 @@
 [
  {
-  "id": "n-4a2b5c62e4",
+  "id": "n-923e6ffe4f",
   "kind": "news",
-  "title": "At least 23 people killed in a devastating landslide in southern Peru",
-  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQW90WXlHOFVKRnkxWEZEMFlscHBoQVRQQUo3QnRTbDZXS1RtMldKZjdLRGFhWENjU1ZRV2tlRkdaU0QtM0xqbDBaZ0RSYWNOeXlQaTNRdWFTZi11RXkzNUhRRDV1TUhhWlBNdHo3cFIxU3YxTnZFbnlWTWlJUVJuZ2p4bGZ6TXEwdXIwdlRKMGRXY1kzVzhpOVIyZFl0NHN0QW9pZE5hc2xqNlNhWTQzQmtNdXJtSW1LNG5KY0dn?oc=5",
+  "title": "Peru Landslide Kills at Least 23 on Highway to Brazil: What We Know",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYlFMS3VmbzhUVVlTVXBnX01OcGFQenRsZGxaZ2UyRWFCNnVzelhmc2Y2OFNEd0RZZkY2RGhHMm9sRF9xcTdQMmZWUldjZXNoMms4cmNPcGdEUFBqM1c3SEE2QjhEZWw4eUpKdlhKcU9vdEpvRUVQWFFaWEJUVXcwM2QyNnpVRHZXeXRiRGlGTkhZVWJDR01XaDlDMkhrZW16UHYwYzFKSQ?oc=5",
   "src_at": "2026-12-22T17:26+00:00",
-  "source": "ABC News - Breaking News, Latest News and Videos, Bay Post-Moruya Examiner, Internazionale, Oskaloosa Herald",
+  "source": "ABC News - Breaking News, Latest News and Videos, Around Prague, Bay Post-Moruya Examiner, Internazionale",
   "accounts": [
    "rocksfalls"
   ],
   "fit": {
    "rocksfalls": "on"
   },
-  "why": "Google News за сутки: 10 изд. (ABC News - Breaking News, Latest News and Videos, Bay Post-Moruya Examiner, Internazionale)",
-  "score": 10.5,
-  "seen_at": "2026-12-22T20:10+00:00"
+  "why": "Google News за сутки: 15 изд. (ABC News - Breaking News, Latest News and Videos, Around Prague, Bay Post-Moruya Examiner)",
+  "score": 15.5,
+  "seen_at": "2026-12-22T21:41+00:00"
+ },
+ {
+  "id": "n-d03dcce217",
+  "kind": "news",
+  "title": "Tara Yummy's go-to holiday cocktail has a surprising ingredient",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQ3pqM0s5TXhjZkR1dWRYbFRaYnp0YWRwZHI1T0FBaDhuYlZ6aFRFd0NvRTRITDA0ejJyalJUcWY1Tld3Rm92TWJ5UDUxTkMwZkdXTXU0MEVvYkdVUGNKQktWTGdYdXJDYldqQVJyQVFWajVwWGtiSERBYVpRQnBTdFhKZVY0OVJCVHlkZG5mTFhJYnN4MVAzQjRtV1RlbDRSUlRoZVJmbWFkdFJaVENCNzhSTUhYSTJCZUw1ZGR2ZHl5dnVTV01v?oc=5",
+  "src_at": "2026-12-22T18:59+00:00",
+  "source": "Central New Jersey News, Erie Times-News, Florida Today, Oakridger",
+  "accounts": [
+   "firstandlastdrink"
+  ],
+  "fit": {
+   "firstandlastdrink": "on"
+  },
+  "why": "Google News за сутки: 8 изд. (Central New Jersey News, Erie Times-News, Florida Today)",
+  "score": 8.5,
+  "seen_at": "2026-12-22T21:41+00:00"
+ },
+ {
+  "id": "n-41b8b286f3",
+  "kind": "news",
+  "title": "At least 23 people killed in landslide in Peru",
+  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ELVlZQ3Z1cHhGc2ItMUhUdWlXaXJRRG01ZVVHdnV5MmlWZDRIWWFIU3dtRllaZVRaRWVQa0s4SDdPNFloVGZzMlItbTJMNnlpYTdudjlIRFF0cFB0eGs0MmIwc1NsbkRVdUFaN1MwaU5ueXBjSVdIVNIBd0FVX3lxTE9INGVnOGlmX29TVUJIT3JmWXlLbndqUnkwYlR0bWRsSXNMMTVQQ3d0SEZhWWRTV3JQeENJNGRsakN5TmhSdE15Z1hpOExycHRqdFJKSl94dHljQlZhMWJrUXJrZUl3Ri05T192YUFWUFNpME5nTWJB?oc=5",
+  "src_at": "2026-12-22T17:59+00:00",
+  "source": "Al Jazeera, Latest news from Azerbaijan, UA.NEWS, Українські Національні Новини (УНН)",
+  "accounts": [
+   "rocksfalls"
+  ],
+  "fit": {
+   "rocksfalls": "on"
+  },
+  "why": "Google News за сутки: 4 изд. (Al Jazeera, Latest news from Azerbaijan, UA.NEWS)",
+  "score": 4.5,
+  "seen_at": "2026-12-22T21:41+00:00"
+ },
+ {
+  "id": "n-271ef71f56",
+  "kind": "news",
+  "title": "The Best Movies Of 2026",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5QenM5RHBEc3JqaEhxUXJMckZjbVZPZlNmVkxvdXUtMlFRN0c2YVRzUzVZTlB6ZEF5MFdMUXJPd1R6QjNQekRfUlhoYWZndm81dUswRm83UlFUcUdzdnIw?oc=5",
+  "src_at": "2026-12-22T02:16+00:00",
+  "source": "Ranker, Silver Screen Riot, Substack, UPROXX",
+  "accounts": [
+   "monstrousmovies"
+  ],
+  "fit": {
+   "monstrousmovies": "on"
+  },
+  "why": "Google News за сутки: 4 изд. (Ranker, Silver Screen Riot, Substack)",
+  "score": 4.5,
+  "seen_at": "2026-12-22T21:41+00:00"
+ },
+ {
+  "id": "n-8a7608ded4",
+  "kind": "news",
+  "title": "Mayor Raman signs ordinance giving Los Angeles fast food workers more workplace protections",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaFctSTVhVjFBSEk1cy1GQlM0andadWhSeFFFSDNMYmV5RkcxU19PV29xSTZSZUZMM0VQUDhCZFZ0cGR5Rkc1QUFoYVBDaDY0VksyNUpyTlFuTlRld01UeTdVT0QxNVpYYzdfV050SThSaU1oTkNNMmhSeXFwQ21QU3NFYUVFUGdGc2R2bVpuT0IwTHg1UF9acXh5Vi1JUnp5TjBPSVhzV3VvVDR3OFYtSVJSXzRlUzRveFUzbDVLenTSAcYBQVVfeXFMTmVOSV9SWE5KblJvSVR6YzhvYWozV1lMSzBZLXFGblBqNS1NMml4QkRsX3E4VkstSjJ3QlpLTERkY29fLXU1R2FSby1iYnY1T0RBeXMybW1INUpIWTdFQ0lqanBidFNtQnBDT1Z2QzdyR3ZMdjRYOGNhQ21DWEJUeUNuakdwdmtIdHpmQl9wRmdtbTFnNDA5WUdwdFhuRU5nTEE3eTE5VVRvQWtvYjhmbURudFdKQVVSb3Y4MWZfQkZES2l6UVh3?oc=5",
+  "src_at": "2026-12-22T00:32+00:00",
+  "source": "ABC7 Los Angeles, City of Los Angeles (.gov), LAmag",
+  "accounts": [
+   "foodservicecrash"
+  ],
+  "fit": {
+   "foodservicecrash": "on"
+  },
+  "why": "Google News за сутки: 3 изд. (ABC7 Los Angeles, City of Los Angeles (.gov), LAmag)",
+  "score": 3.5,
+  "seen_at": "2026-12-22T21:41+00:00"
+ },
+ {
+  "id": "n-0531c79df1",
+  "kind": "news",
+  "title": "NFL Playoff Picture: How the Giants can clinch the NFC East",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSVVXdURuNUVjSjNaNVBXUTVBblFVdTBFbW8xbkdvV2dFdVREdkxXUTdKZnZKSlRHYnZ3OFVwVUhBdnR5NE01RDVYazd4OEktNXFUc0JpdlZaeV9lMGtkQTc4VW1rbnVqSWlLMV90ZVlMVXFfT3BiS3ViWTlYZjFlVWFmQ1JxbU9GOUl1Q2taZjRycVYtXzk5Q3dTZ0w5RGNZWDR1YmJrN3N6aDJ6MWdNOUhoQUdxblVuYUUzcTIxczNQMlFJVFg4?oc=5",
+  "src_at": "2026-12-22T17:44+00:00",
+  "source": "Giants.com, Yahoo Sports",
+  "accounts": [
+   "americanfootballfights"
+  ],
+  "fit": {
+   "americanfootballfights": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (Giants.com, Yahoo Sports)",
+  "score": 2.5,
+  "seen_at": "2026-12-22T21:41+00:00"
+ },
+ {
+  "id": "n-ffa210732f",
+  "kind": "news",
+  "title": "What December’s Full Moon in Cancer Means for You, According to an Astrologer",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZHJVMlVsYjNSQ1FGdUt0Vkk4LXprb0FTWDc3MmlUUUxfSFZiQlpDSmZFUkZaOEYwY1hGOGN4d3ozdnlRTjI5eUx5Qi02TzJ3Y1NRLWRmYnNPUXJxdWpHZ0RMQWxSQkREU2cyTnpQV3VmUWRINTZkcmRNbG5wZGxhSndTRHNLc19iV1lYUnhwbTh6Zw?oc=5",
+  "src_at": "2026-12-22T14:44+00:00",
+  "source": "TODAY.com, Yoga Journal",
+  "accounts": [
+   "privatehoroscope"
+  ],
+  "fit": {
+   "privatehoroscope": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (TODAY.com, Yoga Journal)",
+  "score": 2.5,
+  "seen_at": "2026-12-22T21:41+00:00"
+ },
+ {
+  "id": "n-5c1ae29528",
+  "kind": "news",
+  "title": "Horoscopes by Holiday: Dec. 22, 2026",
+  "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOQm1PUlBQWW5rTEZGa2NNOXpSRkhMS0xuckl5N2hjdzRhcmJJdGQ4eW9GUGFSV1ZBaklsZTlyZUVpVXdOYjlQODZPdnJyd2w2c05RTDBIdUk2Nm83V0xVT05VNzVrc2NvcVVkRnc2Y2l3OV9xbU1pdmN4SDJzYUtkLTJlcEpPRXVKbGhMV096VzF4bFNiQW5rNGtsUHViV25HY2ZwdkxCXzJVd1ZGNXZjNktGY2d2aTJ5cG50SnRrUzBNcUZnem1Fb2lVWGZDUElKZ3VZaWhNZmdJWWhEYU1yczhGb056M2kxQXZiOHZSaGc?oc=5",
+  "src_at": "2026-12-22T08:15+00:00",
+  "source": "American Craft Beer, DailyRepublic.com",
+  "accounts": [
+   "firstandlastdrink"
+  ],
+  "fit": {
+   "firstandlastdrink": "adjacent"
+  },
+  "why": "Google News за сутки: 2 изд. (American Craft Beer, DailyRepublic.com)",
+  "score": 2.5,
+  "seen_at": "2026-12-22T21:41+00:00"
+ },
+ {
+  "id": "n-947ce4f438",
+  "kind": "news",
+  "title": "At least 23 dead and dozens injured in Peru landslide as El Niño weather wreaks havoc",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcHdQT0NwTG9XeDAxZklTZEpteURxbXZZWEZPTFRtQkUyYjB3TmI1cE5EVTBMNXlmWnVZNUhmMUt6d1plbmpmZkNFNVowSjZPb2JZbUVYbmZLV1FtYnZKTXd4YjRXTnl1OFJ4R0w0LUNORGl1SkxJVFZZbThQc2VmbTVxNWRZWTZVWFRNSzIzMERmdTdmSHhzcjk0Wkc?oc=5",
+  "src_at": "2026-12-22T18:10+00:00",
+  "source": "Nacionale, The Independent",
+  "accounts": [
+   "rocksfalls"
+  ],
+  "fit": {
+   "rocksfalls": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (Nacionale, The Independent)",
+  "score": 2.5,
+  "seen_at": "2026-12-22T21:41+00:00"
+ },
+ {
+  "id": "n-29ec810653",
+  "kind": "news",
+  "title": "Landslide kills 23 in Peru amid heavy rains",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeG9kUGxtNV84QlI3bDI2NTlzR1ZZbVBtbHdodHRlOGYzbHFUZlFSWVNDVUtPczRlV1FJLXZ1ZHV3NUo2Z1loeEs2YTlkemkwMGhvR3JSSmlGanF0OVNBWGxKaE44RWZLb1BWQ085MWlNdlpxWkpPck1Yb0d4UWdkbDZxM2gzZw?oc=5",
+  "src_at": "2026-12-22T20:28+00:00",
+  "source": "Daily Express, Egyptian Gazette",
+  "accounts": [
+   "rocksfalls"
+  ],
+  "fit": {
+   "rocksfalls": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (Daily Express, Egyptian Gazette)",
+  "score": 2.5,
+  "seen_at": "2026-12-22T21:41+00:00"
+ },
+ {
+  "id": "n-120e25cc87",
+  "kind": "news",
+  "title": "Four people sent to hospital after partial building collapse in Old Saybrook",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPa0hHQ0tfWUJVWTFiYXN1OEV4RGVxZ2hWNFE1MFhjV2w2T3g5b2x5U19scEY2RHRKS0k4dEVnN2FRSUxETXVOa3pMNmN5ZTNUeFVQRzB1NkN1WWFXZi15cTJOUll1aldaYVhXZTI5c1FkSWpmSkNjMkVfYXRmVjVWaERUdEpOcTlCdUwydlZRX2FnVExNa1ZwZUlmUkd0b2pwRWFTOG5UQ1owUUx4OVE?oc=5",
+  "src_at": "2026-12-22T00:20+00:00",
+  "source": "Hartford Courant, WFSB",
+  "accounts": [
+   "dangerconstruction"
+  ],
+  "fit": {
+   "dangerconstruction": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (Hartford Courant, WFSB)",
+  "score": 2.5,
+  "seen_at": "2026-12-22T21:41+00:00"
+ },
+ {
+  "id": "n-9492b7b536",
+  "kind": "news",
+  "title": "Nscale’s Anthropic Data Center Suffers Structural Collapse",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaXJFMUhCTDFUQW9HNjQ4bFhZRVpORmtVbXNTV0VpX2ZXVndmXzlfQkdyQ2g0YkljamhUNXljcEZQYWZnT2JPcTc0V3Y5VUJoaHVHRlByOFdEQzhrQ2dQazdRVGtOQnVJUnpjWW1VbG5TUVVNaE1ZM29BZ2hYUGFUZUtkNERWbHZNYWh2UWZpVkllSEdkYlJiQzJTZ0N1eWVBaDFyZ0d0MUNzd2xZc0poNzVQM3JONTZjQWFkdXlxSkVGUVVFTTZZbXZVWlQ?oc=5",
+  "src_at": "2026-12-22T04:44+00:00",
+  "source": "Bisnow, digitimes",
+  "accounts": [
+   "dangerconstruction"
+  ],
+  "fit": {
+   "dangerconstruction": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (Bisnow, digitimes)",
+  "score": 2.5,
+  "seen_at": "2026-12-22T21:41+00:00"
+ },
+ {
+  "id": "n-85638509f0",
+  "kind": "news",
+  "title": "HBO Max Is Losing One of the Best Christmas Horror Movies Ever Made",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9FLUlIcjU3SW5DVUlhZGJMT18zaVJZeEZuRk9laUxRTmVVU1ZVZ0pmX0VNWmN1WFB3WVlldDZQSlZrb0d6V0g0b0JOdGI0SDRjNmhfMHFVRWFLbldoWWYtYm9TVWlndzIwWjFyOE1hQlBBR1dDODBadV9lYw?oc=5",
+  "src_at": "2026-12-22T18:46+00:00",
+  "source": "Collider, Dread Central",
+  "accounts": [
+   "monstrousmovies"
+  ],
+  "fit": {
+   "monstrousmovies": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (Collider, Dread Central)",
+  "score": 2.5,
+  "seen_at": "2026-12-22T21:41+00:00"
  },
  {
   "id": "n-018524a695",
@@ -51,23 +255,6 @@
   "seen_at": "2026-12-22T20:10+00:00"
  },
  {
-  "id": "n-e9af6f1d01",
-  "kind": "news",
-  "title": "Weekly Box Office: 'Avengers: Doomsday' and 'Dune: Part Three' Sets New Record",
-  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdzB5dkVtNVVLdU91eHN4dHotbXhNT2QxbEVfS254VF9tT3hWdUtxNlNWUkVXUmhEWGJUQjctRm1tUWVsOEdROUlmc0VZZDBzOXU0QTRpdElIRzFEbC1sQzVNWEpZRDRadTRhRDJITDRZZlhjV1hkMTdlSEZpMTJ1d0FaOG1LY0J4bU9pMFZOSG16ZE5hNjI3MkM1RVk4Zw?oc=5",
-  "src_at": "2026-12-22T13:35+00:00",
-  "source": "Film Focus Online, WBAL News Radio, WCVB, WJR-AM",
-  "accounts": [
-   "spottedhollywood"
-  ],
-  "fit": {
-   "spottedhollywood": "on"
-  },
-  "why": "Google News за сутки: 4 изд. (Film Focus Online, WBAL News Radio, WCVB)",
-  "score": 4.5,
-  "seen_at": "2026-12-22T20:10+00:00"
- },
- {
   "id": "n-a75af6f4bb",
   "kind": "news",
   "title": "Will Ospreay apologizes for having to miss NJPW Wrestle Kingdom 21",
@@ -85,54 +272,37 @@
   "seen_at": "2026-12-22T20:10+00:00"
  },
  {
+  "id": "n-e9af6f1d01",
+  "kind": "news",
+  "title": "Weekly Box Office: 'Avengers: Doomsday' and 'Dune: Part Three' Sets New Record",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdzB5dkVtNVVLdU91eHN4dHotbXhNT2QxbEVfS254VF9tT3hWdUtxNlNWUkVXUmhEWGJUQjctRm1tUWVsOEdROUlmc0VZZDBzOXU0QTRpdElIRzFEbC1sQzVNWEpZRDRadTRhRDJITDRZZlhjV1hkMTdlSEZpMTJ1d0FaOG1LY0J4bU9pMFZOSG16ZE5hNjI3MkM1RVk4Zw?oc=5",
+  "src_at": "2026-12-22T13:35+00:00",
+  "source": "Film Focus Online, WBAL News Radio, WCVB",
+  "accounts": [
+   "spottedhollywood"
+  ],
+  "fit": {
+   "spottedhollywood": "on"
+  },
+  "why": "Google News за сутки: 3 изд. (Film Focus Online, WBAL News Radio, WCVB)",
+  "score": 3.5,
+  "seen_at": "2026-12-22T20:10+00:00"
+ },
+ {
   "id": "n-f1f415e75e",
   "kind": "news",
   "title": "NFL playoff picture: Week 16 standings, seeds and scenarios",
   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObk9YOENZRE15UndiOVk2Slh6YUhHTVZmUDg5RFo5cElPNkVvaXA1WGZiY19RZkVMczlOQVIzYzFOQzhwNXIycFNIVjYwQ3VISXl5NEFlSnJmRURyZFZremxKay1iMGZGUkFwVDZRUVYtOThXSUhwRDZ0SVlhMjlaZ2h1WGFXLWtScEN1YVByZ1pPZ1k4UTI1NE1hNzZlYmtUZGJ4dldfODhJaTFQU2JCblJzSWxLWkNndGhmNll1elY5WkhiSVBSSFBLTTdJSGJYejkw?oc=5",
-  "src_at": "2026-12-22T15:56+00:00",
-  "source": "DAZN, NBC Sports, Yahoo Sports",
+  "src_at": "2026-12-22T18:45+00:00",
+  "source": "DAZN, NBC Sports",
   "accounts": [
    "americanfootballfights"
   ],
   "fit": {
    "americanfootballfights": "on"
   },
-  "why": "Google News за сутки: 3 изд. (DAZN, NBC Sports, Yahoo Sports)",
-  "score": 3.5,
-  "seen_at": "2026-12-22T20:10+00:00"
- },
- {
-  "id": "n-690b6fa544",
-  "kind": "news",
-  "title": "Mt. Fuji climbers may face helicopter rescue fees | NHK WORLD-JAPAN News",
-  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1PVUZnMnZSMjljSF8yQ252T21qMDNIaThOVnk1aV9tenlFR2w5WVhHTmxsLTE5T3pDTkY4bkR3cGsybHA5N215ZDdKYVpzbG9raXJBUXQ4SXkxMldfTHRCZFlyaw?oc=5",
-  "src_at": "2026-12-22T11:04+00:00",
-  "source": "Channels Television, NHKニュース, 联合早报",
-  "accounts": [
-   "rockclimbermoments"
-  ],
-  "fit": {
-   "rockclimbermoments": "on"
-  },
-  "why": "Google News за сутки: 3 изд. (Channels Television, NHKニュース, 联合早报)",
-  "score": 3.5,
-  "seen_at": "2026-12-22T20:10+00:00"
- },
- {
-  "id": "n-2094fa99de",
-  "kind": "news",
-  "title": "The best TV shows of 2026: ‘Widow’s Bay,’ ‘East of Eden’ and more",
-  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOR3RUT2ZlNjBsSExVQW02cHVnSXdZMVQtdm9iVm8teDVybU9YcE0yak1ZbUFGY2NLRTJTMVdnNWdrUnFCdlA5MjBLajNjYkJ1Y1dWV0lFX1lXc2hwQklOb1BHZnI3YmZBWWZkdC00bXlRSnpCY3lPTFk2WkJscGxyeEVyM1g5UkRIM3hhMzNIUV9neS1yb3RNelYwVWVlSm82WFI4dzRB?oc=5",
-  "src_at": "2026-12-22T00:00+00:00",
-  "source": "New York Post, Substack, TheWrap",
-  "accounts": [
-   "monstrousmovies"
-  ],
-  "fit": {
-   "monstrousmovies": "adjacent"
-  },
-  "why": "Google News за сутки: 3 изд. (New York Post, Substack, TheWrap)",
-  "score": 3,
+  "why": "Google News за сутки: 2 изд. (DAZN, NBC Sports)",
+  "score": 2.5,
   "seen_at": "2026-12-22T20:10+00:00"
  },
  {
@@ -141,33 +311,14 @@
   "title": "The most viral fashion moments of 2026",
   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE15SmE1NTZFTXNSVFozOGNRRHpYNV9iM0ZzQzRYbUZUbHNoUkpZcEFmLVdBNTA1bzhLRENaRElVTG1Vc0ZJbkY5ZmdRLVZoaWplREF4dFV1QXNtU2UxMTZaNDNTaWhScGpZem54SnVkUDJFV1U?oc=5",
   "src_at": "2026-12-22T15:27+00:00",
-  "source": "Page Six, wfmynews2.com",
+  "source": "ABC10, Page Six",
   "accounts": [
    "coverededit"
   ],
   "fit": {
    "coverededit": "on"
   },
-  "why": "Google News за сутки: 2 изд. (Page Six, wfmynews2.com)",
-  "score": 2.5,
-  "seen_at": "2026-12-22T20:10+00:00"
- },
- {
-  "id": "n-91c4cc6108",
-  "kind": "news",
-  "title": "Pedestrian dies after being hit on Whiskey Road in Aiken",
-  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaW81NmViUzJUOXdrOS1CSFA4ZlZkTGtjNktWSXU1X2hBUi1lSXV5VHNiZVdkS0Jxcng5djlhMFBwVjVMTDQ2YWZ6ZmtmWEJ1bVBSeDVrMWdsakVqM2ZfSk5wSkJpaWRuV25oclVLd2VfYUhSS09oZC1Ya3c4Ml9hNnlhWkR6OVdWaHFjanQ3NHBzUdIBlwFBVV95cUxQVkxhQm5VTnhyYmQxZ3ZyZjk3Qi1xNXp0WVJDNUozdDlybGM5XzJ6Unltamc5bXlWMFVQYlVXRE5zbS1CSU96SHM4TU44b0hoVUROczIyZHExZWdJZ0lNcjVIc3dHRWJPQTZiRC1nVmh1aWJVLXN6S3N4OUZhZEcwTVN1UlBYYl9iSklnclBtT3d4YldteUo4?oc=5",
-  "src_at": "2026-12-21T21:20+00:00",
-  "source": "NewsBreak: Local News & Alerts, WJBF",
-  "accounts": [
-   "firstandlastdrink",
-   "womandrivings"
-  ],
-  "fit": {
-   "firstandlastdrink": "on",
-   "womandrivings": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (NewsBreak: Local News & Alerts, WJBF)",
+  "why": "Google News за сутки: 2 изд. (ABC10, Page Six)",
   "score": 2.5,
   "seen_at": "2026-12-22T20:10+00:00"
  },
@@ -185,40 +336,6 @@
    "spottedhollywood": "on"
   },
   "why": "Google News за сутки: 2 изд. (IndieWire, Variety)",
-  "score": 2.5,
-  "seen_at": "2026-12-22T20:10+00:00"
- },
- {
-  "id": "n-fcb734b1de",
-  "kind": "news",
-  "title": "At least 23 killed after a landslide in Peru sweeps vehicles into a river",
-  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZnZlRVJEdDBVb3JnSExldHdqdmdvcEVMUGJVelJWa2dfY0d5d0NKRDQtVGE0UHI0RW1ENHJEREJBVUYtenpaVzJjSmRSYi1hbnpadmJadEFTN1gyZEhkMG1vcFZxR25MbThkdTRiU29BU3VBOGw5Y1hGdks4aGVZdDV3TGRTaGdQN2pkUkk3Ni1yN0lObXpmSk9jQlY2NzR0ZzB6RmNsUWk1dDgyV1piWm9jNFlId9IBuwFBVV95cUxPOFRCVUJtY3N0STVuMHpJenRYSmdpSVRWR3NOVHJWVmVvOC1EeGM4VnYyc0x5RmoxU29yRFdCSDYzTk93R2VkS3hJMGVkS2xDOFA5b050N3I2UUNNem5wd3J3VkhVSEVGTzhpWmp2Z1V3Mk9kQVNhZWFfSTVzRENtaTlmOUVlWjFpYUZhMXM5bWp5M1BnM3NleXJremRpQzhWbWtRN0RiZC1qYllSTTlTaEg0bUNvZVBEdnRB?oc=5",
-  "src_at": "2026-12-22T19:52+00:00",
-  "source": "Al Jazeera, South China Morning Post",
-  "accounts": [
-   "rocksfalls"
-  ],
-  "fit": {
-   "rocksfalls": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (Al Jazeera, South China Morning Post)",
-  "score": 2.5,
-  "seen_at": "2026-12-22T20:10+00:00"
- },
- {
-  "id": "n-79256c0b29",
-  "kind": "news",
-  "title": "23 dead in landslide in Peru",
-  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4ybWlmeW1ERjliNjFGVGFSc3RYNk1tR3A2Rk9VUlZUMHhhSWZ5TlVxTE56SF9PUTZ5NTBzb1daNFNlcUtOOXRhaHIyRTVVMElIUTlURVZyVzdSbTByY0hkaDVFdWtrZWhacVlFaw?oc=5",
-  "src_at": "2026-12-22T18:10+00:00",
-  "source": "Nacionale, dukagjini.com",
-  "accounts": [
-   "rocksfalls"
-  ],
-  "fit": {
-   "rocksfalls": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (Nacionale, dukagjini.com)",
   "score": 2.5,
   "seen_at": "2026-12-22T20:10+00:00"
  },
@@ -274,28 +391,11 @@
   "seen_at": "2026-12-22T20:10+00:00"
  },
  {
-  "id": "n-6369eea8d0",
-  "kind": "news",
-  "title": "LA Mayor Nithya Raman Signs First Ordinance on Fast Food Labor",
-  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWEFqa0g1em1iOW56NE92NlVDNHYwTG95WHJLMUJxem9qeW1vcmxuQTBjdW0wN1dtaWZsWkRsV21kT29Ca3lHZUw1SkFEXzJNNThwWVBjLWJWalRrblc2NldVSWQ4OTNfeEtaX1dfQzlmV3dpQVg3SWdtLUlJQmZ5LW40ZG1tUW55S0FCRVU3X2tFeHAt?oc=5",
-  "src_at": "2026-12-22T00:32+00:00",
-  "source": "City of Los Angeles (.gov), LAmag",
-  "accounts": [
-   "foodservicecrash"
-  ],
-  "fit": {
-   "foodservicecrash": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (City of Los Angeles (.gov), LAmag)",
-  "score": 2.5,
-  "seen_at": "2026-12-22T20:10+00:00"
- },
- {
   "id": "n-31793968d1",
   "kind": "news",
   "title": "Los Angeles Fair Work Week Ordinance Expanded to Cover Fast-Food Employers",
   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeEdYRTRvdmtHT0h2VmpLM3lrejVpQmI5MFBhMmFsblpqd194MXhESm5rMXdsc19Ya09seVo0a0RvRFMzNmlFRnc2OFRnWDFSSTBoMDNIcnA5SWZvWnFJSTJZS2l3YlYtRTVPMjdqUHY5dENIbkU4am1DUGVTY3c1T3FvTGNfRl9qaExCUFlWRW9jV3NxTTZzcXZWMXZDVFo4M2FveUwwZ9IBrAFBVV95cUxPYkNqUVZpeFJJVmdteFVCelFxQmc3Zk9lQ1N6bzN0eGRIRTFGSHNwMTRYMTdrcnpwWWN1WjdyODBEd0NaZzQ2LWp1YXdLNVRhRWo2NUpxd2NLRlczYkZaRnFZN1pSVlpMc19Cb3YzbGwySE9jOC1zTGg4MzRtVzdvN3JEaWZmaEhNUHNkUDZoSlV3b21BVHZULUVrNkpVZUVfZFVGc0Y2ZkdfS0Zs?oc=5",
-  "src_at": "2026-12-22T15:53+00:00",
+  "src_at": "2026-12-22T16:03+00:00",
   "source": "Restaurant Dive, The National Law Review",
   "accounts": [
    "foodservicecrash"
@@ -325,6 +425,24 @@
   "seen_at": "2026-12-22T20:10+00:00"
  },
  {
+  "id": "n-91c4cc6108",
+  "kind": "news",
+  "title": "Pedestrian dies after being hit on Whiskey Road in Aiken",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaW81NmViUzJUOXdrOS1CSFA4ZlZkTGtjNktWSXU1X2hBUi1lSXV5VHNiZVdkS0Jxcng5djlhMFBwVjVMTDQ2YWZ6ZmtmWEJ1bVBSeDVrMWdsakVqM2ZfSk5wSkJpaWRuV25oclVLd2VfYUhSS09oZC1Ya3c4Ml9hNnlhWkR6OVdWaHFjanQ3NHBzUdIBlwFBVV95cUxQVkxhQm5VTnhyYmQxZ3ZyZjk3Qi1xNXp0WVJDNUozdDlybGM5XzJ6Unltamc5bXlWMFVQYlVXRE5zbS1CSU96SHM4TU44b0hoVUROczIyZHExZWdJZ0lNcjVIc3dHRWJPQTZiRC1nVmh1aWJVLXN6S3N4OUZhZEcwTVN1UlBYYl9iSklnclBtT3d4YldteUo4?oc=5",
+  "src_at": "2026-12-22T15:49+00:00",
+  "source": "Post and Courier, WJBF",
+  "accounts": [
+   "firstandlastdrink",
+   "womandrivings"
+  ],
+  "fit": {
+   "firstandlastdrink": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (Post and Courier, WJBF)",
+  "score": 2.5,
+  "seen_at": "2026-12-22T20:10+00:00"
+ },
+ {
   "id": "n-1d2d759371",
   "kind": "news",
   "title": "The Skylight at The Factory at Franklin Introduces Holiday Cocktail Menu With Eight Seasonal Drinks",
@@ -338,6 +456,108 @@
    "firstandlastdrink": "on"
   },
   "why": "Google News за сутки: 2 изд. (Williamson Herald, Williamson Source)",
+  "score": 2.5,
+  "seen_at": "2026-12-22T20:10+00:00"
+ },
+ {
+  "id": "n-4a2b5c62e4",
+  "kind": "news",
+  "title": "At least 23 people killed in a devastating landslide in southern Peru",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQW90WXlHOFVKRnkxWEZEMFlscHBoQVRQQUo3QnRTbDZXS1RtMldKZjdLRGFhWENjU1ZRV2tlRkdaU0QtM0xqbDBaZ0RSYWNOeXlQaTNRdWFTZi11RXkzNUhRRDV1TUhhWlBNdHo3cFIxU3YxTnZFbnlWTWlJUVJuZ2p4bGZ6TXEwdXIwdlRKMGRXY1kzVzhpOVIyZFl0NHN0QW9pZE5hc2xqNlNhWTQzQmtNdXJtSW1LNG5KY0dn?oc=5",
+  "src_at": "2026-12-22T17:26+00:00",
+  "source": "ABC News - Breaking News, Latest News and Videos, Bay Post-Moruya Examiner, Internazionale, Oskaloosa Herald",
+  "accounts": [
+   "rocksfalls"
+  ],
+  "fit": {
+   "rocksfalls": "on"
+  },
+  "why": "Google News за сутки: 10 изд. (ABC News - Breaking News, Latest News and Videos, Bay Post-Moruya Examiner, Internazionale)",
+  "score": 10.5,
+  "seen_at": "2026-12-22T20:10+00:00"
+ },
+ {
+  "id": "n-690b6fa544",
+  "kind": "news",
+  "title": "Mt. Fuji climbers may face helicopter rescue fees | NHK WORLD-JAPAN News",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1PVUZnMnZSMjljSF8yQ252T21qMDNIaThOVnk1aV9tenlFR2w5WVhHTmxsLTE5T3pDTkY4bkR3cGsybHA5N215ZDdKYVpzbG9raXJBUXQ4SXkxMldfTHRCZFlyaw?oc=5",
+  "src_at": "2026-12-22T11:04+00:00",
+  "source": "Channels Television, NHKニュース, 联合早报",
+  "accounts": [
+   "rockclimbermoments"
+  ],
+  "fit": {
+   "rockclimbermoments": "on"
+  },
+  "why": "Google News за сутки: 3 изд. (Channels Television, NHKニュース, 联合早报)",
+  "score": 3.5,
+  "seen_at": "2026-12-22T20:10+00:00"
+ },
+ {
+  "id": "n-2094fa99de",
+  "kind": "news",
+  "title": "The best TV shows of 2026: ‘Widow’s Bay,’ ‘East of Eden’ and more",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOR3RUT2ZlNjBsSExVQW02cHVnSXdZMVQtdm9iVm8teDVybU9YcE0yak1ZbUFGY2NLRTJTMVdnNWdrUnFCdlA5MjBLajNjYkJ1Y1dWV0lFX1lXc2hwQklOb1BHZnI3YmZBWWZkdC00bXlRSnpCY3lPTFk2WkJscGxyeEVyM1g5UkRIM3hhMzNIUV9neS1yb3RNelYwVWVlSm82WFI4dzRB?oc=5",
+  "src_at": "2026-12-22T00:00+00:00",
+  "source": "New York Post, Substack, TheWrap",
+  "accounts": [
+   "monstrousmovies"
+  ],
+  "fit": {
+   "monstrousmovies": "adjacent"
+  },
+  "why": "Google News за сутки: 3 изд. (New York Post, Substack, TheWrap)",
+  "score": 3,
+  "seen_at": "2026-12-22T20:10+00:00"
+ },
+ {
+  "id": "n-fcb734b1de",
+  "kind": "news",
+  "title": "At least 23 killed after a landslide in Peru sweeps vehicles into a river",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZnZlRVJEdDBVb3JnSExldHdqdmdvcEVMUGJVelJWa2dfY0d5d0NKRDQtVGE0UHI0RW1ENHJEREJBVUYtenpaVzJjSmRSYi1hbnpadmJadEFTN1gyZEhkMG1vcFZxR25MbThkdTRiU29BU3VBOGw5Y1hGdks4aGVZdDV3TGRTaGdQN2pkUkk3Ni1yN0lObXpmSk9jQlY2NzR0ZzB6RmNsUWk1dDgyV1piWm9jNFlId9IBuwFBVV95cUxPOFRCVUJtY3N0STVuMHpJenRYSmdpSVRWR3NOVHJWVmVvOC1EeGM4VnYyc0x5RmoxU29yRFdCSDYzTk93R2VkS3hJMGVkS2xDOFA5b050N3I2UUNNem5wd3J3VkhVSEVGTzhpWmp2Z1V3Mk9kQVNhZWFfSTVzRENtaTlmOUVlWjFpYUZhMXM5bWp5M1BnM3NleXJremRpQzhWbWtRN0RiZC1qYllSTTlTaEg0bUNvZVBEdnRB?oc=5",
+  "src_at": "2026-12-22T19:52+00:00",
+  "source": "Al Jazeera, South China Morning Post",
+  "accounts": [
+   "rocksfalls"
+  ],
+  "fit": {
+   "rocksfalls": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (Al Jazeera, South China Morning Post)",
+  "score": 2.5,
+  "seen_at": "2026-12-22T20:10+00:00"
+ },
+ {
+  "id": "n-79256c0b29",
+  "kind": "news",
+  "title": "23 dead in landslide in Peru",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4ybWlmeW1ERjliNjFGVGFSc3RYNk1tR3A2Rk9VUlZUMHhhSWZ5TlVxTE56SF9PUTZ5NTBzb1daNFNlcUtOOXRhaHIyRTVVMElIUTlURVZyVzdSbTByY0hkaDVFdWtrZWhacVlFaw?oc=5",
+  "src_at": "2026-12-22T18:10+00:00",
+  "source": "Nacionale, dukagjini.com",
+  "accounts": [
+   "rocksfalls"
+  ],
+  "fit": {
+   "rocksfalls": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (Nacionale, dukagjini.com)",
+  "score": 2.5,
+  "seen_at": "2026-12-22T20:10+00:00"
+ },
+ {
+  "id": "n-6369eea8d0",
+  "kind": "news",
+  "title": "LA Mayor Nithya Raman Signs First Ordinance on Fast Food Labor",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWEFqa0g1em1iOW56NE92NlVDNHYwTG95WHJLMUJxem9qeW1vcmxuQTBjdW0wN1dtaWZsWkRsV21kT29Ca3lHZUw1SkFEXzJNNThwWVBjLWJWalRrblc2NldVSWQ4OTNfeEtaX1dfQzlmV3dpQVg3SWdtLUlJQmZ5LW40ZG1tUW55S0FCRVU3X2tFeHAt?oc=5",
+  "src_at": "2026-12-22T00:32+00:00",
+  "source": "City of Los Angeles (.gov), LAmag",
+  "accounts": [
+   "foodservicecrash"
+  ],
+  "fit": {
+   "foodservicecrash": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (City of Los Angeles (.gov), LAmag)",
   "score": 2.5,
   "seen_at": "2026-12-22T20:10+00:00"
  },
@@ -364,31 +584,14 @@
   "title": "Culinary Class Wars Season 3 — Netflix Hit Returns With 160 Chefs and Restaurant Class War",
   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9YWUJtRVU0bnJKUWNWWWFHNThKcU81Qy10N0xMRUdRU3IzOWRSdWZBcS1xMlNCdVNtX2hEaUY2LWpzYlJjRkRaVzVKS3B1RjNOR0x0Ri0wejZGYldnczlGeWlzRWpnZw?oc=5",
   "src_at": "2026-12-22T00:46+00:00",
-  "source": "Chosunbiz, The Korea Daily, news.sbs.co.kr, 스포츠조선",
+  "source": "Chosunbiz, The Korea Daily, 스포츠조선",
   "accounts": [
    "cookskillchief"
   ],
   "fit": {
    "cookskillchief": "on"
   },
-  "why": "Google News за сутки: 4 изд. (Chosunbiz, The Korea Daily, news.sbs.co.kr)",
-  "score": 4.5,
-  "seen_at": "2026-12-22T18:37+00:00"
- },
- {
-  "id": "n-2a25e30bde",
-  "kind": "news",
-  "title": "Tommy DeVito compares Patriots' meeting with Chiefs to 'a street fight'",
-  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTVc0QndnVGhkcXRzalpnRkpVaFhwUTNKWGx6NGl4ZEFDc0xMMTNmUThhbHItblNWLUhYZDZHWkRyRDIwNm1oSGlUdUExLV9ySmY4Z1Z3N2FqM0ZZRmN4cUtUSEF2dnVOU3VHX3haZDNsNzZPTEVMLWdZN0JxUmxGdzJVQVZLYU1kVGZwd2xXU0VUTFFneGc?oc=5",
-  "src_at": "2026-12-22T07:00+00:00",
-  "source": "ESPN, HITC, Yahoo Sports",
-  "accounts": [
-   "americanfootballfights"
-  ],
-  "fit": {
-   "americanfootballfights": "on"
-  },
-  "why": "Google News за сутки: 3 изд. (ESPN, HITC, Yahoo Sports)",
+  "why": "Google News за сутки: 3 изд. (Chosunbiz, The Korea Daily, 스포츠조선)",
   "score": 3.5,
   "seen_at": "2026-12-22T18:37+00:00"
  },
@@ -425,6 +628,23 @@
   },
   "why": "Google News за сутки: 2 изд. (Restaurant Business Magazine, San Diego Beer News)",
   "score": 2.5,
+  "seen_at": "2026-12-22T18:37+00:00"
+ },
+ {
+  "id": "n-2a25e30bde",
+  "kind": "news",
+  "title": "Tommy DeVito compares Patriots' meeting with Chiefs to 'a street fight'",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTVc0QndnVGhkcXRzalpnRkpVaFhwUTNKWGx6NGl4ZEFDc0xMMTNmUThhbHItblNWLUhYZDZHWkRyRDIwNm1oSGlUdUExLV9ySmY4Z1Z3N2FqM0ZZRmN4cUtUSEF2dnVOU3VHX3haZDNsNzZPTEVMLWdZN0JxUmxGdzJVQVZLYU1kVGZwd2xXU0VUTFFneGc?oc=5",
+  "src_at": "2026-12-22T07:00+00:00",
+  "source": "ESPN, HITC, Yahoo Sports",
+  "accounts": [
+   "americanfootballfights"
+  ],
+  "fit": {
+   "americanfootballfights": "on"
+  },
+  "why": "Google News за сутки: 3 изд. (ESPN, HITC, Yahoo Sports)",
+  "score": 3.5,
   "seen_at": "2026-12-22T18:37+00:00"
  },
  {
@@ -651,53 +871,19 @@
   "seen_at": "2026-12-22T17:05+00:00"
  },
  {
-  "id": "n-23bc2c81e1",
-  "kind": "news",
-  "title": "Waterbury construction worker dies after scaffolding collapse on Walnut Street",
-  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZjEyQ1MyZWFEcEw2VXVjOVZOMG5TYjJfNVFJV0h2RUN4SU5TUnl0SDFzTmdqYS1mN2UyUEQyZmpzS3dZU3U0UEttZHItS2M2S3NkVC1ONlZGVlR0NllWQml1ckRFamhlTjdJLWh2NkVCOEttX3BtSVNabVJTNU0zbzg5UWZTeFpiVFRieVNMZV9NWS1kSFFybjY3NnFTblltUEM1Ukw2STFQVm1VblhtMGdRUjVNb3BFR2VCbVZYWm10a3U2TE9HSFVjaHp4QW1MZW5MdU9n?oc=5",
-  "src_at": "2026-12-21T20:37+00:00",
-  "source": "CT Insider, Hartford Courant, NewsBreak: Local News & Alerts, Yahoo",
-  "accounts": [
-   "dangerconstruction"
-  ],
-  "fit": {
-   "dangerconstruction": "on"
-  },
-  "why": "Google News за сутки: 5 изд. (CT Insider, Hartford Courant, NewsBreak: Local News & Alerts)",
-  "score": 5.5,
-  "seen_at": "2026-12-22T17:05+00:00"
- },
- {
   "id": "n-4f265df871",
   "kind": "news",
   "title": "Jerry O’Connell reveals why his famous friends are fleeing Hollywood in droves",
   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9GdW9jQmJSZGlQMGNzODJ5MVZKWDZFY3FsQ08wcFZxS0NiTFZqa0NXcGZUVTdXMXI5bjY0M3VDbHZ5UGdVbkNrcnk1Zzdpak01SWRENkdsc2YtWldlaXVKa2R4VnZ6TGhWRl9FQ19FNlo0TzdLd0d2R3lWNA?oc=5",
   "src_at": "2026-12-22T14:01+00:00",
-  "source": "AOL.com, Page Six, Yahoo News UK",
+  "source": "AOL.com, Page Six, Yahoo",
   "accounts": [
    "spottedhollywood"
   ],
   "fit": {
    "spottedhollywood": "on"
   },
-  "why": "Google News за сутки: 3 изд. (AOL.com, Page Six, Yahoo News UK)",
-  "score": 3.5,
-  "seen_at": "2026-12-22T17:05+00:00"
- },
- {
-  "id": "n-8cb96b0a68",
-  "kind": "news",
-  "title": "$45 Billion AI Data Center Collapses During High Winds in Shocking Structural Failure",
-  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQT2FlWDJISTIxbW5rLWJDdUhFUXBfckY1a3Zrd1Z1TnZ0OXF5TWpSX2VTNkNlRFFJVUsxYTVtaFBTWGNHbmpIZGh4Wl9vMUp3VW5aT3psSVcycXJqLTlQWW5QdFN3NlBMSHZrZWVjaE1Od0ZLTkJCR3RZeERURXVqanRLYWpELXJxMVN2T21aUGZsMHc?oc=5",
-  "src_at": "2026-12-21T21:18+00:00",
-  "source": "Futurism, Gadget Review, Yahoo Finance",
-  "accounts": [
-   "dangerconstruction"
-  ],
-  "fit": {
-   "dangerconstruction": "on"
-  },
-  "why": "Google News за сутки: 3 изд. (Futurism, Gadget Review, Yahoo Finance)",
+  "why": "Google News за сутки: 3 изд. (AOL.com, Page Six, Yahoo)",
   "score": 3.5,
   "seen_at": "2026-12-22T17:05+00:00"
  },
@@ -716,6 +902,40 @@
   },
   "why": "Google News за сутки: 2 изд. (Edinburgh News, Ipswich Star)",
   "score": 2.5,
+  "seen_at": "2026-12-22T17:05+00:00"
+ },
+ {
+  "id": "n-23bc2c81e1",
+  "kind": "news",
+  "title": "Waterbury construction worker dies after scaffolding collapse on Walnut Street",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZjEyQ1MyZWFEcEw2VXVjOVZOMG5TYjJfNVFJV0h2RUN4SU5TUnl0SDFzTmdqYS1mN2UyUEQyZmpzS3dZU3U0UEttZHItS2M2S3NkVC1ONlZGVlR0NllWQml1ckRFamhlTjdJLWh2NkVCOEttX3BtSVNabVJTNU0zbzg5UWZTeFpiVFRieVNMZV9NWS1kSFFybjY3NnFTblltUEM1Ukw2STFQVm1VblhtMGdRUjVNb3BFR2VCbVZYWm10a3U2TE9HSFVjaHp4QW1MZW5MdU9n?oc=5",
+  "src_at": "2026-12-22T03:56+00:00",
+  "source": "NewsBreak: Local News & Alerts, fox61.com",
+  "accounts": [
+   "dangerconstruction"
+  ],
+  "fit": {
+   "dangerconstruction": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (NewsBreak: Local News & Alerts, fox61.com)",
+  "score": 2.5,
+  "seen_at": "2026-12-22T17:05+00:00"
+ },
+ {
+  "id": "n-8cb96b0a68",
+  "kind": "news",
+  "title": "$45 Billion AI Data Center Collapses During High Winds in Shocking Structural Failure",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQT2FlWDJISTIxbW5rLWJDdUhFUXBfckY1a3Zrd1Z1TnZ0OXF5TWpSX2VTNkNlRFFJVUsxYTVtaFBTWGNHbmpIZGh4Wl9vMUp3VW5aT3psSVcycXJqLTlQWW5QdFN3NlBMSHZrZWVjaE1Od0ZLTkJCR3RZeERURXVqanRLYWpELXJxMVN2T21aUGZsMHc?oc=5",
+  "src_at": "2026-12-21T21:18+00:00",
+  "source": "Futurism, Gadget Review, Yahoo Finance",
+  "accounts": [
+   "dangerconstruction"
+  ],
+  "fit": {
+   "dangerconstruction": "on"
+  },
+  "why": "Google News за сутки: 3 изд. (Futurism, Gadget Review, Yahoo Finance)",
+  "score": 3.5,
   "seen_at": "2026-12-22T17:05+00:00"
  },
  {
@@ -840,23 +1060,6 @@
   "seen_at": "2026-12-22T16:21+00:00"
  },
  {
-  "id": "n-34398b7bd8",
-  "kind": "news",
-  "title": "What the Partial Collapse of a $45 Billion Anthropic Data Center Signals for the AI Buildout",
-  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONzhtbHlfRXdZLUU4djBlWU5RVUhtZ2s0S3dqRVhKY1lrdU1vNGtKdUl4S2RxTlBCZXlxUW5CSjNpTDNzcy1tcDZsbm90bkhneU5jNlpjQ2pCTE05SFp0LWluQVhRZlZuMElfaWhrUGtDbWtUck9vZTNuaWpIb1ZJaS1rUVNLcU56?oc=5",
-  "src_at": "2026-12-22T12:20+00:00",
-  "source": "24/7 Wall St., AOL.com",
-  "accounts": [
-   "dangerconstruction"
-  ],
-  "fit": {
-   "dangerconstruction": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (24/7 Wall St., AOL.com)",
-  "score": 2.5,
-  "seen_at": "2026-12-22T16:21+00:00"
- },
- {
   "id": "n-741f63a57c",
   "kind": "news",
   "title": "Caroline Colvin’s Top 10 Horror Movies of 2026",
@@ -871,6 +1074,23 @@
    "monstrousmovies": "on"
   },
   "why": "Google News за сутки: 2 изд. (Dread Central, ScreenHub Australia)",
+  "score": 2.5,
+  "seen_at": "2026-12-22T16:21+00:00"
+ },
+ {
+  "id": "n-34398b7bd8",
+  "kind": "news",
+  "title": "What the Partial Collapse of a $45 Billion Anthropic Data Center Signals for the AI Buildout",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONzhtbHlfRXdZLUU4djBlWU5RVUhtZ2s0S3dqRVhKY1lrdU1vNGtKdUl4S2RxTlBCZXlxUW5CSjNpTDNzcy1tcDZsbm90bkhneU5jNlpjQ2pCTE05SFp0LWluQVhRZlZuMElfaWhrUGtDbWtUck9vZTNuaWpIb1ZJaS1rUVNLcU56?oc=5",
+  "src_at": "2026-12-22T12:20+00:00",
+  "source": "24/7 Wall St., AOL.com",
+  "accounts": [
+   "dangerconstruction"
+  ],
+  "fit": {
+   "dangerconstruction": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (24/7 Wall St., AOL.com)",
   "score": 2.5,
   "seen_at": "2026-12-22T16:21+00:00"
  },
@@ -1385,6 +1605,23 @@
   "seen_at": "2026-12-22T13:17+00:00"
  },
  {
+  "id": "n-4e52a6bf4f",
+  "kind": "news",
+  "title": "Stranded Mount Fuji Climbers Face Hefty Helicopter Rescue Fees",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPczVvalIwSnRSd1pOS0NDNFFDLWpxcXFlWFlLVHdZVUlDZVRJVWx6SmwtTHRXVktMZk5fdXNsdDM2eWFSOFN6TDFZVHY4OXExNnlxWjhFZXAyNFZjbGdZWjBiVjZVZWlHQmFrd0x4X1RlUFZtc1AtVUd5XzBTbFdWZjZxeWVXSWQ4bGRWOHZDakk0eTc3anlpUHRrUlg1Y09DSGFr?oc=5",
+  "src_at": "2026-12-22T12:50+00:00",
+  "source": "Channels Television, 联合早报",
+  "accounts": [
+   "rockclimbermoments"
+  ],
+  "fit": {
+   "rockclimbermoments": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (Channels Television, 联合早报)",
+  "score": 2.5,
+  "seen_at": "2026-12-22T11:45+00:00"
+ },
+ {
   "id": "n-ed6862af7b",
   "kind": "news",
   "title": "Scarlett Johansson peers into the darkness in the trailer for Mike Flanagan's The Exorcist: Martyrs",
@@ -1506,23 +1743,6 @@
   "seen_at": "2026-12-22T11:45+00:00"
  },
  {
-  "id": "n-4e52a6bf4f",
-  "kind": "news",
-  "title": "Stranded Mount Fuji Climbers Face Hefty Helicopter Rescue Fees",
-  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPczVvalIwSnRSd1pOS0NDNFFDLWpxcXFlWFlLVHdZVUlDZVRJVWx6SmwtTHRXVktMZk5fdXNsdDM2eWFSOFN6TDFZVHY4OXExNnlxWjhFZXAyNFZjbGdZWjBiVjZVZWlHQmFrd0x4X1RlUFZtc1AtVUd5XzBTbFdWZjZxeWVXSWQ4bGRWOHZDakk0eTc3anlpUHRrUlg1Y09DSGFr?oc=5",
-  "src_at": "2026-12-22T07:15+00:00",
-  "source": "Channels Television, NHKニュース",
-  "accounts": [
-   "rockclimbermoments"
-  ],
-  "fit": {
-   "rockclimbermoments": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (Channels Television, NHKニュース)",
-  "score": 2.5,
-  "seen_at": "2026-12-22T11:45+00:00"
- },
- {
   "id": "n-455b01014b",
   "kind": "news",
   "title": "‘Into The Unknown’: German Climber Attempts First Everest Winter Climb",
@@ -1557,23 +1777,6 @@
   "seen_at": "2026-12-22T11:00+00:00"
  },
  {
-  "id": "n-7ab7ba6e1e",
-  "kind": "news",
-  "title": "Horoscopes Today, December 22, 2026",
-  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYjU0cEF1ZXJmU29JU25XMlMzaXV3NWg0Y3VuVDFibzBYMEFYZU40TWI4cDM2SE9jQmw5WlZGLWVjcEF1aUNadERZUFRKMmwwZHh2VzV2d2l1Wm1HMUJydkV0aTYxUGhkc1J4Z0x0NkQ5X0dKZS1RREM2SHM5dEx4TTI1bUNYVWVLbEx3MTE5LWg?oc=5",
-  "src_at": "2026-12-22T09:00+00:00",
-  "source": "DailyRepublic.com, USA Today",
-  "accounts": [
-   "privatehoroscope"
-  ],
-  "fit": {
-   "privatehoroscope": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (DailyRepublic.com, USA Today)",
-  "score": 2.5,
-  "seen_at": "2026-12-22T11:00+00:00"
- },
- {
   "id": "n-afeb1e6d13",
   "kind": "news",
   "title": "BBC chef forced to close down restaurant after suffering 'life-changing’ injuries",
@@ -1587,6 +1790,23 @@
    "cookskillchief": "on"
   },
   "why": "Google News за сутки: 2 изд. (Daily Express, Metro.co.uk)",
+  "score": 2.5,
+  "seen_at": "2026-12-22T11:00+00:00"
+ },
+ {
+  "id": "n-7ab7ba6e1e",
+  "kind": "news",
+  "title": "Horoscopes Today, December 22, 2026",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYjU0cEF1ZXJmU29JU25XMlMzaXV3NWg0Y3VuVDFibzBYMEFYZU40TWI4cDM2SE9jQmw5WlZGLWVjcEF1aUNadERZUFRKMmwwZHh2VzV2d2l1Wm1HMUJydkV0aTYxUGhkc1J4Z0x0NkQ5X0dKZS1RREM2SHM5dEx4TTI1bUNYVWVLbEx3MTE5LWg?oc=5",
+  "src_at": "2026-12-22T09:00+00:00",
+  "source": "DailyRepublic.com, USA Today",
+  "accounts": [
+   "privatehoroscope"
+  ],
+  "fit": {
+   "privatehoroscope": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (DailyRepublic.com, USA Today)",
   "score": 2.5,
   "seen_at": "2026-12-22T11:00+00:00"
  },
@@ -5147,279 +5367,5 @@
   "why": "Google News за сутки: 2 изд. (Naples Daily News, The Courier-Journal)",
   "score": 2.5,
   "seen_at": "2026-12-21T10:35+00:00"
- },
- {
-  "id": "n-539b3f688b",
-  "kind": "news",
-  "title": "Indonesia seeds clouds hoping to limit floods, landslides",
-  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zSHA0VXZJYlpNd1d4aTZIdjh1dDFqaEs5d2hOZXh2cTQxOU5nLWtKbER5SmlPSjBnRUx5N0cwdE40RnJMQ1N3VW1PakhEdVo3SnlTOWo1M2FsVXF6ZS1UQVFmb21PTTNPNjFCTkRQNXBJc0xXSENSUGZHZG5HR2s?oc=5",
-  "src_at": "2026-12-21T09:23+00:00",
-  "source": "Phys.org, The Jakarta Post",
-  "accounts": [
-   "rocksfalls"
-  ],
-  "fit": {
-   "rocksfalls": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (Phys.org, The Jakarta Post)",
-  "score": 2.5,
-  "seen_at": "2026-12-21T09:04+00:00"
- },
- {
-  "id": "n-045a9b591a",
-  "kind": "news",
-  "title": "Rimini Maintains Landslide Alert as Heavy Rain Hits San Marino Border",
-  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9wVG1vY1A1RGNwN2JOYk5GTmRRUTI2T1Z4TWt0Y0JDajQzZnJadktFN0lsS1lBX25PaGRmYUVuekl5Q1A5LTRhTjM2NlFrbFRiS0k0MDdlMUstNVo1cFFzc0tvYy02akZQQVowRVNBUQ?oc=5",
-  "src_at": "2026-12-20T13:52+00:00",
-  "source": "BeritaJejaring.co.id, Insider.sm",
-  "accounts": [
-   "rocksfalls"
-  ],
-  "fit": {
-   "rocksfalls": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (BeritaJejaring.co.id, Insider.sm)",
-  "score": 2.5,
-  "seen_at": "2026-12-21T09:04+00:00"
- },
- {
-  "id": "n-f1969db5f4",
-  "kind": "news",
-  "title": "India’s Astrology Apps Passed Dating; Dating Earns 74x More",
-  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNc1VPUHRKam9LYVdJZlVFeU9kejVlZmlha0pVVjRVV1hRUHJTYWp0Ti1XdFgyY25iUEM5dXFLaUwyb0I5aXJENmkyU3AwVEhidTk5OXQxNjlTY3c4R2xJUHVOdmZSZ0VQVWwyckp1TUpfalNLWU51Sk95R0UxOHhwNm1MWXFwdVEzaW9xRmRB?oc=5",
-  "src_at": "2026-12-21T00:00+00:00",
-  "source": "FourWeekMBA, Global Dating Insights, Startup Fortune, explainx.ai",
-  "accounts": [
-   "privatehoroscope"
-  ],
-  "fit": {
-   "privatehoroscope": "on"
-  },
-  "why": "Google News за сутки: 4 изд. (FourWeekMBA, Global Dating Insights, Startup Fortune)",
-  "score": 4.5,
-  "seen_at": "2026-12-21T09:04+00:00"
- },
- {
-  "id": "n-76a6581a1b",
-  "kind": "news",
-  "title": "Raley’s recalls fruit cocktail over possible lead risk",
-  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQnlraFROa3RNQkgxQTZmbGhBd0V4U1NTd25XYVBkOUFsa0lLbEl3aXB3YjNsSWVWcVNXQW5HYm8wcGNKRE1rcFBfc0RnRjR0RHhwSUxIdEY5TGp2LXZfZ2hqSWNtaDVOZTNZS2ZFSW9nbHZBYkN4RGdsZzltdjN3LWQwY1laVzNsNVBiQWcwdnNhYzhNa3c?oc=5",
-  "src_at": "2026-12-20T18:11+00:00",
-  "source": "Albany Democrat-Herald, Around Prague",
-  "accounts": [
-   "firstandlastdrink"
-  ],
-  "fit": {
-   "firstandlastdrink": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (Albany Democrat-Herald, Around Prague)",
-  "score": 2.5,
-  "seen_at": "2026-12-21T09:04+00:00"
- },
- {
-  "id": "n-fb77b599f4",
-  "kind": "news",
-  "title": "Christmas Eve full moon? When to see bigger, brighter December supermoon",
-  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbHNWQkpFYzRXTnNjOW5BNjVXRnVMeUlNS0QzSm45Ykg5ZnVMU3I4WkthS2RvX05oMHNKU1g3ZDVFMWNkdHNYYXRyUjBZVlRwMXpEa1ZmWHdrNDlHaVo5bXpRMVl5SkJ6b0Q1ZXpKZU9tUmlWdlg1LVFnNWEyRHdHWnBIVUpIMEtkMGJUaG1OTWRfbzJFelFCVVdLVGUtUHE3RXNIZEd3Y0lETHp6ZUpHWFpxVVpPRnlteEF2N1M0R1R5ZjlESjRkU3ZiekprdTQ?oc=5",
-  "src_at": "2026-12-20T14:07+00:00",
-  "source": "AOL.com, Akron Beacon Journal, The Times of India",
-  "accounts": [
-   "privatehoroscope"
-  ],
-  "fit": {
-   "privatehoroscope": "on"
-  },
-  "why": "Google News за сутки: 3 изд. (AOL.com, Akron Beacon Journal, The Times of India)",
-  "score": 3.5,
-  "seen_at": "2026-12-21T09:04+00:00"
- },
- {
-  "id": "n-7ce1b16c97",
-  "kind": "news",
-  "title": "Death toll rises to 41 in Myanmar landslide",
-  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOb0pVWnktaGlqNFl6Sk5PSVpfY2FYbkFNR1hTaE1MZ0xKWXNrWFRGT1ZxVml6RjF1RExDR0VLM2hBd1FGZ3RlZXJxc3V6VDhpYVRFQ3dmVnJaS3EzckFMQjRBd01yS01wdzZyNEwtTVRxMWxoTzI4TnRWZjl1Zk5zamlQcDlLcVJLR1E?oc=5",
-  "src_at": "2026-12-20T13:00+00:00",
-  "source": "TRT Afrika, ThePrint, Yeni Safak English",
-  "accounts": [
-   "dangerconstruction",
-   "rocksfalls"
-  ],
-  "fit": {
-   "dangerconstruction": "adjacent",
-   "rocksfalls": "on"
-  },
-  "why": "Google News за сутки: 3 изд. (TRT Afrika, ThePrint, Yeni Safak English)",
-  "score": 3.5,
-  "seen_at": "2026-12-21T09:04+00:00"
- },
- {
-  "id": "n-3d6657d045",
-  "kind": "news",
-  "title": "Korea University Guro Hospital Reaches 7,000 Robotic Surgeries, Expanding Complex Surgery Scope",
-  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGMl9WMm1faHYwX1cyd2pKc1BDNHI2ZTB6UEVqamQzaEx1VURtTzhLTno4ei03S0VvV3psMlNHUl9kZFJobVU0UlBpbzVXZVlSb25rN1RB?oc=5",
-  "src_at": "2026-12-21T00:53+00:00",
-  "source": "뉴스1, 헬스조선",
-  "accounts": [
-   "anesthesiareactiontopeople"
-  ],
-  "fit": {
-   "anesthesiareactiontopeople": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (뉴스1, 헬스조선)",
-  "score": 2.5,
-  "seen_at": "2026-12-21T08:20+00:00"
- },
- {
-  "id": "n-87e0ba7384",
-  "kind": "news",
-  "title": "Best craft brewery in the Lanark region 2026",
-  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbDd6NVVjSWp0QjNRV3UwUERBVEJ6bTNWdDhJRk5lZkM2bDRVc2Y5UEpwMXRSMXBQSXNNQlVtaElfWTVzNmNDS3liSkdiTG1mcGdReTJtR2tKVXJYdENhTkZFTktBeHRkNXJCSTRCSjJRS3V0alM4RTNqejJXY0I4Zk5EZUs?oc=5",
-  "src_at": "2026-12-20T17:25+00:00",
-  "source": "Kingstonist News, The Brockvilleist, The Lanarkist, The Quinteist",
-  "accounts": [
-   "firstandlastdrink"
-  ],
-  "fit": {
-   "firstandlastdrink": "on"
-  },
-  "why": "Google News за сутки: 4 изд. (Kingstonist News, The Brockvilleist, The Lanarkist)",
-  "score": 4.5,
-  "seen_at": "2026-12-21T08:20+00:00"
- },
- {
-  "id": "n-8d32efe6d8",
-  "kind": "news",
-  "title": "Korea Box Office: ‘Avengers: Doomsday’ Captures 75% Market Share Ahead of ‘Dune: Part Three’",
-  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNlRyU2VoMmhiYUUtZ2xRU004QmdMTUVYOEhjd1E5THNaRkl4T2tKTTN0NXlocm9QclBxQnBQbVZycGpzcEtITnlhdk9DRFFEa1MtNmRwT0M0R0N3U21WVlVHcWxuYU1iVDBmNnpkaU1XQXllNTA4YzJEZkQ5NFZCRExfWWt3RHUtdkctSEpEbzd4a2FzdHV0RUtQWlFZNlpsZWdDSEVVeGxkdHptc3RYMA?oc=5",
-  "src_at": "2026-12-20T21:26+00:00",
-  "source": "Boxoffice Pro, TODAY.com, Variety",
-  "accounts": [
-   "spottedhollywood"
-  ],
-  "fit": {
-   "spottedhollywood": "adjacent"
-  },
-  "why": "Google News за сутки: 3 изд. (Boxoffice Pro, TODAY.com, Variety)",
-  "score": 3,
-  "seen_at": "2026-12-21T08:20+00:00"
- },
- {
-  "id": "n-79ecdc328d",
-  "kind": "news",
-  "title": "Nscale data center collapse damages West Virginia site for Anthropic",
-  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeV95d0tFNTYzQ3dhUlozY25fSE81alhhNWJNMFBSWkFhUnpDdWhtSHpXby1RbHhoTlpvV1l1VFpZdGxHRElPbzFlTFBGalRnaWJwbjZUS0cwWlZxU0FGaFExRVVEVGVtLVZ0eE9IUTBoUnA2WVlDdF9KcXE4dnVWQ0MtUWFYVmNtQTYtQzJRVGtwX0NzTFhUcUR3NmoxczVOdFBLTlpKdFctQ2haMDBrNXNoMTJVdDQ?oc=5",
-  "src_at": "2026-12-21T06:33+00:00",
-  "source": "Investing.com, NewsBytes",
-  "accounts": [
-   "dangerconstruction"
-  ],
-  "fit": {
-   "dangerconstruction": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (Investing.com, NewsBytes)",
-  "score": 2.5,
-  "seen_at": "2026-12-21T08:20+00:00"
- },
- {
-  "id": "n-68e2703978",
-  "kind": "news",
-  "title": "Weekend Box Office: Avengers: Doomsday Scores the Biggest Opening Weekend of All Time",
-  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPM1ZBaWhJQkFma21zZzVEaTFCN3BxYlNObEVXdHdpbXZiRnRXYXprOFVNcE5WVFNvMGJvR1hKeVJqcVVQemxJcUZ0cGc1QWdFc1BvMTBESnlCazFDcWRVaUw2eldWQVZNR25IT2ZJdWszNFJTRWdyd1R6aTFvOG01X0RNeF9sWHZQMWFfMXJndjRnb2c?oc=5",
-  "src_at": "2026-12-20T16:18+00:00",
-  "source": "Entertainment Weekly, Flickering Myth, Forbes, JoBlo",
-  "accounts": [
-   "spottedhollywood"
-  ],
-  "fit": {
-   "spottedhollywood": "adjacent"
-  },
-  "why": "Google News за сутки: 9 изд. (Entertainment Weekly, Flickering Myth, Forbes)",
-  "score": 9,
-  "seen_at": "2026-12-21T08:20+00:00"
- },
- {
-  "id": "n-27ec7e2e5b",
-  "kind": "news",
-  "title": "Examining the AFC and NFC playoff picture after 'SNF' in Week 15, 2026 | 'NFL GameDay Final'",
-  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa3A0Njd0bWh4akFnaW96TVByMjJPMzZPYXZrU1FFMENLdnM3YjhoSXhjT2ZMV1JZeTBWb2JZYWs1V1d5TVBadDFsT2xjNHZ1REVkUGpXRnlpVFQ3X1NucmhaQnNwZkZ1ZXY4Z1pyem9seTlSN0dXTnNCb2prTzBfMWtZWnQ3VHdUSTQtV1kyeHhILVJQZ0ZzU01NX29jQWRMZGlkVHJ5YWwxaXQ4ZEoxekRn?oc=5",
-  "src_at": "2026-12-21T04:29+00:00",
-  "source": "Athlon Sports, NFL.com",
-  "accounts": [
-   "americanfootballfights"
-  ],
-  "fit": {
-   "americanfootballfights": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (Athlon Sports, NFL.com)",
-  "score": 2.5,
-  "seen_at": "2026-12-21T08:20+00:00"
- },
- {
-  "id": "n-21e3df0b10",
-  "kind": "news",
-  "title": "Delhi comedian interrupts Bharatanatyam act in Bengaluru, apologises as video goes viral",
-  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaXRCdjlfYkRVUWJ3MElLMUxEOGl3WUtGbDdvZlJ1WnZ4OUpvR21HX25sb1otUnhiNXpaWjhlZjlyWjVCYjZnUVRGYlZFVlJvdzNVTHRLUndNT0JRUmxHUWJmTjdaWlhmWXRFV0pMMzlYOFFabjlBMGE3SmVmcEdNNTNYUzkxczhhUFJ5Z011YzJkZ21TZEh6RFpWVlVybk9vMm9acXBqc3ppUkdFUWJfTy1oMWdKOGtBekROVUxXNzBMMVJaMjFEQWVNc2hmRE5NOTJJQg?oc=5",
-  "src_at": "2026-12-21T05:03+00:00",
-  "source": "NDTV, Udayavani",
-  "accounts": [
-   "coverededit"
-  ],
-  "fit": {
-   "coverededit": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (NDTV, Udayavani)",
-  "score": 2.5,
-  "seen_at": "2026-12-21T08:20+00:00"
- },
- {
-  "id": "n-00e435963e",
-  "kind": "news",
-  "title": "ScoutOP clashes with mother over Love Gill's video; unaired montage goes viral",
-  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeGdzTEFVd2RhcXVsdEpValotRGhkSlNVbmlvVGhXN1NlY1UzcjlDSmxHN040Wks3ZklwUDNxQ0s0bktSMU9kal9ndDk1ZkE5YnJZMkJxT0M4aFJyZjhlWlF5VGZWUnVrLWU2TUk2UXRQR3NoTlFFZFcwcGplWWZFVWlDVlJpYkllakNXMk1TSG9BX3BkWFNvWmdpcFVlVm5mdHM0VDNJM0tDQk95THA1UFRoYW90NkQ2aG1SUF94bDZIRzZIR0RUY2M1UV9aem1wM0HSAd8BQVVfeXFMT09EbFhKZUZ0Y0xNMzFiVDNXTlRscE1HSTM3bmk5VFpSMnduMWY3ckp0VWZsT2RhdklzcEpNbEd2V09Dckp3MHFoYjFQVWJ5QWdiMUkxQ3BsV1o3RGpBNERiYTBFR2diSnFoMjBJejZNWC1lcXdDZkd1SDNYUDFuNGZyRHZtWHNhNVFSMnVrRDBzVHVQSzVFcTlxam5BdlktbVFHTzBJakhhZ3UzM3dvREFNSjVsVnpNY0Z1eVZRUEx4Nk00X2tTcmFiaG1zUEprSmtxOFJaS0ZIS1hMNEZHdw?oc=5",
-  "src_at": "2026-12-20T19:47+00:00",
-  "source": "Indulge Express, Moneycontrol.com",
-  "accounts": [
-   "coverededit"
-  ],
-  "fit": {
-   "coverededit": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (Indulge Express, Moneycontrol.com)",
-  "score": 2.5,
-  "seen_at": "2026-12-21T08:20+00:00"
- },
- {
-  "id": "n-1f078680a4",
-  "kind": "news",
-  "title": "Best Novels for Astrology Lovers of 2026—and One Coming Next Year!",
-  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZEFnYVdvUVJMX3pvc0FHdEdHclFURU0ybXhESnM5RGJCMDE5b3VVTGdhaUdZb214Vk16dmFnN2hmdnVHUjZyM3ZyOHF6Y3ItRDdraVkweUpKbEpSTXAxUVdxQUp1MTJibEtDZDd2cGFpWXFQRXo1RjByM3lVR3A4M0Q3SVFYblRWMnJ6MnZMWFc1N0JrU2RXSGFjRVJQcmJ1R3FELTBKQjloejc4LWlVSw?oc=5",
-  "src_at": "2026-12-20T20:30+00:00",
-  "source": "AOL.com, Woman's World",
-  "accounts": [
-   "privatehoroscope"
-  ],
-  "fit": {
-   "privatehoroscope": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (AOL.com, Woman's World)",
-  "score": 2.5,
-  "seen_at": "2026-12-21T08:20+00:00"
- },
- {
-  "id": "n-54a3b41696",
-  "kind": "news",
-  "title": "NBA fines Bucks $15 million, strips 2 first-round picks over Gary Trent Jr. deal",
-  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15eTcxYmhldS0zWFhmQU1tQ2JQcnQ5Vy15cVFMMVF5aEpIek5MX2JIYTJOVXNZVjdya1cxZkw1UHFscTl2QkJSdXhDbHJuckloN21Vb3JQa1VNQVlSRm5uM0xYM21JVVV3UG9fZHBSRGY?oc=5",
-  "src_at": "2026-12-20T10:21+00:00",
-  "source": "Inquisitr, NewsCord",
-  "accounts": [
-   "basketballmomentsus"
-  ],
-  "fit": {
-   "basketballmomentsus": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (Inquisitr, NewsCord)",
-  "score": 2.5,
-  "seen_at": "2026-12-21T08:20+00:00"
  }
 ]
