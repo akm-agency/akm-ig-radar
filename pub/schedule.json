@@ -14464,7 +14464,7 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/552abb9323e3579d6d4c043048dd643065792b68/m/n23b/n02-4.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/552abb9323e3579d6d4c043048dd643065792b68/m/n23b/n02-5.jpg"
   ],
-  "status": "publishing",
+  "status": "published",
   "approved": true,
   "genre": "story",
   "frame_ids": [
@@ -14475,7 +14475,11 @@
    "b071fdd73369fc0ab313a3a0"
   ],
   "creation_id": "17944824168407743",
-  "intent": "2026-12-23T01:09:34+03:00"
+  "intent": "2026-12-23T01:09:34+03:00",
+  "media_id": "18106408790532199",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DhRF6LKD9Oi/",
+  "published_at": "2026-12-23T01:09:43+03:00"
  },
  {
   "key": "WHB-261222-S01-v1",
