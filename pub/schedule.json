@@ -13317,7 +13317,7 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/4713b1de8f9aec57def01c24de67a1b566444dc0/m/akm400-201226-r1/akm400-10-13-v0078/05.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/4713b1de8f9aec57def01c24de67a1b566444dc0/m/akm400-201226-r1/akm400-10-13-v0078/06.jpg"
   ],
-  "status": "publishing",
+  "status": "published",
   "creation_id": "17977131033193079",
   "intent": "2026-12-24T02:52:26+03:00",
   "frame_ids": [
@@ -13327,7 +13327,11 @@
    "cf790b003db1de865e4b65dd",
    "a0605b8cacf21973124c5b80",
    "6868040b1af66d2d9e239e1c"
-  ]
+  ],
+  "media_id": "18115371563295666",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DhT2eVdjaMa/",
+  "published_at": "2026-12-24T02:52:35+03:00"
  },
  {
   "key": "a8-anesthesia-akm400-02-05-v0078-4202a63",
