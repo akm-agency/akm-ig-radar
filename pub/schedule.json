@@ -12506,7 +12506,7 @@
   "account": "anesthesiareactiontopeople",
   "ig_id": "17841474966080221",
   "slot_msk": "2026-12-23 15:30",
-  "status": "publishing",
+  "status": "published",
   "caption": "Even a detail from an operation years ago can help the conversation before surgery.",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/124b71fe9b7e8a10c32d3910ced40e7c839009e2/m/akm320-r1/18-10_v0070_2/01.jpg",
@@ -12517,7 +12517,11 @@
   "frame_ids": [
    "d44655b255afb233210002fa",
    "f70b8f82e93f9964e17e9129"
-  ]
+  ],
+  "media_id": "17962086921294224",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DhSoxALnp4h/",
+  "published_at": "2026-12-23T15:33:25+03:00"
  },
  {
   "key": "a8-coverededi-r320-27-10-v0069-1-edd5310",
