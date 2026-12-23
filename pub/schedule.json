@@ -15337,13 +15337,15 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/552abb9323e3579d6d4c043048dd643065792b68/m/n23b/n27-1.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/552abb9323e3579d6d4c043048dd643065792b68/m/n23b/n27-2.jpg"
   ],
-  "status": "scheduled",
+  "status": "publishing",
   "approved": true,
   "genre": "meme",
   "frame_ids": [
    "b95b25c7c01cffaa58f2675d",
    "426a6b07a522c473122fbc68"
-  ]
+  ],
+  "creation_id": "17977036782193079",
+  "intent": "2026-12-23T06:49:29+03:00"
  },
  {
   "key": "INK-261222-AF-03-v2",
