@@ -14948,13 +14948,15 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/552abb9323e3579d6d4c043048dd643065792b68/m/n23b/n31-1.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/552abb9323e3579d6d4c043048dd643065792b68/m/n23b/n31-2.jpg"
   ],
-  "status": "scheduled",
+  "status": "publishing",
   "approved": true,
   "genre": "story",
   "frame_ids": [
    "0bf75f8dba2bdb8bd6cfa41d",
    "2bb2d6913e9bcd766bbf40d3"
-  ]
+  ],
+  "creation_id": "17922282732514493",
+  "intent": "2026-12-23T04:08:46+03:00"
  },
  {
   "key": "INK-261222-CE-02-v2",
