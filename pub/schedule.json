@@ -14981,7 +14981,7 @@
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/552abb9323e3579d6d4c043048dd643065792b68/m/n23b/n17-1.jpg"
   ],
-  "status": "publishing",
+  "status": "published",
   "approved": true,
   "genre": "story",
   "experiment": "ink-v1",
@@ -14993,7 +14993,11 @@
    "4d05baa51367bde94a0113bc"
   ],
   "creation_id": "18400813660227487",
-  "intent": "2026-12-23T04:18:12+03:00"
+  "intent": "2026-12-23T04:18:12+03:00",
+  "media_id": "17895510414624366",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DhRbflIoF7t/",
+  "published_at": "2026-12-23T04:18:20+03:00"
  },
  {
   "key": "INK-261222-AF-02-v1",
