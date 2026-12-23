@@ -15019,7 +15019,7 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/552abb9323e3579d6d4c043048dd643065792b68/m/n23b/n18-1.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/552abb9323e3579d6d4c043048dd643065792b68/m/n23b/n18-2.jpg"
   ],
-  "status": "scheduled",
+  "status": "publishing",
   "approved": true,
   "genre": "meme",
   "experiment": "ink-v1",
@@ -15031,7 +15031,9 @@
   "frame_ids": [
    "9313067ab88ecc9d1a9d8e63",
    "92212572b5f1ab522105b90b"
-  ]
+  ],
+  "creation_id": "17931848532446525",
+  "intent": "2026-12-23T04:38:33+03:00"
  },
  {
   "key": "WHC-261222-W01-v2",
