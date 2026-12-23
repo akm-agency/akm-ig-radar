@@ -13926,7 +13926,7 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/4713b1de8f9aec57def01c24de67a1b566444dc0/m/akm400-201226-r1/akm400-11-20-v0079/06.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/4713b1de8f9aec57def01c24de67a1b566444dc0/m/akm400-201226-r1/akm400-11-20-v0079/07.jpg"
   ],
-  "status": "publishing",
+  "status": "published",
   "creation_id": "18493975888114130",
   "intent": "2026-12-23T17:31:51+03:00",
   "frame_ids": [
@@ -13937,7 +13937,11 @@
    "465c5d1d19cfc1fe9e205537",
    "1bf41d5224be9af417c388d6",
    "83d0953dcb83d2db7dc08eb0"
-  ]
+  ],
+  "media_id": "17922491037550984",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DhS2VFfj7xR/",
+  "published_at": "2026-12-23T17:31:59+03:00"
  },
  {
   "key": "a8-coverededi-akm400-05-06-v0075-caf75f7",
