@@ -12545,7 +12545,7 @@
   "account": "womandrivings",
   "ig_id": "17841470253119824",
   "slot_msk": "2026-12-23 15:50",
-  "status": "publishing",
+  "status": "published",
   "caption": "I’d like to know when he started checking his angles.",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/124b71fe9b7e8a10c32d3910ced40e7c839009e2/m/akm320-r1/22-10_v0069_2/01.jpg",
@@ -12556,7 +12556,11 @@
   "frame_ids": [
    "6eb17642ab88af63b705ec46",
    "3fbd5cc1b534fea363ab9ca8"
-  ]
+  ],
+  "media_id": "18140101525671347",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DhSqzA8jLfx/",
+  "published_at": "2026-12-23T15:51:11+03:00"
  },
  {
   "key": "a8-djtransiti-r320-03-10-v0070-1-8e97626",
