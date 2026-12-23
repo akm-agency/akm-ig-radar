@@ -12473,7 +12473,7 @@
   "account": "wrestlingmomentsus",
   "ig_id": "17841465833617199",
   "slot_msk": "2026-12-23 16:30",
-  "status": "scheduled",
+  "status": "publishing",
   "caption": "A wrestling entrance starts well before the music hits. The way a champion carries the title gives away the character.",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/124b71fe9b7e8a10c32d3910ced40e7c839009e2/m/akm320-r1/24-10_v0071_2/01.jpg",
@@ -12482,6 +12482,16 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/124b71fe9b7e8a10c32d3910ced40e7c839009e2/m/akm320-r1/24-10_v0071_2/04.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/124b71fe9b7e8a10c32d3910ced40e7c839009e2/m/akm320-r1/24-10_v0071_2/05.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/124b71fe9b7e8a10c32d3910ced40e7c839009e2/m/akm320-r1/24-10_v0071_2/06.jpg"
+  ],
+  "creation_id": "17976118854194454",
+  "intent": "2026-12-23T16:32:54+03:00",
+  "frame_ids": [
+   "8aba726ca42521ce4c4ee200",
+   "0b6a10b1f1c63cf6016b92f2",
+   "85cc175ce9be358f419633c2",
+   "956e3ebd9ffbc8e4dc80785b",
+   "e4bfd3789e9375226784d182",
+   "2b776858e8ec2c6003554ec8"
   ]
  },
  {
