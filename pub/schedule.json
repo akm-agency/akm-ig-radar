@@ -15137,7 +15137,7 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/552abb9323e3579d6d4c043048dd643065792b68/m/n23b/n22-2.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/552abb9323e3579d6d4c043048dd643065792b68/m/n23b/n22-3.jpg"
   ],
-  "status": "scheduled",
+  "status": "publishing",
   "approved": true,
   "genre": "story",
   "experiment": "ink-v1",
@@ -15149,7 +15149,9 @@
    "58d0ead3828d5f1f2b96c1e1",
    "66758556c6d29196f93c879e",
    "7efa006d5ea2da81a32326c4"
-  ]
+  ],
+  "creation_id": "17957693790344963",
+  "intent": "2026-12-23T05:58:13+03:00"
  },
  {
   "key": "WHC-261222-R02-v2",
