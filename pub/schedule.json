@@ -12387,11 +12387,17 @@
   "account": "rockclimbermoments",
   "ig_id": "17841467091406351",
   "slot_msk": "2026-12-23 12:20",
-  "status": "scheduled",
+  "status": "publishing",
   "caption": "It’s the blue one that leaks when it gets excited.",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/124b71fe9b7e8a10c32d3910ced40e7c839009e2/m/akm320-r1/11-10_v0073_2/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/124b71fe9b7e8a10c32d3910ced40e7c839009e2/m/akm320-r1/11-10_v0073_2/02.jpg"
+  ],
+  "creation_id": "17974459116236381",
+  "intent": "2026-12-23T12:21:06+03:00",
+  "frame_ids": [
+   "9e465154ef8c373b44a30187",
+   "93e2ca4d9bda31ede5f6d9ed"
   ]
  },
  {
