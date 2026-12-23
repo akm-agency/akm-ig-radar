@@ -15486,7 +15486,7 @@
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/552abb9323e3579d6d4c043048dd643065792b68/m/n23b/d02-1.jpg"
   ],
-  "status": "scheduled",
+  "status": "publishing",
   "approved": true,
   "genre": "story",
   "experiment": "ink-v1",
@@ -15496,7 +15496,9 @@
   "cover": "They run out between the fangs.",
   "frame_ids": [
    "f9713fa89bedb3e156884363"
-  ]
+  ],
+  "creation_id": "17931893445446525",
+  "intent": "2026-12-23T13:52:37+03:00"
  },
  {
   "key": "INK-261222-RF-01-v1",
