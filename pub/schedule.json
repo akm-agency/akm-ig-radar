@@ -15528,7 +15528,7 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/552abb9323e3579d6d4c043048dd643065792b68/m/n23b/d03-1.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/552abb9323e3579d6d4c043048dd643065792b68/m/n23b/d03-2.jpg"
   ],
-  "status": "scheduled",
+  "status": "publishing",
   "approved": true,
   "genre": "story",
   "experiment": "ink-v1",
@@ -15539,7 +15539,9 @@
   "frame_ids": [
    "b36a9a630a535669a8e410a8",
    "3728000f4a7e136b5ae53f02"
-  ]
+  ],
+  "creation_id": "17957744820344963",
+  "intent": "2026-12-23T14:52:36+03:00"
  },
  {
   "key": "INK-261222-CE-04-v1",
