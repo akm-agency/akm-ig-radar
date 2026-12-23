@@ -12221,7 +12221,7 @@
   "account": "womandrivings",
   "ig_id": "17841470253119824",
   "slot_msk": "2026-12-23 04:10",
-  "status": "publishing",
+  "status": "published",
   "caption": "Everyone suddenly wants a ride in my car.",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/124b71fe9b7e8a10c32d3910ced40e7c839009e2/m/akm320-r1/22-09_v0073_2/01.jpg",
@@ -12232,7 +12232,11 @@
   "frame_ids": [
    "2e87bc8e36ee1d730214a91e",
    "172b0de6caf843ac3168d24b"
-  ]
+  ],
+  "media_id": "17962199025271165",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DhRa0bpIDLK/",
+  "published_at": "2026-12-23T04:12:28+03:00"
  },
  {
   "key": "a8-wrestlingm-r320-24-09-v0070-1-ceb0c80",
