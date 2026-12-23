@@ -15166,12 +15166,14 @@
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/552abb9323e3579d6d4c043048dd643065792b68/m/n23b/n23-1.jpg"
   ],
-  "status": "scheduled",
+  "status": "publishing",
   "approved": true,
   "genre": "story",
   "frame_ids": [
    "25298f309da53a46b3faf7c4"
-  ]
+  ],
+  "creation_id": "17974424940236381",
+  "intent": "2026-12-23T06:01:11+03:00"
  },
  {
   "key": "AKM-231226-Q08-v1",
