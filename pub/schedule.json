@@ -12443,7 +12443,7 @@
   "account": "monstrousmovies",
   "ig_id": "17841465792366621",
   "slot_msk": "2026-12-23 14:15",
-  "status": "scheduled",
+  "status": "publishing",
   "caption": "My favorite creature designs leave room for a performance underneath.",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/124b71fe9b7e8a10c32d3910ced40e7c839009e2/m/akm320-r1/09-10_v0071_1/01.jpg",
@@ -12452,6 +12452,16 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/124b71fe9b7e8a10c32d3910ced40e7c839009e2/m/akm320-r1/09-10_v0071_1/04.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/124b71fe9b7e8a10c32d3910ced40e7c839009e2/m/akm320-r1/09-10_v0071_1/05.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/124b71fe9b7e8a10c32d3910ced40e7c839009e2/m/akm320-r1/09-10_v0071_1/06.jpg"
+  ],
+  "creation_id": "17977069575193079",
+  "intent": "2026-12-23T14:18:26+03:00",
+  "frame_ids": [
+   "b1ed2b347eadc84acb058222",
+   "e238c564730022f5a3a69687",
+   "ced89a0ffb34199bac73876a",
+   "b764a68e0ea6064bc3e1ba96",
+   "46b72433c7c6c01cb65970f8",
+   "2d846655771d9594b47cc23e"
   ]
  },
  {
