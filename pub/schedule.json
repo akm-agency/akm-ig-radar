@@ -15308,7 +15308,7 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/552abb9323e3579d6d4c043048dd643065792b68/m/n23b/n26-1.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/552abb9323e3579d6d4c043048dd643065792b68/m/n23b/n26-2.jpg"
   ],
-  "status": "scheduled",
+  "status": "publishing",
   "approved": true,
   "genre": "story",
   "experiment": "ink-v1",
@@ -15319,7 +15319,9 @@
   "frame_ids": [
    "03fd329af160158f716357f8",
    "a413bdd31e239f530b562101"
-  ]
+  ],
+  "creation_id": "18400834216227487",
+  "intent": "2026-12-23T06:42:16+03:00"
  },
  {
   "key": "WHB-261222-M02-v1",
