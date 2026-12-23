@@ -13195,7 +13195,13 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/4713b1de8f9aec57def01c24de67a1b566444dc0/m/akm400-201226-r1/akm400-04-06-v0075/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/4713b1de8f9aec57def01c24de67a1b566444dc0/m/akm400-201226-r1/akm400-04-06-v0075/02.jpg"
   ],
-  "status": "scheduled"
+  "status": "publishing",
+  "creation_id": "17922323748514493",
+  "intent": "2026-12-23T13:23:03+03:00",
+  "frame_ids": [
+   "45aab83ba7f8656a11017e75",
+   "c9a9b49edb640d7bcc41dbbd"
+  ]
  },
  {
   "key": "a8-americanfo-akm400-01-10-v0078-fafc819",
