@@ -13440,7 +13440,17 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/4713b1de8f9aec57def01c24de67a1b566444dc0/m/akm400-201226-r1/akm400-06-04-v0077/05.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/4713b1de8f9aec57def01c24de67a1b566444dc0/m/akm400-201226-r1/akm400-06-04-v0077/06.jpg"
   ],
-  "status": "scheduled"
+  "status": "publishing",
+  "creation_id": "17972783691235838",
+  "intent": "2026-12-24T05:53:59+03:00",
+  "frame_ids": [
+   "073d78546a43176f86e037c5",
+   "ae05af8c3038096525fc602d",
+   "b90f2a88d455c92b15784e0d",
+   "7a057ae104e2f685fd7f5171",
+   "c6fbedfcc14dcdf6625c5cd4",
+   "bd3bf9c6b8e515f393647bdd"
+  ]
  },
  {
   "key": "a8-womandrivi-akm400-15-02-v0075-2d84c82",
