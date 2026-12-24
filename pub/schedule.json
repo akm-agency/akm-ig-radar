@@ -12675,11 +12675,17 @@
   "account": "privatehoroscope",
   "ig_id": "17841403423897764",
   "slot_msk": "2026-12-24 04:30",
-  "status": "scheduled",
+  "status": "publishing",
   "caption": "A little zodiac dinner theater.",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/124b71fe9b7e8a10c32d3910ced40e7c839009e2/m/akm320-r1/28-10_v0070_2/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/124b71fe9b7e8a10c32d3910ced40e7c839009e2/m/akm320-r1/28-10_v0070_2/02.jpg"
+  ],
+  "creation_id": "18494074327114130",
+  "intent": "2026-12-24T04:31:23+03:00",
+  "frame_ids": [
+   "310dbe1774ded9af73657266",
+   "66bdd3529d14ba9dc1b8cf06"
   ]
  },
  {
