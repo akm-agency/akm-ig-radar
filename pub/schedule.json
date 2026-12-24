@@ -13393,13 +13393,17 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/4713b1de8f9aec57def01c24de67a1b566444dc0/m/akm400-201226-r1/akm400-07-06-v0075/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/4713b1de8f9aec57def01c24de67a1b566444dc0/m/akm400-201226-r1/akm400-07-06-v0075/02.jpg"
   ],
-  "status": "publishing",
+  "status": "published",
   "creation_id": "17945097489407743",
   "intent": "2026-12-24T05:21:42+03:00",
   "frame_ids": [
    "cb89b56aaf561134d4a3d382",
    "d4c40263862f68f59f70a109"
-  ]
+  ],
+  "media_id": "18182801143449444",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DhUHkUwjb1f/",
+  "published_at": "2026-12-24T05:21:48+03:00"
  },
  {
   "key": "a8-basketball-akm400-03-07-v0077-1000041",
