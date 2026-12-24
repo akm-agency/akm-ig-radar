@@ -15792,7 +15792,7 @@
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/552abb9323e3579d6d4c043048dd643065792b68/m/n23b/k15-1.jpg"
   ],
-  "status": "scheduled",
+  "status": "publishing",
   "approved": true,
   "genre": "meme",
   "experiment": "ink-v1",
@@ -15802,7 +15802,9 @@
   "cover": "Great receiver. Terrible at giving it back.",
   "frame_ids": [
    "ef2b3a1f72313a37ac9d215e"
-  ]
+  ],
+  "creation_id": "17931973920446525",
+  "intent": "2026-12-24T05:33:19+03:00"
  },
  {
   "key": "AKM-231226-K16-v1",
