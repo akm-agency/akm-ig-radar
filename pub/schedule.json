@@ -13508,7 +13508,17 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/4713b1de8f9aec57def01c24de67a1b566444dc0/m/akm400-201226-r1/akm400-12-01-v0078/05.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/4713b1de8f9aec57def01c24de67a1b566444dc0/m/akm400-201226-r1/akm400-12-01-v0078/06.jpg"
   ],
-  "status": "scheduled"
+  "status": "publishing",
+  "creation_id": "17974566462236381",
+  "intent": "2026-12-24T06:52:02+03:00",
+  "frame_ids": [
+   "14c259acef4d4c66e4731209",
+   "b36f528c3d547e2b9895806f",
+   "0c68c26d0eeabd38297d68b9",
+   "c193b807ca8c03690ed89514",
+   "70633c368c7139ec25b74107",
+   "dc1cc104308bbc2fe5811211"
+  ]
  },
  {
   "key": "a8-rocksfalls-akm400-13-15-v0075-d9bf100",
