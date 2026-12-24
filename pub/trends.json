@@ -1,20 +1,173 @@
 [
  {
-  "id": "t-18157758418556502",
+  "id": "t-18131962222912914",
   "kind": "trend",
-  "title": "LeBron James clears the air on his current relationship with Nike and his investment in the Futures League. (via kingjames) James is expecte",
-  "url": "https://www.instagram.com/p/DhUIIr8DVuk/",
-  "src_at": "2026-12-24T02:26+00:00",
-  "source": "@espn",
+  "title": "Variety went through every Marvel Studios movie and show, and some of their picks are already starting arguments 👀 The outlet ranked the who",
+  "url": "https://www.instagram.com/p/DhT1Lb1mDgo/",
+  "src_at": "2026-12-23T23:40+00:00",
+  "source": "@wasted",
+  "accounts": [
+   "spottedhollywood"
+  ],
+  "fit": {
+   "spottedhollywood": "on"
+  },
+  "why": "@wasted: комментарии в час ×3.4 к норме страницы за 10 ч (30674 лайков, 1776 комм.; медиана 207893), feed",
+  "score": 3.4,
+  "seen_at": "2026-12-24T09:31+00:00"
+ },
+ {
+  "id": "n-8ba9b56790",
+  "kind": "news",
+  "title": "Three Dead, Three Injured in Collapse of Texas Warehouse Under Construction.",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeGVMT0IxZUdJUmZpZHVhTHR1OWV4TlVjVjJ3QUJiTThISlNnYWZacnR2V1FLcmNqSmJBd21yaWQyVTNkREl4WFBDZThoQmN1Nl9LeVFEZDZWSUV5eVgzVWJsRTc5aGV1SWJzcTRhRnZUV3d6RF8tRWJNdjNEcm5nclBnenlRc3k3aVRNN0NtMG9HSDU1TE93cjlfb3hUbFUzVk40?oc=5",
+  "src_at": "2026-12-23T21:20+00:00",
+  "source": "ABC News - Breaking News, Latest News and Videos, Engineering News-Record, NBC News, One America News Network",
+  "accounts": [
+   "dangerconstruction"
+  ],
+  "fit": {
+   "dangerconstruction": "on"
+  },
+  "why": "Google News за сутки: 8 изд. (ABC News - Breaking News, Latest News and Videos, Engineering News-Record, NBC News)",
+  "score": 8.5,
+  "seen_at": "2026-12-24T09:31+00:00"
+ },
+ {
+  "id": "n-c249ed6ba2",
+  "kind": "news",
+  "title": "Villanova’s Devin Royal Arrested After 143 MPH Police Chase In Ohio",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZTN2UGRBSzh3OHRqTG5kU1ozdXVma0VIRU9lUEp2cWlkSjJELVJreGIzLVQxeWFXNGpkZE9JMlZWLUtZZE0xQUdrZ1kzUVFQSUFmTDUydWpDYW1BX0dZeGlrRXBTbzFSdmMyTjlMN2FFRzlGbXI5OXhwdXZYTWZScTRrTUk5eFhUZjJjeFN1X1FtODJFRG94c0ZEbWhydWlUb1M4dVZBak0?oc=5",
+  "src_at": "2026-12-23T17:57+00:00",
+  "source": "BlackSportsOnline, ESPN, Eleven Warriors, Nacionale",
+  "accounts": [
+   "womandrivings"
+  ],
+  "fit": {
+   "womandrivings": "adjacent"
+  },
+  "why": "Google News за сутки: 5 изд. (BlackSportsOnline, ESPN, Eleven Warriors)",
+  "score": 5,
+  "seen_at": "2026-12-24T09:31+00:00"
+ },
+ {
+  "id": "n-4edcc95c23",
+  "kind": "news",
+  "title": "King box office day 1: Shah Rukh Khan's film off to faster start than Dhurandhar",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeU9pZTNxUERMTXVPWkRibTJTQTVPYW9SVFVvc2VOVDg2dW9kOF9uMXpIZkpYVk9PWWtBMmhpdTl5TExzendvV0FWUjlnVl9sMGdFS2V1SXVRYllIX01FLTdUSHZwTVNUcmNOeVkwTWRnUnlHSUxzcVZVWW93aFQ4ZzVLdk1kQUE5WVJ4ZWNzdGhGMFdic1l6cDR6M2VaeXhxM3RFMXVSLTAxN08wajVBZzFXQTVpU25TRmtkWVFQMkJ3bU3SAdMBQVVfeXFMTWdPdDFOdXBjdTI5V21ISmhrTW9tNndQZ18weUVlR2NjdUNUektpdWhWUUZPY3k2VXJ5bGlTaHprSzR6TlpHT2dZcjBnRlRPV2ZJMkRpbjVZOWRtMVU4ZDJya3lVNHlyTVluaExrNFFhZVc3X0xmZHpNVXZuWkdpTG5kMnVwNkluZG5udWZ4RjZjd25OeFJSb3V6NjF1ZEVrOXlNa1VDQjY1SGx0dUVjbnB4b2toS0ZPQ3dFUHpiejhmeUI0MU1MUktyajNIUl9iSlNldw?oc=5",
+  "src_at": "2026-12-23T15:06+00:00",
+  "source": "Gulf News, Hindustan Times, Pinkvilla",
+  "accounts": [
+   "spottedhollywood"
+  ],
+  "fit": {
+   "spottedhollywood": "on"
+  },
+  "why": "Google News за сутки: 3 изд. (Gulf News, Hindustan Times, Pinkvilla)",
+  "score": 3.5,
+  "seen_at": "2026-12-24T09:31+00:00"
+ },
+ {
+  "id": "n-4769016538",
+  "kind": "news",
+  "title": "Former WWE Star Officially Signs With AEW After Making Surprise Debut At AEW Dynamite: Holiday Bash",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMWJrVHRnbGtadjdLMFFPYTVMR3BSZFJrZ1hrMlhKaU54TUNNZjhER2UtbHFxblhvTFFoaGtIeGtPb2ZWQ3AtSmwyM1NoeUZOUE5RSzB4Yno0MzNLZFBFTS1aU0wyMjdQSlRfQWpreVZQOUF0VVlscGt3RVhuV1hvekh0dmh6Z1gzUmV0QXpnWWE5dFp0X0dTRUZDeUF1Y3l6eGx6UmtKTDBfWHhMbl9SdTdmV0pCY1h2Qlc3TERFLTV1ZU4zQ2ZtWkhNODVzUlBuOVdQSA?oc=5",
+  "src_at": "2026-12-24T03:21+00:00",
+  "source": "NDTV Sports, NewsBreak: Local News & Alerts, POST Wrestling",
+  "accounts": [
+   "wrestlingmomentsus"
+  ],
+  "fit": {
+   "wrestlingmomentsus": "on"
+  },
+  "why": "Google News за сутки: 3 изд. (NDTV Sports, NewsBreak: Local News & Alerts, POST Wrestling)",
+  "score": 3.5,
+  "seen_at": "2026-12-24T09:31+00:00"
+ },
+ {
+  "id": "n-0bda3f81e5",
+  "kind": "news",
+  "title": "'Tech bros are hiring witches': Why Silicon Valley's wealthy elite are turning to...",
+  "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPYkk2WTVEcEhsNUM3YXRmUkNPTWxjUE52Z05yak5kWVVwYURsTWtzSmF6UDgteWpJUkhXa09KQWkyaFBId1BBejRZNmgwYmV3UXJXamV5ZHFnWHpfalctQURYNGhqb3dveERiOUV1WHMzVnR5UDA2cGRybnliUjB3Vy1GX2RlNml0Z0g2cjlpaDR3b2lUenlCT3ptNnlKdEY5ektXUmhxY3hldHUwU3djZVJQZm9qRTN2Q3BneDVIX2NjUVFmVDlqclRpeHpvdUVwNjByVFpDZHlNdGpBXzZyZEJ2Z0NhaGfSAewBQVVfeXFMTk8tcUxKcFJIVVJub2gxdE1fWThVMW1jSVRzRW5pc20zY1VmZnZHZklUQlZvaW9kMlBKQjV2NTZXOEF3RXo0VUFLcGNsMlk4Mm0wb0c2Vm5fUkN1a2g2c1pjeWJUM21TZDZUSUJDcjlNQ2FJS3NqN1gzZ1QwOW43YmFBZ0lfTnZlQ3V4M18xdWxZSEQ2LXY5QlFUX2JjTlhhMFY3WXdHTVYxRC11Z0F4ZzBDR3I3SVI5a3B5NlF3bXFnNll6Tm10SkJRVlNCVVRTaVpyN1VZaUhubm0zS0s5aGpYc3ljV0tmWUFCLWs?oc=5",
+  "src_at": "2026-12-23T16:31+00:00",
+  "source": "Howl.link, Moneycontrol.com, Yahoo",
+  "accounts": [
+   "privatehoroscope"
+  ],
+  "fit": {
+   "privatehoroscope": "adjacent"
+  },
+  "why": "Google News за сутки: 3 изд. (Howl.link, Moneycontrol.com, Yahoo)",
+  "score": 3,
+  "seen_at": "2026-12-24T09:31+00:00"
+ },
+ {
+  "id": "n-ef00b8a88e",
+  "kind": "news",
+  "title": "Avengers: Doomsday Set to Top Christmas Box Office as Jumanji: Open World Debuts",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQazg2Z0MwMGdfeERjZXpnLTJ0NWxmc3FVcnQyRkNtTWRkb1NHWU1hdFlhT3NkeXQzM3RtMFA5ZzFjLWp0a2VoQUZWZmRZVC15MVVFZ19zdmFlei05TWU3OEY5ZU9LVkUyd0pVWTZVbnVkWmJUMUhQSHNjSFc2NmhsS29VR0s4SjhpeHlVNW1RUUhKMDRBYW1jWTZUQXVBSDRNOTloYzQ3NFBPaVlpV2xTd0dnRQ?oc=5",
+  "src_at": "2026-12-23T16:15+00:00",
+  "source": "Around Prague, Deadline",
+  "accounts": [
+   "spottedhollywood"
+  ],
+  "fit": {
+   "spottedhollywood": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (Around Prague, Deadline)",
+  "score": 2.5,
+  "seen_at": "2026-12-24T09:31+00:00"
+ },
+ {
+  "id": "n-f24bd6a349",
+  "kind": "news",
+  "title": "Hawks and Pistons get into on-court scuffle",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVURsaWRJMkltY1hzRFVXb1BlMkluVk8yZU5LbkJCRjUtX25tNFUxNGtmb3lJbHRmaThET1ByZTBQXzdjdmpzcDBKR2M2cER6czRIaS1TZFF4aWdYSXI2dkVWQWVGZGp4c1BQQThNbnVyS1M4YU5YcjEyR3c1VEY5TXRyYzJ5aXBzeV94aWNNYjFmRmd1YkNJODBBUzRzYUtVZmdRekl4aUVaSlRYNU05OGt5RVRCYUdSNFhSLWpieVJvQXdC?oc=5",
+  "src_at": "2026-12-24T04:17+00:00",
+  "source": "CODE Sports, Fox Sports",
   "accounts": [
    "basketballmomentsus"
   ],
   "fit": {
    "basketballmomentsus": "on"
   },
-  "why": "@espn: комментарии в час ×6.1 к норме страницы за 6 ч (31297 лайков, 2319 комм.; медиана 65382), feed",
-  "score": 6.1,
-  "seen_at": "2026-12-24T07:58+00:00"
+  "why": "Google News за сутки: 2 изд. (CODE Sports, Fox Sports)",
+  "score": 2.5,
+  "seen_at": "2026-12-24T09:31+00:00"
+ },
+ {
+  "id": "n-aa5f70a70b",
+  "kind": "news",
+  "title": "Is McDonald's Open On Christmas Eve And Christmas Day 2026? What To Know",
+  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1JMlRJeWQ0WFM5Tl9kSXVtZVFQMlFNT2hTa0phMU9WS0FKdzFnZ29ZOHgxN3Y2TXY3SzZ2YzdmaXpiUUJ3azl3N3ZheVJxOTNuV1lsNC1XMmR6cms4Ym1xSlk5Tzd5UldxNGY4ckFvREJtX0E3QXBF?oc=5",
+  "src_at": "2026-12-24T06:00+00:00",
+  "source": "Daily Express, Tasting Table",
+  "accounts": [
+   "foodservicecrash"
+  ],
+  "fit": {
+   "foodservicecrash": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (Daily Express, Tasting Table)",
+  "score": 2.5,
+  "seen_at": "2026-12-24T09:31+00:00"
+ },
+ {
+  "id": "n-6a1a54d2e2",
+  "kind": "news",
+  "title": "18 Chicago restaurants get Michelin Stars in 2026",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNam5HX2hCSFIzZTg4UjNpXzJvbVFFQjRPSllidHM2bVdOZG9XYjJZVFJzVmlMeVFXQmJFZkZkOGM0emNGOHZScGtwTTBDSkR4OVZ4UHdHcnY4c0RXdW1FUDNESmhEeXZWOUREQXQzU3E2dlZnWUstRTY3ck5LNHVPYTh2QnllclpaSlhoalVrT3JaMUZ3WURDeHdQWWk1YU05eFBsWURsZw?oc=5",
+  "src_at": "2026-12-23T09:54+00:00",
+  "source": "The Staff Canteen, Yahoo",
+  "accounts": [
+   "cookskillchief"
+  ],
+  "fit": {
+   "cookskillchief": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (The Staff Canteen, Yahoo)",
+  "score": 2.5,
+  "seen_at": "2026-12-24T09:31+00:00"
  },
  {
   "id": "n-fb5640e7ba",
@@ -29,8 +182,59 @@
   "fit": {
    "monstrousmovies": "on"
   },
-  "why": "Google News за сутки: 11 изд. (Collider, Daily Times Of Bangladesh, Deadline)",
-  "score": 11.5,
+  "why": "Google News за сутки: 13 изд. (Collider, Daily Times Of Bangladesh, Deadline)",
+  "score": 13.5,
+  "seen_at": "2026-12-24T07:58+00:00"
+ },
+ {
+  "id": "n-885941447f",
+  "kind": "news",
+  "title": "Chelsea Green Undergoes Successful Ankle Surgery",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTE9LbUZWbTBQTzFxemEtcEk1TlZacTJqWmsyNFJzMmlpLVAteWJxM1liSnpTM2w1ZTVxaWdXWTJKNklzaXp3T0RobjRZNEtqSkRuRHlwVmdIcHVsWEZmQ0gzRTM5c2oyYnRYbDZaUmVYZHdvNmdnODBmWTloUzRxNGpmbDByYlRjX29Gei1sM09QQmQ0QjQ0OXVFT2RWYkpxUWhFNG5QRURsRG5nMzdDVHRYRQ?oc=5",
+  "src_at": "2026-12-24T00:29+00:00",
+  "source": "Athlon Sports, F4W/WON, NewsBreak: Local News & Alerts, Yahoo Sports",
+  "accounts": [
+   "wrestlingmomentsus"
+  ],
+  "fit": {
+   "wrestlingmomentsus": "adjacent"
+  },
+  "why": "Google News за сутки: 4 изд. (Athlon Sports, F4W/WON, NewsBreak: Local News & Alerts)",
+  "score": 4,
+  "seen_at": "2026-12-24T07:58+00:00"
+ },
+ {
+  "id": "n-9932150278",
+  "kind": "news",
+  "title": "Backstage Report On AEW Interest In Bayley As WWE Contract Nears Expiration",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVjdhQzdzOVByRlYtSkVtSGh3VlR1Uk1IUkd3SVJWMTJ6RXIyM0NCdUNEbktaamticjFyaE9kZkZjREhVdU1La3N6WmdGRXNpaFFKQTFsOF9mVC1Pc0g3amZKajNEYVVkSnY3emRUQUtqel9RYXNLRUVqSHAxTmVKRDM4TjRUeUtKZjdnUVJsN2xEb3owQm9SZ1prbXZvQURmNUd3T0Rodw?oc=5",
+  "src_at": "2026-12-23T20:18+00:00",
+  "source": "Wrestling Inc., Yahoo Sports",
+  "accounts": [
+   "wrestlingmomentsus"
+  ],
+  "fit": {
+   "wrestlingmomentsus": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (Wrestling Inc., Yahoo Sports)",
+  "score": 2.5,
+  "seen_at": "2026-12-24T07:58+00:00"
+ },
+ {
+  "id": "t-18157758418556502",
+  "kind": "trend",
+  "title": "LeBron James clears the air on his current relationship with Nike and his investment in the Futures League. (via kingjames) James is expecte",
+  "url": "https://www.instagram.com/p/DhUIIr8DVuk/",
+  "src_at": "2026-12-24T02:26+00:00",
+  "source": "@espn",
+  "accounts": [
+   "basketballmomentsus"
+  ],
+  "fit": {
+   "basketballmomentsus": "on"
+  },
+  "why": "@espn: комментарии в час ×6.1 к норме страницы за 6 ч (31297 лайков, 2319 комм.; медиана 65382), feed",
+  "score": 6.1,
   "seen_at": "2026-12-24T07:58+00:00"
  },
  {
@@ -51,23 +255,6 @@
   "seen_at": "2026-12-24T07:58+00:00"
  },
  {
-  "id": "n-885941447f",
-  "kind": "news",
-  "title": "Chelsea Green Undergoes Successful Ankle Surgery",
-  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTE9LbUZWbTBQTzFxemEtcEk1TlZacTJqWmsyNFJzMmlpLVAteWJxM1liSnpTM2w1ZTVxaWdXWTJKNklzaXp3T0RobjRZNEtqSkRuRHlwVmdIcHVsWEZmQ0gzRTM5c2oyYnRYbDZaUmVYZHdvNmdnODBmWTloUzRxNGpmbDByYlRjX29Gei1sM09QQmQ0QjQ0OXVFT2RWYkpxUWhFNG5QRURsRG5nMzdDVHRYRQ?oc=5",
-  "src_at": "2026-12-24T03:25+00:00",
-  "source": "F4W/WON, NewsBreak: Local News & Alerts, Yahoo Sports",
-  "accounts": [
-   "wrestlingmomentsus"
-  ],
-  "fit": {
-   "wrestlingmomentsus": "adjacent"
-  },
-  "why": "Google News за сутки: 3 изд. (F4W/WON, NewsBreak: Local News & Alerts, Yahoo Sports)",
-  "score": 3,
-  "seen_at": "2026-12-24T07:58+00:00"
- },
- {
   "id": "n-2c7a019149",
   "kind": "news",
   "title": "Clint Eastwood tributes: Hollywood stars celebrate icon's legacy",
@@ -81,23 +268,6 @@
    "spottedhollywood": "on"
   },
   "why": "Google News за сутки: 2 изд. (ABC News - Breaking News, Latest News and Videos, CBC)",
-  "score": 2.5,
-  "seen_at": "2026-12-24T07:58+00:00"
- },
- {
-  "id": "n-9932150278",
-  "kind": "news",
-  "title": "Backstage Report On AEW Interest In Bayley As WWE Contract Nears Expiration",
-  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVjdhQzdzOVByRlYtSkVtSGh3VlR1Uk1IUkd3SVJWMTJ6RXIyM0NCdUNEbktaamticjFyaE9kZkZjREhVdU1La3N6WmdGRXNpaFFKQTFsOF9mVC1Pc0g3amZKajNEYVVkSnY3emRUQUtqel9RYXNLRUVqSHAxTmVKRDM4TjRUeUtKZjdnUVJsN2xEb3owQm9SZ1prbXZvQURmNUd3T0Rodw?oc=5",
-  "src_at": "2026-12-23T20:18+00:00",
-  "source": "Wrestling Inc., Yahoo Sports",
-  "accounts": [
-   "wrestlingmomentsus"
-  ],
-  "fit": {
-   "wrestlingmomentsus": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (Wrestling Inc., Yahoo Sports)",
   "score": 2.5,
   "seen_at": "2026-12-24T07:58+00:00"
  },
@@ -189,20 +359,122 @@
   "seen_at": "2026-12-24T06:27+00:00"
  },
  {
-  "id": "n-d9ee80445e",
-  "kind": "news",
-  "title": "Warehouse Construction Collapse Leaves at Least 3 Dead, 2 Injured",
-  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMWlpTnV1UWUxVnFtU0hZUmZleXIyczRWYzUwM19VMUJHbFlFOHQydFdfdjdPVlBwd3A1SDBUcXpmWWJldTN6N3ZHb2hvWHoxN3hVTXpFdjluZTFYc3VxOWhmYXlLRWlWaTNSUi0zblpldXNkTVpBVy1hTHM3S045c2ZOX0tKQXJCbWlWZ3U3VE0?oc=5",
-  "src_at": "2026-12-23T20:26+00:00",
-  "source": "104.5 WOKV, ABC30 Fresno, ABC7 Chicago, AP News",
+  "id": "t-18155049361571929",
+  "kind": "trend",
+  "title": "#AvengersDoomsday directors Joe and Anthony Russo have started giving spoiler-filled interviews to talk about the deaths, cameos and twists ",
+  "url": "https://www.instagram.com/p/DhT4gULI11t/",
+  "src_at": "2026-12-24T00:10+00:00",
+  "source": "@variety",
   "accounts": [
-   "dangerconstruction"
+   "spottedhollywood"
   ],
   "fit": {
-   "dangerconstruction": "on"
+   "spottedhollywood": "on"
   },
-  "why": "Google News за сутки: 9 изд. (104.5 WOKV, ABC30 Fresno, ABC7 Chicago)",
-  "score": 9.5,
+  "why": "@variety: комментарии в час ×9.8 к норме страницы за 9 ч (41049 лайков, 2127 комм.; медиана 40816), feed",
+  "score": 9.8,
+  "seen_at": "2026-12-24T05:43+00:00"
+ },
+ {
+  "id": "t-18093114359322709",
+  "kind": "trend",
+  "title": "What happens when men experience the invisible workload of new mothers? In the story of 20 men attempting to live like new moms for a month,",
+  "url": "https://www.instagram.com/p/DhT6xgfDDqs/",
+  "src_at": "2026-12-24T00:29+00:00",
+  "source": "@innovatiiveciety",
+  "accounts": [
+   "coverededit"
+  ],
+  "fit": {
+   "coverededit": "on"
+  },
+  "why": "@innovatiiveciety: комментарии в час ×9.4 к норме страницы за 9 ч (1177 лайков, 46 комм.; медиана 520), feed",
+  "score": 9.4,
+  "seen_at": "2026-12-24T05:43+00:00"
+ },
+ {
+  "id": "t-18115528724633634",
+  "kind": "trend",
+  "title": "Drake reacts to teaser for Morgan Wallen’s new single “Don’t Let Me”: “Nah you are skating”",
+  "url": "https://www.instagram.com/p/DhT0OebmCW2/",
+  "src_at": "2026-12-23T23:32+00:00",
+  "source": "@popcrave",
+  "accounts": [
+   "coverededit"
+  ],
+  "fit": {
+   "coverededit": "on"
+  },
+  "why": "@popcrave: комментарии в час ×8.0 к норме страницы за 10 ч (727 лайков, 67 комм.; медиана 1104), feed",
+  "score": 8.0,
+  "seen_at": "2026-12-24T05:43+00:00"
+ },
+ {
+  "id": "t-18200349280396635",
+  "kind": "trend",
+  "title": "Avengers: Doomsday - Directed by Anthony and Joe Russo, this Marvel blockbuster brings together Robert Downey Jr., Chris Evans, Chris Hemswo",
+  "url": "https://www.instagram.com/reel/DhURvYpsMaZ/",
+  "src_at": "2026-12-24T03:50+00:00",
+  "source": "@clips",
+  "accounts": [
+   "spottedhollywood"
+  ],
+  "fit": {
+   "spottedhollywood": "adjacent"
+  },
+  "why": "@clips: комментарии в час ×6.4 к норме страницы за 6 ч (12633 лайков, 188 комм.; медиана 13983), reels",
+  "score": 6.4,
+  "seen_at": "2026-12-24T05:43+00:00"
+ },
+ {
+  "id": "t-18126326048082023",
+  "kind": "trend",
+  "title": "🌕 Yesterday, we shared that this is the closest Full Moon to Earth in nearly 9 years. But there’s something even more extraordinary about th",
+  "url": "https://www.instagram.com/p/DhUFtbQR9ao/",
+  "src_at": "2026-12-24T02:07+00:00",
+  "source": "@moonomens",
+  "accounts": [
+   "privatehoroscope"
+  ],
+  "fit": {
+   "privatehoroscope": "on"
+  },
+  "why": "@moonomens: комментарии в час ×5.1 к норме страницы за 7 ч (56953 лайков, 2743 комм.; медиана 39614), feed",
+  "score": 5.1,
+  "seen_at": "2026-12-24T05:43+00:00"
+ },
+ {
+  "id": "t-18018803819761958",
+  "kind": "trend",
+  "title": "Which US State produces the LEAST NFL players?",
+  "url": "https://www.instagram.com/reel/DhULtiTRet_/",
+  "src_at": "2026-12-24T02:58+00:00",
+  "source": "@barstoolsports",
+  "accounts": [
+   "americanfootballfights"
+  ],
+  "fit": {
+   "americanfootballfights": "on"
+  },
+  "why": "@barstoolsports: комментарии в час ×4.8 к норме страницы за 7 ч (12975 лайков, 545 комм.; медиана 14393), reels",
+  "score": 4.8,
+  "seen_at": "2026-12-24T05:43+00:00"
+ },
+ {
+  "id": "t-18665106562015578",
+  "kind": "trend",
+  "title": "Jackie Chan once said his son wouldn’t inherit a penny of his multimillion-dollar fortune. 💰🥋 In 2011, the legendary actor announced that he",
+  "url": "https://www.instagram.com/p/DhUKwuWpQZJ/",
+  "src_at": "2026-12-24T02:49+00:00",
+  "source": "@explaining",
+  "accounts": [
+   "spottedhollywood"
+  ],
+  "fit": {
+   "spottedhollywood": "on"
+  },
+  "why": "@explaining: комментарии в час ×3.5 к норме страницы за 7 ч (None лайков, 144 комм.; медиана 8858), feed",
+  "score": 3.5,
   "seen_at": "2026-12-24T05:43+00:00"
  },
  {
@@ -242,23 +514,6 @@
   "seen_at": "2026-12-24T05:43+00:00"
  },
  {
-  "id": "n-7fcad88d44",
-  "kind": "news",
-  "title": "AEW Dynamite Holiday Bash Results (12/23/2026): MJF Appears, More Set",
-  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUnpVVmxLWmJPWDZGUmExUDN4Ty14U0dwSGhZS3dqVlR4SHo5X3Vsd19VR1RBMFpHVzlfNDVEbU1PRGp3RVpVMFpVeGt0cFUyU0FuNFFrblJaOThxU0hNS01lZnZGRm1IUkd6ZVZDUll1UXd2MF9WVHpBRkNIRFdOQWtQcmdQM01obmZ4UWJOa2dzTHp3UjgtY1FXR2M3TDJYV0o0?oc=5",
-  "src_at": "2026-12-23T21:30+00:00",
-  "source": "All Elite Wrestling, Fightful, Yahoo Sports",
-  "accounts": [
-   "wrestlingmomentsus"
-  ],
-  "fit": {
-   "wrestlingmomentsus": "on"
-  },
-  "why": "Google News за сутки: 3 изд. (All Elite Wrestling, Fightful, Yahoo Sports)",
-  "score": 3.5,
-  "seen_at": "2026-12-24T05:43+00:00"
- },
- {
   "id": "n-604b0a55f6",
   "kind": "news",
   "title": "Salem's 'The Brewery' closed after fire",
@@ -293,19 +548,19 @@
   "seen_at": "2026-12-24T05:43+00:00"
  },
  {
-  "id": "n-9f8d8ff7ba",
+  "id": "n-2f4680f505",
   "kind": "news",
-  "title": "Patriots star who drew flag for lighting up Patrick Mahomes says NFL fined him for big hit",
-  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOWJpWnRFU2hEeHZGeTRIbTZ5Z3NEbS13VmZRcFNLRnVoNm01RVkwcWJrWURiZ094OFpXam5ialE5LUdSWHpfcnFhWGp2NlJfaDZFU1NBQTdNTE55ZzlUYXdPRzZoT0JfME1DM2FLclVWLWFBRHhlc1FBbnNPWGg5ZjB2ZmQ0dWNJLTNXRUNmWTRJLUtRejZUbjI0QlRReDRZX3Bfb0RMUy1LWG5QYjRv?oc=5",
-  "src_at": "2026-12-24T00:41+00:00",
-  "source": "AOL.co.uk, Fox News",
+  "title": "Nets put up strong fight but fall to NBA-best Spurs",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUXB3YUFmSE1EWUxqUm9tTVVtZk1rREFFVnA4Zk1DYmUyNEQweDUxUHpvMTVvSWJMVGtaWTlueWFhT2NCd1lieDBtMUNGV0ZURW1VNm9HT0tPUUQ0TDlfNXpoRzF2NUpybHJZNEk1cmVhcjhyWWxrZFh0SURkNzU4aXdPei1oU3ZZQ0s1WjBnNA?oc=5",
+  "src_at": "2026-12-24T04:49+00:00",
+  "source": "AOL.co.uk, New York Post",
   "accounts": [
-   "americanfootballfights"
+   "basketballmomentsus"
   ],
   "fit": {
-   "americanfootballfights": "on"
+   "basketballmomentsus": "on"
   },
-  "why": "Google News за сутки: 2 изд. (AOL.co.uk, Fox News)",
+  "why": "Google News за сутки: 2 изд. (AOL.co.uk, New York Post)",
   "score": 2.5,
   "seen_at": "2026-12-24T05:43+00:00"
  },
@@ -329,6 +584,57 @@
   "seen_at": "2026-12-24T05:43+00:00"
  },
  {
+  "id": "n-d9ee80445e",
+  "kind": "news",
+  "title": "Warehouse Construction Collapse Leaves at Least 3 Dead, 2 Injured",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMWlpTnV1UWUxVnFtU0hZUmZleXIyczRWYzUwM19VMUJHbFlFOHQydFdfdjdPVlBwd3A1SDBUcXpmWWJldTN6N3ZHb2hvWHoxN3hVTXpFdjluZTFYc3VxOWhmYXlLRWlWaTNSUi0zblpldXNkTVpBVy1hTHM3S045c2ZOX0tKQXJCbWlWZ3U3VE0?oc=5",
+  "src_at": "2026-12-23T20:26+00:00",
+  "source": "104.5 WOKV, ABC30 Fresno, ABC7 Chicago, AP News",
+  "accounts": [
+   "dangerconstruction"
+  ],
+  "fit": {
+   "dangerconstruction": "on"
+  },
+  "why": "Google News за сутки: 9 изд. (104.5 WOKV, ABC30 Fresno, ABC7 Chicago)",
+  "score": 9.5,
+  "seen_at": "2026-12-24T05:43+00:00"
+ },
+ {
+  "id": "n-7fcad88d44",
+  "kind": "news",
+  "title": "AEW Dynamite Holiday Bash Results (12/23/2026): MJF Appears, More Set",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUnpVVmxLWmJPWDZGUmExUDN4Ty14U0dwSGhZS3dqVlR4SHo5X3Vsd19VR1RBMFpHVzlfNDVEbU1PRGp3RVpVMFpVeGt0cFUyU0FuNFFrblJaOThxU0hNS01lZnZGRm1IUkd6ZVZDUll1UXd2MF9WVHpBRkNIRFdOQWtQcmdQM01obmZ4UWJOa2dzTHp3UjgtY1FXR2M3TDJYV0o0?oc=5",
+  "src_at": "2026-12-23T21:30+00:00",
+  "source": "All Elite Wrestling, Fightful, Yahoo Sports",
+  "accounts": [
+   "wrestlingmomentsus"
+  ],
+  "fit": {
+   "wrestlingmomentsus": "on"
+  },
+  "why": "Google News за сутки: 3 изд. (All Elite Wrestling, Fightful, Yahoo Sports)",
+  "score": 3.5,
+  "seen_at": "2026-12-24T05:43+00:00"
+ },
+ {
+  "id": "n-9f8d8ff7ba",
+  "kind": "news",
+  "title": "Patriots star who drew flag for lighting up Patrick Mahomes says NFL fined him for big hit",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOWJpWnRFU2hEeHZGeTRIbTZ5Z3NEbS13VmZRcFNLRnVoNm01RVkwcWJrWURiZ094OFpXam5ialE5LUdSWHpfcnFhWGp2NlJfaDZFU1NBQTdNTE55ZzlUYXdPRzZoT0JfME1DM2FLclVWLWFBRHhlc1FBbnNPWGg5ZjB2ZmQ0dWNJLTNXRUNmWTRJLUtRejZUbjI0QlRReDRZX3Bfb0RMUy1LWG5QYjRv?oc=5",
+  "src_at": "2026-12-24T00:41+00:00",
+  "source": "AOL.co.uk, Fox News",
+  "accounts": [
+   "americanfootballfights"
+  ],
+  "fit": {
+   "americanfootballfights": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (AOL.co.uk, Fox News)",
+  "score": 2.5,
+  "seen_at": "2026-12-24T05:43+00:00"
+ },
+ {
   "id": "n-7447d20b03",
   "kind": "news",
   "title": "King Box Office Opening Report: Shah Rukh Khan and Siddharth Anand's action thriller off to Very Good start",
@@ -343,142 +649,6 @@
   },
   "why": "Google News за сутки: 3 изд. (Pinkvilla, Sacnilk, The Economic Times)",
   "score": 3,
-  "seen_at": "2026-12-24T05:43+00:00"
- },
- {
-  "id": "n-2f4680f505",
-  "kind": "news",
-  "title": "Nets put up strong fight but fall to NBA-best Spurs",
-  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdkRBb1RmVy1tbmJ4U1lWb290cW5ybmJHREJTNkF0ZHFNZFpsbk55Z1hfTy1GS1lUTk95T3ZrSjhlMmJvR1dEcHVuUl8zMWNYNTgyUXZzZU9maVM0UlQ3eXZOSVF1dU90MFhxRFFfUnE5SEljRHlaVkdYT3VMeDA2bDFOX0dRZw?oc=5",
-  "src_at": "2026-12-24T03:47+00:00",
-  "source": "New York Post, Yahoo Sports",
-  "accounts": [
-   "basketballmomentsus"
-  ],
-  "fit": {
-   "basketballmomentsus": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (New York Post, Yahoo Sports)",
-  "score": 2.5,
-  "seen_at": "2026-12-24T05:43+00:00"
- },
- {
-  "id": "t-18093114359322709",
-  "kind": "trend",
-  "title": "What happens when men experience the invisible workload of new mothers? In the story of 20 men attempting to live like new moms for a month,",
-  "url": "https://www.instagram.com/p/DhT6xgfDDqs/",
-  "src_at": "2026-12-24T00:29+00:00",
-  "source": "@innovatiiveciety",
-  "accounts": [
-   "coverededit"
-  ],
-  "fit": {
-   "coverededit": "on"
-  },
-  "why": "@innovatiiveciety: комментарии в час ×12.5 к норме страницы за 5 ч (826 лайков, 38 комм.; медиана 518), feed",
-  "score": 12.5,
-  "seen_at": "2026-12-24T05:43+00:00"
- },
- {
-  "id": "t-18155049361571929",
-  "kind": "trend",
-  "title": "#AvengersDoomsday directors Joe and Anthony Russo have started giving spoiler-filled interviews to talk about the deaths, cameos and twists ",
-  "url": "https://www.instagram.com/p/DhT4gULI11t/",
-  "src_at": "2026-12-24T00:10+00:00",
-  "source": "@variety",
-  "accounts": [
-   "spottedhollywood"
-  ],
-  "fit": {
-   "spottedhollywood": "on"
-  },
-  "why": "@variety: комментарии в час ×9.4 к норме страницы за 6 ч (30462 лайков, 1560 комм.; медиана 40619), feed",
-  "score": 9.4,
-  "seen_at": "2026-12-24T05:43+00:00"
- },
- {
-  "id": "t-18115528724633634",
-  "kind": "trend",
-  "title": "Drake reacts to teaser for Morgan Wallen’s new single “Don’t Let Me”: “Nah you are skating”",
-  "url": "https://www.instagram.com/p/DhT0OebmCW2/",
-  "src_at": "2026-12-23T23:32+00:00",
-  "source": "@popcrave",
-  "accounts": [
-   "coverededit"
-  ],
-  "fit": {
-   "coverededit": "on"
-  },
-  "why": "@popcrave: комментарии в час ×8.4 к норме страницы за 6 ч (559 лайков, 60 комм.; медиана 1099), feed",
-  "score": 8.4,
-  "seen_at": "2026-12-24T05:43+00:00"
- },
- {
-  "id": "t-18018803819761958",
-  "kind": "trend",
-  "title": "Which US State produces the LEAST NFL players?",
-  "url": "https://www.instagram.com/reel/DhULtiTRet_/",
-  "src_at": "2026-12-24T02:58+00:00",
-  "source": "@barstoolsports",
-  "accounts": [
-   "americanfootballfights"
-  ],
-  "fit": {
-   "americanfootballfights": "on"
-  },
-  "why": "@barstoolsports: комментарии в час ×5.7 к норме страницы за 3 ч (8898 лайков, 421 комм.; медиана 14143), reels",
-  "score": 5.7,
-  "seen_at": "2026-12-24T05:43+00:00"
- },
- {
-  "id": "t-18200349280396635",
-  "kind": "trend",
-  "title": "Avengers: Doomsday - Directed by Anthony and Joe Russo, this Marvel blockbuster brings together Robert Downey Jr., Chris Evans, Chris Hemswo",
-  "url": "https://www.instagram.com/reel/DhURvYpsMaZ/",
-  "src_at": "2026-12-24T03:50+00:00",
-  "source": "@clips",
-  "accounts": [
-   "spottedhollywood"
-  ],
-  "fit": {
-   "spottedhollywood": "adjacent"
-  },
-  "why": "@clips: комментарии в час ×4.7 к норме страницы за 2 ч (6341 лайков, 101 комм.; медиана 11826), reels",
-  "score": 4.7,
-  "seen_at": "2026-12-24T05:43+00:00"
- },
- {
-  "id": "t-18126326048082023",
-  "kind": "trend",
-  "title": "🌕 Yesterday, we shared that this is the closest Full Moon to Earth in nearly 9 years. But there’s something even more extraordinary about th",
-  "url": "https://www.instagram.com/p/DhUFtbQR9ao/",
-  "src_at": "2026-12-24T02:07+00:00",
-  "source": "@moonomens",
-  "accounts": [
-   "privatehoroscope"
-  ],
-  "fit": {
-   "privatehoroscope": "on"
-  },
-  "why": "@moonomens: комментарии в час ×4.6 к норме страницы за 4 ч (39128 лайков, 1712 комм.; медиана 39603), feed",
-  "score": 4.6,
-  "seen_at": "2026-12-24T05:43+00:00"
- },
- {
-  "id": "t-18665106562015578",
-  "kind": "trend",
-  "title": "Jackie Chan once said his son wouldn’t inherit a penny of his multimillion-dollar fortune. 💰🥋 In 2011, the legendary actor announced that he",
-  "url": "https://www.instagram.com/p/DhUKwuWpQZJ/",
-  "src_at": "2026-12-24T02:49+00:00",
-  "source": "@explaining",
-  "accounts": [
-   "spottedhollywood"
-  ],
-  "fit": {
-   "spottedhollywood": "on"
-  },
-  "why": "@explaining: комментарии в час ×3.7 к норме страницы за 3 ч (None лайков, 101 комм.; медиана 8663), feed",
-  "score": 3.7,
   "seen_at": "2026-12-24T05:43+00:00"
  },
  {
@@ -499,20 +669,54 @@
   "seen_at": "2026-12-24T04:11+00:00"
  },
  {
-  "id": "n-fe7a80b173",
+  "id": "n-ba19d37d33",
   "kind": "news",
-  "title": "Kanlaon Volcano on Alert Level 3",
-  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4tVTZZV213RUN1c1VVNTNldllFbHA5VDMxdGZWeDBoWjlNZWZfTTZXQVNnWE9KeVhfSEJiVWpwN2FBYVU2eV85SU9VeTJydXVDdkJoLUNQYUJ0WjJGblQ1QXE5WklsYmltS1V0UlhsckV6VXlQ?oc=5",
-  "src_at": "2026-12-23T09:23+00:00",
-  "source": "Daily Tribune, Digicast Negros, Nature World News, https://deeparrival.com/",
+  "title": "Landslide in Peru’s Andes Leaves 54 Dead and 60 Missing as Search Continues",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1GeTZxVTFZbVdEZy1fRVJKamZqOVhpeERwSU9RcEM4a1ZyTFdmLTVGb1JxYVJaZTd1YUtvZ3luSWVQYnpVV3RGbTB4cWM5ZWlFaElZMTJrU28zV2xKSWNXMWhhcnBHWUlDZGQ3YTJB?oc=5",
+  "src_at": "2026-12-23T18:27+00:00",
+  "source": "Global News, International Business Times, dukagjini.com",
   "accounts": [
    "rocksfalls"
   ],
   "fit": {
    "rocksfalls": "on"
   },
-  "why": "Google News за сутки: 4 изд. (Daily Tribune, Digicast Negros, Nature World News)",
-  "score": 4.5,
+  "why": "Google News за сутки: 3 изд. (Global News, International Business Times, dukagjini.com)",
+  "score": 3.5,
+  "seen_at": "2026-12-24T04:11+00:00"
+ },
+ {
+  "id": "n-fe7a80b173",
+  "kind": "news",
+  "title": "Kanlaon Volcano on Alert Level 3",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4tVTZZV213RUN1c1VVNTNldllFbHA5VDMxdGZWeDBoWjlNZWZfTTZXQVNnWE9KeVhfSEJiVWpwN2FBYVU2eV85SU9VeTJydXVDdkJoLUNQYUJ0WjJGblQ1QXE5WklsYmltS1V0UlhsckV6VXlQ?oc=5",
+  "src_at": "2026-12-23T10:53+00:00",
+  "source": "Daily Tribune, Nature World News, https://deeparrival.com/",
+  "accounts": [
+   "rocksfalls"
+  ],
+  "fit": {
+   "rocksfalls": "on"
+  },
+  "why": "Google News за сутки: 3 изд. (Daily Tribune, Nature World News, https://deeparrival.com/)",
+  "score": 3.5,
+  "seen_at": "2026-12-24T04:11+00:00"
+ },
+ {
+  "id": "n-626a0535fe",
+  "kind": "news",
+  "title": "Week 16 Picks + Confidence Rankings | NFL Pro",
+  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4yZEFHc2FWNGgzOUQ2Wk4yQVJQb3VwcGpoUXJjWnlEZEFEU1dDMVJGN0JOQnNYM2RMTnlPMVd3WEE4aWFKRDhDX3Vqb0U1bmdJak9sMVhyYWJLU1dRVHdBWmp6ZkFKX0x2QkhOWlBvVzM2UmJqSGRZ?oc=5",
+  "src_at": "2026-12-23T19:00+00:00",
+  "source": "NFL.com, The New York Times",
+  "accounts": [
+   "americanfootballfights"
+  ],
+  "fit": {
+   "americanfootballfights": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (NFL.com, The New York Times)",
+  "score": 2.5,
   "seen_at": "2026-12-24T04:11+00:00"
  },
  {
@@ -546,23 +750,6 @@
    "privatehoroscope": "on"
   },
   "why": "Google News за сутки: 2 изд. (ETHRWorld, Hoodline)",
-  "score": 2.5,
-  "seen_at": "2026-12-24T04:11+00:00"
- },
- {
-  "id": "n-ba19d37d33",
-  "kind": "news",
-  "title": "Landslide in Peru’s Andes Leaves 54 Dead and 60 Missing as Search Continues",
-  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1GeTZxVTFZbVdEZy1fRVJKamZqOVhpeERwSU9RcEM4a1ZyTFdmLTVGb1JxYVJaZTd1YUtvZ3luSWVQYnpVV3RGbTB4cWM5ZWlFaElZMTJrU28zV2xKSWNXMWhhcnBHWUlDZGQ3YTJB?oc=5",
-  "src_at": "2026-12-23T22:17+00:00",
-  "source": "International Business Times, dukagjini.com",
-  "accounts": [
-   "rocksfalls"
-  ],
-  "fit": {
-   "rocksfalls": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (International Business Times, dukagjini.com)",
   "score": 2.5,
   "seen_at": "2026-12-24T04:11+00:00"
  },
@@ -654,21 +841,38 @@
   "seen_at": "2026-12-24T04:11+00:00"
  },
  {
-  "id": "n-626a0535fe",
-  "kind": "news",
-  "title": "Week 16 Picks + Confidence Rankings | NFL Pro",
-  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4yZEFHc2FWNGgzOUQ2Wk4yQVJQb3VwcGpoUXJjWnlEZEFEU1dDMVJGN0JOQnNYM2RMTnlPMVd3WEE4aWFKRDhDX3Vqb0U1bmdJak9sMVhyYWJLU1dRVHdBWmp6ZkFKX0x2QkhOWlBvVzM2UmJqSGRZ?oc=5",
-  "src_at": "2026-12-23T19:00+00:00",
-  "source": "NFL.com, The New York Times",
+  "id": "t-18462412399135563",
+  "kind": "trend",
+  "title": "🤔🤔👇🏾",
+  "url": "https://www.instagram.com/p/DhT-qS1hBws/",
+  "src_at": "2026-12-24T01:04+00:00",
+  "source": "@daquan",
   "accounts": [
-   "americanfootballfights"
+   "coverededit"
   ],
   "fit": {
-   "americanfootballfights": "on"
+   "coverededit": "on"
   },
-  "why": "Google News за сутки: 2 изд. (NFL.com, The New York Times)",
-  "score": 2.5,
-  "seen_at": "2026-12-24T04:11+00:00"
+  "why": "@daquan: комментарии в час ×16.7 к норме страницы за 8 ч (17993 лайков, 2578 комм.; медиана 57988), feed",
+  "score": 16.7,
+  "seen_at": "2026-12-24T02:39+00:00"
+ },
+ {
+  "id": "n-a58ea271ed",
+  "kind": "news",
+  "title": "3 killed, 3 injured in Texas after warehouse under construction collapses",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaGtndEhpSjdkNnFtWHZlb2J5MVk3a3ZBWmtoemVsUjVFbFdxV0JWY1d3dGtvTWtUeEN2Qm9YU1llTGU5ZmlOMmNULWZMODFWTlBaSW8wT09YU3VLTXBCUWM1LVlXcDVkbHlKRVRtU3J5YUhHZmVLOUVYMkozRW1IVHNib2Utd2Q2V0p2RQ?oc=5",
+  "src_at": "2026-12-23T18:44+00:00",
+  "source": "104.5 WOKV, ABC30 Fresno, ABC7 Chicago, AP News",
+  "accounts": [
+   "dangerconstruction"
+  ],
+  "fit": {
+   "dangerconstruction": "on"
+  },
+  "why": "Google News за сутки: 8 изд. (104.5 WOKV, ABC30 Fresno, ABC7 Chicago)",
+  "score": 8.5,
+  "seen_at": "2026-12-24T02:39+00:00"
  },
  {
   "id": "n-56d3ffa2e9",
@@ -692,16 +896,16 @@
   "kind": "news",
   "title": "New competitor declares for vacant WWE Women’s Intercontinental title ladder match",
   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTHpXcVRDci1Ncl9qVE1selVPYjAzWFU3QWZ6QnJrV3RKakh1YlE2cWxoYmN6enIzLTYtT1QtQ1I1djVsNFBwNHlvQ2NZZUtKTktabDhvSWdOcmVDbTFuU2JRbTVZNTlXa1A1Qmp1Qks1U0VZUHV3SnMza0NzUWNsbVRwX3R6MXJtSGVTNDZ2YzBSc2J5QlNONTdaM0J1Q2REMnQ3WGNTRHBiWTlCSUZrS3NnZkotWERvXy1BQmloMFpXMFQ0Z3ZjeE5HVlhOQ21VV1huX1ktSUVYQQ?oc=5",
-  "src_at": "2026-12-24T01:54+00:00",
-  "source": "F4W/WON, Fightful, NewsBreak: Local News & Alerts",
+  "src_at": "2026-12-24T02:20+00:00",
+  "source": "F4W/WON, NewsBreak: Local News & Alerts",
   "accounts": [
    "wrestlingmomentsus"
   ],
   "fit": {
    "wrestlingmomentsus": "on"
   },
-  "why": "Google News за сутки: 3 изд. (F4W/WON, Fightful, NewsBreak: Local News & Alerts)",
-  "score": 3.5,
+  "why": "Google News за сутки: 2 изд. (F4W/WON, NewsBreak: Local News & Alerts)",
+  "score": 2.5,
   "seen_at": "2026-12-24T02:39+00:00"
  },
  {
@@ -724,23 +928,6 @@
   "seen_at": "2026-12-24T02:39+00:00"
  },
  {
-  "id": "t-18462412399135563",
-  "kind": "trend",
-  "title": "🤔🤔👇🏾",
-  "url": "https://www.instagram.com/p/DhT-qS1hBws/",
-  "src_at": "2026-12-24T01:04+00:00",
-  "source": "@daquan",
-  "accounts": [
-   "coverededit"
-  ],
-  "fit": {
-   "coverededit": "on"
-  },
-  "why": "@daquan: комментарии в час ×18.0 к норме страницы за 5 ч (13811 лайков, 2067 комм.; медиана 57839), feed",
-  "score": 18.0,
-  "seen_at": "2026-12-24T02:39+00:00"
- },
- {
   "id": "n-23e1d70ecb",
   "kind": "news",
   "title": "Video of man holding lion cubs goes viral, 2 held",
@@ -755,23 +942,6 @@
   },
   "why": "Google News за сутки: 2 изд. (Ahmedabad Mirror, The Times of India)",
   "score": 2.5,
-  "seen_at": "2026-12-24T02:39+00:00"
- },
- {
-  "id": "n-a58ea271ed",
-  "kind": "news",
-  "title": "3 killed, 3 injured in Texas after warehouse under construction collapses",
-  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN0p2c085YWQxUkNxOWt5dGVna2tSX2lxQ2NPdVBDOTV3ZS1OeWZtZnBTSWE2UFQ1T1BDZXJVQmR2VGZjNzNsXzhxVXlFUXRvUlJMSkFqVldsLVlrcmlidkU1SDRBalMtQS15Z2pIR2hrTDl6NzQ4OXFqc2RTcFU4SllTSzlHT0RWWkItbGRtTUE2V0lLZV9zTU9QQ3dMQ1dwaVRzWEh2Qm5GVnVHMkV3?oc=5",
-  "src_at": "2026-12-23T20:26+00:00",
-  "source": "104.5 WOKV, ABC30 Fresno, ABC7 Chicago, AP News",
-  "accounts": [
-   "dangerconstruction"
-  ],
-  "fit": {
-   "dangerconstruction": "on"
-  },
-  "why": "Google News за сутки: 10 изд. (104.5 WOKV, ABC30 Fresno, ABC7 Chicago)",
-  "score": 10.5,
   "seen_at": "2026-12-24T02:39+00:00"
  },
  {
@@ -1032,6 +1202,40 @@
   "seen_at": "2026-12-24T02:39+00:00"
  },
  {
+  "id": "t-18113297585195856",
+  "kind": "trend",
+  "title": "Comment MOON and we’ll send you a gift for the last Super Full Moon of 2026. 🌕✨ Inside The Roots of Eternity, you’ll find ancient stories, r",
+  "url": "https://www.instagram.com/p/DhTifZZke0y/",
+  "src_at": "2026-12-23T20:57+00:00",
+  "source": "@moonomens",
+  "accounts": [
+   "privatehoroscope"
+  ],
+  "fit": {
+   "privatehoroscope": "on"
+  },
+  "why": "@moonomens: комментарии в час ×8.1 к норме страницы за 13 ч (32718 лайков, 5634 комм.; медиана 39614), feed",
+  "score": 8.1,
+  "seen_at": "2026-12-24T01:06+00:00"
+ },
+ {
+  "id": "n-84b1fe7550",
+  "kind": "news",
+  "title": "Patriots’ Christian Gonzalez suggests NFL fine coming for Patrick Mahomes hit",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOd3VrVmt1bTJmRU0wbjFTNUY4UXpDdGpaRUdGOXZxVHJSNmRNX0doYXNEaEdMYi1SLUFibnI3Z2dvUTVDMWxYQzF3OVMtWE0xTlRaRWJIQURBS2dOLXp6eXhjMy1CazVHdzJYYXN3dk4yX2JodHB4YzRmVWoxUlFZMGplRGs4NU1nbkFWRmpDeVo4cDU0SzRV?oc=5",
+  "src_at": "2026-12-23T20:30+00:00",
+  "source": "Bleacher Report, MARCA, Sports Illustrated, Yahoo Sports",
+  "accounts": [
+   "americanfootballfights"
+  ],
+  "fit": {
+   "americanfootballfights": "on"
+  },
+  "why": "Google News за сутки: 4 изд. (Bleacher Report, MARCA, Sports Illustrated)",
+  "score": 4.5,
+  "seen_at": "2026-12-24T01:06+00:00"
+ },
+ {
   "id": "t-18152665288570925",
   "kind": "trend",
   "title": "Jon Bernthal’s words about strong women have resonated with people because they highlight something often overlooked: even someone who has s",
@@ -1066,23 +1270,6 @@
   "seen_at": "2026-12-24T01:06+00:00"
  },
  {
-  "id": "n-84b1fe7550",
-  "kind": "news",
-  "title": "Patriots’ Christian Gonzalez suggests NFL fine coming for Patrick Mahomes hit",
-  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOd3VrVmt1bTJmRU0wbjFTNUY4UXpDdGpaRUdGOXZxVHJSNmRNX0doYXNEaEdMYi1SLUFibnI3Z2dvUTVDMWxYQzF3OVMtWE0xTlRaRWJIQURBS2dOLXp6eXhjMy1CazVHdzJYYXN3dk4yX2JodHB4YzRmVWoxUlFZMGplRGs4NU1nbkFWRmpDeVo4cDU0SzRV?oc=5",
-  "src_at": "2026-12-23T20:30+00:00",
-  "source": "Bleacher Report, MARCA, Sports Illustrated, Yahoo Sports",
-  "accounts": [
-   "americanfootballfights"
-  ],
-  "fit": {
-   "americanfootballfights": "on"
-  },
-  "why": "Google News за сутки: 4 изд. (Bleacher Report, MARCA, Sports Illustrated)",
-  "score": 4.5,
-  "seen_at": "2026-12-24T01:06+00:00"
- },
- {
   "id": "n-f4f621505c",
   "kind": "news",
   "title": "Former Ohio State Basketball Star Devin Royal Arrested After 143 MPH Police Chase in Ohio",
@@ -1097,23 +1284,6 @@
   },
   "why": "Google News за сутки: 4 изд. (ESPN, Eleven Warriors, Nacionale)",
   "score": 4,
-  "seen_at": "2026-12-24T01:06+00:00"
- },
- {
-  "id": "t-18113297585195856",
-  "kind": "trend",
-  "title": "Comment MOON and we’ll send you a gift for the last Super Full Moon of 2026. 🌕✨ Inside The Roots of Eternity, you’ll find ancient stories, r",
-  "url": "https://www.instagram.com/p/DhTifZZke0y/",
-  "src_at": "2026-12-23T20:57+00:00",
-  "source": "@moonomens",
-  "accounts": [
-   "privatehoroscope"
-  ],
-  "fit": {
-   "privatehoroscope": "on"
-  },
-  "why": "@moonomens: комментарии в час ×9.1 к норме страницы за 9 ч (30364 лайков, 5273 комм.; медиана 39603), feed",
-  "score": 9.1,
   "seen_at": "2026-12-24T01:06+00:00"
  },
  {
@@ -1219,23 +1389,6 @@
   "seen_at": "2026-12-24T01:06+00:00"
  },
  {
-  "id": "n-403ae882ed",
-  "kind": "news",
-  "title": "Three Dead, Two Hospitalized in Warehouse Collapse Near Texas Border",
-  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM2J4MUpfMFVUdmZqUF9oMFExX1h6bmNwUzcyNHhOSFFXOFNQYlhSaTBoRU1PYnh2dldqM1ZuU1c2aWQxQzR4bThCZjEzSGdCQmh3Wk1wX3ZYMlNkV1M1SW9zNURUb0pNSTZnQmxCbUh1ZDVYeHZEZFU2Q1gyTXUyaXUzMjJaeEhOYVk0bWQwX0k5c25LOWtNNVJIWE9FZw?oc=5",
-  "src_at": "2026-12-23T21:20+00:00",
-  "source": "ABC News - Breaking News, Latest News and Videos, Engineering News-Record, NBC News, Peradaban.id",
-  "accounts": [
-   "dangerconstruction"
-  ],
-  "fit": {
-   "dangerconstruction": "on"
-  },
-  "why": "Google News за сутки: 5 изд. (ABC News - Breaking News, Latest News and Videos, Engineering News-Record, NBC News)",
-  "score": 5.5,
-  "seen_at": "2026-12-24T00:22+00:00"
- },
- {
   "id": "n-f46e9c9775",
   "kind": "news",
   "title": "Charlie Becker Declares for NFL Draft, Leaves Lasting Legacy at Indiana",
@@ -1267,6 +1420,23 @@
   },
   "why": "Google News за сутки: 2 изд. (Gizmodo, NewsNation)",
   "score": 2.5,
+  "seen_at": "2026-12-24T00:22+00:00"
+ },
+ {
+  "id": "n-403ae882ed",
+  "kind": "news",
+  "title": "Three Dead, Two Hospitalized in Warehouse Collapse Near Texas Border",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM2J4MUpfMFVUdmZqUF9oMFExX1h6bmNwUzcyNHhOSFFXOFNQYlhSaTBoRU1PYnh2dldqM1ZuU1c2aWQxQzR4bThCZjEzSGdCQmh3Wk1wX3ZYMlNkV1M1SW9zNURUb0pNSTZnQmxCbUh1ZDVYeHZEZFU2Q1gyTXUyaXUzMjJaeEhOYVk0bWQwX0k5c25LOWtNNVJIWE9FZw?oc=5",
+  "src_at": "2026-12-23T21:20+00:00",
+  "source": "ABC News - Breaking News, Latest News and Videos, Engineering News-Record, NBC News, Peradaban.id",
+  "accounts": [
+   "dangerconstruction"
+  ],
+  "fit": {
+   "dangerconstruction": "on"
+  },
+  "why": "Google News за сутки: 5 изд. (ABC News - Breaking News, Latest News and Videos, Engineering News-Record, NBC News)",
+  "score": 5.5,
   "seen_at": "2026-12-24T00:22+00:00"
  },
  {
@@ -1508,56 +1678,71 @@
   "seen_at": "2026-12-24T00:22+00:00"
  },
  {
-  "id": "t-17939511804146403",
+  "id": "t-18152219920586794",
   "kind": "trend",
-  "title": "Marvel has developed countless superhero projects over the years, but not every ambitious idea has made it to the screen. Some highly antici",
-  "url": "https://www.instagram.com/p/DhTQE0bnZ3F/",
-  "src_at": "2026-12-23T18:16+00:00",
-  "source": "@bruhgram",
+  "title": "Mom on facebook says her daughter’s boyfriend came to her privately to share his plan to propose on Christmas morning. She told him her daug",
+  "url": "https://www.instagram.com/p/DhTfWcolsem/",
+  "src_at": "2026-12-23T20:30+00:00",
+  "source": "@meme.ig",
   "accounts": [
-   "coverededit",
-   "spottedhollywood"
+   "coverededit"
   ],
   "fit": {
-   "coverededit": "on",
-   "spottedhollywood": "on"
+   "coverededit": "on"
   },
-  "why": "@bruhgram: комментарии в час ×9.4 к норме страницы за 14 ч (13148 лайков, 92 комм.; медиана 2458), feed",
-  "score": 9.4,
+  "why": "@meme.ig: комментарии в час ×16.1 к норме страницы за 13 ч (21889 лайков, 871 комм.; медиана 11045), feed",
+  "score": 16.1,
   "seen_at": "2026-12-23T22:49+00:00"
  },
  {
-  "id": "t-17942933295125777",
+  "id": "t-17970725856237045",
   "kind": "trend",
-  "title": "Infiniti has confirmed a “new sports sedan” with a 3.0-litre twin-turbo V6, rear-wheel drive and a manual gearbox is coming to North America",
-  "url": "https://www.instagram.com/p/DhTOK_8POmI/",
-  "src_at": "2026-12-23T18:00+00:00",
-  "source": "@carthrottle",
+  "title": "As we head into Week 16, quarterbacks continue to rise and fall in henrycmckenna’s QB Stock Market!",
+  "url": "https://www.instagram.com/p/DhTMWwrm6tZ/",
+  "src_at": "2026-12-23T17:44+00:00",
+  "source": "@nflonfox",
+  "accounts": [
+   "americanfootballfights"
+  ],
+  "fit": {
+   "americanfootballfights": "on"
+  },
+  "why": "@nflonfox: комментарии в час ×4.1 к норме страницы за 16 ч (35418 лайков, 1262 комм.; медиана 32873), feed",
+  "score": 4.1,
+  "seen_at": "2026-12-23T22:49+00:00"
+ },
+ {
+  "id": "t-18120087713464000",
+  "kind": "trend",
+  "title": "Katic hit a home run here with his gift to Ella",
+  "url": "https://www.instagram.com/reel/DhTLRlzRiLS/",
+  "src_at": "2026-12-23T17:35+00:00",
+  "source": "@barstoolsports",
+  "accounts": [
+   "americanfootballfights"
+  ],
+  "fit": {
+   "americanfootballfights": "on"
+  },
+  "why": "@barstoolsports: лайки в час ×3.1 к норме страницы за 16 ч (35759 лайков, 381 комм.; медиана 14393), reels",
+  "score": 3.1,
+  "seen_at": "2026-12-23T22:49+00:00"
+ },
+ {
+  "id": "t-18007478687808522",
+  "kind": "trend",
+  "title": "Some of the world’s most fascinating borders are separated by nothing more than a river, a road or even a line through a field. 🌍📍 Between A",
+  "url": "https://www.instagram.com/p/DhTb1cRmc7c/",
+  "src_at": "2026-12-23T19:59+00:00",
+  "source": "@explaining",
   "accounts": [
    "womandrivings"
   ],
   "fit": {
    "womandrivings": "on"
   },
-  "why": "@carthrottle: лайки в час ×4.9 к норме страницы за 14 ч (2380 лайков, 123 комм.; медиана 636), feed",
-  "score": 4.9,
-  "seen_at": "2026-12-23T22:49+00:00"
- },
- {
-  "id": "t-17904240501613511",
-  "kind": "trend",
-  "title": "On 17 July 2007, FOX 10 gave Andrea Robinson a story about celebrity weddings to read on Arizona Morning. The station had also booked a gues",
-  "url": "https://www.instagram.com/reel/DhTcdf_hlnh/",
-  "src_at": "2026-12-23T20:05+00:00",
-  "source": "@blowingfact",
-  "accounts": [
-   "spottedhollywood"
-  ],
-  "fit": {
-   "spottedhollywood": "on"
-  },
-  "why": "@blowingfact: комментарии в час ×4.8 к норме страницы за 12 ч (6982 лайков, 136 комм.; медиана 4370), reels",
-  "score": 4.8,
+  "why": "@explaining: комментарии в час ×3.0 к норме страницы за 14 ч (None лайков, 178 комм.; медиана 8858), feed",
+  "score": 3.0,
   "seen_at": "2026-12-23T22:49+00:00"
  },
  {
@@ -1565,34 +1750,15 @@
   "kind": "news",
   "title": "5 Most Overrated Fast-Food Restaurants",
   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xR3JpdFlyMmNuU2I4OXVtZ2xKWTZYbFlCcWw4U0lFdkFaOUNWcm11RklrSWZaY0xVaTRFVElhb244TmpTMmJlWk50V1hOQ3Z3bEhrb3RzS1BqaTlwR2VsQXI0blo0eTZDaS1SaW9XaklULW8?oc=5",
-  "src_at": "2026-12-23T08:04+00:00",
-  "source": "FinanceBuzz, NewsBreak: Local News & Alerts, Newsweek, Parade Magazine",
+  "src_at": "2026-12-23T12:01+00:00",
+  "source": "FinanceBuzz, NewsBreak: Local News & Alerts, Newsweek, azcentral.com and The Arizona Republic",
   "accounts": [
    "foodservicecrash"
   ],
   "fit": {
    "foodservicecrash": "on"
   },
-  "why": "Google News за сутки: 5 изд. (FinanceBuzz, NewsBreak: Local News & Alerts, Newsweek)",
-  "score": 5.5,
-  "seen_at": "2026-12-23T22:49+00:00"
- },
- {
-  "id": "n-2c88582095",
-  "kind": "news",
-  "title": "Curry Barker's Next Movie Is A Terrifying Spin On A Classic Horror Trope",
-  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVHdhNmdiSGR2ZFU3NUFXSVNJZ25oN29vVDlLb2p4SlMtMkFDX1Y1WElxRU1hWkw4dlN0VUtjTEh3aWUzUllJVHN6a2pmY3k1bkR4TnowSWJCMWdIQ29sRjZsYnNlVF9kY0xGVXhpUnd4aTJJX3VyeHBSXzlYSFpKbHNGUEc?oc=5",
-  "src_at": "2026-12-23T14:21+00:00",
-  "source": "Inverse, NewsBreak: Local News & Alerts, The Big Lead, Yahoo",
-  "accounts": [
-   "monstrousmovies",
-   "spottedhollywood"
-  ],
-  "fit": {
-   "monstrousmovies": "on",
-   "spottedhollywood": "on"
-  },
-  "why": "Google News за сутки: 4 изд. (Inverse, NewsBreak: Local News & Alerts, The Big Lead)",
+  "why": "Google News за сутки: 4 изд. (FinanceBuzz, NewsBreak: Local News & Alerts, Newsweek)",
   "score": 4.5,
   "seen_at": "2026-12-23T22:49+00:00"
  },
@@ -1648,71 +1814,75 @@
   "seen_at": "2026-12-23T22:49+00:00"
  },
  {
-  "id": "t-18152219920586794",
+  "id": "t-17939511804146403",
   "kind": "trend",
-  "title": "Mom on facebook says her daughter’s boyfriend came to her privately to share his plan to propose on Christmas morning. She told him her daug",
-  "url": "https://www.instagram.com/p/DhTfWcolsem/",
-  "src_at": "2026-12-23T20:30+00:00",
-  "source": "@meme.ig",
+  "title": "Marvel has developed countless superhero projects over the years, but not every ambitious idea has made it to the screen. Some highly antici",
+  "url": "https://www.instagram.com/p/DhTQE0bnZ3F/",
+  "src_at": "2026-12-23T18:16+00:00",
+  "source": "@bruhgram",
   "accounts": [
-   "coverededit"
+   "coverededit",
+   "spottedhollywood"
   ],
   "fit": {
-   "coverededit": "on"
+   "coverededit": "on",
+   "spottedhollywood": "on"
   },
-  "why": "@meme.ig: комментарии в час ×17.1 к норме страницы за 9 ч (19013 лайков, 781 комм.; медиана 10945), feed",
-  "score": 17.1,
+  "why": "@bruhgram: комментарии в час ×9.4 к норме страницы за 14 ч (13148 лайков, 92 комм.; медиана 2458), feed",
+  "score": 9.4,
   "seen_at": "2026-12-23T22:49+00:00"
  },
  {
-  "id": "t-17970725856237045",
+  "id": "t-17942933295125777",
   "kind": "trend",
-  "title": "As we head into Week 16, quarterbacks continue to rise and fall in henrycmckenna’s QB Stock Market!",
-  "url": "https://www.instagram.com/p/DhTMWwrm6tZ/",
-  "src_at": "2026-12-23T17:44+00:00",
-  "source": "@nflonfox",
-  "accounts": [
-   "americanfootballfights"
-  ],
-  "fit": {
-   "americanfootballfights": "on"
-  },
-  "why": "@nflonfox: комментарии в час ×4.6 к норме страницы за 12 ч (33251 лайков, 1228 комм.; медиана 32769), feed",
-  "score": 4.6,
-  "seen_at": "2026-12-23T22:49+00:00"
- },
- {
-  "id": "t-18120087713464000",
-  "kind": "trend",
-  "title": "Katic hit a home run here with his gift to Ella",
-  "url": "https://www.instagram.com/reel/DhTLRlzRiLS/",
-  "src_at": "2026-12-23T17:35+00:00",
-  "source": "@barstoolsports",
-  "accounts": [
-   "americanfootballfights"
-  ],
-  "fit": {
-   "americanfootballfights": "on"
-  },
-  "why": "@barstoolsports: лайки в час ×3.3 к норме страницы за 12 ч (33109 лайков, 358 комм.; медиана 14143), reels",
-  "score": 3.3,
-  "seen_at": "2026-12-23T22:49+00:00"
- },
- {
-  "id": "t-18007478687808522",
-  "kind": "trend",
-  "title": "Some of the world’s most fascinating borders are separated by nothing more than a river, a road or even a line through a field. 🌍📍 Between A",
-  "url": "https://www.instagram.com/p/DhTb1cRmc7c/",
-  "src_at": "2026-12-23T19:59+00:00",
-  "source": "@explaining",
+  "title": "Infiniti has confirmed a “new sports sedan” with a 3.0-litre twin-turbo V6, rear-wheel drive and a manual gearbox is coming to North America",
+  "url": "https://www.instagram.com/p/DhTOK_8POmI/",
+  "src_at": "2026-12-23T18:00+00:00",
+  "source": "@carthrottle",
   "accounts": [
    "womandrivings"
   ],
   "fit": {
    "womandrivings": "on"
   },
-  "why": "@explaining: комментарии в час ×3.1 к норме страницы за 10 ч (None лайков, 152 комм.; медиана 8663), feed",
-  "score": 3.1,
+  "why": "@carthrottle: лайки в час ×4.9 к норме страницы за 14 ч (2380 лайков, 123 комм.; медиана 636), feed",
+  "score": 4.9,
+  "seen_at": "2026-12-23T22:49+00:00"
+ },
+ {
+  "id": "t-17904240501613511",
+  "kind": "trend",
+  "title": "On 17 July 2007, FOX 10 gave Andrea Robinson a story about celebrity weddings to read on Arizona Morning. The station had also booked a gues",
+  "url": "https://www.instagram.com/reel/DhTcdf_hlnh/",
+  "src_at": "2026-12-23T20:05+00:00",
+  "source": "@blowingfact",
+  "accounts": [
+   "spottedhollywood"
+  ],
+  "fit": {
+   "spottedhollywood": "on"
+  },
+  "why": "@blowingfact: комментарии в час ×4.8 к норме страницы за 12 ч (6982 лайков, 136 комм.; медиана 4370), reels",
+  "score": 4.8,
+  "seen_at": "2026-12-23T22:49+00:00"
+ },
+ {
+  "id": "n-2c88582095",
+  "kind": "news",
+  "title": "Curry Barker's Next Movie Is A Terrifying Spin On A Classic Horror Trope",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVHdhNmdiSGR2ZFU3NUFXSVNJZ25oN29vVDlLb2p4SlMtMkFDX1Y1WElxRU1hWkw4dlN0VUtjTEh3aWUzUllJVHN6a2pmY3k1bkR4TnowSWJCMWdIQ29sRjZsYnNlVF9kY0xGVXhpUnd4aTJJX3VyeHBSXzlYSFpKbHNGUEc?oc=5",
+  "src_at": "2026-12-23T14:21+00:00",
+  "source": "Inverse, NewsBreak: Local News & Alerts, The Big Lead, Yahoo",
+  "accounts": [
+   "monstrousmovies",
+   "spottedhollywood"
+  ],
+  "fit": {
+   "monstrousmovies": "on",
+   "spottedhollywood": "on"
+  },
+  "why": "Google News за сутки: 4 изд. (Inverse, NewsBreak: Local News & Alerts, The Big Lead)",
+  "score": 4.5,
   "seen_at": "2026-12-23T22:49+00:00"
  },
  {
@@ -2315,6 +2485,23 @@
   "seen_at": "2026-12-23T19:46+00:00"
  },
  {
+  "id": "n-99868c4558",
+  "kind": "news",
+  "title": "Obsession Director Returns With First Trailer for New Supernatural Horror Movie",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYWFrb2RhMUdnUy10ZWhnT09FQ2NJa3NGbEQ3Wlk4MzBUbE9TdzNpNEl3cGRsV3BVUTdxYUFwSklzZFBJQ21GUEktX2huQU41Z2xzYVpzOEYxQWNHQUwweTlNMVU0SVgtaFd1OVhWTTZNTkQ2SmxGZHpYalJBYVY1b0hFczJmelNaUEVZMUxpeGU?oc=5",
+  "src_at": "2026-12-23T16:30+00:00",
+  "source": "Comic Book Resources, NDTV Profit, NewsBreak: Local News & Alerts, The Big Lead",
+  "accounts": [
+   "monstrousmovies"
+  ],
+  "fit": {
+   "monstrousmovies": "on"
+  },
+  "why": "Google News за сутки: 5 изд. (Comic Book Resources, NDTV Profit, NewsBreak: Local News & Alerts)",
+  "score": 5.5,
+  "seen_at": "2026-12-23T19:03+00:00"
+ },
+ {
   "id": "t-18439196068149512",
   "kind": "trend",
   "title": "Chris Evans has been linked to several familiar faces throughout his Hollywood career, making his dating history a popular topic among fans.",
@@ -2417,23 +2604,6 @@
    "womandrivings": "adjacent"
   },
   "why": "Google News за сутки: 2 изд. (Free Press Journal, NDTV Profit)",
-  "score": 2.5,
-  "seen_at": "2026-12-23T19:03+00:00"
- },
- {
-  "id": "n-99868c4558",
-  "kind": "news",
-  "title": "Obsession Director Returns With First Trailer for New Supernatural Horror Movie",
-  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYWFrb2RhMUdnUy10ZWhnT09FQ2NJa3NGbEQ3Wlk4MzBUbE9TdzNpNEl3cGRsV3BVUTdxYUFwSklzZFBJQ21GUEktX2huQU41Z2xzYVpzOEYxQWNHQUwweTlNMVU0SVgtaFd1OVhWTTZNTkQ2SmxGZHpYalJBYVY1b0hFczJmelNaUEVZMUxpeGU?oc=5",
-  "src_at": "2026-12-23T17:18+00:00",
-  "source": "Comic Book Resources, The Big Lead",
-  "accounts": [
-   "monstrousmovies"
-  ],
-  "fit": {
-   "monstrousmovies": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (Comic Book Resources, The Big Lead)",
   "score": 2.5,
   "seen_at": "2026-12-23T19:03+00:00"
  },
@@ -2987,6 +3157,23 @@
   "seen_at": "2026-12-23T17:30+00:00"
  },
  {
+  "id": "n-69847d98e3",
+  "kind": "news",
+  "title": "China's longest undersea highway tunnel marks key progress with service tunnel breakthrough",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwd0p2V3BKZ3B1STNpRTdkMlFUblVxOURaYjFFdm4zcGdSekd6blNGLXhFcnNUdmt3djYzNkJRWGdXNGlPS3JVLVlWdkliOUd5dXd1cXg4WUhXZmtTN0RhbWNNTWZKZlhGeUE?oc=5",
+  "src_at": "2026-12-23T13:41+00:00",
+  "source": "China.org.cn, People's Daily Online, 巴士的報",
+  "accounts": [
+   "dangerconstruction"
+  ],
+  "fit": {
+   "dangerconstruction": "on"
+  },
+  "why": "Google News за сутки: 3 изд. (China.org.cn, People's Daily Online, 巴士的報)",
+  "score": 3.5,
+  "seen_at": "2026-12-23T15:58+00:00"
+ },
+ {
   "id": "n-1ef6dd2650",
   "kind": "news",
   "title": "Bucks Fire GM Jon Horst After NBA Salary-Cap Investigation",
@@ -3035,23 +3222,6 @@
   },
   "why": "Google News за сутки: 2 изд. (WWD, Yahoo Lifestyle Singapore)",
   "score": 2.5,
-  "seen_at": "2026-12-23T15:58+00:00"
- },
- {
-  "id": "n-69847d98e3",
-  "kind": "news",
-  "title": "China's longest undersea highway tunnel marks key progress with service tunnel breakthrough",
-  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwd0p2V3BKZ3B1STNpRTdkMlFUblVxOURaYjFFdm4zcGdSekd6blNGLXhFcnNUdmt3djYzNkJRWGdXNGlPS3JVLVlWdkliOUd5dXd1cXg4WUhXZmtTN0RhbWNNTWZKZlhGeUE?oc=5",
-  "src_at": "2026-12-23T08:46+00:00",
-  "source": "Big News Network.com, China.org.cn, People's Daily Online, 巴士的報",
-  "accounts": [
-   "dangerconstruction"
-  ],
-  "fit": {
-   "dangerconstruction": "on"
-  },
-  "why": "Google News за сутки: 4 изд. (Big News Network.com, China.org.cn, People's Daily Online)",
-  "score": 4.5,
   "seen_at": "2026-12-23T15:58+00:00"
  },
  {
@@ -3825,6 +3995,23 @@
   "seen_at": "2026-12-23T13:43+00:00"
  },
  {
+  "id": "n-8cfc769300",
+  "kind": "news",
+  "title": "“Nightmare”: Man Travels To Turkey For Cosmetic Procedure And Wakes Up With Female Breast Implants",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaGJreEk4YW1oekw2UDJSeHZUVktzRkU3aVZpXzJ3VUh6OW90MkI2R2lKNnloV0JmRGh5STY1Qmk0aWtlSElTOUM1Yy1tbUNlUUtrNDdpOHlXM0NsazBuSUg3WENnVm5KYkZjUGtMcXNXa0d2YkdJd2ctUklTZFp4OUh3TjZUMjN0R1E?oc=5",
+  "src_at": "2026-12-23T09:51+00:00",
+  "source": "Bored Panda, Daily Star, Hypefresh Magazine, Inc.",
+  "accounts": [
+   "anesthesiareactiontopeople"
+  ],
+  "fit": {
+   "anesthesiareactiontopeople": "adjacent"
+  },
+  "why": "Google News за сутки: 3 изд. (Bored Panda, Daily Star, Hypefresh Magazine, Inc.)",
+  "score": 3,
+  "seen_at": "2026-12-23T12:11+00:00"
+ },
+ {
   "id": "n-04aa7dd3f8",
   "kind": "news",
   "title": "The 10 Best Horror Movies of 2026",
@@ -3856,23 +4043,6 @@
   },
   "why": "Google News за сутки: 4 изд. (ABS-CBN, Digicast Negros, Nature World News)",
   "score": 4.5,
-  "seen_at": "2026-12-23T12:11+00:00"
- },
- {
-  "id": "n-8cfc769300",
-  "kind": "news",
-  "title": "“Nightmare”: Man Travels To Turkey For Cosmetic Procedure And Wakes Up With Female Breast Implants",
-  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaGJreEk4YW1oekw2UDJSeHZUVktzRkU3aVZpXzJ3VUh6OW90MkI2R2lKNnloV0JmRGh5STY1Qmk0aWtlSElTOUM1Yy1tbUNlUUtrNDdpOHlXM0NsazBuSUg3WENnVm5KYkZjUGtMcXNXa0d2YkdJd2ctUklTZFp4OUh3TjZUMjN0R1E?oc=5",
-  "src_at": "2026-12-23T09:51+00:00",
-  "source": "Bored Panda, Daily Star",
-  "accounts": [
-   "anesthesiareactiontopeople"
-  ],
-  "fit": {
-   "anesthesiareactiontopeople": "adjacent"
-  },
-  "why": "Google News за сутки: 2 изд. (Bored Panda, Daily Star)",
-  "score": 2,
   "seen_at": "2026-12-23T12:11+00:00"
  },
  {
@@ -6097,363 +6267,5 @@
   "why": "Google News за сутки: 2 изд. (Bisnow, digitimes)",
   "score": 2.5,
   "seen_at": "2026-12-22T21:41+00:00"
- },
- {
-  "id": "n-31793968d1",
-  "kind": "news",
-  "title": "Los Angeles Fair Work Week Ordinance Expanded To Cover Fast-Food Employers",
-  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNa2k2eU1BbTg0SGctc3ZueHlKQUtQMGkzd2tQNUl2d3VkbkxaTHdJRmpPSkc0UVlEUDVzcWgwTkk0bk92N3VndHVwRUNKWUNjMzRYZ3VwbUN6alVYTTA0MW5IY1JFOEx1S3JRbFFKRjBMWHNuY285LXFuXzFEaUR3VzFWTm1DelFacUQ2NlB1U1JNaWk4WUVtWWItSTkwWEowcTJtRWktaTViU0NCdEJMVElnM3hhNUpWOXYyd1BCaW1FQmJBWFh1MEtaZnR4b2tnR3I1SWJ3bTlycVJ0?oc=5",
-  "src_at": "2026-12-22T16:03+00:00",
-  "source": "California Globe, Legal 500, Restaurant Dive, The National Law Review",
-  "accounts": [
-   "foodservicecrash"
-  ],
-  "fit": {
-   "foodservicecrash": "on"
-  },
-  "why": "Google News за сутки: 4 изд. (California Globe, Legal 500, Restaurant Dive)",
-  "score": 4.5,
-  "seen_at": "2026-12-22T20:10+00:00"
- },
- {
-  "id": "n-fcb734b1de",
-  "kind": "news",
-  "title": "At least 23 killed after a landslide in Peru sweeps vehicles into a river",
-  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqakJiSDlnbzlxTmQ0T2NUT3lnV2huU2JkMWFZem91RlRWdDhOQURtWGJCbzZ1TWlCWm5pZXc3VlhjRkc5ejZDMlRVYlAzWDlrMXpiN1BYU29sRE82QnhyUXlnZjR2NkXSAVxBVV95cUxQZGhoaU1DcjFreS1XWEQ3LTlTbUFYMWNjLWQ3dnQ1NENYRUM4QnZGWDIwOE54NXZGRUxKcGV6Ry1zQWdueGlCWWszZ255MGxoSGtjT3hCeDJ4ak1ueA?oc=5",
-  "src_at": "2026-12-22T20:07+00:00",
-  "source": "Al Jazeera, CNN, Modern Ghana",
-  "accounts": [
-   "rocksfalls"
-  ],
-  "fit": {
-   "rocksfalls": "on"
-  },
-  "why": "Google News за сутки: 3 изд. (Al Jazeera, CNN, Modern Ghana)",
-  "score": 3.5,
-  "seen_at": "2026-12-22T20:10+00:00"
- },
- {
-  "id": "n-e9af6f1d01",
-  "kind": "news",
-  "title": "Weekly Box Office: 'Avengers: Doomsday' and 'Dune: Part Three' Sets New Record",
-  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdzB5dkVtNVVLdU91eHN4dHotbXhNT2QxbEVfS254VF9tT3hWdUtxNlNWUkVXUmhEWGJUQjctRm1tUWVsOEdROUlmc0VZZDBzOXU0QTRpdElIRzFEbC1sQzVNWEpZRDRadTRhRDJITDRZZlhjV1hkMTdlSEZpMTJ1d0FaOG1LY0J4bU9pMFZOSG16ZE5hNjI3MkM1RVk4Zw?oc=5",
-  "src_at": "2026-12-22T16:44+00:00",
-  "source": "Film Focus Online, Variety",
-  "accounts": [
-   "spottedhollywood"
-  ],
-  "fit": {
-   "spottedhollywood": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (Film Focus Online, Variety)",
-  "score": 2.5,
-  "seen_at": "2026-12-22T20:10+00:00"
- },
- {
-  "id": "n-1d2d759371",
-  "kind": "news",
-  "title": "The Skylight at The Factory at Franklin Introduces Holiday Cocktail Menu With Eight Seasonal Drinks",
-  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOVFMZ19XV1k0Tm1TNnphcEgwUW1QZHlOOUhldzg5c1Nmalp4NEJmLUpWbUxxVy1EbjlPZHB6WjdFdHFaLU14ZXRUNjR2MkFsaVhpTWtoRFY4b0tLbkwwUHdFY2w3S1I0U2wxMzhXRWp2ajNFSXp0S3JDMWg1V19kR1BKRHBnREZQTUp5NkhESDdyQXh1dkwwQ2JId1JvNmpkb0RyX0FNeUR0US15SHlzeE5QZVZiMm9WeksxMnloN0l5UEVhU0UxbQ?oc=5",
-  "src_at": "2026-12-22T17:20+00:00",
-  "source": "Williamson Herald, Williamson Source",
-  "accounts": [
-   "firstandlastdrink"
-  ],
-  "fit": {
-   "firstandlastdrink": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (Williamson Herald, Williamson Source)",
-  "score": 2.5,
-  "seen_at": "2026-12-22T20:10+00:00"
- },
- {
-  "id": "n-d5a5ea25b5",
-  "kind": "news",
-  "title": "Good Company restaurant and cocktail lounge set to open in Midtown Edinburg in February 2027",
-  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMkxPUkZFODc4WjNrb1djLW13bWRDN3czNzRyam03QlRNLUt0R2VmTGFxOFBHU0phV0ZUOWNxaV93S3o4ejVPcUZqaGthMDFya29zN3lKUWE2Y21KWWNmYk4xWTVmb0FEcVd0VGl2Ti02QnNPMWx5SmhRcG5SWTlTNGtVZV9NZHlITUdHQWR4Q2tTM3hNUWNDUXlzVlJ0VTRVYVBOWnFIR1J4RTlzZmJDellXYjlTOFVWN204?oc=5",
-  "src_at": "2026-12-22T17:07+00:00",
-  "source": "KRGV, Texas Border Business",
-  "accounts": [
-   "firstandlastdrink"
-  ],
-  "fit": {
-   "firstandlastdrink": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (KRGV, Texas Border Business)",
-  "score": 2.5,
-  "seen_at": "2026-12-22T20:10+00:00"
- },
- {
-  "id": "n-2094fa99de",
-  "kind": "news",
-  "title": "The best TV shows of 2026: ‘Widow’s Bay,’ ‘East of Eden’ and more",
-  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOR3RUT2ZlNjBsSExVQW02cHVnSXdZMVQtdm9iVm8teDVybU9YcE0yak1ZbUFGY2NLRTJTMVdnNWdrUnFCdlA5MjBLajNjYkJ1Y1dWV0lFX1lXc2hwQklOb1BHZnI3YmZBWWZkdC00bXlRSnpCY3lPTFk2WkJscGxyeEVyM1g5UkRIM3hhMzNIUV9neS1yb3RNelYwVWVlSm82WFI4dzRB?oc=5",
-  "src_at": "2026-12-22T14:01+00:00",
-  "source": "New York Post, Substack",
-  "accounts": [
-   "monstrousmovies"
-  ],
-  "fit": {
-   "monstrousmovies": "adjacent"
-  },
-  "why": "Google News за сутки: 2 изд. (New York Post, Substack)",
-  "score": 2,
-  "seen_at": "2026-12-22T20:10+00:00"
- },
- {
-  "id": "n-018524a695",
-  "kind": "news",
-  "title": "NFL playoff clinching scenarios for Week 16: Five teams can punch postseason, here are all 14 scenarios",
-  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVk51NlBnak9obVFDTURjYmQyUWRtTVN4NTg4QmhMVzRodWc3bmUzQ09kQkJYM1lpV1FNQk03UXFTV09RNzNXS0h0enpyeFlGNFJmamZET19OaXN1MlQ3SFUyVURoMVRLQU5URWpRcFVKSldYSm9ZVEV2eFlmR1BIZ3hHa0JKUVF3MXhCdEVXSnpuT09o?oc=5",
-  "src_at": "2026-12-22T13:27+00:00",
-  "source": "Bradenton Herald, CBS Sports, ESPN, NFL.com",
-  "accounts": [
-   "americanfootballfights"
-  ],
-  "fit": {
-   "americanfootballfights": "on"
-  },
-  "why": "Google News за сутки: 4 изд. (Bradenton Herald, CBS Sports, ESPN)",
-  "score": 4.5,
-  "seen_at": "2026-12-22T20:10+00:00"
- },
- {
-  "id": "n-951565b583",
-  "kind": "news",
-  "title": "WWE power rankings after Monday Night RAW in Washington, D.C.",
-  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRUdyeVJZeDNhNUlPNDM5ZmM3TTF2RGZuLTFnUjU3RExEeGE2Z182bC1PT2NacFBFTl93MDN1aXBKQm9CTTYybXljQnVZYlZoYjNWcUdhVG91bmxfajhqMGVXWFZwMWhNcG1UaHdlLURrNl80LXZmQ2VQSmhFX3ZMcGZwd05xOTBXOUxFOEhmU3dvVWI4c2RQdFJFZ2gzZGxFcm9hNkN1bDUxTlZtcFQ5RU5YVlZvQlFBQ0lMeU5JTQ?oc=5",
-  "src_at": "2026-12-22T19:17+00:00",
-  "source": "NewsBreak: Local News & Alerts, Yahoo Sports",
-  "accounts": [
-   "wrestlingmomentsus"
-  ],
-  "fit": {
-   "wrestlingmomentsus": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (NewsBreak: Local News & Alerts, Yahoo Sports)",
-  "score": 2.5,
-  "seen_at": "2026-12-22T20:10+00:00"
- },
- {
-  "id": "n-a75af6f4bb",
-  "kind": "news",
-  "title": "Will Ospreay apologizes for having to miss NJPW Wrestle Kingdom 21",
-  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPemcwMWNYcFFCcHdsa1JJVENXOFZYMG9heUMyOXI0eDd6MVh3dTlPd1lELXNybkRKOVV2OGlKckN2aXlBOGJXd05YcFZnUEdsSVIzZ0FhOWI1bVVubXhoeW9LOUhfeGNyNlhZUEI3NmhEVnRHcVR1QnFxczFYejE0eTA2WUNCeFRubkJYX1NsdldGWG8yMVNaVng0N3EzSlZGU2Y5NQ?oc=5",
-  "src_at": "2026-12-22T12:55+00:00",
-  "source": "F4W/WON, NewsBreak: Local News & Alerts, Wrestling Inc.",
-  "accounts": [
-   "wrestlingmomentsus"
-  ],
-  "fit": {
-   "wrestlingmomentsus": "on"
-  },
-  "why": "Google News за сутки: 3 изд. (F4W/WON, NewsBreak: Local News & Alerts, Wrestling Inc.)",
-  "score": 3.5,
-  "seen_at": "2026-12-22T20:10+00:00"
- },
- {
-  "id": "n-a388f3d808",
-  "kind": "news",
-  "title": "The most viral fashion moments of 2026",
-  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE15SmE1NTZFTXNSVFozOGNRRHpYNV9iM0ZzQzRYbUZUbHNoUkpZcEFmLVdBNTA1bzhLRENaRElVTG1Vc0ZJbkY5ZmdRLVZoaWplREF4dFV1QXNtU2UxMTZaNDNTaWhScGpZem54SnVkUDJFV1U?oc=5",
-  "src_at": "2026-12-22T15:27+00:00",
-  "source": "13WMAZ, Page Six",
-  "accounts": [
-   "coverededit"
-  ],
-  "fit": {
-   "coverededit": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (13WMAZ, Page Six)",
-  "score": 2.5,
-  "seen_at": "2026-12-22T20:10+00:00"
- },
- {
-  "id": "n-5696deddce",
-  "kind": "news",
-  "title": "Box Office: ‘Avengers: Doomsday’ Ties ‘Spider-Man: Brand New Day’ as Second-Fastest Film to Cross $1 Billion",
-  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMG50WWRqNDFYZTBFN0stWWpjMW12U09TYkVXblhqNXNyenF2TzR1QmxQOVBuRFV6dnpLcnc1X0EyeGp0NHh0aHppNm10Y01rZjNTdWtXeDRKN0NUWlRlTU1tZWJIQmYtdVB3UVhWbzloOEkwbDhLOHh2OHh5MVVCNmRFOExnZko1OEtfUm50YUJoZG40YWlXX25vM3U1dTFTNDZJOHFTeUIyb3haQmUxZW0yNFdibGw5WjBpYmtn?oc=5",
-  "src_at": "2026-12-22T16:25+00:00",
-  "source": "IndieWire, Variety",
-  "accounts": [
-   "spottedhollywood"
-  ],
-  "fit": {
-   "spottedhollywood": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (IndieWire, Variety)",
-  "score": 2.5,
-  "seen_at": "2026-12-22T20:10+00:00"
- },
- {
-  "id": "n-7f527fe22b",
-  "kind": "news",
-  "title": "Chiefs' Travis Kelce Breaks Longstanding Jerry Rice NFL Record",
-  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVUVXUGxtTFRENnFEUUQ2MTEySDlMd25TUjJvUFZfZVduakxJWHZBdmU5NGQ2UHJVdlpmX2FVUUExeENCLTVjSVdGTGZDeFhsd2Q2aHdmcjZoajl6WHV3ZFh2VUxiT2xxaHNXNWFCU3hETDlPVjg4RmIyU3Ztcm5yZ1g0b3JjTTFWdHZxMUppeTRxeVNxWk5F?oc=5",
-  "src_at": "2026-12-22T02:05+00:00",
-  "source": "Around Prague, Kansas City Star, Yahoo Sports",
-  "accounts": [
-   "americanfootballfights"
-  ],
-  "fit": {
-   "americanfootballfights": "on"
-  },
-  "why": "Google News за сутки: 3 изд. (Around Prague, Kansas City Star, Yahoo Sports)",
-  "score": 3.5,
-  "seen_at": "2026-12-22T20:10+00:00"
- },
- {
-  "id": "n-ae34c6d57e",
-  "kind": "news",
-  "title": "WWE SmackDown Spoilers: Christmas Day Episode Features Surprise Returns",
-  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUHRROUE1MmVVZ1lfRnprM3BlZVU1czJNWGRBSkVITTlqZ0hnbDYtRGdyM0hzaUJMdGpaemhhQ0c2SE1IdTdQOWw4NlQ1VFFzbGJSc2pMUWRjN1pRTHNzZXVTbzRtTWhZRlpyOXMwU01iaWlwdmpCMTRrbTNCamowYTZPeWNwNkltM2h2Q3M2RHN6WnA5TmZMa2xyQQ?oc=5",
-  "src_at": "2026-12-22T05:46+00:00",
-  "source": "Cageside Seats, Yahoo Sports",
-  "accounts": [
-   "wrestlingmomentsus"
-  ],
-  "fit": {
-   "wrestlingmomentsus": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (Cageside Seats, Yahoo Sports)",
-  "score": 2.5,
-  "seen_at": "2026-12-22T20:10+00:00"
- },
- {
-  "id": "n-f1f415e75e",
-  "kind": "news",
-  "title": "NFL playoff picture: Week 16 standings, seeds and scenarios",
-  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObk9YOENZRE15UndiOVk2Slh6YUhHTVZmUDg5RFo5cElPNkVvaXA1WGZiY19RZkVMczlOQVIzYzFOQzhwNXIycFNIVjYwQ3VISXl5NEFlSnJmRURyZFZremxKay1iMGZGUkFwVDZRUVYtOThXSUhwRDZ0SVlhMjlaZ2h1WGFXLWtScEN1YVByZ1pPZ1k4UTI1NE1hNzZlYmtUZGJ4dldfODhJaTFQU2JCblJzSWxLWkNndGhmNll1elY5WkhiSVBSSFBLTTdJSGJYejkw?oc=5",
-  "src_at": "2026-12-22T18:45+00:00",
-  "source": "DAZN, NBC Sports",
-  "accounts": [
-   "americanfootballfights"
-  ],
-  "fit": {
-   "americanfootballfights": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (DAZN, NBC Sports)",
-  "score": 2.5,
-  "seen_at": "2026-12-22T20:10+00:00"
- },
- {
-  "id": "n-88de0c91b4",
-  "kind": "news",
-  "title": "Game Recap: Lakers 109, Pacers 108 (Dec. 21)",
-  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9tNG0tXy1kZ0VrYlVrZ3pZbkNRQ1o2dUhPN3JzVVkwTnlEYUN6SFBVdFRTZE5TZU5NZGxCUFVKSGZnTHJ0TFRxeDB5M2pocTNvZktxcU5ROEFHSU9tbHg2MDlJVTFsOU5fOGFIR3piSHJ5emtRYi1SRGE0UQ?oc=5",
-  "src_at": "2026-12-22T03:00+00:00",
-  "source": "DAZN, NBA.com",
-  "accounts": [
-   "basketballmomentsus"
-  ],
-  "fit": {
-   "basketballmomentsus": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (DAZN, NBA.com)",
-  "score": 2.5,
-  "seen_at": "2026-12-22T20:10+00:00"
- },
- {
-  "id": "n-91c4cc6108",
-  "kind": "news",
-  "title": "Pedestrian dies after being hit on Whiskey Road in Aiken",
-  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaW81NmViUzJUOXdrOS1CSFA4ZlZkTGtjNktWSXU1X2hBUi1lSXV5VHNiZVdkS0Jxcng5djlhMFBwVjVMTDQ2YWZ6ZmtmWEJ1bVBSeDVrMWdsakVqM2ZfSk5wSkJpaWRuV25oclVLd2VfYUhSS09oZC1Ya3c4Ml9hNnlhWkR6OVdWaHFjanQ3NHBzUdIBlwFBVV95cUxQVkxhQm5VTnhyYmQxZ3ZyZjk3Qi1xNXp0WVJDNUozdDlybGM5XzJ6Unltamc5bXlWMFVQYlVXRE5zbS1CSU96SHM4TU44b0hoVUROczIyZHExZWdJZ0lNcjVIc3dHRWJPQTZiRC1nVmh1aWJVLXN6S3N4OUZhZEcwTVN1UlBYYl9iSklnclBtT3d4YldteUo4?oc=5",
-  "src_at": "2026-12-22T15:49+00:00",
-  "source": "Post and Courier, WJBF",
-  "accounts": [
-   "firstandlastdrink",
-   "womandrivings"
-  ],
-  "fit": {
-   "firstandlastdrink": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (Post and Courier, WJBF)",
-  "score": 2.5,
-  "seen_at": "2026-12-22T20:10+00:00"
- },
- {
-  "id": "n-5b887bcd67",
-  "kind": "news",
-  "title": "Taco Bell launches revamped value menu with 10 items under $3",
-  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSHRuR0o5cllKZGFjcy1ZazFMTW1TMExGNUNCS19xbmZ4X01vemJiVFdPOFhhVXJkM0E1UUFRaUYxaFE2azg0M3Z5cXdFY3FpemRJUlpzZUdTNHdPczdDREFpdXpLWGJjWFdpNWotelhlTlBVUGVuMVgtMG1VQUJOUDdoZlJ1VkhuVUNjbGI0SkZIRFdGZU9HUFBLd3p6d9IBsgFBVV95cUxQc0xNZ3V0dmJ2WWNFZTBiRDN6YmtBOEgxSHBZbDd6aUlpWUtSZ1U2a2VHODVjX3lWaEJ2Rk84SHlEMVBvREoxZGJsank0UEpWUklSM0E1UkVhckxneFZTckFsUk1PMU5ySHBkOEd4eVJOX05MNmJRVUlQM19qbXJmblp2VnEzbDU4YVQ0UkJKOGlKMVNyTWp3ejJ4YTB3QjVNWUVrYnh0dFhTT2RhV0kyM093?oc=5",
-  "src_at": "2026-12-22T06:31+00:00",
-  "source": "AL.com, TheStreet",
-  "accounts": [
-   "foodservicecrash"
-  ],
-  "fit": {
-   "foodservicecrash": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (AL.com, TheStreet)",
-  "score": 2.5,
-  "seen_at": "2026-12-22T20:10+00:00"
- },
- {
-  "id": "n-4a2b5c62e4",
-  "kind": "news",
-  "title": "At least 23 people killed in a devastating landslide in southern Peru",
-  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQW90WXlHOFVKRnkxWEZEMFlscHBoQVRQQUo3QnRTbDZXS1RtMldKZjdLRGFhWENjU1ZRV2tlRkdaU0QtM0xqbDBaZ0RSYWNOeXlQaTNRdWFTZi11RXkzNUhRRDV1TUhhWlBNdHo3cFIxU3YxTnZFbnlWTWlJUVJuZ2p4bGZ6TXEwdXIwdlRKMGRXY1kzVzhpOVIyZFl0NHN0QW9pZE5hc2xqNlNhWTQzQmtNdXJtSW1LNG5KY0dn?oc=5",
-  "src_at": "2026-12-22T17:26+00:00",
-  "source": "ABC News - Breaking News, Latest News and Videos, Bay Post-Moruya Examiner, Internazionale, Oskaloosa Herald",
-  "accounts": [
-   "rocksfalls"
-  ],
-  "fit": {
-   "rocksfalls": "on"
-  },
-  "why": "Google News за сутки: 10 изд. (ABC News - Breaking News, Latest News and Videos, Bay Post-Moruya Examiner, Internazionale)",
-  "score": 10.5,
-  "seen_at": "2026-12-22T20:10+00:00"
- },
- {
-  "id": "n-690b6fa544",
-  "kind": "news",
-  "title": "Mt. Fuji climbers may face helicopter rescue fees | NHK WORLD-JAPAN News",
-  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1PVUZnMnZSMjljSF8yQ252T21qMDNIaThOVnk1aV9tenlFR2w5WVhHTmxsLTE5T3pDTkY4bkR3cGsybHA5N215ZDdKYVpzbG9raXJBUXQ4SXkxMldfTHRCZFlyaw?oc=5",
-  "src_at": "2026-12-22T11:04+00:00",
-  "source": "Channels Television, NHKニュース, 联合早报",
-  "accounts": [
-   "rockclimbermoments"
-  ],
-  "fit": {
-   "rockclimbermoments": "on"
-  },
-  "why": "Google News за сутки: 3 изд. (Channels Television, NHKニュース, 联合早报)",
-  "score": 3.5,
-  "seen_at": "2026-12-22T20:10+00:00"
- },
- {
-  "id": "n-79256c0b29",
-  "kind": "news",
-  "title": "23 dead in landslide in Peru",
-  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4ybWlmeW1ERjliNjFGVGFSc3RYNk1tR3A2Rk9VUlZUMHhhSWZ5TlVxTE56SF9PUTZ5NTBzb1daNFNlcUtOOXRhaHIyRTVVMElIUTlURVZyVzdSbTByY0hkaDVFdWtrZWhacVlFaw?oc=5",
-  "src_at": "2026-12-22T18:10+00:00",
-  "source": "Nacionale, dukagjini.com",
-  "accounts": [
-   "rocksfalls"
-  ],
-  "fit": {
-   "rocksfalls": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (Nacionale, dukagjini.com)",
-  "score": 2.5,
-  "seen_at": "2026-12-22T20:10+00:00"
- },
- {
-  "id": "n-6369eea8d0",
-  "kind": "news",
-  "title": "LA Mayor Nithya Raman Signs First Ordinance on Fast Food Labor",
-  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWEFqa0g1em1iOW56NE92NlVDNHYwTG95WHJLMUJxem9qeW1vcmxuQTBjdW0wN1dtaWZsWkRsV21kT29Ca3lHZUw1SkFEXzJNNThwWVBjLWJWalRrblc2NldVSWQ4OTNfeEtaX1dfQzlmV3dpQVg3SWdtLUlJQmZ5LW40ZG1tUW55S0FCRVU3X2tFeHAt?oc=5",
-  "src_at": "2026-12-22T00:32+00:00",
-  "source": "City of Los Angeles (.gov), LAmag",
-  "accounts": [
-   "foodservicecrash"
-  ],
-  "fit": {
-   "foodservicecrash": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (City of Los Angeles (.gov), LAmag)",
-  "score": 2.5,
-  "seen_at": "2026-12-22T20:10+00:00"
  }
 ]
