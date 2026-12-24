@@ -16537,5 +16537,24 @@
   "frame_ids": [
    "1d89d6a5bced94b8d7e91b36"
   ]
+ },
+ {
+  "key": "S10-AN20-v2",
+  "account": "anesthesiareactiontopeople",
+  "ig_id": "17841474966080221",
+  "slot_msk": "2026-12-25 13:15",
+  "caption": "The eyes do all the talking.",
+  "urls": [
+   "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/c9f704ba91243b68dcc22250b06b15fcb1de87ad/m/n25-r4/S10-AN20-v2-01.jpg",
+   "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/c9f704ba91243b68dcc22250b06b15fcb1de87ad/m/n25-r4/S10-AN20-v2-02.jpg"
+  ],
+  "approved": true,
+  "status": "scheduled",
+  "genre": "story",
+  "cover": "Who’s on the other side of the mask?",
+  "frame_ids": [
+   "356952075d72b26eababab3f",
+   "cae6f90c03cff59285b21819"
+  ]
  }
 ]
