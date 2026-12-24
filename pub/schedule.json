@@ -13590,7 +13590,13 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/4713b1de8f9aec57def01c24de67a1b566444dc0/m/akm400-201226-r1/akm400-10-08-v0075/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/4713b1de8f9aec57def01c24de67a1b566444dc0/m/akm400-201226-r1/akm400-10-08-v0075/02.jpg"
   ],
-  "status": "scheduled"
+  "status": "publishing",
+  "creation_id": "17977273137193079",
+  "intent": "2026-12-25T02:31:55+03:00",
+  "frame_ids": [
+   "1aee16cdc0af41134e1ddba1",
+   "7a1a0cbdd573d7afc1e682a6"
+  ]
  },
  {
   "key": "a8-anesthesia-akm400-02-14-v0078-13f9299",
