@@ -16281,13 +16281,14 @@
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/92cf0b9e2d2f45ecdd756687884e9789830aef28/m/n25-r4/S10-WR02-v3-01.jpg"
   ],
-  "status": "scheduled",
-  "approved": true,
+  "status": "cancelled",
+  "approved": false,
   "genre": "meme",
   "cover": "Your delivery requires a signature.",
   "frame_ids": [
    "0532cfb45d412f98be60e15c"
-  ]
+  ],
+  "reason": "Replaced after visual editorial recheck"
  },
  {
   "key": "S10-DJ02-v2",
@@ -16444,13 +16445,14 @@
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/92cf0b9e2d2f45ecdd756687884e9789830aef28/m/n25-r4/S10-AN01-v2-01.jpg"
   ],
-  "status": "scheduled",
-  "approved": true,
+  "status": "cancelled",
+  "approved": false,
   "genre": "story",
   "cover": "Look at the ankle above the heels.",
   "frame_ids": [
    "dff8aafe48e097e7901324c5"
-  ]
+  ],
+  "reason": "Editorial hold: medical prosthesis not sufficiently relevant to anesthesia"
  },
  {
   "key": "AKM24-AF03-v2",
@@ -16459,7 +16461,7 @@
   "slot_msk": "2026-12-25 03:20",
   "caption": "Two tackles frozen before you can tell who won.",
   "urls": [
-   "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/92cf0b9e2d2f45ecdd756687884e9789830aef28/m/n25-r4/AKM24-AF03-v2-01.jpg",
+   "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/293a2ac0158b5e42efb5c95949ef01ec4cdd8290/m/n25-r4/AKM24-AF03-v2-01-reframe.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/92cf0b9e2d2f45ecdd756687884e9789830aef28/m/n25-r4/AKM24-AF03-v2-02.jpg"
   ],
   "status": "scheduled",
@@ -16467,12 +16469,63 @@
   "genre": "story",
   "cover": "Hanging on by one leg.",
   "frame_ids": [
-   "f78fcaa72aa5386a5e798c38",
+   "b5b7a59dc58c0a3312498ea8",
    "907e41eedd3fcd3aa10f0f01"
   ],
   "experiment": "ink-v1",
   "ink_index": 7,
   "topic": "on",
   "mascot": null
+ },
+ {
+  "key": "S10-AN08-v2",
+  "account": "anesthesiareactiontopeople",
+  "ig_id": "17841474966080221",
+  "slot_msk": "2026-12-25 05:15",
+  "caption": "Every little LED comes into focus at once.",
+  "urls": [
+   "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/293a2ac0158b5e42efb5c95949ef01ec4cdd8290/m/n25-r4/S10-AN08-v2-01.jpg"
+  ],
+  "status": "scheduled",
+  "approved": true,
+  "genre": "story",
+  "cover": "The light you count instead of sheep.",
+  "frame_ids": [
+   "14cd108393126468a5ba3d0c"
+  ]
+ },
+ {
+  "key": "S10-WR07-v2",
+  "account": "wrestlingmomentsus",
+  "ig_id": "17841465833617199",
+  "slot_msk": "2026-12-25 05:55",
+  "caption": "The last second both get to stand still.",
+  "urls": [
+   "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/293a2ac0158b5e42efb5c95949ef01ec4cdd8290/m/n25-r4/S10-WR07-v2-01.jpg"
+  ],
+  "status": "scheduled",
+  "approved": true,
+  "genre": "story",
+  "cover": "Right before the first grip",
+  "frame_ids": [
+   "8133f45420a2a81b2b77248d"
+  ]
+ },
+ {
+  "key": "S10-WR06-v2",
+  "account": "wrestlingmomentsus",
+  "ig_id": "17841465833617199",
+  "slot_msk": "2026-12-25 14:05",
+  "caption": "A knot made of elbows.",
+  "urls": [
+   "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/293a2ac0158b5e42efb5c95949ef01ec4cdd8290/m/n25-r4/S10-WR06-v2-01.jpg"
+  ],
+  "status": "scheduled",
+  "approved": true,
+  "genre": "story",
+  "cover": "Find the free arm",
+  "frame_ids": [
+   "1d89d6a5bced94b8d7e91b36"
+  ]
  }
 ]
