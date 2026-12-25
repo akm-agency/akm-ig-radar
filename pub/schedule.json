@@ -13759,7 +13759,7 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/4713b1de8f9aec57def01c24de67a1b566444dc0/m/akm400-201226-r1/akm400-15-05-v0077/05.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/4713b1de8f9aec57def01c24de67a1b566444dc0/m/akm400-201226-r1/akm400-15-05-v0077/06.jpg"
   ],
-  "status": "publishing",
+  "status": "published",
   "creation_id": "17959818162341771",
   "intent": "2026-12-25T06:13:07+03:00",
   "frame_ids": [
@@ -13769,7 +13769,11 @@
    "8673d75ceb6edd414106b103",
    "f66ffa59a84300377d1107e2",
    "66855c2b1a27645d80ed7c74"
-  ]
+  ],
+  "media_id": "18077854007603968",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DhWyPKTiYUd/",
+  "published_at": "2026-12-25T06:13:14+03:00"
  },
  {
   "key": "a8-foodservic-akm400-09-01-v0075-dd7725b",
