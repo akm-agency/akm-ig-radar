@@ -1,62 +1,83 @@
 [
  {
-  "id": "t-18112472192258079",
+  "id": "t-18419617426090730",
   "kind": "trend",
-  "title": "Carlos PenaVega reveals on his podcast why he was the only Big Time Rush member absent from bandmate James Maslow’s wedding: “The truth is g",
-  "url": "https://www.instagram.com/p/DhYUruHieUE/",
-  "src_at": "2026-12-25T17:35+00:00",
-  "source": "@popcrave",
+  "title": "Joe Russo says fans need to remember who Marvel movies are really for 👀 Asked about the harsh reviews for “Avengers: Doomsday” in an intervi",
+  "url": "https://www.instagram.com/p/DhYAZf9lr0W/",
+  "src_at": "2026-12-25T14:35+00:00",
+  "source": "@wasted",
+  "accounts": [
+   "coverededit",
+   "spottedhollywood"
+  ],
+  "fit": {
+   "coverededit": "on",
+   "spottedhollywood": "on"
+  },
+  "why": "@wasted: комментарии в час ×22.0 к норме страницы за 5 ч (31072 лайков, 2162 комм.; медиана 26308), feed",
+  "score": 22.0,
+  "seen_at": "2026-12-25T19:48+00:00"
+ },
+ {
+  "id": "t-18068813723799944",
+  "kind": "trend",
+  "title": "🎄 Cristiano Ronaldo dos Santos Aveiro was born on February 5, 1985, in Funchal on the island of Madeira, Portugal. He began his professional",
+  "url": "https://www.instagram.com/reel/DhWdC_7AA10/",
+  "src_at": "2026-12-25T00:11+00:00",
+  "source": "@wasted",
   "accounts": [
    "coverededit"
   ],
   "fit": {
    "coverededit": "on"
   },
-  "why": "@popcrave: комментарии в час ×5.7 к норме страницы за 2 ч (776 лайков, 20 комм.; медиана 1139), feed",
-  "score": 5.7,
-  "seen_at": "2026-12-25T19:05+00:00"
+  "why": "@wasted: лайки в час ×14.4 к норме страницы за 20 ч (342858 лайков, 547 комм.; медиана 26308), reels",
+  "score": 14.4,
+  "seen_at": "2026-12-25T19:48+00:00"
  },
  {
-  "id": "t-17979864702196492",
+  "id": "t-18108352988387747",
   "kind": "trend",
-  "title": "Ariana Grande was the most streamed artist on Spotify on Christmas Eve. #arianagrande #charts #music #christmas",
-  "url": "https://www.instagram.com/p/DhYHKt8ONNf/",
-  "src_at": "2026-12-25T15:35+00:00",
-  "source": "@popcrave",
+  "title": "Italy took a firm stand on lab-grown meat in 2023, banning its production and sale to protect traditional agriculture and the country’s food",
+  "url": "https://www.instagram.com/p/DhYH7bCgkxa/",
+  "src_at": "2026-12-25T15:42+00:00",
+  "source": "@elevatemindhq",
   "accounts": [
-   "coverededit"
+   "cookskillchief"
   ],
   "fit": {
-   "coverededit": "on"
+   "cookskillchief": "on"
   },
-  "why": "@popcrave: лайки в час ×5.6 к норме страницы за 4 ч (2445 лайков, 24 комм.; медиана 1139), feed",
-  "score": 5.6,
-  "seen_at": "2026-12-25T19:05+00:00"
+  "why": "@elevatemindhq: комментарии в час ×10.2 к норме страницы за 4 ч (859 лайков, 55 комм.; медиана 1376), feed",
+  "score": 10.2,
+  "seen_at": "2026-12-25T19:48+00:00"
  },
  {
-  "id": "t-18127238143947601",
+  "id": "t-17982801312167574",
   "kind": "trend",
-  "title": "Mc yall #christmas #memes",
-  "url": "https://www.instagram.com/p/DhYUDSyhrxy/",
-  "src_at": "2026-12-25T17:28+00:00",
-  "source": "@daquan",
+  "title": "Most people ordering a burrito bowl never think twice about what their chicken is cooked on. Chipotle faced growing backlash over its nonsti",
+  "url": "https://www.instagram.com/p/DhYUPP0loZp/",
+  "src_at": "2026-12-25T17:29+00:00",
+  "source": "@elevatemindhq",
   "accounts": [
-   "coverededit"
+   "foodservicecrash",
+   "cookskillchief"
   ],
   "fit": {
-   "coverededit": "on"
+   "foodservicecrash": "adjacent",
+   "cookskillchief": "on"
   },
-  "why": "@daquan: комментарии в час ×3.2 к норме страницы за 2 ч (32451 лайков, 209 комм.; медиана 57910), feed",
-  "score": 3.2,
-  "seen_at": "2026-12-25T19:05+00:00"
+  "why": "@elevatemindhq: комментарии в час ×6.9 к норме страницы за 2 ч (321 лайков, 28 комм.; медиана 1376), feed",
+  "score": 6.9,
+  "seen_at": "2026-12-25T19:48+00:00"
  },
  {
-  "id": "n-e39e556a55",
+  "id": "n-44a3be92a1",
   "kind": "news",
-  "title": "Christmas Eve landslide closes California’s Pacific Coast Highway",
-  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeHA4SngtQ3hrTnNvd1J3aGpuZ2tsMW54UE9sYzhxejg2NFJkUmVpeUQ5WnE0bE9WR1ZJX1plbVlKY2VoNlNXRG0wWi1KZzF5QVFib016UjltQ0lpTnBvaXRiN0RYRnFwcUhxaGF0RFd2NmVjcXl1V0xmWUNRZXMzWDZWRndySVpDNjF3cVJoR3lNTmPSAZgBQVVfeXFMUHp5RmVKOC1kcWRfVW0tVk9YaEZoMm4zMzdlakhaTDdPX0FvYlViNjVES1RfU3UySFZOMzg0NFZBWVlxcG5lRk9iWGpkOHFDakRFSGhDRkFmekxrUmo4YXlsQ1VEMnFfM243ZDJUeXl5NzY3djdrZ0pxMEp6cWl5X3E1eWF1UnJZY1kxNWxZREJvLXNIdE9QQnc?oc=5",
+  "title": "Landslide Shuts Down Pacific Coast Highway Just North of Sycamore Canyon Road",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYXQ4UnJlcVRheFp4dWxDR1BjODdaekVGallYR3ctU1cwY1VIek8xSHloRUxVc29lQVlCZ1VBNTVZeVM5RHBDS2VBeFZOYkhORkhYZlJ0TjFHd2xUWTNSRHo3ZlNGT1hMd1lQaHJQMDI1QVRIRURMWm5IV0NBeU80UW14cVdxS2RYQlJtbldySG1LeWI0OGE2RGgxdWE5NEY0bEVUbHFrd0lybmVQd25NVlZsb1NIYVMxcGItakpCc1RxOFZp?oc=5",
   "src_at": "2026-12-25T14:37+00:00",
-  "source": "ABC7 Los Angeles, Around Prague, FOX 11 Los Angeles, Hoodline",
+  "source": "ABC7 Los Angeles, Around Prague, FOX 11 Los Angeles, KFI AM 640",
   "accounts": [
    "rocksfalls"
   ],
@@ -65,15 +86,100 @@
   },
   "why": "Google News за сутки: 11 изд. (ABC7 Los Angeles, Around Prague, FOX 11 Los Angeles)",
   "score": 11.5,
-  "seen_at": "2026-12-25T19:05+00:00"
+  "seen_at": "2026-12-25T19:48+00:00"
+ },
+ {
+  "id": "n-009d21a21c",
+  "kind": "news",
+  "title": "PCH Landslide Closes Highway Near Ventura County Line",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQckJKV1B6WjlSdjlrRGd2TXdHWVJUQ3psT2Q1U3hDbFRZckpkdk1lTDhBZFlyQ2R2ekV0M21iQ2Y4akJ4NXcyaENLb2V1MG1ZRDZEZW1sdTk2cWc4YV91MllLdi1vcmhsay1NOE5IVGxiSmxrTU1la0pKQnplNlJudDJPSzFHSzVFX0NUdEhUbElqenFZRUNrSHNB?oc=5",
+  "src_at": "2026-12-25T14:57+00:00",
+  "source": "CBS News, Hoodline, NBC Los Angeles, Orange County Register",
+  "accounts": [
+   "rocksfalls"
+  ],
+  "fit": {
+   "rocksfalls": "on"
+  },
+  "why": "Google News за сутки: 4 изд. (CBS News, Hoodline, NBC Los Angeles)",
+  "score": 4.5,
+  "seen_at": "2026-12-25T19:48+00:00"
+ },
+ {
+  "id": "n-762438d992",
+  "kind": "news",
+  "title": "+\"【NBA@STREAMs】 Boston Celtics vs Miami Heat 𝐋𝐈𝐕𝐄 ＯＮ Ｔｖ Ｃｈａｎｎｅｌ 25 December 2026",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xM01xdThxVGlNY2JNdS1FSDZmNWotRUFUUWh2eEhGU0F6UXJYNzlGYzhYWVdHT016OTd4NjRiVVFOb3NTR29OQmdlNlc1U1FrUGJqVWx5WjYyUQ?oc=5",
+  "src_at": "2026-12-25T16:59+00:00",
+  "source": "NBA.com, The Enterprise Journal",
+  "accounts": [
+   "basketballmomentsus"
+  ],
+  "fit": {
+   "basketballmomentsus": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (NBA.com, The Enterprise Journal)",
+  "score": 2.5,
+  "seen_at": "2026-12-25T19:48+00:00"
+ },
+ {
+  "id": "n-7bceefa980",
+  "kind": "news",
+  "title": "2026 NBA Christmas Day TV schedule: Full list of games & tip times",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVFlVNS1sYmhNckhweDhIVjVkcHQ3akMtNGFfUkdKWTZOa1V6TVZVanlRNEFYZXZuTUZpSEVxRnhtU2tydUlHcG8wRVhKa2tRazMwTjg3XzI1X2xPWjhLRGJjNDV1ZExWaU1hWF9sVFhPRlk0RlhvRFMtWC1mdEFJMmFkYkU?oc=5",
+  "src_at": "2026-12-25T11:01+00:00",
+  "source": "NBC Sports, Yahoo Sports",
+  "accounts": [
+   "basketballmomentsus"
+  ],
+  "fit": {
+   "basketballmomentsus": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (NBC Sports, Yahoo Sports)",
+  "score": 2.5,
+  "seen_at": "2026-12-25T19:48+00:00"
+ },
+ {
+  "id": "n-495965a17e",
+  "kind": "news",
+  "title": "WWE Announces Raw Returns of Oba Femi and John Cena",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZWxSVnpYTWJVeW9Fd3JlLUREOEMzTXdNaFNQWTFqU2M0ZXA1REFEVDEzUnJVTnhfSlFwZlczNjlQRGw4blV2YzMzQWxkMHY5a3MxcjZhQUcwNkRBVDFDZklkOXFWQVlwbkhZVENhMld5Y1hqeXdHcGJWSFlyYVpOS0VLc01fY21YQ1JsNW9jLUczX0RHT2hNaVpB?oc=5",
+  "src_at": "2026-12-25T17:33+00:00",
+  "source": "NewsBreak: Local News & Alerts, Sports Illustrated",
+  "accounts": [
+   "wrestlingmomentsus"
+  ],
+  "fit": {
+   "wrestlingmomentsus": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (NewsBreak: Local News & Alerts, Sports Illustrated)",
+  "score": 2.5,
+  "seen_at": "2026-12-25T19:48+00:00"
+ },
+ {
+  "id": "n-be1440b6dd",
+  "kind": "news",
+  "title": "'King' box office collection day 2: Shah Rukh Khan, Deepika Padukone, Abhishek Bachchan misses Rs 100 cro",
+  "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxObWRJSFZGZm1lWVVLTHNWeG5Ha2kxUUNmZkpwWUJZNWQ4NHlHVlRuNE8zLV84dlZRd1J4ZkhNMk9FQUFVVUZCUmVCeHhHX0E3bHI2QllLWjlFdUk3V3ctNDMxdnRjUUUwSmU2QkFRMVp6Z2hfR01rMXlZX1VOUHJnWGxQdVpVOC1uQU0xdnFBY09oSWN1WURqaHBGNGR3LXVxWkliaW5OTDNMSC01anpuc0FCbXFJT1RpUjlDQ1M5OUtYX0Z3Qmg2UkRnR3R3Tm5LWWJ6TERmb243TXFGaDhMUEItd3JPYzBvc2tfZVVOb09ERzh4ZEVxVUJuMW5TcjFGNEVnZHNxUFVyek9hdVI0SVZtMjBOb2VpdnRKTVp0di1SYjRfY25hbGdIU2FkZ0VraDdYeU9TcHI5UG92RjdpUVp1dXpsNmhxUUMxME1kLXV4MFVwVXk0MDlzc1NMMFlQOVRzWFpZNS1Qc2VhUXk5aS03S3RQWURLVjY4bNIBggNBVV95cUxQTGN1SWdQS1l1dC1kWEZlRE1NLUZySEZJTWZXclNXdFJtTjVGRnEzbDhCWDJZVW9Zekw4TjdENFJRbTBBeTZmVzhJLWlabkhHUTBYUlgtdUg2NldJTEdtdjdxV285Wjk3WTFXb2tnaFdmRUJFaXA0RU9Pc3RkcE4yeGZkS3hjVV9vbEs5VG8tUU51VVlFSnZGV09ydTFkTkJGVldRYUJqWVFpYTRDaFVacWxjbmVRS0xXdUx2aXdGcXBJRC1EZ25NbHpjTFZSanBzSE4yWkZtVVd2RDFkSEFWTmp5OVdTUmxCTHphYlBGRWV5Ujg0UmdOUmlNeTlCeW9aMDF4X05HMWowTEV5cVNSbVZyM2Fjc1Nkd2hFWWpUMmZwT21VMzZ2a0RGNm9nNUtOazFrcTctcG4xTWZqcklLYS1zQ2EtZzVSZFNDZ1BJaG5WaS04UUpaN1BpbGJrTG5YekRuc2xGRXVvRmZ4M0pPdkxKTVBYcGZBNm0temU2VDZIdw?oc=5",
+  "src_at": "2026-12-25T01:12+00:00",
+  "source": "Filmfare, The Times of India",
+  "accounts": [
+   "spottedhollywood"
+  ],
+  "fit": {
+   "spottedhollywood": "adjacent"
+  },
+  "why": "Google News за сутки: 2 изд. (Filmfare, The Times of India)",
+  "score": 2,
+  "seen_at": "2026-12-25T19:48+00:00"
  },
  {
   "id": "n-1aed4489d8",
   "kind": "news",
   "title": "John Cena and Oba Femi's Return to WWE Raw Announced in New Video on Christmas",
   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQX3lKdlBPaWI2X2ptZTRMdEVMZTVqMVJIakYyZklrdTJqMERlR2tnd3VHcGVKdDRLYXZnNjZ2bWJxQjBweEh4RDBYU3BIcW95bjVSRnhvYy13Z2liaFV6Y1JBVUQwSHYzM19kOGpoeUpaMkNpa19pSDI2WU11RzhZalBoU0ZPMnlxMl9XOXY3eGdfa2MzUk5uVWl6MlFWX0ZLN2c0VG5POE1odmlkcEw1UWxBaw?oc=5",
-  "src_at": "2026-12-25T16:59+00:00",
-  "source": "Bleacher Report, F4W/WON, Fightful, Sports Illustrated",
+  "src_at": "2026-12-25T16:48+00:00",
+  "source": "Bleacher Report, F4W/WON, Fightful, Wrestling-Online.com",
   "accounts": [
    "wrestlingmomentsus"
   ],
@@ -99,23 +205,6 @@
   },
   "why": "Google News за сутки: 5 изд. (Fast Company, MySA, NewsNation)",
   "score": 5.5,
-  "seen_at": "2026-12-25T19:05+00:00"
- },
- {
-  "id": "n-8781a5789d",
-  "kind": "news",
-  "title": "What channel is Broncos-Bills game today live? How to watch NFL Christmas Day games tonight, time",
-  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNVliMV9KanlFc3EzeGpnbndfdlR6YXVRZFlSdVhIakRRVWIwSjFMTUwzTXA1Ykx1MEVwVGhBdXFGcHI4VWNqaDdkbGNXWFoyNGUwcFZRYWlTeFdFSEEyUjk2MnN4UEdzUHJMSlBGN1FyVVdGa2Z6UGJGb3lKMHVLSkVEbnV1XzBGSGF3MjNR?oc=5",
-  "src_at": "2026-12-25T15:15+00:00",
-  "source": "The Oklahoman, USA Today, Yahoo Sports",
-  "accounts": [
-   "americanfootballfights"
-  ],
-  "fit": {
-   "americanfootballfights": "on"
-  },
-  "why": "Google News за сутки: 3 изд. (The Oklahoman, USA Today, Yahoo Sports)",
-  "score": 3.5,
   "seen_at": "2026-12-25T19:05+00:00"
  },
  {
@@ -150,23 +239,6 @@
   },
   "why": "Google News за сутки: 3 изд. (Depor, NewsBreak: Local News & Alerts, People.com)",
   "score": 3.5,
-  "seen_at": "2026-12-25T19:05+00:00"
- },
- {
-  "id": "n-2c068c114e",
-  "kind": "news",
-  "title": "Video Captures Deadly Collapse of Webb County, TX, Warehouse",
-  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSi1rc3pRcW9Yb3kzUEtWU0c2aGJlNHFTR3Rja3pKQVlJbWxWd2tyUk5BdkJJRTRwd29DWWhkejdLcnE5QlF2WWlYbjV1S0szSkhFdVgxWExfN0xqV3VDMTV4VHRCeXNZb0k3c0ctcXQ5UVYwZU1nOS1sa0NwbWNWWWZucmtwT3hKSlRKMWktemRQeEdkeUU3QkFLUUtrLWdKSThxOW1xLTZ5WUt5VGx5Z0NVYWxHT3EzZEFFYWJjbElONWh4ZnFnUDEyV09pQ1l6ODR2aHdWU3dLSGs?oc=5",
-  "src_at": "2026-12-24T19:23+00:00",
-  "source": "ConchoValleyHomepage.com, Firehouse.com",
-  "accounts": [
-   "dangerconstruction"
-  ],
-  "fit": {
-   "dangerconstruction": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (ConchoValleyHomepage.com, Firehouse.com)",
-  "score": 2.5,
   "seen_at": "2026-12-25T19:05+00:00"
  },
  {
@@ -238,23 +310,6 @@
   "seen_at": "2026-12-25T19:05+00:00"
  },
  {
-  "id": "n-1d99440ff5",
-  "kind": "news",
-  "title": "The Ritz head chef settles Christmas dinner debate over Yorkshire puddings",
-  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLUFybjRBQUhPM3M0bjdZMVEzVmxrUVZTYjV3SjluZWRDQkVzeDBkQzFCdWZJRlVJbk1LQU1QdTQ4NXU1YXc0WnBpeFRkRlF0UE13NF81QnBfdjM4UVkwMjh4dHNnc3BUcmVaaGg1NldWNEx6dXh0TUhIbHgzVzY4UXVNQktnWHF4dzlsaWFzUkNaV0E2NmttVzZwenhNWE1K?oc=5",
-  "src_at": "2026-12-25T06:00+00:00",
-  "source": "Cambridge News, Daily Express",
-  "accounts": [
-   "cookskillchief"
-  ],
-  "fit": {
-   "cookskillchief": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (Cambridge News, Daily Express)",
-  "score": 2.5,
-  "seen_at": "2026-12-25T19:05+00:00"
- },
- {
   "id": "n-17390f7119",
   "kind": "news",
   "title": "How Mixologist Lonnie Finley Trained Brad Pitt To Be A Seasoned Barkeep",
@@ -272,36 +327,208 @@
   "seen_at": "2026-12-25T19:05+00:00"
  },
  {
-  "id": "n-6a0ceba599",
+  "id": "t-18112472192258079",
+  "kind": "trend",
+  "title": "Carlos PenaVega reveals on his podcast why he was the only Big Time Rush member absent from bandmate James Maslow’s wedding: “The truth is g",
+  "url": "https://www.instagram.com/p/DhYUruHieUE/",
+  "src_at": "2026-12-25T17:35+00:00",
+  "source": "@popcrave",
+  "accounts": [
+   "coverededit"
+  ],
+  "fit": {
+   "coverededit": "on"
+  },
+  "why": "@popcrave: комментарии в час ×5.7 к норме страницы за 2 ч (776 лайков, 20 комм.; медиана 1139), feed",
+  "score": 5.7,
+  "seen_at": "2026-12-25T19:05+00:00"
+ },
+ {
+  "id": "t-17979864702196492",
+  "kind": "trend",
+  "title": "Ariana Grande was the most streamed artist on Spotify on Christmas Eve. #arianagrande #charts #music #christmas",
+  "url": "https://www.instagram.com/p/DhYHKt8ONNf/",
+  "src_at": "2026-12-25T15:35+00:00",
+  "source": "@popcrave",
+  "accounts": [
+   "coverededit"
+  ],
+  "fit": {
+   "coverededit": "on"
+  },
+  "why": "@popcrave: лайки в час ×5.6 к норме страницы за 4 ч (2445 лайков, 24 комм.; медиана 1139), feed",
+  "score": 5.6,
+  "seen_at": "2026-12-25T19:05+00:00"
+ },
+ {
+  "id": "t-18127238143947601",
+  "kind": "trend",
+  "title": "Mc yall #christmas #memes",
+  "url": "https://www.instagram.com/p/DhYUDSyhrxy/",
+  "src_at": "2026-12-25T17:28+00:00",
+  "source": "@daquan",
+  "accounts": [
+   "coverededit"
+  ],
+  "fit": {
+   "coverededit": "on"
+  },
+  "why": "@daquan: комментарии в час ×3.2 к норме страницы за 2 ч (32451 лайков, 209 комм.; медиана 57910), feed",
+  "score": 3.2,
+  "seen_at": "2026-12-25T19:05+00:00"
+ },
+ {
+  "id": "n-e39e556a55",
   "kind": "news",
-  "title": "Landslide closes PCH near Ventura County line for unknown duration",
-  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTnJZSUk1LURCQkVibzJmdEVfSWVBZzcwME1QcmJIX2kySWhzWVlwSmVTTzFEZUFIc05IYVg4eEFUWTEtVkVrcXNsQXdqZDdqcnRkX1RLOHB0TE01RUNUWjNvNGg0WTBmY2lCQmtZbFFmd09xUkxNYzFfU1U3bDd5TGRrQXZxZFltVkhqbDNzMkRWLUxGbWJXTk9ZQmtBOWRTSFk1Rkw1dVlBSW9SZk5mdzdIbjBpc0nSAb8BQVVfeXFMUGtTR1dwUnZ0N2UzRXRlZFgzbVlVQ21OT1pTN09GMXM5R0tTb2pZSU1qcnB3RFhQWkhJTmtETW05bzhFMXNWVll1ZFpkaUNQenFaTzEzOXVmX1ZCejhXMGpua0hURDRLT21oVmtSY09FUy1EQnZVMGhQWTh1N1ZSajJzcWRtQW5yVGRLdnJrN2l0T3lRdkJfZGREM3pqZ2xaaTJTSjdQb1VsQUZmczk1M1VPSDVQSGNKcll1RndZS00?oc=5",
-  "src_at": "2026-12-25T14:57+00:00",
-  "source": "CBS News, NBC Los Angeles, Orange County Register",
+  "title": "Christmas Eve landslide closes California’s Pacific Coast Highway",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeHA4SngtQ3hrTnNvd1J3aGpuZ2tsMW54UE9sYzhxejg2NFJkUmVpeUQ5WnE0bE9WR1ZJX1plbVlKY2VoNlNXRG0wWi1KZzF5QVFib016UjltQ0lpTnBvaXRiN0RYRnFwcUhxaGF0RFd2NmVjcXl1V0xmWUNRZXMzWDZWRndySVpDNjF3cVJoR3lNTmPSAZgBQVVfeXFMUHp5RmVKOC1kcWRfVW0tVk9YaEZoMm4zMzdlakhaTDdPX0FvYlViNjVES1RfU3UySFZOMzg0NFZBWVlxcG5lRk9iWGpkOHFDakRFSGhDRkFmekxrUmo4YXlsQ1VEMnFfM243ZDJUeXl5NzY3djdrZ0pxMEp6cWl5X3E1eWF1UnJZY1kxNWxZREJvLXNIdE9QQnc?oc=5",
+  "src_at": "2026-12-25T14:37+00:00",
+  "source": "ABC7 Los Angeles, Around Prague, FOX 11 Los Angeles, Hoodline",
   "accounts": [
    "rocksfalls"
   ],
   "fit": {
    "rocksfalls": "on"
   },
-  "why": "Google News за сутки: 3 изд. (CBS News, NBC Los Angeles, Orange County Register)",
+  "why": "Google News за сутки: 11 изд. (ABC7 Los Angeles, Around Prague, FOX 11 Los Angeles)",
+  "score": 11.5,
+  "seen_at": "2026-12-25T19:05+00:00"
+ },
+ {
+  "id": "n-8781a5789d",
+  "kind": "news",
+  "title": "What channel is Broncos-Bills game today live? How to watch NFL Christmas Day games tonight, time",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNVliMV9KanlFc3EzeGpnbndfdlR6YXVRZFlSdVhIakRRVWIwSjFMTUwzTXA1Ykx1MEVwVGhBdXFGcHI4VWNqaDdkbGNXWFoyNGUwcFZRYWlTeFdFSEEyUjk2MnN4UEdzUHJMSlBGN1FyVVdGa2Z6UGJGb3lKMHVLSkVEbnV1XzBGSGF3MjNR?oc=5",
+  "src_at": "2026-12-25T15:15+00:00",
+  "source": "The Oklahoman, USA Today, Yahoo Sports",
+  "accounts": [
+   "americanfootballfights"
+  ],
+  "fit": {
+   "americanfootballfights": "on"
+  },
+  "why": "Google News за сутки: 3 изд. (The Oklahoman, USA Today, Yahoo Sports)",
   "score": 3.5,
+  "seen_at": "2026-12-25T19:05+00:00"
+ },
+ {
+  "id": "n-2c068c114e",
+  "kind": "news",
+  "title": "Video Captures Deadly Collapse of Webb County, TX, Warehouse",
+  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSi1rc3pRcW9Yb3kzUEtWU0c2aGJlNHFTR3Rja3pKQVlJbWxWd2tyUk5BdkJJRTRwd29DWWhkejdLcnE5QlF2WWlYbjV1S0szSkhFdVgxWExfN0xqV3VDMTV4VHRCeXNZb0k3c0ctcXQ5UVYwZU1nOS1sa0NwbWNWWWZucmtwT3hKSlRKMWktemRQeEdkeUU3QkFLUUtrLWdKSThxOW1xLTZ5WUt5VGx5Z0NVYWxHT3EzZEFFYWJjbElONWh4ZnFnUDEyV09pQ1l6ODR2aHdWU3dLSGs?oc=5",
+  "src_at": "2026-12-24T19:23+00:00",
+  "source": "ConchoValleyHomepage.com, Firehouse.com",
+  "accounts": [
+   "dangerconstruction"
+  ],
+  "fit": {
+   "dangerconstruction": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (ConchoValleyHomepage.com, Firehouse.com)",
+  "score": 2.5,
+  "seen_at": "2026-12-25T19:05+00:00"
+ },
+ {
+  "id": "n-1d99440ff5",
+  "kind": "news",
+  "title": "The Ritz head chef settles Christmas dinner debate over Yorkshire puddings",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLUFybjRBQUhPM3M0bjdZMVEzVmxrUVZTYjV3SjluZWRDQkVzeDBkQzFCdWZJRlVJbk1LQU1QdTQ4NXU1YXc0WnBpeFRkRlF0UE13NF81QnBfdjM4UVkwMjh4dHNnc3BUcmVaaGg1NldWNEx6dXh0TUhIbHgzVzY4UXVNQktnWHF4dzlsaWFzUkNaV0E2NmttVzZwenhNWE1K?oc=5",
+  "src_at": "2026-12-25T06:00+00:00",
+  "source": "Cambridge News, Daily Express",
+  "accounts": [
+   "cookskillchief"
+  ],
+  "fit": {
+   "cookskillchief": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (Cambridge News, Daily Express)",
+  "score": 2.5,
+  "seen_at": "2026-12-25T19:05+00:00"
+ },
+ {
+  "id": "t-18119759546238019",
+  "kind": "trend",
+  "title": "The woman sitting between Chris Evans and Regina King at the 2019 Oscars was Gloria, Regina’s mum. King had just won her first Oscar for pla",
+  "url": "https://www.instagram.com/reel/DhYKCxAx4a1/",
+  "src_at": "2026-12-25T16:00+00:00",
+  "source": "@blowingfact",
+  "accounts": [
+   "coverededit",
+   "spottedhollywood"
+  ],
+  "fit": {
+   "coverededit": "on",
+   "spottedhollywood": "on"
+  },
+  "why": "@blowingfact: комментарии в час ×14.2 к норме страницы за 4 ч (10606 лайков, 96 комм.; медиана 3562), reels",
+  "score": 14.2,
   "seen_at": "2026-12-25T17:33+00:00"
  },
  {
-  "id": "n-d814719515",
-  "kind": "news",
-  "title": "WWE SmackDown Christmas Preview: Match Card, Start Time & How to Watch",
-  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdWtubFltY2t4SnJMYXFuN1pKcnVZVVNSYkN6MV9KNGd3ZFlTZkE4cU9waDZNS3VlcVl3bmVUaTVlU0Z4M29tNUVFclRCUmltY05lNXBPVWtRV0EyMGhkWFZXMzAyS2dLQkNzNWdaN0JkZG9lZHdPSjdPWWNqVlB2cHp6UGRSTzVObm00bm95WVlmV2dQMTZF?oc=5",
-  "src_at": "2026-12-25T10:30+00:00",
-  "source": "Athlon Sports, The Times of India, Yahoo Sports",
+  "id": "t-18187289377438199",
+  "kind": "trend",
+  "title": "Buddy was going through it 😭 #nba #nhl #christmas #willferrell",
+  "url": "https://www.instagram.com/reel/DhYEQ-nuvuQ/",
+  "src_at": "2026-12-25T15:10+00:00",
+  "source": "@bleacherreport",
+  "accounts": [
+   "basketballmomentsus"
+  ],
+  "fit": {
+   "basketballmomentsus": "on"
+  },
+  "why": "@bleacherreport: лайки в час ×6.4 к норме страницы за 5 ч (237219 лайков, 1381 комм.; медиана 84133), reels",
+  "score": 6.4,
+  "seen_at": "2026-12-25T17:33+00:00"
+ },
+ {
+  "id": "t-17967382008000496",
+  "kind": "trend",
+  "title": "Jake Paul says he would do it all again “in a heartbeat” 👀 (via jakepaul) #boxing #fight #jakepaul #knockout",
+  "url": "https://www.instagram.com/reel/DhYHSUruMmm/",
+  "src_at": "2026-12-25T15:36+00:00",
+  "source": "@bleacherreport",
+  "accounts": [
+   "americanfootballfights"
+  ],
+  "fit": {
+   "americanfootballfights": "on"
+  },
+  "why": "@bleacherreport: комментарии в час ×4.2 к норме страницы за 4 ч (55336 лайков, 2645 комм.; медиана 84133), reels",
+  "score": 4.2,
+  "seen_at": "2026-12-25T17:33+00:00"
+ },
+ {
+  "id": "t-17953429896366240",
+  "kind": "trend",
+  "title": "From Whoville to world tours 🤘⁠ ⁠ Taylor Momsen was just seven years old when The Grinch hit cinemas in 2000. She went on to star in Gossip ",
+  "url": "https://www.instagram.com/p/DhYKFUIJa0j/",
+  "src_at": "2026-12-25T16:01+00:00",
+  "source": "@ladbible",
   "accounts": [
    "wrestlingmomentsus"
   ],
   "fit": {
-   "wrestlingmomentsus": "on"
+   "wrestlingmomentsus": "adjacent"
   },
-  "why": "Google News за сутки: 3 изд. (Athlon Sports, The Times of India, Yahoo Sports)",
+  "why": "@ladbible: комментарии в час ×3.5 к норме страницы за 4 ч (11412 лайков, 153 комм.; медиана 13706), feed",
+  "score": 3.5,
+  "seen_at": "2026-12-25T17:33+00:00"
+ },
+ {
+  "id": "n-7e79e50eea",
+  "kind": "news",
+  "title": "Anything But Ghosts Trailer: Curry Barker’s Next Horror",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTnl3MFhrdGtqdkJBeVF6Mm9jZmozZ19lUXBEdVY0d3hiZFVpXzV0NFdBdHVzdmRTdElLLXZFS18tTmp4dDI3MGkwTFlET3NpeWtKNno0UHJ5NkVKYXR0VXhJQVFlQUFrRjIzNTUyaXVnaXNNbGYzT29GN21DRnBqcXBkUk13cExtNzlwVG50QVhiTm9wSkZCT1pPYmZ1QmVmb3NoTkVCeDJkWVhGMzhsV3lvSXhkWFptc196M0FB?oc=5",
+  "src_at": "2026-12-24T20:58+00:00",
+  "source": "25YearsLaterSite.com, The Geekiary, Yahoo",
+  "accounts": [
+   "monstrousmovies"
+  ],
+  "fit": {
+   "monstrousmovies": "on"
+  },
+  "why": "Google News за сутки: 3 изд. (25YearsLaterSite.com, The Geekiary, Yahoo)",
   "score": 3.5,
   "seen_at": "2026-12-25T17:33+00:00"
  },
@@ -357,19 +584,19 @@
   "seen_at": "2026-12-25T17:33+00:00"
  },
  {
-  "id": "n-c5ab3ea0cf",
+  "id": "n-d814719515",
   "kind": "news",
-  "title": "AEW releases final episode of ‘The Toni Storm Tapes’",
-  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcl9LZHp5RHpvQkdDaU5ZaVIxWFpjWl9zUFk3N2ZkVWhWQUtQZE1rM1pGX1htcjZ0RGQwWVVzSnBIelRnTGFpOTM2YVc2a2ZWcTdrZTdCb2tJdUJneWJ2alZQd2NPUHpfeEVPRUpqTVdPdjZJclZCN2s2RXBVeEtXNHJ5LXRXNlgtWjdQS1BfMA?oc=5",
-  "src_at": "2026-12-25T15:00+00:00",
-  "source": "All Elite Wrestling, F4W/WON",
+  "title": "WWE SmackDown Christmas Preview: Match Card, Start Time & How to Watch",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcW9rWTlDc2M5eFNKVzFRMUZrZlk1TGhSbzNoaTRtVlpsVFRlMHdIMERKYnNJLS1JeUJWallGejhCSmFnak41MGExT2ZhOFQtc0FoZlBxM3RTeW00OVBkRU91bFFIMEJVR1l3cHBRZzczZWpZQ082bmR5LS1OWmp3Y3dReXdsYUlY?oc=5",
+  "src_at": "2026-12-25T12:44+00:00",
+  "source": "AOL.com, Yahoo Sports",
   "accounts": [
    "wrestlingmomentsus"
   ],
   "fit": {
    "wrestlingmomentsus": "on"
   },
-  "why": "Google News за сутки: 2 изд. (All Elite Wrestling, F4W/WON)",
+  "why": "Google News за сутки: 2 изд. (AOL.com, Yahoo Sports)",
   "score": 2.5,
   "seen_at": "2026-12-25T17:33+00:00"
  },
@@ -391,19 +618,36 @@
   "seen_at": "2026-12-25T17:33+00:00"
  },
  {
-  "id": "n-7e79e50eea",
+  "id": "n-6a0ceba599",
   "kind": "news",
-  "title": "Anything But Ghosts Trailer: Curry Barker’s Next Horror",
-  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTnl3MFhrdGtqdkJBeVF6Mm9jZmozZ19lUXBEdVY0d3hiZFVpXzV0NFdBdHVzdmRTdElLLXZFS18tTmp4dDI3MGkwTFlET3NpeWtKNno0UHJ5NkVKYXR0VXhJQVFlQUFrRjIzNTUyaXVnaXNNbGYzT29GN21DRnBqcXBkUk13cExtNzlwVG50QVhiTm9wSkZCT1pPYmZ1QmVmb3NoTkVCeDJkWVhGMzhsV3lvSXhkWFptc196M0FB?oc=5",
-  "src_at": "2026-12-25T02:06+00:00",
-  "source": "25YearsLaterSite.com, The Geekiary",
+  "title": "Landslide closes PCH near Ventura County line for unknown duration",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTnJZSUk1LURCQkVibzJmdEVfSWVBZzcwME1QcmJIX2kySWhzWVlwSmVTTzFEZUFIc05IYVg4eEFUWTEtVkVrcXNsQXdqZDdqcnRkX1RLOHB0TE01RUNUWjNvNGg0WTBmY2lCQmtZbFFmd09xUkxNYzFfU1U3bDd5TGRrQXZxZFltVkhqbDNzMkRWLUxGbWJXTk9ZQmtBOWRTSFk1Rkw1dVlBSW9SZk5mdzdIbjBpc0nSAb8BQVVfeXFMUGtTR1dwUnZ0N2UzRXRlZFgzbVlVQ21OT1pTN09GMXM5R0tTb2pZSU1qcnB3RFhQWkhJTmtETW05bzhFMXNWVll1ZFpkaUNQenFaTzEzOXVmX1ZCejhXMGpua0hURDRLT21oVmtSY09FUy1EQnZVMGhQWTh1N1ZSajJzcWRtQW5yVGRLdnJrN2l0T3lRdkJfZGREM3pqZ2xaaTJTSjdQb1VsQUZmczk1M1VPSDVQSGNKcll1RndZS00?oc=5",
+  "src_at": "2026-12-25T14:57+00:00",
+  "source": "CBS News, NBC Los Angeles, Orange County Register",
   "accounts": [
-   "monstrousmovies"
+   "rocksfalls"
   ],
   "fit": {
-   "monstrousmovies": "on"
+   "rocksfalls": "on"
   },
-  "why": "Google News за сутки: 2 изд. (25YearsLaterSite.com, The Geekiary)",
+  "why": "Google News за сутки: 3 изд. (CBS News, NBC Los Angeles, Orange County Register)",
+  "score": 3.5,
+  "seen_at": "2026-12-25T17:33+00:00"
+ },
+ {
+  "id": "n-c5ab3ea0cf",
+  "kind": "news",
+  "title": "AEW releases final episode of ‘The Toni Storm Tapes’",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcl9LZHp5RHpvQkdDaU5ZaVIxWFpjWl9zUFk3N2ZkVWhWQUtQZE1rM1pGX1htcjZ0RGQwWVVzSnBIelRnTGFpOTM2YVc2a2ZWcTdrZTdCb2tJdUJneWJ2alZQd2NPUHpfeEVPRUpqTVdPdjZJclZCN2s2RXBVeEtXNHJ5LXRXNlgtWjdQS1BfMA?oc=5",
+  "src_at": "2026-12-25T15:00+00:00",
+  "source": "All Elite Wrestling, F4W/WON",
+  "accounts": [
+   "wrestlingmomentsus"
+  ],
+  "fit": {
+   "wrestlingmomentsus": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (All Elite Wrestling, F4W/WON)",
   "score": 2.5,
   "seen_at": "2026-12-25T17:33+00:00"
  },
@@ -425,59 +669,6 @@
   "seen_at": "2026-12-25T17:33+00:00"
  },
  {
-  "id": "t-18119759546238019",
-  "kind": "trend",
-  "title": "The woman sitting between Chris Evans and Regina King at the 2019 Oscars was Gloria, Regina’s mum. King had just won her first Oscar for pla",
-  "url": "https://www.instagram.com/reel/DhYKCxAx4a1/",
-  "src_at": "2026-12-25T16:00+00:00",
-  "source": "@blowingfact",
-  "accounts": [
-   "coverededit",
-   "spottedhollywood"
-  ],
-  "fit": {
-   "coverededit": "on",
-   "spottedhollywood": "on"
-  },
-  "why": "@blowingfact: комментарии в час ×11.6 к норме страницы за 2 ч (5665 лайков, 50 комм.; медиана 3454), reels",
-  "score": 11.6,
-  "seen_at": "2026-12-25T17:33+00:00"
- },
- {
-  "id": "t-18187289377438199",
-  "kind": "trend",
-  "title": "Buddy was going through it 😭 #nba #nhl #christmas #willferrell",
-  "url": "https://www.instagram.com/reel/DhYEQ-nuvuQ/",
-  "src_at": "2026-12-25T15:10+00:00",
-  "source": "@bleacherreport",
-  "accounts": [
-   "basketballmomentsus"
-  ],
-  "fit": {
-   "basketballmomentsus": "on"
-  },
-  "why": "@bleacherreport: лайки в час ×5.2 к норме страницы за 2 ч (99480 лайков, 648 комм.; медиана 60639), reels",
-  "score": 5.2,
-  "seen_at": "2026-12-25T17:33+00:00"
- },
- {
-  "id": "t-17967382008000496",
-  "kind": "trend",
-  "title": "Jake Paul says he would do it all again “in a heartbeat” 👀 (via jakepaul) #boxing #fight #jakepaul #knockout",
-  "url": "https://www.instagram.com/reel/DhYHSUruMmm/",
-  "src_at": "2026-12-25T15:36+00:00",
-  "source": "@bleacherreport",
-  "accounts": [
-   "americanfootballfights"
-  ],
-  "fit": {
-   "americanfootballfights": "on"
-  },
-  "why": "@bleacherreport: комментарии в час ×3.7 к норме страницы за 2 ч (32539 лайков, 1600 комм.; медиана 60639), reels",
-  "score": 3.7,
-  "seen_at": "2026-12-25T17:33+00:00"
- },
- {
   "id": "t-18037465214858278",
   "kind": "trend",
   "title": "Hydraulic rock splitting uses powerful internal forces to fracture large rocks without explosives, reducing noise and vibration during excav",
@@ -492,23 +683,6 @@
   },
   "why": "@interestingengineering: комментарии в час ×3.3 к норме страницы за 23 ч (3501 лайков, 50 комм.; медиана 1273), reels",
   "score": 3.3,
-  "seen_at": "2026-12-25T17:33+00:00"
- },
- {
-  "id": "t-17953429896366240",
-  "kind": "trend",
-  "title": "From Whoville to world tours 🤘⁠ ⁠ Taylor Momsen was just seven years old when The Grinch hit cinemas in 2000. She went on to star in Gossip ",
-  "url": "https://www.instagram.com/p/DhYKFUIJa0j/",
-  "src_at": "2026-12-25T16:01+00:00",
-  "source": "@ladbible",
-  "accounts": [
-   "wrestlingmomentsus"
-  ],
-  "fit": {
-   "wrestlingmomentsus": "adjacent"
-  },
-  "why": "@ladbible: комментарии в час ×3.2 к норме страницы за 2 ч (5735 лайков, 91 комм.; медиана 14046), feed",
-  "score": 3.2,
   "seen_at": "2026-12-25T17:33+00:00"
  },
  {
@@ -767,6 +941,40 @@
   "seen_at": "2026-12-25T16:00+00:00"
  },
  {
+  "id": "t-18119209154151244",
+  "kind": "trend",
+  "title": "A schoolteacher was reportedly arrested following allegations of sexual misconduct involving a teenage student. The allegations raise seriou",
+  "url": "https://www.instagram.com/p/DhXu1R0nV0K/",
+  "src_at": "2026-12-25T12:02+00:00",
+  "source": "@bruhgram",
+  "accounts": [
+   "coverededit"
+  ],
+  "fit": {
+   "coverededit": "on"
+  },
+  "why": "@bruhgram: комментарии в час ×34.0 к норме страницы за 8 ч (None лайков, 329 комм.; медиана 8594), feed",
+  "score": 34.0,
+  "seen_at": "2026-12-25T14:28+00:00"
+ },
+ {
+  "id": "t-18508246843102624",
+  "kind": "trend",
+  "title": "🎬 Vin Diesel was born Mark Sinclair on July 18, 1967, in Alameda County, California. He began acting at a young age and later wrote, directe",
+  "url": "https://www.instagram.com/reel/DhWZ-YkhNOS/",
+  "src_at": "2026-12-24T23:41+00:00",
+  "source": "@wasted",
+  "accounts": [
+   "spottedhollywood"
+  ],
+  "fit": {
+   "spottedhollywood": "adjacent"
+  },
+  "why": "@wasted: комментарии в час ×11.1 к норме страницы за 20 ч (80832 лайков, 2152 комм.; медиана 26308), reels",
+  "score": 11.1,
+  "seen_at": "2026-12-25T14:28+00:00"
+ },
+ {
   "id": "n-fe46d1d3cd",
   "kind": "news",
   "title": "Kangana Ranaut honours Clint Eastwood’s unconventional film career",
@@ -780,23 +988,6 @@
    "spottedhollywood": "on"
   },
   "why": "Google News за сутки: 3 изд. (ANI News, Mid-Day, The News Mill)",
-  "score": 3.5,
-  "seen_at": "2026-12-25T14:28+00:00"
- },
- {
-  "id": "n-d6a765b7a8",
-  "kind": "news",
-  "title": "Laredo Warehouse Collapse Kills 3, Injures 3: Investigators Probe 'Potential Criminal Activity'",
-  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUU1YQ00yMHdXcTNlbmFWZkhncFR3VlFtX1hoZk52Z296YUJBMDJRODA0R3B4dXdlc2pObDVfbU42V0tObkV6WWt6a2hDbXdmY05jakNoTDlZMkpqaWRiT3V4OFJPTkRDVjJXNHVhUFpRSGpXVmlTMGVuNFhqdVFNaDBUT09hV0RfV1VPVGVQQ2JrSXM4eXdfeA?oc=5",
-  "src_at": "2026-12-24T19:36+00:00",
-  "source": "Hoodline, Laredo Morning Times, Latin Times",
-  "accounts": [
-   "dangerconstruction"
-  ],
-  "fit": {
-   "dangerconstruction": "on"
-  },
-  "why": "Google News за сутки: 3 изд. (Hoodline, Laredo Morning Times, Latin Times)",
   "score": 3.5,
   "seen_at": "2026-12-25T14:28+00:00"
  },
@@ -818,37 +1009,20 @@
   "seen_at": "2026-12-25T14:28+00:00"
  },
  {
-  "id": "t-18119209154151244",
-  "kind": "trend",
-  "title": "A schoolteacher was reportedly arrested following allegations of sexual misconduct involving a teenage student. The allegations raise seriou",
-  "url": "https://www.instagram.com/p/DhXu1R0nV0K/",
-  "src_at": "2026-12-25T12:02+00:00",
-  "source": "@bruhgram",
+  "id": "n-d6a765b7a8",
+  "kind": "news",
+  "title": "Laredo Warehouse Collapse Kills 3, Injures 3: Investigators Probe 'Potential Criminal Activity'",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUU1YQ00yMHdXcTNlbmFWZkhncFR3VlFtX1hoZk52Z296YUJBMDJRODA0R3B4dXdlc2pObDVfbU42V0tObkV6WWt6a2hDbXdmY05jakNoTDlZMkpqaWRiT3V4OFJPTkRDVjJXNHVhUFpRSGpXVmlTMGVuNFhqdVFNaDBUT09hV0RfV1VPVGVQQ2JrSXM4eXdfeA?oc=5",
+  "src_at": "2026-12-24T22:03+00:00",
+  "source": "Hoodline, Latin Times",
   "accounts": [
-   "coverededit"
+   "dangerconstruction"
   ],
   "fit": {
-   "coverededit": "on"
+   "dangerconstruction": "on"
   },
-  "why": "@bruhgram: комментарии в час ×31.5 к норме страницы за 6 ч (None лайков, 249 комм.; медиана 8230), feed",
-  "score": 31.5,
-  "seen_at": "2026-12-25T14:28+00:00"
- },
- {
-  "id": "t-18508246843102624",
-  "kind": "trend",
-  "title": "🎬 Vin Diesel was born Mark Sinclair on July 18, 1967, in Alameda County, California. He began acting at a young age and later wrote, directe",
-  "url": "https://www.instagram.com/reel/DhWZ-YkhNOS/",
-  "src_at": "2026-12-24T23:41+00:00",
-  "source": "@wasted",
-  "accounts": [
-   "spottedhollywood"
-  ],
-  "fit": {
-   "spottedhollywood": "adjacent"
-  },
-  "why": "@wasted: комментарии в час ×3.5 к норме страницы за 15 ч (62855 лайков, 1683 комм.; медиана 77523), reels",
-  "score": 3.5,
+  "why": "Google News за сутки: 2 изд. (Hoodline, Latin Times)",
+  "score": 2.5,
   "seen_at": "2026-12-25T14:28+00:00"
  },
  {
@@ -1192,20 +1366,20 @@
   "seen_at": "2026-12-25T13:44+00:00"
  },
  {
-  "id": "n-66aa749edb",
+  "id": "n-ca8571ca6b",
   "kind": "news",
-  "title": "Fast Food Restaurants Open, Closed on Christmas Day 2026",
-  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYkRLNFFvbkY3NHdCSXJCUjJOdUsxV3hzVWR2bVFPbFRUMENjUmxOWFRhdzhmekFnSU1Jc2k5WHdmM3BnZDRELXV6VGRmZ05IMDROb01jQXFSR3p1U2ZSVFJWcHkyZEVKQThCOW1kc0dHMV9sbVlfOUpyU1BvbTlRYVN0bFVBTEtKWlE?oc=5",
-  "src_at": "2026-12-24T17:42+00:00",
-  "source": "Fast Company, MySA, New York Post, NewsNation",
+  "title": "Tony Gonzalez Goes on Explosive Rant After Eagles Fail to Secure Zach Ertz’s NFL Record in Front of Family & Home Fans",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQXhxeDAwbnIyeGg4SmhzajB0LVNFSkxkTF9EQTF6UnBoSTVrZk1udXprX0hDcGdfUXZxX1l6azhFaUZDSXR2LVhrYTNwTUp4bXJkcXRyLXZhSkNKRUZkYUtVSjNic1JEUjNiaC1kdVJmdFBwRWNvQXUwUVhvS2dWME5pTTVkOF9mZk1LMlVhWmxKNWtUTGhKWk9iYw?oc=5",
+  "src_at": "2026-12-25T05:40+00:00",
+  "source": "EssentiallySports, NewsBreak: Local News & Alerts, Yahoo Sports",
   "accounts": [
-   "foodservicecrash"
+   "americanfootballfights"
   ],
   "fit": {
-   "foodservicecrash": "on"
+   "americanfootballfights": "on"
   },
-  "why": "Google News за сутки: 6 изд. (Fast Company, MySA, New York Post)",
-  "score": 6.5,
+  "why": "Google News за сутки: 3 изд. (EssentiallySports, NewsBreak: Local News & Alerts, Yahoo Sports)",
+  "score": 3.5,
   "seen_at": "2026-12-25T12:12+00:00"
  },
  {
@@ -1223,6 +1397,23 @@
   },
   "why": "Google News за сутки: 2 изд. (NewsBreak: Local News & Alerts, SheFinds)",
   "score": 2.5,
+  "seen_at": "2026-12-25T12:12+00:00"
+ },
+ {
+  "id": "n-66aa749edb",
+  "kind": "news",
+  "title": "Fast Food Restaurants Open, Closed on Christmas Day 2026",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYkRLNFFvbkY3NHdCSXJCUjJOdUsxV3hzVWR2bVFPbFRUMENjUmxOWFRhdzhmekFnSU1Jc2k5WHdmM3BnZDRELXV6VGRmZ05IMDROb01jQXFSR3p1U2ZSVFJWcHkyZEVKQThCOW1kc0dHMV9sbVlfOUpyU1BvbTlRYVN0bFVBTEtKWlE?oc=5",
+  "src_at": "2026-12-24T17:42+00:00",
+  "source": "Fast Company, MySA, New York Post, NewsNation",
+  "accounts": [
+   "foodservicecrash"
+  ],
+  "fit": {
+   "foodservicecrash": "on"
+  },
+  "why": "Google News за сутки: 6 изд. (Fast Company, MySA, New York Post)",
+  "score": 6.5,
   "seen_at": "2026-12-25T12:12+00:00"
  },
  {
@@ -1257,23 +1448,6 @@
   },
   "why": "Google News за сутки: 2 изд. (The Geekiary, Zoom TV)",
   "score": 2.5,
-  "seen_at": "2026-12-25T12:12+00:00"
- },
- {
-  "id": "n-ca8571ca6b",
-  "kind": "news",
-  "title": "Tony Gonzalez Goes on Explosive Rant After Eagles Fail to Secure Zach Ertz’s NFL Record in Front of Family & Home Fans",
-  "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxObFVTM1hCSjRKd0pnOFJsOGZGX3V4WHNlVzcxMmtaaVBJamYxS3AxUlp5dUhQbzFsT2I5SzM5TjM5RWRlNGh2a2pvN3diVWlici1ZNGcyWmJlVGtDeC1mS0FJbEFjU1RaX184LXFZSU5kdzh0YkVTT0puOEZZYmFjYzVHdGJ6cTJ5WjlOanZqNzJCSEUzVjJiVlRrWlNuaUNDOWh1MUNiUVVycnlTSTFCaFQ3N21kSVliY2ExUWY4OVpyczJqaDVMWm4zMDNnaVVqM2RSN0dIVjdBb0RBNlFJamRaZXF6bHZRZURTVHlaWFl3cGU1VjFjU0hRcERhazN2SXE0cm9QRkZER2VPcHlHc3JHMG1JR1VaX0FoNWRvT0REZEZL?oc=5",
-  "src_at": "2026-12-25T05:40+00:00",
-  "source": "EssentiallySports, NewsBreak: Local News & Alerts, Yardbarker",
-  "accounts": [
-   "americanfootballfights"
-  ],
-  "fit": {
-   "americanfootballfights": "on"
-  },
-  "why": "Google News за сутки: 3 изд. (EssentiallySports, NewsBreak: Local News & Alerts, Yardbarker)",
-  "score": 3.5,
   "seen_at": "2026-12-25T12:12+00:00"
  },
  {
@@ -1481,6 +1655,23 @@
   "seen_at": "2026-12-25T12:12+00:00"
  },
  {
+  "id": "t-17929587312443819",
+  "kind": "trend",
+  "title": "🎬 Airplane! is a 1980 American comedy film written and directed by the trio of Jim Abrahams, David Zucker, and Jerry Zucker. It stars Robert",
+  "url": "https://www.instagram.com/reel/DhWX4MohHYr/",
+  "src_at": "2026-12-24T23:24+00:00",
+  "source": "@wasted",
+  "accounts": [
+   "spottedhollywood"
+  ],
+  "fit": {
+   "spottedhollywood": "on"
+  },
+  "why": "@wasted: лайки в час ×14.0 к норме страницы за 20 ч (340659 лайков, 1885 комм.; медиана 26308), reels",
+  "score": 14.0,
+  "seen_at": "2026-12-25T10:40+00:00"
+ },
+ {
   "id": "n-17a4032c31",
   "kind": "news",
   "title": "Horoscopes Today, December 25, 2026",
@@ -1515,20 +1706,20 @@
   "seen_at": "2026-12-25T10:40+00:00"
  },
  {
-  "id": "t-17929587312443819",
-  "kind": "trend",
-  "title": "🎬 Airplane! is a 1980 American comedy film written and directed by the trio of Jim Abrahams, David Zucker, and Jerry Zucker. It stars Robert",
-  "url": "https://www.instagram.com/reel/DhWX4MohHYr/",
-  "src_at": "2026-12-24T23:24+00:00",
-  "source": "@wasted",
+  "id": "n-b6e4d72cee",
+  "kind": "news",
+  "title": "James Martin says North Wales restaurant is 'best place to eat in the world'",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSFl2d0FoUkZialB2LTVLNTBkZmNXeE9obHp2MDdJVkhTWElHY2cycVR6ZlVWaFlORG82eHItTFZkM3dpM0NxYkxfSjRVYVlERmxYbkpYU3RLRWx0WnZWMnJFVkV6Y0NibFpyTU1WUF96X1ZPSndQV2hleUc5Y3Z1RkVNQ0J5WXplOTBnNzhrSlBCU1gtekHSAZsBQVVfeXFMTlNUYVFQazdWbmRHNnZoTTVRbGIzZHJiQ2lWYXFtWWdMT0Y5d0U0Z2dZRUs4Ylo3ZDloM0RVMWU3VUdQb25JWnhybVJBS280cEJRVUxkQWR2Rkt6SzVmZW1oazRlOXNNVDV3Qk5LQUw4bWVIWm9DVUZKZDhaTmtvUUYtX1VZNkt2cG13NlR1S2p3NTRXb0ZtV0NGQ3M?oc=5",
+  "src_at": "2026-12-25T08:37+00:00",
+  "source": "North Wales Live, Wales Online",
   "accounts": [
-   "spottedhollywood"
+   "cookskillchief"
   ],
   "fit": {
-   "spottedhollywood": "on"
+   "cookskillchief": "on"
   },
-  "why": "@wasted: лайки в час ×5.1 к норме страницы за 15 ч (313843 лайков, 1734 комм.; медиана 77523), reels",
-  "score": 5.1,
+  "why": "Google News за сутки: 2 изд. (North Wales Live, Wales Online)",
+  "score": 2.5,
   "seen_at": "2026-12-25T10:40+00:00"
  },
  {
@@ -1545,23 +1736,6 @@
    "privatehoroscope": "on"
   },
   "why": "Google News за сутки: 2 изд. (Starlust.org, WRAL)",
-  "score": 2.5,
-  "seen_at": "2026-12-25T10:40+00:00"
- },
- {
-  "id": "n-b6e4d72cee",
-  "kind": "news",
-  "title": "James Martin says North Wales restaurant is 'best place to eat in the world'",
-  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSFl2d0FoUkZialB2LTVLNTBkZmNXeE9obHp2MDdJVkhTWElHY2cycVR6ZlVWaFlORG82eHItTFZkM3dpM0NxYkxfSjRVYVlERmxYbkpYU3RLRWx0WnZWMnJFVkV6Y0NibFpyTU1WUF96X1ZPSndQV2hleUc5Y3Z1RkVNQ0J5WXplOTBnNzhrSlBCU1gtekHSAZsBQVVfeXFMTlNUYVFQazdWbmRHNnZoTTVRbGIzZHJiQ2lWYXFtWWdMT0Y5d0U0Z2dZRUs4Ylo3ZDloM0RVMWU3VUdQb25JWnhybVJBS280cEJRVUxkQWR2Rkt6SzVmZW1oazRlOXNNVDV3Qk5LQUw4bWVIWm9DVUZKZDhaTmtvUUYtX1VZNkt2cG13NlR1S2p3NTRXb0ZtV0NGQ3M?oc=5",
-  "src_at": "2026-12-25T08:37+00:00",
-  "source": "North Wales Live, Wales Online",
-  "accounts": [
-   "cookskillchief"
-  ],
-  "fit": {
-   "cookskillchief": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (North Wales Live, Wales Online)",
   "score": 2.5,
   "seen_at": "2026-12-25T10:40+00:00"
  },
@@ -2338,6 +2512,23 @@
   "seen_at": "2026-12-25T03:47+00:00"
  },
  {
+  "id": "t-18023281334993158",
+  "kind": "trend",
+  "title": "KAT GOT PAID 💰 He and the Knicks agree to a four-year, $220 million contract extension through 2030-31, his agent tells shams.",
+  "url": "https://www.instagram.com/p/DhWaP9xGCsV/",
+  "src_at": "2026-12-24T23:43+00:00",
+  "source": "@espn",
+  "accounts": [
+   "basketballmomentsus"
+  ],
+  "fit": {
+   "basketballmomentsus": "on"
+  },
+  "why": "@espn: комментарии в час ×4.4 к норме страницы за 20 ч (121434 лайков, 2019 комм.; медиана 53963), feed",
+  "score": 4.4,
+  "seen_at": "2026-12-25T03:04+00:00"
+ },
+ {
   "id": "n-53cf23fd54",
   "kind": "news",
   "title": "Full moon captured in China's Heilongjiang",
@@ -2369,23 +2560,6 @@
   },
   "why": "Google News за сутки: 2 изд. (Chicago Sun-Times, WBEZ Chicago)",
   "score": 2.5,
-  "seen_at": "2026-12-25T03:04+00:00"
- },
- {
-  "id": "t-18023281334993158",
-  "kind": "trend",
-  "title": "KAT GOT PAID 💰 He and the Knicks agree to a four-year, $220 million contract extension through 2030-31, his agent tells shams.",
-  "url": "https://www.instagram.com/p/DhWaP9xGCsV/",
-  "src_at": "2026-12-24T23:43+00:00",
-  "source": "@espn",
-  "accounts": [
-   "basketballmomentsus"
-  ],
-  "fit": {
-   "basketballmomentsus": "on"
-  },
-  "why": "@espn: комментарии в час ×4.2 к норме страницы за 16 ч (117360 лайков, 2052 комм.; медиана 54972), feed",
-  "score": 4.2,
   "seen_at": "2026-12-25T03:04+00:00"
  },
  {
@@ -2457,36 +2631,19 @@
   "seen_at": "2026-12-25T03:04+00:00"
  },
  {
-  "id": "t-18099503432184889",
-  "kind": "trend",
-  "title": "A grandmother turned an unimaginable family tragedy into a nationwide campaign to hold drunk drivers financially accountable. ⚖️❤️ In 2021, ",
-  "url": "https://www.instagram.com/p/DhWUkGVmUHG/",
-  "src_at": "2026-12-24T22:53+00:00",
-  "source": "@explaining",
-  "accounts": [
-   "womandrivings"
-  ],
-  "fit": {
-   "womandrivings": "on"
-  },
-  "why": "@explaining: комментарии в час ×3.2 к норме страницы за 20 ч (None лайков, 285 комм.; медиана 9993), feed",
-  "score": 3.2,
-  "seen_at": "2026-12-25T01:32+00:00"
- },
- {
   "id": "n-c281ce4548",
   "kind": "news",
   "title": "Eat too much during the holidays? In the NFL, it will get you fined",
-  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdnVKcU5QUmhOMFQ5YVpIQWpRdHQ1ZUZVMEtZSXFaVGo3OUFETFd2a3RIVEdVLWotMFdCdmdlTDZhTkVidjNUVlp5Wl9yS2FNN1VQc2tSNkpDcENMVkxXZ3A1MUtjNVpOREhIX0s0anhtbkNMYzFYWF9ZTkV5dVplMm1tQU_SAYwBQVVfeXFMUDhlbkJ1ODVxb2FHdFpfdk5xUVNwbF85UzZpOE9SdHVaNm1LVlBTbzl5SnpzbHpUeUZ1RW9mRUY2ZUJZTFRzR0RqNXFvVUR4SVNQQjRNMDNNTFRoRVJ2Z01PSVZsSWhnRjRCXzNVMmdxaldLWmlURG1qT0ZfUXB1allEbTlCZ0hGcUFzZE8?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUGNTbjB0UGN2R3VGSTJyWXZjMVJ1VkpoYzdVX0ZyLWpHSmp0RHZBTlpDYl9DU1FUSE5OMnBkanFvQUN6Z3hia1BKYVdSRUx6OEJ5MlMwMUNzZUQ3cmt1cEsxR3NmWlhJaW1faEc0bmZ5ZzJkelUzS3RuS081YUxvTXEtNC1kUQ?oc=5",
   "src_at": "2026-12-24T21:46+00:00",
-  "source": "FOX5 Vegas, NBC Sports Philadelphia, WMTV 15 NEWS",
+  "source": "East Bay Times, FOX5 Vegas, WMTV 15 NEWS",
   "accounts": [
    "americanfootballfights"
   ],
   "fit": {
    "americanfootballfights": "on"
   },
-  "why": "Google News за сутки: 3 изд. (FOX5 Vegas, NBC Sports Philadelphia, WMTV 15 NEWS)",
+  "why": "Google News за сутки: 3 изд. (East Bay Times, FOX5 Vegas, WMTV 15 NEWS)",
   "score": 3.5,
   "seen_at": "2026-12-25T01:32+00:00"
  },
@@ -2505,6 +2662,40 @@
   },
   "why": "Google News за сутки: 3 изд. (Cowboys Wire, ESPN, ESPN Philippines)",
   "score": 3.5,
+  "seen_at": "2026-12-25T01:32+00:00"
+ },
+ {
+  "id": "n-72e70f215f",
+  "kind": "news",
+  "title": "3 Workers Killed at Warehouse Construction Site Near Laredo, Texas",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5PZ1ljT0w3X0dJVHdvTmpCbTZIdGVUSzdja1pta3hBZ3pHQzJhY3E5cFY1Vk42MHVQcTlRa1pTTVQzRVRpd2FsVFdGdGk4X0d6ejkxa0l5SXphREJrRGRUS2QwbWlQOE51U3FYTkRzU0JOa2h4VllIem4wcXRLRXM?oc=5",
+  "src_at": "2026-12-24T20:57+00:00",
+  "source": "San Angelo LIVE!, The New York Times",
+  "accounts": [
+   "dangerconstruction"
+  ],
+  "fit": {
+   "dangerconstruction": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (San Angelo LIVE!, The New York Times)",
+  "score": 2.5,
+  "seen_at": "2026-12-25T01:32+00:00"
+ },
+ {
+  "id": "t-18099503432184889",
+  "kind": "trend",
+  "title": "A grandmother turned an unimaginable family tragedy into a nationwide campaign to hold drunk drivers financially accountable. ⚖️❤️ In 2021, ",
+  "url": "https://www.instagram.com/p/DhWUkGVmUHG/",
+  "src_at": "2026-12-24T22:53+00:00",
+  "source": "@explaining",
+  "accounts": [
+   "womandrivings"
+  ],
+  "fit": {
+   "womandrivings": "on"
+  },
+  "why": "@explaining: комментарии в час ×3.2 к норме страницы за 20 ч (None лайков, 285 комм.; медиана 9993), feed",
+  "score": 3.2,
   "seen_at": "2026-12-25T01:32+00:00"
  },
  {
@@ -2572,23 +2763,6 @@
    "americanfootballfights": "on"
   },
   "why": "Google News за сутки: 4 изд. (BeritaJejaring.co.id, EssentiallySports, NewsBreak: Local News & Alerts)",
-  "score": 4.5,
-  "seen_at": "2026-12-25T01:32+00:00"
- },
- {
-  "id": "n-72e70f215f",
-  "kind": "news",
-  "title": "3 Workers Killed at Warehouse Construction Site Near Laredo, Texas",
-  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5PZ1ljT0w3X0dJVHdvTmpCbTZIdGVUSzdja1pta3hBZ3pHQzJhY3E5cFY1Vk42MHVQcTlRa1pTTVQzRVRpd2FsVFdGdGk4X0d6ejkxa0l5SXphREJrRGRUS2QwbWlQOE51U3FYTkRzU0JOa2h4VllIem4wcXRLRXM?oc=5",
-  "src_at": "2026-12-24T13:47+00:00",
-  "source": "AOL.ca, NewsBreak: Local News & Alerts, The Independent, The New York Times",
-  "accounts": [
-   "dangerconstruction"
-  ],
-  "fit": {
-   "dangerconstruction": "on"
-  },
-  "why": "Google News за сутки: 4 изд. (AOL.ca, NewsBreak: Local News & Alerts, The Independent)",
   "score": 4.5,
   "seen_at": "2026-12-25T01:32+00:00"
  },
@@ -2712,6 +2886,23 @@
   "seen_at": "2026-12-25T01:32+00:00"
  },
  {
+  "id": "t-18099849296172750",
+  "kind": "trend",
+  "title": "Kevin Durant’s response to JR Smith and the 2016 Cavs on social media about him joining the Warriors 😅",
+  "url": "https://www.instagram.com/reel/DhWIWAGgdYv/",
+  "src_at": "2026-12-24T21:10+00:00",
+  "source": "@espn",
+  "accounts": [
+   "basketballmomentsus"
+  ],
+  "fit": {
+   "basketballmomentsus": "on"
+  },
+  "why": "@espn: комментарии в час ×5.1 к норме страницы за 23 ч (95024 лайков, 2478 комм.; медиана 53963), reels",
+  "score": 5.1,
+  "seen_at": "2026-12-24T23:59+00:00"
+ },
+ {
   "id": "n-25e9929de8",
   "kind": "news",
   "title": "Sounder N Line trips canceled after landslide near Edmonds and Mukilteo, WA",
@@ -2743,23 +2934,6 @@
   },
   "why": "@elevatemindhq: комментарии в час ×17.1 к норме страницы за 20 ч (2556 лайков, 173 комм.; медиана 1409), feed",
   "score": 17.1,
-  "seen_at": "2026-12-24T23:59+00:00"
- },
- {
-  "id": "t-18099849296172750",
-  "kind": "trend",
-  "title": "Kevin Durant’s response to JR Smith and the 2016 Cavs on social media about him joining the Warriors 😅",
-  "url": "https://www.instagram.com/reel/DhWIWAGgdYv/",
-  "src_at": "2026-12-24T21:10+00:00",
-  "source": "@espn",
-  "accounts": [
-   "basketballmomentsus"
-  ],
-  "fit": {
-   "basketballmomentsus": "on"
-  },
-  "why": "@espn: комментарии в час ×4.4 к норме страницы за 19 ч (88076 лайков, 2316 комм.; медиана 54972), reels",
-  "score": 4.4,
   "seen_at": "2026-12-24T23:59+00:00"
  },
  {
@@ -3075,7 +3249,7 @@
   "kind": "news",
   "title": "Death toll in Peru landslide climbs to 64 as rescue operations continue",
   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOV0lDLVJ6YzRKb0U4eEtSOWJHMlpLalVISmw0Rk1UcGU3ZWhFNGtUQ25zalNFUVB6SllUVnQxdlZvbWw3X182a3gtNzJpUWdMR2dtTDhiMUg3Y3VXNUZsMEVBU3l6dHQ0VjJkZ0xzTGhmcGxBbzBpc3psakYxTE8zSEc4QUI1Q0MyTTdMaW5VV09GV244dlJJLTlwYmJXdlpWZ3JFcWhyS0NQNDZDQnhleE01VUdTeVZBWFl4ZVo5ZElfQQ?oc=5",
-  "src_at": "2026-12-24T19:48+00:00",
+  "src_at": "2026-12-24T20:19+00:00",
   "source": "Al Jazeera, Anadolu Ajansı, Goa Chronicle, Radio Rebelde -",
   "accounts": [
    "rockclimbermoments",
@@ -3084,8 +3258,8 @@
   "fit": {
    "rocksfalls": "on"
   },
-  "why": "Google News за сутки: 7 изд. (Al Jazeera, Anadolu Ajansı, Goa Chronicle)",
-  "score": 7.5,
+  "why": "Google News за сутки: 6 изд. (Al Jazeera, Anadolu Ajansı, Goa Chronicle)",
+  "score": 6.5,
   "seen_at": "2026-12-24T21:43+00:00"
  },
  {
@@ -3283,8 +3457,8 @@
   "id": "n-0a1a8edf00",
   "kind": "news",
   "title": "Where is the Kid in ‘Elf’ Today? Michael Actor Left Hollywood for Surprising New Career",
-  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16UmpVcmZ3LUJSbGhjbU12TkxvQkZWbmZmWTJMS3NFRGVJWkRNZldwMWVfSU9hVkcwak1QWXNMVV9yak93TDBJLWVyLTJLY19ZWVZJbFpBaUxVbnJiMkxITmVLWjg5Q28?oc=5",
-  "src_at": "2026-12-24T19:30+00:00",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9URkdtZUlBY05nUk03NjBfb0UyVXhHVzhVNklpMFNqWWdiZm9NX2FuNjNleUtrdG5qU204ZmE0RHVWYlBuRGdwVDlLcXZ0Y2phYjhxM3RscU1HYlZJblFIOXBOSlZ1dw?oc=5",
+  "src_at": "2026-12-24T20:13+00:00",
   "source": "IMDb, NewsBreak: Local News & Alerts",
   "accounts": [
    "spottedhollywood"
