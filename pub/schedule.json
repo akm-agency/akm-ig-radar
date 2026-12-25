@@ -13663,7 +13663,13 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/4713b1de8f9aec57def01c24de67a1b566444dc0/m/akm400-201226-r1/akm400-07-15-v0075/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/4713b1de8f9aec57def01c24de67a1b566444dc0/m/akm400-201226-r1/akm400-07-15-v0075/02.jpg"
   ],
-  "status": "scheduled"
+  "status": "publishing",
+  "creation_id": "17945309997407743",
+  "intent": "2026-12-25T05:23:07+03:00",
+  "frame_ids": [
+   "6f0a0e03b76e55d828806c06",
+   "785924e0da75e47dd128161b"
+  ]
  },
  {
   "key": "a8-dangercons-akm400-06-07-v0078-2320bf3",
