@@ -17114,7 +17114,7 @@
   "cover": "Six places I’d play before paying gym fees",
   "genre": "story",
   "approved": true,
-  "status": "publishing",
+  "status": "published",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/187e09a450e30038678d22e9d1ffa85443e3672a/m/n26-carousel-v2/S10-BM22-v2-01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/187e09a450e30038678d22e9d1ffa85443e3672a/m/n26-carousel-v2/S10-BM22-v2-02.jpg",
@@ -17134,7 +17134,11 @@
    "7b83fa20bac48f78526b9a3c"
   ],
   "creation_id": "17974460034207460",
-  "intent": "2026-12-26T00:18:14+03:00"
+  "intent": "2026-12-26T00:18:14+03:00",
+  "media_id": "18174152686419613",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DhYubhvyVGq/",
+  "published_at": "2026-12-26T00:18:23+03:00"
  },
  {
   "key": "S10-BM02-v2",
