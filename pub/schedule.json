@@ -16231,14 +16231,16 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/92cf0b9e2d2f45ecdd756687884e9789830aef28/m/n25-r4/S10-CO03-v2-01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/92cf0b9e2d2f45ecdd756687884e9789830aef28/m/n25-r4/S10-CO03-v2-02.jpg"
   ],
-  "status": "scheduled",
+  "status": "publishing",
   "approved": true,
   "genre": "meme",
   "cover": "They asked me to bring one loaf.",
   "frame_ids": [
    "c398000cb5889720b5f1c475",
    "8e5d6368ff3e86ea47180576"
-  ]
+  ],
+  "creation_id": "17922582579514493",
+  "intent": "2026-12-25T14:16:43+03:00"
  },
  {
   "key": "AKM24-DC04-v2",
