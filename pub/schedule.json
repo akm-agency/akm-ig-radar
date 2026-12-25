@@ -16306,14 +16306,16 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/92cf0b9e2d2f45ecdd756687884e9789830aef28/m/n25-r4/S10-DC03-v2-01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/92cf0b9e2d2f45ecdd756687884e9789830aef28/m/n25-r4/S10-DC03-v2-02.jpg"
   ],
-  "status": "scheduled",
+  "status": "publishing",
   "approved": true,
   "genre": "meme",
   "cover": "I left my phone in the cab.",
   "frame_ids": [
    "10d0d8184980245116b19828",
    "5f3fa0d7e62e772a4dbc1cee"
-  ]
+  ],
+  "creation_id": "17973083820235838",
+  "intent": "2026-12-25T14:28:20+03:00"
  },
  {
   "key": "S10-CL01-v2",
