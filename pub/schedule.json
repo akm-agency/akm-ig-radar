@@ -16512,7 +16512,7 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/293a2ac0158b5e42efb5c95949ef01ec4cdd8290/m/n25-r4/AKM24-AF03-v2-01-reframe.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/92cf0b9e2d2f45ecdd756687884e9789830aef28/m/n25-r4/AKM24-AF03-v2-02.jpg"
   ],
-  "status": "publishing",
+  "status": "published",
   "approved": true,
   "genre": "story",
   "cover": "Hanging on by one leg.",
@@ -16525,7 +16525,11 @@
   "topic": "on",
   "mascot": null,
   "creation_id": "17932087314446525",
-  "intent": "2026-12-25T03:21:36+03:00"
+  "intent": "2026-12-25T03:21:36+03:00",
+  "media_id": "18107940452039997",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DhWenAEoND9/",
+  "published_at": "2026-12-25T03:21:44+03:00"
  },
  {
   "key": "S10-AN08-v2",
