@@ -16228,14 +16228,16 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/92cf0b9e2d2f45ecdd756687884e9789830aef28/m/n25-r4/S10-DC01-v2-01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/92cf0b9e2d2f45ecdd756687884e9789830aef28/m/n25-r4/S10-DC01-v2-02.jpg"
   ],
-  "status": "scheduled",
+  "status": "publishing",
   "approved": true,
   "genre": "story",
   "cover": "Find the window cleaners.",
   "frame_ids": [
    "ad30a6272f36f733e2aab632",
    "551156c9e842bdccdbecb030"
-  ]
+  ],
+  "creation_id": "17972988273235838",
+  "intent": "2026-12-25T05:27:02+03:00"
  },
  {
   "key": "S10-DC03-v2",
