@@ -16934,7 +16934,7 @@
   "cover": "Six places water plays tricks on you",
   "genre": "story",
   "approved": true,
-  "status": "scheduled",
+  "status": "publishing",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/187e09a450e30038678d22e9d1ffa85443e3672a/m/n26-carousel-v2/S10-RF20-v2-01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/187e09a450e30038678d22e9d1ffa85443e3672a/m/n26-carousel-v2/S10-RF20-v2-02.jpg",
@@ -16952,7 +16952,9 @@
    "30fb9f60ca41fefac7ff11bb",
    "1d5d800cb772773796460b2a",
    "2c6e77bbe8566750d93e10ce"
-  ]
+  ],
+  "creation_id": "17958095907344963",
+  "intent": "2026-12-26T00:11:32+03:00"
  },
  {
   "key": "AKM24-RF04-v1",
