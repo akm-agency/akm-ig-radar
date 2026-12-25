@@ -16939,7 +16939,7 @@
   "cover": "When the lights beat the headliner",
   "genre": "story",
   "approved": true,
-  "status": "scheduled",
+  "status": "publishing",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/187e09a450e30038678d22e9d1ffa85443e3672a/m/n26-carousel-v2/S10-DJ05-v2-01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/187e09a450e30038678d22e9d1ffa85443e3672a/m/n26-carousel-v2/S10-DJ05-v2-02.jpg"
@@ -16947,7 +16947,9 @@
   "frame_ids": [
    "0c813f298c6c92fb2f3ab955",
    "929fceaf4fc0bada5ccad530"
-  ]
+  ],
+  "creation_id": "17945485593407743",
+  "intent": "2026-12-26T02:58:04+03:00"
  },
  {
   "key": "S10-RF20-v2",
