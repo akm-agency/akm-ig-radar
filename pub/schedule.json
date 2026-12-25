@@ -16244,14 +16244,16 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/92cf0b9e2d2f45ecdd756687884e9789830aef28/m/n25-r4/S10-CL01-v2-01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/92cf0b9e2d2f45ecdd756687884e9789830aef28/m/n25-r4/S10-CL01-v2-02.jpg"
   ],
-  "status": "scheduled",
+  "status": "publishing",
   "approved": true,
   "genre": "story",
   "cover": "What ice climbing looks like up close.",
   "frame_ids": [
    "77a20288144778844e299a6e",
    "86e26e8150e949e2e3f03265"
-  ]
+  ],
+  "creation_id": "17974734840236381",
+  "intent": "2026-12-25T03:18:21+03:00"
  },
  {
   "key": "AKM24-CL04-v2",
