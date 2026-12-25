@@ -16616,14 +16616,16 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/92cf0b9e2d2f45ecdd756687884e9789830aef28/m/n25-r4/S10-WD03-v2-01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/92cf0b9e2d2f45ecdd756687884e9789830aef28/m/n25-r4/S10-WD03-v2-02.jpg"
   ],
-  "status": "scheduled",
+  "status": "publishing",
   "approved": true,
   "genre": "story",
   "cover": "Pink paint and a chrome smile",
   "frame_ids": [
    "a17fedf0be05b2033fe5a34a",
    "ff2ddff04961d1202c9e86f0"
-  ]
+  ],
+  "creation_id": "17959874286341771",
+  "intent": "2026-12-25T15:11:43+03:00"
  },
  {
   "key": "S10-AN01-v2",
