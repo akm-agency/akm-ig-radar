@@ -16396,7 +16396,7 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/92cf0b9e2d2f45ecdd756687884e9789830aef28/m/n25-r4/AKM24-MO04-v2-01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/92cf0b9e2d2f45ecdd756687884e9789830aef28/m/n25-r4/AKM24-MO04-v2-02.jpg"
   ],
-  "status": "publishing",
+  "status": "published",
   "approved": true,
   "genre": "story",
   "cover": "Two abandoned movie theaters. One surprise guest.",
@@ -16405,7 +16405,11 @@
    "1c0ce474ce67ea3f5a659d23"
   ],
   "creation_id": "17977309203193079",
-  "intent": "2026-12-25T05:12:56+03:00"
+  "intent": "2026-12-25T05:12:56+03:00",
+  "media_id": "18105192701657334",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DhWrWUdCcT9/",
+  "published_at": "2026-12-25T05:13:04+03:00"
  },
  {
   "key": "S10-MO03-v2",
