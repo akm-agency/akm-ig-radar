@@ -17445,7 +17445,7 @@
   "cover": "Six reasons my ETA keeps changing",
   "genre": "story",
   "approved": true,
-  "status": "scheduled",
+  "status": "publishing",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/187e09a450e30038678d22e9d1ffa85443e3672a/m/n26-carousel-v2/S10-WD10-v2-01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/187e09a450e30038678d22e9d1ffa85443e3672a/m/n26-carousel-v2/S10-WD10-v2-02.jpg",
@@ -17463,7 +17463,9 @@
    "84e6c96295bded6aafc1730f",
    "4af79937a23320fa4f3a60aa",
    "b14c5b45a60fdfa6acea62cf"
-  ]
+  ],
+  "creation_id": "17959935447341771",
+  "intent": "2026-12-26T00:26:52+03:00"
  },
  {
   "key": "S10-WD06-v2",
