@@ -16181,7 +16181,7 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/92cf0b9e2d2f45ecdd756687884e9789830aef28/m/n25-r4/AKM24-DC04-v2-01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/92cf0b9e2d2f45ecdd756687884e9789830aef28/m/n25-r4/AKM24-DC04-v2-02.jpg"
   ],
-  "status": "publishing",
+  "status": "published",
   "approved": true,
   "genre": "story",
   "cover": "This bridge takes the long way across.",
@@ -16190,7 +16190,11 @@
    "7c4f38ff0830eeb9005f1d1a"
   ],
   "creation_id": "17972965302235838",
-  "intent": "2026-12-25T03:06:45+03:00"
+  "intent": "2026-12-25T03:06:45+03:00",
+  "media_id": "18015785066997643",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DhWc6MVICmF/",
+  "published_at": "2026-12-25T03:06:53+03:00"
  },
  {
   "key": "S10-DC01-v2",
