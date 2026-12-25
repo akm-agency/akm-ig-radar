@@ -17049,7 +17049,7 @@
   "cover": "Two ways to steal the sun",
   "genre": "story",
   "approved": true,
-  "status": "publishing",
+  "status": "published",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/187e09a450e30038678d22e9d1ffa85443e3672a/m/n26-carousel-v2/S10-CE60-v2-01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/187e09a450e30038678d22e9d1ffa85443e3672a/m/n26-carousel-v2/S10-CE60-v2-02.jpg",
@@ -17061,7 +17061,11 @@
    "e4f49df23192185ff59fb30f"
   ],
   "creation_id": "18401487427227487",
-  "intent": "2026-12-26T00:14:48+03:00"
+  "intent": "2026-12-26T00:14:48+03:00",
+  "media_id": "18115180319631808",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DhYuBqNknz0/",
+  "published_at": "2026-12-26T00:14:55+03:00"
  },
  {
   "key": "S10-CE05-v2",
