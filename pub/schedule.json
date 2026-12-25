@@ -16833,7 +16833,7 @@
   "cover": "A blanket made of noodles.",
   "genre": "story",
   "approved": true,
-  "status": "scheduled",
+  "status": "publishing",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/187e09a450e30038678d22e9d1ffa85443e3672a/m/n26-carousel-v2/S10-CO05-v2-01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/187e09a450e30038678d22e9d1ffa85443e3672a/m/n26-carousel-v2/S10-CO05-v2-02.jpg",
@@ -16845,7 +16845,9 @@
    "638a8d35ec569c527ea3d931",
    "c12a58a154cfdc0f240582f3",
    "f1d331d5f38e488e4ef3b252"
-  ]
+  ],
+  "creation_id": "17922642465514493",
+  "intent": "2026-12-26T02:18:39+03:00"
  },
  {
   "key": "S10-DC04-v2",
