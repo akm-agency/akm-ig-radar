@@ -16710,7 +16710,7 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/c9f704ba91243b68dcc22250b06b15fcb1de87ad/m/n25-r4/S10-AN20-v2-02.jpg"
   ],
   "approved": true,
-  "status": "publishing",
+  "status": "published",
   "genre": "story",
   "cover": "Who’s on the other side of the mask?",
   "frame_ids": [
@@ -16718,7 +16718,11 @@
    "cae6f90c03cff59285b21819"
   ],
   "creation_id": "17922173019498870",
-  "intent": "2026-12-25T13:16:32+03:00"
+  "intent": "2026-12-25T13:16:32+03:00",
+  "media_id": "18146108260715674",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DhXisTspZQc/",
+  "published_at": "2026-12-25T13:16:41+03:00"
  },
  {
   "key": "S10-CO05-v2",
