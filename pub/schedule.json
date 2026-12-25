@@ -16055,7 +16055,7 @@
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/552abb9323e3579d6d4c043048dd643065792b68/m/n23b/k21-1.jpg"
   ],
-  "status": "scheduled",
+  "status": "publishing",
   "approved": true,
   "genre": "story",
   "experiment": "ink-v1",
@@ -16065,7 +16065,9 @@
   "cover": "That’s a whole table’s worth of plates.",
   "frame_ids": [
    "f2b18a0c30ba139d881b5598"
-  ]
+  ],
+  "creation_id": "17951315955364228",
+  "intent": "2026-12-25T06:32:47+03:00"
  },
  {
   "key": "AKM-231226-K22-v1",
