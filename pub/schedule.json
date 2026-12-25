@@ -16118,14 +16118,16 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/92cf0b9e2d2f45ecdd756687884e9789830aef28/m/n25-r4/S10-CO01-v1-01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/92cf0b9e2d2f45ecdd756687884e9789830aef28/m/n25-r4/S10-CO01-v1-02.jpg"
   ],
-  "status": "scheduled",
+  "status": "publishing",
   "approved": true,
   "genre": "story",
   "cover": "Candy can set on a tray.",
   "frame_ids": [
    "5ff598b8acc16e7f4de8de7a",
    "952c12e955305989f05935c3"
-  ]
+  ],
+  "creation_id": "17922513795514493",
+  "intent": "2026-12-25T03:03:31+03:00"
  },
  {
   "key": "S10-CO02-v2",
