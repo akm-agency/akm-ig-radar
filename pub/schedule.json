@@ -16381,7 +16381,7 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/92cf0b9e2d2f45ecdd756687884e9789830aef28/m/n25-r4/S10-CL03-v2-01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/92cf0b9e2d2f45ecdd756687884e9789830aef28/m/n25-r4/S10-CL03-v2-02.jpg"
   ],
-  "status": "publishing",
+  "status": "published",
   "approved": true,
   "genre": "story",
   "cover": "A campsite above the weather",
@@ -16390,7 +16390,11 @@
    "434c880fe4d45ec93c901caa"
   ],
   "creation_id": "17974820106236381",
-  "intent": "2026-12-25T14:37:06+03:00"
+  "intent": "2026-12-25T14:37:06+03:00",
+  "media_id": "18018124914005490",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DhXr6enJS7V/",
+  "published_at": "2026-12-25T14:37:13+03:00"
  },
  {
   "key": "S10-WR01-v2",
