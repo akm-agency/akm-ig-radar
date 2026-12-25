@@ -16149,7 +16149,7 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/92cf0b9e2d2f45ecdd756687884e9789830aef28/m/n25-r4/S10-CO02-v2-01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/92cf0b9e2d2f45ecdd756687884e9789830aef28/m/n25-r4/S10-CO02-v2-02.jpg"
   ],
-  "status": "publishing",
+  "status": "published",
   "approved": true,
   "genre": "story",
   "cover": "The seam gives away the handmade ones",
@@ -16158,7 +16158,11 @@
    "9e8dccbf7486ec147e05a783"
   ],
   "creation_id": "17922525408514493",
-  "intent": "2026-12-25T05:16:15+03:00"
+  "intent": "2026-12-25T05:16:15+03:00",
+  "media_id": "18119824052184366",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DhWrueDiQqe/",
+  "published_at": "2026-12-25T05:16:23+03:00"
  },
  {
   "key": "S10-CO03-v2",
