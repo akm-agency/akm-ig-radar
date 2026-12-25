@@ -16303,14 +16303,16 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/92cf0b9e2d2f45ecdd756687884e9789830aef28/m/n25-r4/AKM24-CL04-v2-01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/92cf0b9e2d2f45ecdd756687884e9789830aef28/m/n25-r4/AKM24-CL04-v2-02.jpg"
   ],
-  "status": "scheduled",
+  "status": "publishing",
   "approved": true,
   "genre": "story",
   "cover": "Where does this ladder climb to?",
   "frame_ids": [
    "fbff4ed7091d00882e3684af",
    "2814e285d241c908e2973d54"
-  ]
+  ],
+  "creation_id": "17974751319236381",
+  "intent": "2026-12-25T05:46:42+03:00"
  },
  {
   "key": "S10-CL03-v2",
