@@ -16862,7 +16862,7 @@
   "cover": "The crane’s missing bottom half",
   "genre": "story",
   "approved": true,
-  "status": "scheduled",
+  "status": "publishing",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/187e09a450e30038678d22e9d1ffa85443e3672a/m/n26-carousel-v2/S10-DC04-v2-01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/187e09a450e30038678d22e9d1ffa85443e3672a/m/n26-carousel-v2/S10-DC04-v2-02.jpg"
@@ -16870,7 +16870,9 @@
   "frame_ids": [
    "6c8421ae2347879ed7ef7f0e",
    "5d64a94051280a4dcc23b47d"
-  ]
+  ],
+  "creation_id": "17973289902235838",
+  "intent": "2026-12-26T02:27:18+03:00"
  },
  {
   "key": "S10-CL04-v2",
