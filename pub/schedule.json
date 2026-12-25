@@ -16576,7 +16576,7 @@
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/293a2ac0158b5e42efb5c95949ef01ec4cdd8290/m/n25-r4/S10-AN08-v2-01.jpg"
   ],
-  "status": "publishing",
+  "status": "published",
   "approved": true,
   "genre": "story",
   "cover": "The light you count instead of sheep.",
@@ -16584,7 +16584,11 @@
    "14cd108393126468a5ba3d0c"
   ],
   "creation_id": "17922129261498870",
-  "intent": "2026-12-25T05:16:39+03:00"
+  "intent": "2026-12-25T05:16:39+03:00",
+  "media_id": "18136947440505335",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DhWrxgcic5h/",
+  "published_at": "2026-12-25T05:16:46+03:00"
  },
  {
   "key": "S10-WR07-v2",
