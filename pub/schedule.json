@@ -16710,13 +16710,15 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/c9f704ba91243b68dcc22250b06b15fcb1de87ad/m/n25-r4/S10-AN20-v2-02.jpg"
   ],
   "approved": true,
-  "status": "scheduled",
+  "status": "publishing",
   "genre": "story",
   "cover": "Who’s on the other side of the mask?",
   "frame_ids": [
    "356952075d72b26eababab3f",
    "cae6f90c03cff59285b21819"
-  ]
+  ],
+  "creation_id": "17922173019498870",
+  "intent": "2026-12-25T13:16:32+03:00"
  },
  {
   "key": "S10-CO05-v2",
