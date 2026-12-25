@@ -16697,7 +16697,7 @@
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/293a2ac0158b5e42efb5c95949ef01ec4cdd8290/m/n25-r4/S10-WR06-v2-01.jpg"
   ],
-  "status": "publishing",
+  "status": "published",
   "approved": true,
   "genre": "story",
   "cover": "Find the free arm",
@@ -16705,7 +16705,11 @@
    "1d89d6a5bced94b8d7e91b36"
   ],
   "creation_id": "17976363450194454",
-  "intent": "2026-12-25T14:07:53+03:00"
+  "intent": "2026-12-25T14:07:53+03:00",
+  "media_id": "17943748302123020",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DhXokNppZeN/",
+  "published_at": "2026-12-25T14:08:00+03:00"
  },
  {
   "key": "S10-AN20-v2",
