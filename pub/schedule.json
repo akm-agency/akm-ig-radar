@@ -16468,7 +16468,7 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/92cf0b9e2d2f45ecdd756687884e9789830aef28/m/n25-r4/S10-WD01-v1-01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/92cf0b9e2d2f45ecdd756687884e9789830aef28/m/n25-r4/S10-WD01-v1-02.jpg"
   ],
-  "status": "publishing",
+  "status": "published",
   "approved": true,
   "genre": "meme",
   "cover": "I remember parking right here.",
@@ -16477,7 +16477,11 @@
    "222776bd02966eb6b7172ddf"
   ],
   "creation_id": "17959802940341771",
-  "intent": "2026-12-25T03:46:37+03:00"
+  "intent": "2026-12-25T03:46:37+03:00",
+  "media_id": "18510258517111267",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DhWhe1RjXEh/",
+  "published_at": "2026-12-25T03:46:45+03:00"
  },
  {
   "key": "S10-WD03-v2",
