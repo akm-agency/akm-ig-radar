@@ -16642,13 +16642,15 @@
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/293a2ac0158b5e42efb5c95949ef01ec4cdd8290/m/n25-r4/S10-WR07-v2-01.jpg"
   ],
-  "status": "scheduled",
+  "status": "publishing",
   "approved": true,
   "genre": "story",
   "cover": "Right before the first grip",
   "frame_ids": [
    "8133f45420a2a81b2b77248d"
-  ]
+  ],
+  "creation_id": "17976314820194454",
+  "intent": "2026-12-25T05:56:03+03:00"
  },
  {
   "key": "S10-WR06-v2",
