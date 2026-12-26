@@ -17396,7 +17396,7 @@
   "cover": "Six job sites that mess with your balance",
   "genre": "story",
   "approved": true,
-  "status": "scheduled",
+  "status": "publishing",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/187e09a450e30038678d22e9d1ffa85443e3672a/m/n26-carousel-v2/S10-DC06-v3-01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/187e09a450e30038678d22e9d1ffa85443e3672a/m/n26-carousel-v2/S10-DC06-v3-02.jpg",
@@ -17414,7 +17414,9 @@
    "12497f578fa7ee0b67afb2ee",
    "5a99ad99cf78ae196c4f0f8d",
    "3b1ed908c5ff88bbe3a475c9"
-  ]
+  ],
+  "creation_id": "17973386031235838",
+  "intent": "2026-12-26T13:28:28+03:00"
  },
  {
   "key": "S10-DJ11-v2",
