@@ -17630,7 +17630,7 @@
   "cover": "We promised we wouldn’t sing tonight.",
   "genre": "story",
   "approved": true,
-  "status": "scheduled",
+  "status": "publishing",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/187e09a450e30038678d22e9d1ffa85443e3672a/m/n26-carousel-v2/S10-DR08-v2-01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/187e09a450e30038678d22e9d1ffa85443e3672a/m/n26-carousel-v2/S10-DR08-v2-02.jpg"
@@ -17639,7 +17639,8 @@
    "35de060c41316d0fc1399ba0",
    "d5f47a003f88f5566326b00d"
   ],
-  "note": "жду интервал между публикациями"
+  "creation_id": "17959641825359038",
+  "intent": "2026-12-26T06:57:55+03:00"
  },
  {
   "key": "S10-DR43-v2",
