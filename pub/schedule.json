@@ -17472,7 +17472,7 @@
   "cover": "Finding one vinyl record in all this.",
   "genre": "story",
   "approved": true,
-  "status": "publishing",
+  "status": "published",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/187e09a450e30038678d22e9d1ffa85443e3672a/m/n26-carousel-v2/AKM24-DJ04-v2-01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/187e09a450e30038678d22e9d1ffa85443e3672a/m/n26-carousel-v2/AKM24-DJ04-v2-02.jpg",
@@ -17484,7 +17484,11 @@
    "40e9ec1d7913c9bbd3d472b9"
   ],
   "creation_id": "17945544270407743",
-  "intent": "2026-12-26T14:22:49+03:00"
+  "intent": "2026-12-26T14:22:49+03:00",
+  "media_id": "18118550246163515",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DhaPEslpVDo/",
+  "published_at": "2026-12-26T14:22:56+03:00"
  },
  {
   "key": "S10-MO37-v2",
