@@ -17312,7 +17312,7 @@
   "cover": "Six foods I’d frame before eating",
   "genre": "story",
   "approved": true,
-  "status": "scheduled",
+  "status": "publishing",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/187e09a450e30038678d22e9d1ffa85443e3672a/m/n26-carousel-v2/S10-CO04-v2-01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/187e09a450e30038678d22e9d1ffa85443e3672a/m/n26-carousel-v2/S10-CO04-v2-02.jpg",
@@ -17330,7 +17330,9 @@
    "2f2627ee9a5b8d355ac387c5",
    "760cbb4c3ae7dd57ead111c8",
    "f56954d1a4e4bef069625cfe"
-  ]
+  ],
+  "creation_id": "17922669930514493",
+  "intent": "2026-12-26T08:26:46+03:00"
  },
  {
   "key": "S10-CO09-v2",
