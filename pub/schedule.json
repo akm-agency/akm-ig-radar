@@ -17079,7 +17079,7 @@
   "cover": "Three photographs for the team yearbook",
   "genre": "story",
   "approved": true,
-  "status": "scheduled",
+  "status": "publishing",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/187e09a450e30038678d22e9d1ffa85443e3672a/m/n26-carousel-v2/S10-AF28-v2-01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/187e09a450e30038678d22e9d1ffa85443e3672a/m/n26-carousel-v2/S10-AF28-v2-02.jpg",
@@ -17091,7 +17091,9 @@
    "71ccd7e7b6a7ac3665cdff77",
    "43b271be4707cb0a2d87aadd",
    "93988faaa80f9e504f88ab51"
-  ]
+  ],
+  "creation_id": "17932243164446525",
+  "intent": "2026-12-26T06:15:47+03:00"
  },
  {
   "key": "S10-AF53-v2",
