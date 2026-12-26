@@ -9376,7 +9376,7 @@
   "account": "anesthesiareactiontopeople",
   "ig_id": "17841474966080221",
   "slot_msk": "2026-12-26 04:00",
-  "status": "publishing",
+  "status": "published",
   "caption": "For a violinist, a fraction of an inch can change the note. Dagmar Turner and her team at King’s College Hospital planned the performance together so the surgeons could watch her left hand at work.",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/187e09a450e30038678d22e9d1ffa85443e3672a/m/n26-carousel-v2/a8-anesthesia-t1502a-df4c4ea4-01.jpg",
@@ -9394,7 +9394,11 @@
    "0b01d7c2767a16bda6d47859"
   ],
   "creation_id": "17922254271498870",
-  "intent": "2026-12-26T04:01:05+03:00"
+  "intent": "2026-12-26T04:01:05+03:00",
+  "media_id": "18138380260767476",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DhZH7I8FNdc/",
+  "published_at": "2026-12-26T04:01:11+03:00"
  },
  {
   "key": "a8-privatehor-t1511a-42926ceb",
