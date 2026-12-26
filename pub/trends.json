@@ -1314,6 +1314,23 @@
   "seen_at": "2026-12-26T08:00+00:00"
  },
  {
+  "id": "t-18515924320097854",
+  "kind": "trend",
+  "title": "UNBELIEVABLY CRUEL AND ON CHRISTMAS OF ALL DAYS? 🫣 #SmackDown",
+  "url": "https://www.instagram.com/reel/DhZSstXBoW5/",
+  "src_at": "2026-12-26T02:35+00:00",
+  "source": "@wwe",
+  "accounts": [
+   "wrestlingmomentsus"
+  ],
+  "fit": {
+   "wrestlingmomentsus": "on"
+  },
+  "why": "@wwe: комментарии в час ×4.9 к норме страницы за 19 ч (94369 лайков, 1636 комм.; медиана 42982), reels",
+  "score": 4.9,
+  "seen_at": "2026-12-26T06:28+00:00"
+ },
+ {
   "id": "t-18136789600783574",
   "kind": "trend",
   "title": "Mariah Carey's Christmas Eve streak on Spotify is officially over 🎅 Wham!'s \"Last Christmas\" was the most streamed song on Spotify's global ",
@@ -1328,23 +1345,6 @@
   },
   "why": "@blowingfact: комментарии в час ×64.5 к норме страницы за 15 ч (61400 лайков, 1082 комм.; медиана 4282), feed",
   "score": 64.5,
-  "seen_at": "2026-12-26T06:28+00:00"
- },
- {
-  "id": "t-18515924320097854",
-  "kind": "trend",
-  "title": "UNBELIEVABLY CRUEL AND ON CHRISTMAS OF ALL DAYS? 🫣 #SmackDown",
-  "url": "https://www.instagram.com/reel/DhZSstXBoW5/",
-  "src_at": "2026-12-26T02:35+00:00",
-  "source": "@wwe",
-  "accounts": [
-   "wrestlingmomentsus"
-  ],
-  "fit": {
-   "wrestlingmomentsus": "on"
-  },
-  "why": "@wwe: комментарии в час ×5.4 к норме страницы за 14 ч (85762 лайков, 1439 комм.; медиана 37394), reels",
-  "score": 5.4,
   "seen_at": "2026-12-26T06:28+00:00"
  },
  {
@@ -5098,175 +5098,5 @@
   "why": "Google News за сутки: 2 изд. (ANI News, Hindustan Times)",
   "score": 2.5,
   "seen_at": "2026-12-25T10:40+00:00"
- },
- {
-  "id": "t-18654635020047420",
-  "kind": "trend",
-  "title": "Plenty of actors try directing once. These 11 made a second career out of it. Jordan Peele’s first movie as a director was Get Out, and it m",
-  "url": "https://www.instagram.com/p/DhW2DbZCDwg/",
-  "src_at": "2026-12-25T03:46+00:00",
-  "source": "@clips",
-  "accounts": [
-   "spottedhollywood"
-  ],
-  "fit": {
-   "spottedhollywood": "on"
-  },
-  "why": "@clips: комментарии в час ×3.4 к норме страницы за 18 ч (30453 лайков, 218 комм.; медиана 13356), feed",
-  "score": 3.4,
-  "seen_at": "2026-12-25T09:08+00:00"
- },
- {
-  "id": "n-ace1519035",
-  "kind": "news",
-  "title": "Global Box Office Tops $10 Billion In Best Year Of The Decade",
-  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03czVNRXl2Sm1wTnc4LTYwemNiOERrQ3EzRkZwdkJodUZmenN4WU9qblZnWVVLdWZWSERiMThUejQ1N1Zhd1huU1ZNUEdlalNDZUN2dFU5WjhVLXB4VTBWXy0ySmhOWHF4SkE?oc=5",
-  "src_at": "2026-12-25T01:59+00:00",
-  "source": "Business Recorder, Hindustan Times, The Jakarta Post, The Straits Times",
-  "accounts": [
-   "spottedhollywood"
-  ],
-  "fit": {
-   "spottedhollywood": "adjacent"
-  },
-  "why": "Google News за сутки: 5 изд. (Business Recorder, Hindustan Times, The Jakarta Post)",
-  "score": 5,
-  "seen_at": "2026-12-25T09:08+00:00"
- },
- {
-  "id": "t-17924953707463832",
-  "kind": "trend",
-  "title": "Shia LaBeouf has often been called the “Kanye West of cinema.” Both rose to fame young, reinvented themselves artistically and became increa",
-  "url": "https://www.instagram.com/p/DhVgmZhIONm/",
-  "src_at": "2026-12-24T15:19+00:00",
-  "source": "@bruhgram",
-  "accounts": [
-   "coverededit"
-  ],
-  "fit": {
-   "coverededit": "on"
-  },
-  "why": "@bruhgram: комментарии в час ×4.0 к норме страницы за 18 ч (6217 лайков, 47 комм.; медиана 4134), feed",
-  "score": 4.0,
-  "seen_at": "2026-12-25T09:08+00:00"
- },
- {
-  "id": "n-4a050b411c",
-  "kind": "news",
-  "title": "Blake Monroe Mocks Chelsea Green After Her Ankle Surgery Update",
-  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUHZ3Ymk5VzZCNnJrc1Bkc1FJWWdUQjBCWTVYMURJMUQzUkEzdTA4VmNvd2JIRXpqTm91a3VOWnd3Vl85VE5BU3o4ZjZqelZVSGh3MUJJNHp6cW5JS3l4WFFIRXZkSC15ZV9pMjBBQzlsandUX3pJUUtYc0h1Yi1YZHNxWDBIYVZyaE5hTTNEbUlqclZPY0lhNjFfTVlOeXNoOFZYMFV3?oc=5",
-  "src_at": "2026-12-24T15:08+00:00",
-  "source": "F4W/WON, NDTV Sports, Sports Illustrated",
-  "accounts": [
-   "wrestlingmomentsus"
-  ],
-  "fit": {
-   "wrestlingmomentsus": "adjacent"
-  },
-  "why": "Google News за сутки: 3 изд. (F4W/WON, NDTV Sports, Sports Illustrated)",
-  "score": 3,
-  "seen_at": "2026-12-25T09:08+00:00"
- },
- {
-  "id": "n-8f75955c93",
-  "kind": "news",
-  "title": "Bengaluru traffic police book 196 drunk-driving cases after checking 10,441 vehicles",
-  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUnI3Q081Rlc5OTFJUktfTVpuWWxRZkh1eTNXUmFOaVJ5NGp1NndNa2xjcnNpV1BpRGxnbUhqRHlBQVAyR2U4dEw4M1I1UDRSUzVsV1JCZUxlSnJJQU44RzMwU252LTNpQ05EQnVmamFsZG9mY05VR3BYMFFQVEFrWHhkb0pQMVhrVHlRT2lwZEtpYmgyWlM3cmdKRE5yVXJZNUxyQWk5N2VNZHRTZWFpQV8wZ2lTZ0RSdUw4d05XS044d1hjTkpZd0tR?oc=5",
-  "src_at": "2026-12-25T05:04+00:00",
-  "source": "NDTV Profit, Udayavani",
-  "accounts": [
-   "womandrivings"
-  ],
-  "fit": {
-   "womandrivings": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (NDTV Profit, Udayavani)",
-  "score": 2.5,
-  "seen_at": "2026-12-25T08:24+00:00"
- },
- {
-  "id": "n-6e5b468e23",
-  "kind": "news",
-  "title": "Jost Kobusch’s Unsupported Winter Ascent of Everest Is Underway",
-  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNU2VKNFFYc0pRejYzVTkwWWlYLVRfckVlNXh0SVhOSDBQd2pkWXpXVnlqTV8yQ21qenA2dHJzX1JfN0dFdkp1LVAxNXdqNFdKZWVHRVpzOW5KOGMwZy1ORk5nN21RN2RvVUdsak1aY2pRMkJyUy1wOWN5WGZEY1ZTMU9kYmRDRHJ4R19qSW14enc2WmpkRTJiaG5mSGwtcDNkVkZ3RjRYU2UzYkx2OHRaT3JWeEtfbWhYdEFBMjlrWQ?oc=5",
-  "src_at": "2026-12-24T22:25+00:00",
-  "source": "NewsBreak: Local News & Alerts, Outdoors with Bear Grylls",
-  "accounts": [
-   "rockclimbermoments"
-  ],
-  "fit": {
-   "rockclimbermoments": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (NewsBreak: Local News & Alerts, Outdoors with Bear Grylls)",
-  "score": 2.5,
-  "seen_at": "2026-12-25T08:24+00:00"
- },
- {
-  "id": "n-fe22f9f68c",
-  "kind": "news",
-  "title": "Peru landslide death toll climbs to 64 as rescue operations continue",
-  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOVRtME82V1EzOFkyOTVUek0wQVBaTmhMSjQ0ZzF6WmJJRllqS2JCLWZxUXFOWEhMNF9ZSVoyR3dacV9fZHk1YmNmYTd3R2hHZVZodXQ2S2dna25pSGFQWUZjT2VBVGpOdlplcmxsaTZIS2NhcDVYSEg2UEl4MldnMGprOURzUUFyZ1FtRFBKeVlUcWVZbE5ndS04c21nQno4aHI3cWRvLVRPd2NqblM00gG0AUFVX3lxTE5VU1RiMVlrYnJBczhJZnV5STdoN2JvakxYSkdLSS0xNnZJbkxuNElLWmxRdGxBUkQyZm9fcDNCRjBjMUFuOTNmNU42LXVWUkJPMUNCOXNFc0JIRDh1Sl94NGhTazliUkxlQUg3Qi1lUERMbl95MUlmaXVUSVFfVV96OVV3a0p5TzFQUTFabEtyaDhuZHNWMkYzcVV2RlZvZjREZzN2UWlNcWdrNGtYMUJMbC03TA?oc=5",
-  "src_at": "2026-12-24T13:07+00:00",
-  "source": "Al Jazeera, Anadolu Ajansı, BBC, Goa Chronicle",
-  "accounts": [
-   "rocksfalls"
-  ],
-  "fit": {
-   "rocksfalls": "on"
-  },
-  "why": "Google News за сутки: 10 изд. (Al Jazeera, Anadolu Ajansı, BBC)",
-  "score": 10.5,
-  "seen_at": "2026-12-25T08:24+00:00"
- },
- {
-  "id": "n-9892b60ddd",
-  "kind": "news",
-  "title": "Week 16 NFL highlights: Best plays, moments, touchdowns, more",
-  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNXJlN0xGNWlBT0Yxc1doMkVlbVRMYnBiZTRadFM0ODgyOVlXb3BmblpUTnZZanl2b3NjaDNtNlhnNE9hbkx0ZGwxMUQtSlkzSXU2S0VpVngtclBLX2pwNnc2Ykd2S0dKSkJ4OHp6OFRXZ191V0VVbEtGY2FuVzlLMjR3MlBuWFhWWlFMVHk3SEUzYmM?oc=5",
-  "src_at": "2026-12-25T01:35+00:00",
-  "source": "6abc Philadelphia, ESPN",
-  "accounts": [
-   "americanfootballfights"
-  ],
-  "fit": {
-   "americanfootballfights": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (6abc Philadelphia, ESPN)",
-  "score": 2.5,
-  "seen_at": "2026-12-25T08:24+00:00"
- },
- {
-  "id": "n-29a2773f4e",
-  "kind": "news",
-  "title": "\"I would probably reshoot the entire film\": ‘Obsession’ director Curry Barker on looking back at horror hit",
-  "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOai1vcFJQQUN1czZnSTZfZWphTGdJVXMyT1Y2eTRISG9qcE9pa09qNHZKdXpUN3pzbnRkLXZWUUt3MlZudXpEZkJjSnBJa1VnMktaUnV2Yy1Ud2cyNXhDWTdpeW5TUGpZel9fQ1c4RWg4ZGxxZWxOblMwV0FJYzM0LVh5NUMyVVhXZmdoSnlzZ2dUTDhQY0M2Ym1EeXNfWGt5OVBoT2tnQnNpQy1Tb3Fub3R6NlItXzRva3pzNXFxRTNGUzc5NUVXSXpDR0pMX1RNTWVaYk1yNHFzbEVCWmZuN3JPNVhTNXRuYTVKbFlkOHItSE5YTmRuN3htUFJVdHZjUnczdlg1d08?oc=5",
-  "src_at": "2026-12-24T10:24+00:00",
-  "source": "ANI News, WBAL News Radio",
-  "accounts": [
-   "monstrousmovies"
-  ],
-  "fit": {
-   "monstrousmovies": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (ANI News, WBAL News Radio)",
-  "score": 2.5,
-  "seen_at": "2026-12-25T08:24+00:00"
- },
- {
-  "id": "n-f55540da33",
-  "kind": "news",
-  "title": "Oyo Police Begin Investigation Into Sunday Igboho Over Viral Video, Alleged Threats",
-  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVmxsMlk0TmtILWh3X0NfbXhVcUtqSDd5MGlZSzNCbVJhTnVSM1RKU2h5TkRwbzV0d3pzU3hMblNJYVp4ZmlkN0ZWam5HdVQ0RzlydUx3alNSUmRFeEJDQ2lvWHNqeWNYZHQ2RDUtblZXODRaelFzQUtqd0pIMkRtNU8yMEVEODFSbjItdzBUQjN1U0pEd05DdFczRng4TUc4Q1BYRS10bUVlelFoWXRVU0U3a2tTNGM0UllUREk4SWFoZw?oc=5",
-  "src_at": "2026-12-25T02:54+00:00",
-  "source": "Nigeria Info FM, THISDAYLIVE",
-  "accounts": [
-   "coverededit"
-  ],
-  "fit": {
-   "coverededit": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (Nigeria Info FM, THISDAYLIVE)",
-  "score": 2.5,
-  "seen_at": "2026-12-25T08:24+00:00"
  }
 ]
