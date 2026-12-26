@@ -14082,7 +14082,17 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/4713b1de8f9aec57def01c24de67a1b566444dc0/m/akm400-201226-r1/akm400-02-17-v0078/05.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/4713b1de8f9aec57def01c24de67a1b566444dc0/m/akm400-201226-r1/akm400-02-17-v0078/06.jpg"
   ],
-  "status": "scheduled"
+  "status": "publishing",
+  "creation_id": "17922349986498870",
+  "intent": "2026-12-26T23:42:45+03:00",
+  "frame_ids": [
+   "e8d5ee469afb374f8b7ddb07",
+   "8242489305f6fe4aa7df9e45",
+   "4d2c3216b98bbc7c85bd2d78",
+   "bb640f76e521fb008a6b1fe8",
+   "b483f76a104cbfae9f56d0c1",
+   "15fe5d6a7aacc517dae24641"
+  ]
  },
  {
   "key": "a8-rockclimbe-akm400-12-09-v0078-81b8bef",
