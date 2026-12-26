@@ -13867,14 +13867,16 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/187e09a450e30038678d22e9d1ffa85443e3672a/m/n26-carousel-v2/a8-rockclimbe-akm400-12-03-v0075-6d69b57-01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/187e09a450e30038678d22e9d1ffa85443e3672a/m/n26-carousel-v2/a8-rockclimbe-akm400-12-03-v0075-6d69b57-02.jpg"
   ],
-  "status": "scheduled",
+  "status": "publishing",
   "cover": "How many seconds before you spot the climber?",
   "genre": "story",
   "approved": true,
   "frame_ids": [
    "7af33fffbbfccbd93b1cb1cf",
    "9c7d817ee0e5f41235e8e583"
-  ]
+  ],
+  "creation_id": "17974961943236381",
+  "intent": "2026-12-26T05:13:01+03:00"
  },
  {
   "key": "a8-djtransiti-akm400-07-01-v0078-e7cb500",
