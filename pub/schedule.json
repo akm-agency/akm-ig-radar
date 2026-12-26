@@ -13977,7 +13977,7 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/187e09a450e30038678d22e9d1ffa85443e3672a/m/n26-carousel-v2/a8-privatehor-akm400-11-01-v0079-7e1f582-06.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/187e09a450e30038678d22e9d1ffa85443e3672a/m/n26-carousel-v2/a8-privatehor-akm400-11-01-v0079-7e1f582-07.jpg"
   ],
-  "status": "scheduled",
+  "status": "publishing",
   "cover": "The zodiac at baggage claim.",
   "genre": "story",
   "approved": true,
@@ -13989,7 +13989,9 @@
    "15bd9024c3ba1f4851e20e96",
    "b78fdb3ae9b8e0e1415e41ad",
    "de26bc29b911a36fa9ac5e4b"
-  ]
+  ],
+  "creation_id": "18494561224114130",
+  "intent": "2026-12-26T05:52:01+03:00"
  },
  {
   "key": "a8-womandrivi-akm400-15-11-v0078-dc89422",
