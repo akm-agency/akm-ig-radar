@@ -17636,7 +17636,7 @@
   "cover": "We made it off the road.",
   "genre": "story",
   "approved": true,
-  "status": "scheduled",
+  "status": "publishing",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/187e09a450e30038678d22e9d1ffa85443e3672a/m/n26-carousel-v2/S10-WD06-v2-01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/187e09a450e30038678d22e9d1ffa85443e3672a/m/n26-carousel-v2/S10-WD06-v2-02.jpg"
@@ -17644,7 +17644,9 @@
   "frame_ids": [
    "765bc3e5f36242549950e732",
    "7aa79d9f57bd302eb572145b"
-  ]
+  ],
+  "creation_id": "17960005005341771",
+  "intent": "2026-12-26T13:37:40+03:00"
  },
  {
   "key": "S10-DR14-v2",
