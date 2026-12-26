@@ -17035,7 +17035,7 @@
   "cover": "These cliffs have a floor plan.",
   "genre": "story",
   "approved": true,
-  "status": "publishing",
+  "status": "published",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/187e09a450e30038678d22e9d1ffa85443e3672a/m/n26-carousel-v2/AKM24-RF04-v1-01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/187e09a450e30038678d22e9d1ffa85443e3672a/m/n26-carousel-v2/AKM24-RF04-v1-02.jpg"
@@ -17045,7 +17045,11 @@
    "a7ca4b59f31d7a422f7455cc"
   ],
   "creation_id": "17958132636344963",
-  "intent": "2026-12-26T06:12:23+03:00"
+  "intent": "2026-12-26T06:12:23+03:00",
+  "media_id": "18109467227374284",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DhZW8yFlKz1/",
+  "published_at": "2026-12-26T06:12:30+03:00"
  },
  {
   "key": "S10-RF08-v1",
