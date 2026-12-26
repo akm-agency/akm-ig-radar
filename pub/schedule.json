@@ -17120,7 +17120,7 @@
   "cover": "How far can one yard stretch?",
   "genre": "story",
   "approved": true,
-  "status": "publishing",
+  "status": "published",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/187e09a450e30038678d22e9d1ffa85443e3672a/m/n26-carousel-v2/S10-AF53-v2-01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/187e09a450e30038678d22e9d1ffa85443e3672a/m/n26-carousel-v2/S10-AF53-v2-02.jpg"
@@ -17130,7 +17130,11 @@
    "172d392c9b6656ee4fd740bb"
   ],
   "creation_id": "17932276656446525",
-  "intent": "2026-12-26T13:14:13+03:00"
+  "intent": "2026-12-26T13:14:13+03:00",
+  "media_id": "17962203942301668",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DhaHOP7jV25/",
+  "published_at": "2026-12-26T13:14:22+03:00"
  },
  {
   "key": "S10-CE60-v2",
