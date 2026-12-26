@@ -17468,7 +17468,7 @@
   "cover": "Three rooms I’m skipping on the tour",
   "genre": "story",
   "approved": true,
-  "status": "scheduled",
+  "status": "publishing",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/187e09a450e30038678d22e9d1ffa85443e3672a/m/n26-carousel-v2/S10-MO35-v2-01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/187e09a450e30038678d22e9d1ffa85443e3672a/m/n26-carousel-v2/S10-MO35-v2-02.jpg",
@@ -17480,7 +17480,9 @@
    "666d9b8fca8eabf178e10e4a",
    "9f9646fa23b0328599a0707c",
    "4e19f74618a6b11cc184aef5"
-  ]
+  ],
+  "creation_id": "17977588269193079",
+  "intent": "2026-12-26T06:30:14+03:00"
  },
  {
   "key": "S10-MO42-v2",
