@@ -13926,7 +13926,7 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/187e09a450e30038678d22e9d1ffa85443e3672a/m/n26-carousel-v2/a8-dangercons-akm400-06-12-v0078-457d400-05.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/187e09a450e30038678d22e9d1ffa85443e3672a/m/n26-carousel-v2/a8-dangercons-akm400-06-12-v0078-457d400-06.jpg"
   ],
-  "status": "scheduled",
+  "status": "publishing",
   "cover": "Look again. Those dots are people.",
   "genre": "story",
   "approved": true,
@@ -13937,7 +13937,9 @@
    "c95d23c231d130e96d880c82",
    "c5054e9983147d751d35843e",
    "79f19dc40a92f46a2300b53b"
-  ]
+  ],
+  "creation_id": "17973314658235838",
+  "intent": "2026-12-26T05:31:36+03:00"
  },
  {
   "key": "a8-basketball-akm400-03-16-v0078-12266fa",
