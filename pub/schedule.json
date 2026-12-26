@@ -17154,7 +17154,7 @@
   "cover": "A halo with a long exposure",
   "genre": "story",
   "approved": true,
-  "status": "scheduled",
+  "status": "publishing",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/187e09a450e30038678d22e9d1ffa85443e3672a/m/n26-carousel-v2/S10-CE05-v2-01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/187e09a450e30038678d22e9d1ffa85443e3672a/m/n26-carousel-v2/S10-CE05-v2-02.jpg"
@@ -17162,7 +17162,9 @@
   "frame_ids": [
    "ad4ec67b3870fc884eec19fd",
    "1d7dc5f2719428a9c462c1f5"
-  ]
+  ],
+  "creation_id": "18401528053227487",
+  "intent": "2026-12-26T06:16:16+03:00"
  },
  {
   "key": "S10-CE17-v2",
