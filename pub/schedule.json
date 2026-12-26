@@ -17317,7 +17317,7 @@
   "cover": "The hotel offered a floating breakfast.",
   "genre": "story",
   "approved": true,
-  "status": "scheduled",
+  "status": "publishing",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/187e09a450e30038678d22e9d1ffa85443e3672a/m/n26-carousel-v2/S10-FS07-v2-01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/187e09a450e30038678d22e9d1ffa85443e3672a/m/n26-carousel-v2/S10-FS07-v2-02.jpg"
@@ -17325,7 +17325,9 @@
   "frame_ids": [
    "a9de43375f5e62ee796db4f5",
    "eeb8c25196f5439d3e537e26"
-  ]
+  ],
+  "creation_id": "17951545179364228",
+  "intent": "2026-12-26T13:21:45+03:00"
  },
  {
   "key": "S10-CO04-v2",
