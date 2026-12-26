@@ -14011,7 +14011,7 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/187e09a450e30038678d22e9d1ffa85443e3672a/m/n26-carousel-v2/a8-womandrivi-akm400-15-11-v0078-dc89422-05.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/187e09a450e30038678d22e9d1ffa85443e3672a/m/n26-carousel-v2/a8-womandrivi-akm400-15-11-v0078-dc89422-06.jpg"
   ],
-  "status": "publishing",
+  "status": "published",
   "cover": "The six stages of losing your car to winter.",
   "genre": "story",
   "approved": true,
@@ -14024,7 +14024,11 @@
    "b1bbfedd41bd5d988b077483"
   ],
   "creation_id": "17959960527341771",
-  "intent": "2026-12-26T06:11:49+03:00"
+  "intent": "2026-12-26T06:11:49+03:00",
+  "media_id": "18412117645206477",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DhZW4f2lEpS/",
+  "published_at": "2026-12-26T06:11:56+03:00"
  },
  {
   "key": "a8-foodservic-akm400-09-16-v0078-c4943e3",
