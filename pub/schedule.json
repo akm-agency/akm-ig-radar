@@ -17852,7 +17852,7 @@
   "account": "rocksfalls",
   "ig_id": "17841470348874856",
   "slot_msk": "2026-12-28 02:37",
-  "status": "publishing",
+  "status": "published",
   "caption": "These are archival photos from 2018, not news of a new eruption. At Kīlauea, magma draining from beneath the summit led to repeated collapses of Halemaʻumaʻu. The crater changed from about 85 meters deep before the collapses to about 500 meters by August 2. Compare April 13 with July 28.\n\nFollow us: @rocksfalls",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/f723e1c334e25b62d7a5de6effe2f734b70ae989/m/akm-reserve-281226/akm-new-271226-rf-01/01.jpg",
@@ -17866,7 +17866,11 @@
   ],
   "approved": true,
   "creation_id": "17958448683344963",
-  "intent": "2026-12-28T02:38:24+03:00"
+  "intent": "2026-12-28T02:38:24+03:00",
+  "media_id": "17914122555604794",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DheIDKdpUJX/",
+  "published_at": "2026-12-28T02:38:33+03:00"
  },
  {
   "key": "reserve-281226-akm-rf-mud-creek-4",
