@@ -18306,7 +18306,7 @@
   "account": "monstrousmovies",
   "ig_id": "17841465792366621",
   "slot_msk": "2026-12-28 02:31",
-  "status": "publishing",
+  "status": "published",
   "caption": "Timberline Lodge on Oregon’s Mount Hood supplied exterior establishing shots for Stanley Kubrick’s 1980 film The Shining. These photos show the actual lodge, not the fictional hotel interiors. Would you stay here after dark?\n\nFollow us: @monstrousmovies",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/f723e1c334e25b62d7a5de6effe2f734b70ae989/m/akm-reserve-281226/akm-mo-timberline-3-r2/01.jpg",
@@ -18320,7 +18320,11 @@
   ],
   "approved": true,
   "creation_id": "17977962276193079",
-  "intent": "2026-12-28T02:32:35+03:00"
+  "intent": "2026-12-28T02:32:35+03:00",
+  "media_id": "17989375568901321",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DheHYjwJZyn/",
+  "published_at": "2026-12-28T02:32:43+03:00"
  },
  {
   "key": "reserve-281226-akm-new-271226-mo-bradbury-2",
