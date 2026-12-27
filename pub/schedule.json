@@ -18111,7 +18111,7 @@
   "account": "cookskillchief",
   "ig_id": "17841475434778017",
   "slot_msk": "2026-12-28 02:21",
-  "status": "publishing",
+  "status": "published",
   "caption": "Despite the name, a century egg doesn’t take a century. Curing makes the white translucent and dark, while the yolk turns gray-green. A classic way to try it: sliced into rice porridge.\n\nFollow us: @cookskillchief",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/f723e1c334e25b62d7a5de6effe2f734b70ae989/m/akm-reserve-281226/akm-new-271226-co-01/01.jpg",
@@ -18123,7 +18123,11 @@
   ],
   "approved": true,
   "creation_id": "17922880782514493",
-  "intent": "2026-12-28T02:22:43+03:00"
+  "intent": "2026-12-28T02:22:43+03:00",
+  "media_id": "17916319071308735",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DheGQVLpUZL/",
+  "published_at": "2026-12-28T02:22:51+03:00"
  },
  {
   "key": "reserve-281226-akm-new-271226-co-02",
