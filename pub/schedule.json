@@ -18029,7 +18029,7 @@
   "account": "basketballmomentsus",
   "ig_id": "17841466223781469",
   "slot_msk": "2026-12-28 02:19",
-  "status": "scheduled",
+  "status": "publishing",
   "caption": "In February 1926, the Washington Palace Club basketball team tried Charleston lessons with Vivian Marinelli. The idea was to sharpen their footwork; the archival record does not establish whether it improved the team’s results. The final image is a separate Palace Club basketball portrait dated circa 1920.\n\nFollow us: @basketballmomentsus",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/f723e1c334e25b62d7a5de6effe2f734b70ae989/m/akm-reserve-281226/akm-bm-charleston-palace-3/01.jpg",
@@ -18041,7 +18041,9 @@
    "0ac301f58bc9ba4a424da6f7",
    "ef7ea3a7317b9f80a6c0a849"
   ],
-  "approved": true
+  "approved": true,
+  "creation_id": "17974774977207460",
+  "intent": "2026-12-28T02:22:06+03:00"
  },
  {
   "key": "reserve-281226-akm-an-luzancy-1919-2-r2",
