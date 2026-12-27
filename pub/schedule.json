@@ -18530,7 +18530,7 @@
   "account": "wrestlingmomentsus",
   "ig_id": "17841465833617199",
   "slot_msk": "2026-12-28 02:41",
-  "status": "publishing",
+  "status": "published",
   "caption": "These two real photographs from Scotland’s 1934 Highland Games show wrestling outdoors, with spectators lining the grass. Wrestling had long been part of clan gatherings before many Highland Games were organized as public events in the 19th century.\n\nFollow us: @wrestlingmomentsus",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/f723e1c334e25b62d7a5de6effe2f734b70ae989/m/akm-reserve-281226/akm-wr-highland-games-1934-2/01.jpg",
@@ -18542,7 +18542,11 @@
   ],
   "approved": true,
   "creation_id": "17976667086194454",
-  "intent": "2026-12-28T02:42:43+03:00"
+  "intent": "2026-12-28T02:42:43+03:00",
+  "media_id": "17924662824467876",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DheIi0pjY5k/",
+  "published_at": "2026-12-28T02:42:50+03:00"
  },
  {
   "key": "reserve-281226-akm-new-271226-wr-hitachiyama01",
