@@ -1,5 +1,175 @@
 [
  {
+  "id": "t-17925286095503451",
+  "kind": "trend",
+  "title": "Coach McVay was ready to go in for the play! 📺: FOX/FOX One",
+  "url": "https://www.instagram.com/reel/DhZWkXTyrHd/",
+  "src_at": "2026-12-26T03:09+00:00",
+  "source": "@nflonfox",
+  "accounts": [
+   "americanfootballfights"
+  ],
+  "fit": {
+   "americanfootballfights": "on"
+  },
+  "why": "@nflonfox: лайки в час ×8.0 к норме страницы за 21 ч (110681 лайков, 604 комм.; медиана 14845), reels",
+  "score": 8.0,
+  "seen_at": "2026-12-27T00:02+00:00"
+ },
+ {
+  "id": "t-18019883213995467",
+  "kind": "trend",
+  "title": "A stone pillar that's hanging in the air? You'll have to see it to believe it. ⁠ This is the famous hanging pillar of the Veerabhadra Temple",
+  "url": "https://www.instagram.com/reel/DhbRRPnzO3u/",
+  "src_at": "2026-12-26T21:03+00:00",
+  "source": "@earthpix",
+  "accounts": [
+   "rocksfalls"
+  ],
+  "fit": {
+   "rocksfalls": "adjacent"
+  },
+  "why": "@earthpix: комментарии в час ×4.5 к норме страницы за 3 ч (2089 лайков, 157 комм.; медиана 5788), reels",
+  "score": 4.5,
+  "seen_at": "2026-12-27T00:02+00:00"
+ },
+ {
+  "id": "n-0abea0a152",
+  "kind": "news",
+  "title": "Jevon Kearse actively rooting for Jets' David Bailey to break NFL rookie sack record",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVmxKamxna2pmX2MtUVNTSTVQWm9jWXVFdlFxS1VqRDhtUnFTa2xXNGFFOENxX2V4VnZYaWx4Y0RBNXNfQUFJRTRUV1ltZGh6VF84cHloZFYtQ2RCZmxVSW5sd3RxV3lfVGdfcXNpVjNKTUl0ZFBRQWlQZmJPa1hLOUs5S0dVTVlfSzd3NFdYcGRVWXJUcWpJeUNvRFVBZDZ4ZHNPZFMxT0phNnhXS1c3aklOQXhYd3A2YVlSRGRHQnFpNnBSbktqejh1Q3VZLUMy?oc=5",
+  "src_at": "2026-12-26T18:21+00:00",
+  "source": "ESPN, NBC Sports, Yahoo Sports, theScore",
+  "accounts": [
+   "americanfootballfights"
+  ],
+  "fit": {
+   "americanfootballfights": "on"
+  },
+  "why": "Google News за сутки: 4 изд. (ESPN, NBC Sports, Yahoo Sports)",
+  "score": 4.5,
+  "seen_at": "2026-12-27T00:02+00:00"
+ },
+ {
+  "id": "n-42c185067b",
+  "kind": "news",
+  "title": "Caleb Williams Breaks Aaron Rodgers’ NFL Record For Lowest Career Interception Percentage",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZFZYZ2lBREx6QXFuSDFNcnJyb2tfaklsV0tXUHRPSll3Sk5OejNvOWt2YThSUUY5RGlobXJxZkhBMnM4dEtSV25NUnlpVXNMNGFwNkdHc09HR3BlcV81UmNTVVhOd3dsOFBubncwZGdjX1haSU1USmxIWUJiSnlLT0dJd2w5aUIzamRNc1Bta0hWT2tRX2Y4R2dfemU1R0dkekloLXRqQ2ZoVUVaS1M4QmlKTFJqYjRBZWE4cWY0YXRBZU9wMHE4?oc=5",
+  "src_at": "2026-12-26T13:53+00:00",
+  "source": "NBC Sports, NDTV Sports, Windy City Gridiron",
+  "accounts": [
+   "americanfootballfights"
+  ],
+  "fit": {
+   "americanfootballfights": "on"
+  },
+  "why": "Google News за сутки: 3 изд. (NBC Sports, NDTV Sports, Windy City Gridiron)",
+  "score": 3.5,
+  "seen_at": "2026-12-27T00:02+00:00"
+ },
+ {
+  "id": "n-6afd856424",
+  "kind": "news",
+  "title": "AEW Collision Holiday Bash results, live discussion: Death Riders vs. The Cut",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSVZ1X2xzVXFLV1RGelhMRnpHNHJodmViWFFPNUc0cWNnaEM0dmZSNFMtcWZuQXdiX1AyUmFZdnI5VnFTM0hFenhFZEF2d3ExQ1VJdlBCT3NqUnVZNDFKNmpBWElMaDRrcmY0STBSTEhaWG5yU2lMMTNDTEo2Ynl2cllOYXBCcjlkb0RSSDNMelBwbGpOZ1ZMQ3VfV1Y2SGFsMm9qM3c1TnVSQUphSk5EV2tUOW16MHFqZnZGbENJT2VHdHdsNVd3dDktQVBLa3FSRGNmRQ?oc=5",
+  "src_at": "2026-12-26T22:00+00:00",
+  "source": "Cageside Seats, Sportsnaut, Wrestling Inc.",
+  "accounts": [
+   "wrestlingmomentsus"
+  ],
+  "fit": {
+   "wrestlingmomentsus": "on"
+  },
+  "why": "Google News за сутки: 3 изд. (Cageside Seats, Sportsnaut, Wrestling Inc.)",
+  "score": 3.5,
+  "seen_at": "2026-12-27T00:02+00:00"
+ },
+ {
+  "id": "n-0531c79df1",
+  "kind": "news",
+  "title": "NFL Playoff Picture: How the Giants can clinch the NFC East",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSVVXdURuNUVjSjNaNVBXUTVBblFVdTBFbW8xbkdvV2dFdVREdkxXUTdKZnZKSlRHYnZ3OFVwVUhBdnR5NE01RDVYazd4OEktNXFUc0JpdlZaeV9lMGtkQTc4VW1rbnVqSWlLMV90ZVlMVXFfT3BiS3ViWTlYZjFlVWFmQ1JxbU9GOUl1Q2taZjRycVYtXzk5Q3dTZ0w5RGNZWDR1YmJrN3N6aDJ6MWdNOUhoQUdxblVuYUUzcTIxczNQMlFJVFg4?oc=5",
+  "src_at": "2026-12-26T22:30+00:00",
+  "source": "Giants.com, Yahoo Sports",
+  "accounts": [
+   "americanfootballfights"
+  ],
+  "fit": {
+   "americanfootballfights": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (Giants.com, Yahoo Sports)",
+  "score": 2.5,
+  "seen_at": "2026-12-27T00:02+00:00"
+ },
+ {
+  "id": "n-57f51d48a5",
+  "kind": "news",
+  "title": "Why Brooke Sterling’s National Anthem Performance at NFL Game Has the Internet Divided",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPd3l3X0Vib3VoclB3ZDRYYmNhcUM5bGdJUDJNeGdya0lzZmFHM1ZuM0hTemd5UHlJX3JxTUczbXlsaUZKSVFlaFdZWHVWQTc1NEl2WFhLN3ppaFdrQXZaLWsxRkpDeWF6d2hjV3k4a0prNk80VGQ4WW14aTRfQ0Z4RXFKejAtRHJ2djRSV2J0MWdINlFITHNibzVIN2ZYR2JxY1pwWWVnVkktYkZqVFhiTzBLVzJ1MVU?oc=5",
+  "src_at": "2026-12-26T20:00+00:00",
+  "source": "E! News, NewsBreak: Local News & Alerts",
+  "accounts": [
+   "coverededit"
+  ],
+  "fit": {
+   "coverededit": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (E! News, NewsBreak: Local News & Alerts)",
+  "score": 2.5,
+  "seen_at": "2026-12-27T00:02+00:00"
+ },
+ {
+  "id": "n-d1f9ac156b",
+  "kind": "news",
+  "title": "Every Full Moon in 2027: Dates, Names and Their Meanings",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYVVIalQzYnlxYmYwV3NEUUFjcnc3cEtMT09BOXVhbXFLTlNwNlBIdTJjOVZVbUJKZlJ3bE5FdjE5M2s3QTVPRV92QnJvYlBJV3JfSXZoalNvQ0puZVJMOXMwY09nVWtERHg1N2hiaFYyb0ItWDlIejk2OUdhSlVFcXZaM0REMTBXY21uV1pMNTFaaWtBRTRUX3hyaw?oc=5",
+  "src_at": "2026-12-26T03:00+00:00",
+  "source": "Mental Floss, The Times of India",
+  "accounts": [
+   "privatehoroscope"
+  ],
+  "fit": {
+   "privatehoroscope": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (Mental Floss, The Times of India)",
+  "score": 2.5,
+  "seen_at": "2026-12-27T00:02+00:00"
+ },
+ {
+  "id": "n-86494002b7",
+  "kind": "news",
+  "title": "Emma Watson celebrates major career milestone after taking a step back from Hollywood",
+  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTGNTUmhpeWhpV2RJRGtWejFIal9uNGs0QkM5X0g4cEZ5Yi1mU1ZfY191MlQtanNTSnRDUVpGNWtzUmNoUlBUN3dVQU84ZzVsX2d0YXFuTUt3RFZ1MGlyam83OWwwMVVMZUlpdVdFWXVsbXd3YjJTLTNlcjJac0xHNE5zYlZESk1qT1lVNEZqTFZQNVRrck5UQkNKS3hmRFZNSTZUcmlSeHFmc3V5T1JDTWppTTB0M1lwTjRKdWJuR0dENy1jaTRMNndYMlNhQUtUNVE?oc=5",
+  "src_at": "2026-12-26T18:37+00:00",
+  "source": "Nine.com.au, Yahoo Lifestyle Australia",
+  "accounts": [
+   "spottedhollywood"
+  ],
+  "fit": {
+   "spottedhollywood": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (Nine.com.au, Yahoo Lifestyle Australia)",
+  "score": 2.5,
+  "seen_at": "2026-12-27T00:02+00:00"
+ },
+ {
+  "id": "n-f2a284ab0e",
+  "kind": "news",
+  "title": "(NBA-TV)™ Wizards VS Trail Blazers 𝗟𝗶𝘃𝗲 𝗙𝗿𝗲𝗲 NBA Game In 2026",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjMEhLV09yb2t3STVvbmg3LVYyRVp6aHhwV1MxV1lKdF9ONDhCT1QyWnE4c01qYnRjMFduNVBmRTVQcEFBdS1GNURneHo5MlJFaHhMSnhVTml4dw?oc=5",
+  "src_at": "2026-12-26T08:07+00:00",
+  "source": "Sportsnet.ca, The Enterprise Journal",
+  "accounts": [
+   "basketballmomentsus"
+  ],
+  "fit": {
+   "basketballmomentsus": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (Sportsnet.ca, The Enterprise Journal)",
+  "score": 2.5,
+  "seen_at": "2026-12-27T00:02+00:00"
+ },
+ {
   "id": "t-18023561861967221",
   "kind": "trend",
   "title": "Ice Ice Baby started life on the back of a record. Vanilla Ice was out promoting his cover of Play That Funky Music when a radio DJ in Georg",
@@ -12,42 +182,8 @@
   "fit": {
    "djtransitionsworlds": "on"
   },
-  "why": "@blowingfact: комментарии в час ×5.5 к норме страницы за 4 ч (1955 лайков, 40 комм.; медиана 4536), reels",
-  "score": 5.5,
-  "seen_at": "2026-12-26T22:29+00:00"
- },
- {
-  "id": "t-17913517305601138",
-  "kind": "trend",
-  "title": "🎬 Dune: Part Two (2024), directed by Denis Villeneuve, continues the epic adaptation of Frank Herbert’s novel, picking up immediately after ",
-  "url": "https://www.instagram.com/reel/DhZAQohBdxq/",
-  "src_at": "2026-12-25T23:54+00:00",
-  "source": "@wasted",
-  "accounts": [
-   "spottedhollywood"
-  ],
-  "fit": {
-   "spottedhollywood": "adjacent"
-  },
-  "why": "@wasted: лайки в час ×3.4 к норме страницы за 23 ч (128651 лайков, 564 комм.; медиана 39094), reels",
-  "score": 3.4,
-  "seen_at": "2026-12-26T22:29+00:00"
- },
- {
-  "id": "t-18103421282119147",
-  "kind": "trend",
-  "title": "10 trilogies, 30 movies, and not one IMDb rating below 7.5. 🍿 ⠀ Even The Godfather Part III made the cut. It scored a 7.5, the same as Back ",
-  "url": "https://www.instagram.com/p/Dha52W9EXXy/",
-  "src_at": "2026-12-26T17:36+00:00",
-  "source": "@wealth",
-  "accounts": [
-   "spottedhollywood"
-  ],
-  "fit": {
-   "spottedhollywood": "on"
-  },
-  "why": "@wealth: комментарии в час ×3.2 к норме страницы за 5 ч (53605 лайков, 930 комм.; медиана 92539), feed",
-  "score": 3.2,
+  "why": "@blowingfact: комментарии в час ×5.1 к норме страницы за 6 ч (2317 лайков, 47 комм.; медиана 4362), reels",
+  "score": 5.1,
   "seen_at": "2026-12-26T22:29+00:00"
  },
  {
@@ -55,7 +191,7 @@
   "kind": "news",
   "title": "Pacific Coast Highway shut down indefinitely after landslide",
   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaU9MRzRUQW5NNFBvWkh4QVdreHNkb2M5MmYxUVFpTS16TklNSzNVYXh6RXExZWxyVTUxODZqQkpnN3M2WGhKck9ZRHE3NnRndVBleWFkU0FaTEhRa1pwWm4zNGt0bEhWVzRwME80bmVrTFdaM1IwMDBvTWtwMWpGSnZmUG1pOTBCb1pPSXh0Z2c0RWdfMUNaejZYZmlDQkpZZmgxUk9RSQ?oc=5",
-  "src_at": "2026-12-25T23:21+00:00",
+  "src_at": "2026-12-26T01:06+00:00",
   "source": "KTVN, NBC Los Angeles, Palisades News, The Weather Channel",
   "accounts": [
    "rocksfalls"
@@ -63,8 +199,8 @@
   "fit": {
    "rocksfalls": "on"
   },
-  "why": "Google News за сутки: 6 изд. (KTVN, NBC Los Angeles, Palisades News)",
-  "score": 6.5,
+  "why": "Google News за сутки: 5 изд. (KTVN, NBC Los Angeles, Palisades News)",
+  "score": 5.5,
   "seen_at": "2026-12-26T22:29+00:00"
  },
  {
@@ -86,23 +222,6 @@
   },
   "why": "Google News за сутки: 4 изд. (EDM Identity, Matthew Huff | Substack, Substack)",
   "score": 4.5,
-  "seen_at": "2026-12-26T22:29+00:00"
- },
- {
-  "id": "n-49dcc225c9",
-  "kind": "news",
-  "title": "PCH remains closed near LA-Ventura county line as falling rocks prevent landslide cleanup",
-  "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9rczM2MV84VjdROV9xTXRFNnRZamVOOS02RGpZZDJEdVljMUUyT210TGQzby12S29XZE9HV0JMOVlyWjBPV3FtU2VoSmc?oc=5",
-  "src_at": "2026-12-25T22:34+00:00",
-  "source": "ABC7 Los Angeles, Havasu News, Los Angeles Times",
-  "accounts": [
-   "rocksfalls"
-  ],
-  "fit": {
-   "rocksfalls": "on"
-  },
-  "why": "Google News за сутки: 3 изд. (ABC7 Los Angeles, Havasu News, Los Angeles Times)",
-  "score": 3.5,
   "seen_at": "2026-12-26T22:29+00:00"
  },
  {
@@ -193,57 +312,6 @@
   "seen_at": "2026-12-26T22:29+00:00"
  },
  {
-  "id": "n-c12e6cdb25",
-  "kind": "news",
-  "title": "What channel is Commanders-Vikings game today live? How to watch Saturday NFL game tonight, time",
-  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNFJjWnAzcS12TUlVbVEzeGJwNm1jTTVDTHR1ckJzMVFGYURaSE9TakxaSl92U0xQQlRmWkpUVl9OQWpoMlB4VjRudVJDdy05TGNQdnhBWS01eFA5cWtxVllCc0k5YmhNTVQxcm9kTEdpdV91VXg2MDByaVdxN3M5RWo5TkZYWHNENHl5ZDNkT3hMZ1cy?oc=5",
-  "src_at": "2026-12-26T14:00+00:00",
-  "source": "IndyStar, Yahoo Sports",
-  "accounts": [
-   "americanfootballfights"
-  ],
-  "fit": {
-   "americanfootballfights": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (IndyStar, Yahoo Sports)",
-  "score": 2.5,
-  "seen_at": "2026-12-26T22:29+00:00"
- },
- {
-  "id": "n-0df6e6f8b7",
-  "kind": "news",
-  "title": "Caleb Williams Sets NFL Record for Lowest Career Interception Rate",
-  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOc0RWMmljRHVyZkM0TllDVGx3OXBzSktmVGxpd2wxOFgwRmZ1NU1PQ0FqQlFBTFd2V3h0N3VLOGNUS1RZMVdpX3RxZXBsM3N4eUZiWlY0dDBwWVdYQUFoOEwyN3I5VGo5dmV6NzU1UGFvRWtoTmlJNG8wbjA0VmJqaXllc3VnMUtkdUdr?oc=5",
-  "src_at": "2026-12-26T13:53+00:00",
-  "source": "NBC Sports, Yahoo Sports",
-  "accounts": [
-   "americanfootballfights"
-  ],
-  "fit": {
-   "americanfootballfights": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (NBC Sports, Yahoo Sports)",
-  "score": 2.5,
-  "seen_at": "2026-12-26T22:29+00:00"
- },
- {
-  "id": "n-70a6679713",
-  "kind": "news",
-  "title": "NFL reviewing Zaire Franklin's incident with Kyle Monangai for potential discipline",
-  "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxORXFGWEw4X3p6VFdXZGRmakF0TTBHOERIWXdhVUltTF9Ub3FjYkFSUWdtVmJ6QkZ5UHBWVHhxNDMxQmVYdlNWZWg3QU43WURxR1ZZajhrYUgwTUVreXpSdi1nbTVNb29ibUdIUDNMY2s4T0VnMzgxckVIV1RNUnN0azd6Z2RBdFk1aVU4SjNrX1ZzcERzWnRRZHpsRWxMdFRVNVpQUEQ1bHcxaDE2TGF4TVV5dEVvQV9lRzBEQllmTENnQzJEMWtyS0NSMmFDU0NRbUlGZHdVV1FqX0lXLWNBeTJtMlpEaTVYU1ZKeVJlVUxHUGZsSDJn?oc=5",
-  "src_at": "2026-12-26T17:03+00:00",
-  "source": "Packers Wire, Yahoo Sports",
-  "accounts": [
-   "americanfootballfights"
-  ],
-  "fit": {
-   "americanfootballfights": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (Packers Wire, Yahoo Sports)",
-  "score": 2.5,
-  "seen_at": "2026-12-26T22:29+00:00"
- },
- {
   "id": "n-13c2da5243",
   "kind": "news",
   "title": "Most Viral Social Media Moments Of 2026",
@@ -329,23 +397,6 @@
   "seen_at": "2026-12-26T22:29+00:00"
  },
  {
-  "id": "n-8935727086",
-  "kind": "news",
-  "title": "New Jason Sudeikis Comedy Movie Set To Break 10-Year Box Office Record",
-  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1FSVk3T3JWNEZxZXNiS2piaWc3dl9UNHo3VXNGN3BHVFR2U3kzRW5GSlVLdjZkMkptNDdHdDZnQ2FBQkh3dDJlRDAtQU41RE0yOWhlWUJ5OFBmLXVLN1JrMGM0RHRLNUk?oc=5",
-  "src_at": "2026-12-26T19:08+00:00",
-  "source": "IMDb, ScreenRant",
-  "accounts": [
-   "spottedhollywood"
-  ],
-  "fit": {
-   "spottedhollywood": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (IMDb, ScreenRant)",
-  "score": 2.5,
-  "seen_at": "2026-12-26T22:29+00:00"
- },
- {
   "id": "n-ab9587f2ba",
   "kind": "news",
   "title": "Crane overturns at metro site, labourer dies; operator held",
@@ -359,6 +410,142 @@
    "dangerconstruction": "on"
   },
   "why": "Google News за сутки: 2 изд. (Telegraph India, The Times of India)",
+  "score": 2.5,
+  "seen_at": "2026-12-26T22:29+00:00"
+ },
+ {
+  "id": "n-d927c85fbd",
+  "kind": "news",
+  "title": "Guillermo Del Toro Confirms His New Netflix Supernatural Horror Movie’s Release Window",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ZbE5DakMwTGpydFFxWEstSnhodVAxUDRJTTVRVXppZHp0dGlLb0lGbm9CUE9aMXhaUDdVMWkzaUVweDJWNUowVTk5ZzRiSUdrRVV5a0VPRkJQSHc3cGRBQ3V6blNkVFk?oc=5",
+  "src_at": "2026-12-26T20:07+00:00",
+  "source": "IMDb, ScreenRant",
+  "accounts": [
+   "monstrousmovies"
+  ],
+  "fit": {
+   "monstrousmovies": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (IMDb, ScreenRant)",
+  "score": 2.5,
+  "seen_at": "2026-12-26T22:29+00:00"
+ },
+ {
+  "id": "t-17913517305601138",
+  "kind": "trend",
+  "title": "🎬 Dune: Part Two (2024), directed by Denis Villeneuve, continues the epic adaptation of Frank Herbert’s novel, picking up immediately after ",
+  "url": "https://www.instagram.com/reel/DhZAQohBdxq/",
+  "src_at": "2026-12-25T23:54+00:00",
+  "source": "@wasted",
+  "accounts": [
+   "spottedhollywood"
+  ],
+  "fit": {
+   "spottedhollywood": "adjacent"
+  },
+  "why": "@wasted: лайки в час ×3.4 к норме страницы за 23 ч (128651 лайков, 564 комм.; медиана 39094), reels",
+  "score": 3.4,
+  "seen_at": "2026-12-26T22:29+00:00"
+ },
+ {
+  "id": "t-18103421282119147",
+  "kind": "trend",
+  "title": "10 trilogies, 30 movies, and not one IMDb rating below 7.5. 🍿 ⠀ Even The Godfather Part III made the cut. It scored a 7.5, the same as Back ",
+  "url": "https://www.instagram.com/p/Dha52W9EXXy/",
+  "src_at": "2026-12-26T17:36+00:00",
+  "source": "@wealth",
+  "accounts": [
+   "spottedhollywood"
+  ],
+  "fit": {
+   "spottedhollywood": "on"
+  },
+  "why": "@wealth: комментарии в час ×3.2 к норме страницы за 5 ч (53605 лайков, 930 комм.; медиана 92539), feed",
+  "score": 3.2,
+  "seen_at": "2026-12-26T22:29+00:00"
+ },
+ {
+  "id": "n-49dcc225c9",
+  "kind": "news",
+  "title": "PCH remains closed near LA-Ventura county line as falling rocks prevent landslide cleanup",
+  "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9rczM2MV84VjdROV9xTXRFNnRZamVOOS02RGpZZDJEdVljMUUyT210TGQzby12S29XZE9HV0JMOVlyWjBPV3FtU2VoSmc?oc=5",
+  "src_at": "2026-12-25T22:34+00:00",
+  "source": "ABC7 Los Angeles, Havasu News, Los Angeles Times",
+  "accounts": [
+   "rocksfalls"
+  ],
+  "fit": {
+   "rocksfalls": "on"
+  },
+  "why": "Google News за сутки: 3 изд. (ABC7 Los Angeles, Havasu News, Los Angeles Times)",
+  "score": 3.5,
+  "seen_at": "2026-12-26T22:29+00:00"
+ },
+ {
+  "id": "n-c12e6cdb25",
+  "kind": "news",
+  "title": "What channel is Commanders-Vikings game today live? How to watch Saturday NFL game tonight, time",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNFJjWnAzcS12TUlVbVEzeGJwNm1jTTVDTHR1ckJzMVFGYURaSE9TakxaSl92U0xQQlRmWkpUVl9OQWpoMlB4VjRudVJDdy05TGNQdnhBWS01eFA5cWtxVllCc0k5YmhNTVQxcm9kTEdpdV91VXg2MDByaVdxN3M5RWo5TkZYWHNENHl5ZDNkT3hMZ1cy?oc=5",
+  "src_at": "2026-12-26T14:00+00:00",
+  "source": "IndyStar, Yahoo Sports",
+  "accounts": [
+   "americanfootballfights"
+  ],
+  "fit": {
+   "americanfootballfights": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (IndyStar, Yahoo Sports)",
+  "score": 2.5,
+  "seen_at": "2026-12-26T22:29+00:00"
+ },
+ {
+  "id": "n-0df6e6f8b7",
+  "kind": "news",
+  "title": "Caleb Williams Sets NFL Record for Lowest Career Interception Rate",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOc0RWMmljRHVyZkM0TllDVGx3OXBzSktmVGxpd2wxOFgwRmZ1NU1PQ0FqQlFBTFd2V3h0N3VLOGNUS1RZMVdpX3RxZXBsM3N4eUZiWlY0dDBwWVdYQUFoOEwyN3I5VGo5dmV6NzU1UGFvRWtoTmlJNG8wbjA0VmJqaXllc3VnMUtkdUdr?oc=5",
+  "src_at": "2026-12-26T13:53+00:00",
+  "source": "NBC Sports, Yahoo Sports",
+  "accounts": [
+   "americanfootballfights"
+  ],
+  "fit": {
+   "americanfootballfights": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (NBC Sports, Yahoo Sports)",
+  "score": 2.5,
+  "seen_at": "2026-12-26T22:29+00:00"
+ },
+ {
+  "id": "n-70a6679713",
+  "kind": "news",
+  "title": "NFL reviewing Zaire Franklin's incident with Kyle Monangai for potential discipline",
+  "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxORXFGWEw4X3p6VFdXZGRmakF0TTBHOERIWXdhVUltTF9Ub3FjYkFSUWdtVmJ6QkZ5UHBWVHhxNDMxQmVYdlNWZWg3QU43WURxR1ZZajhrYUgwTUVreXpSdi1nbTVNb29ibUdIUDNMY2s4T0VnMzgxckVIV1RNUnN0azd6Z2RBdFk1aVU4SjNrX1ZzcERzWnRRZHpsRWxMdFRVNVpQUEQ1bHcxaDE2TGF4TVV5dEVvQV9lRzBEQllmTENnQzJEMWtyS0NSMmFDU0NRbUlGZHdVV1FqX0lXLWNBeTJtMlpEaTVYU1ZKeVJlVUxHUGZsSDJn?oc=5",
+  "src_at": "2026-12-26T17:03+00:00",
+  "source": "Packers Wire, Yahoo Sports",
+  "accounts": [
+   "americanfootballfights"
+  ],
+  "fit": {
+   "americanfootballfights": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (Packers Wire, Yahoo Sports)",
+  "score": 2.5,
+  "seen_at": "2026-12-26T22:29+00:00"
+ },
+ {
+  "id": "n-8935727086",
+  "kind": "news",
+  "title": "New Jason Sudeikis Comedy Movie Set To Break 10-Year Box Office Record",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1FSVk3T3JWNEZxZXNiS2piaWc3dl9UNHo3VXNGN3BHVFR2U3kzRW5GSlVLdjZkMkptNDdHdDZnQ2FBQkh3dDJlRDAtQU41RE0yOWhlWUJ5OFBmLXVLN1JrMGM0RHRLNUk?oc=5",
+  "src_at": "2026-12-26T19:08+00:00",
+  "source": "IMDb, ScreenRant",
+  "accounts": [
+   "spottedhollywood"
+  ],
+  "fit": {
+   "spottedhollywood": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (IMDb, ScreenRant)",
   "score": 2.5,
   "seen_at": "2026-12-26T22:29+00:00"
  },
@@ -397,23 +584,6 @@
   "seen_at": "2026-12-26T22:29+00:00"
  },
  {
-  "id": "n-d927c85fbd",
-  "kind": "news",
-  "title": "Guillermo Del Toro Confirms His New Netflix Supernatural Horror Movie’s Release Window",
-  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ZbE5DakMwTGpydFFxWEstSnhodVAxUDRJTTVRVXppZHp0dGlLb0lGbm9CUE9aMXhaUDdVMWkzaUVweDJWNUowVTk5ZzRiSUdrRVV5a0VPRkJQSHc3cGRBQ3V6blNkVFk?oc=5",
-  "src_at": "2026-12-26T20:07+00:00",
-  "source": "IMDb, ScreenRant",
-  "accounts": [
-   "monstrousmovies"
-  ],
-  "fit": {
-   "monstrousmovies": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (IMDb, ScreenRant)",
-  "score": 2.5,
-  "seen_at": "2026-12-26T22:29+00:00"
- },
- {
   "id": "n-99b5295e02",
   "kind": "news",
   "title": "Highlights: AJ Dybantsa scores 25 points vs. Portland Trail Blazers",
@@ -431,23 +601,6 @@
   "seen_at": "2026-12-26T22:29+00:00"
  },
  {
-  "id": "t-18097159124228279",
-  "kind": "trend",
-  "title": "John Walker has already had his arm broken in a fight over a shield. Back in The Falcon and the Winter Soldier, Sam Wilson and Bucky Barnes ",
-  "url": "https://www.instagram.com/reel/Dhau1oHoxCr/",
-  "src_at": "2026-12-26T16:00+00:00",
-  "source": "@blowingfact",
-  "accounts": [
-   "coverededit"
-  ],
-  "fit": {
-   "coverededit": "on"
-  },
-  "why": "@blowingfact: комментарии в час ×22.0 к норме страницы за 6 ч (10396 лайков, 194 комм.; медиана 4536), reels",
-  "score": 22.0,
-  "seen_at": "2026-12-26T19:10+00:00"
- },
- {
   "id": "t-17997770643074432",
   "kind": "trend",
   "title": "Alan Rickman left some incredibly big shoes to fill Harry Potter and the Philosopher’s Stone (2001) introduced audiences to Rickman’s unforg",
@@ -460,8 +613,25 @@
   "fit": {
    "coverededit": "on"
   },
-  "why": "@pickuplines: комментарии в час ×26.1 к норме страницы за 3 ч (7881 лайков, 504 комм.; медиана 21177), feed",
-  "score": 26.1,
+  "why": "@pickuplines: комментарии в час ×22.1 к норме страницы за 8 ч (14109 лайков, 862 комм.; медиана 21437), feed",
+  "score": 22.1,
+  "seen_at": "2026-12-26T19:10+00:00"
+ },
+ {
+  "id": "t-18097159124228279",
+  "kind": "trend",
+  "title": "John Walker has already had his arm broken in a fight over a shield. Back in The Falcon and the Winter Soldier, Sam Wilson and Bucky Barnes ",
+  "url": "https://www.instagram.com/reel/Dhau1oHoxCr/",
+  "src_at": "2026-12-26T16:00+00:00",
+  "source": "@blowingfact",
+  "accounts": [
+   "coverededit"
+  ],
+  "fit": {
+   "coverededit": "on"
+  },
+  "why": "@blowingfact: комментарии в час ×19.1 к норме страницы за 8 ч (11163 лайков, 204 комм.; медиана 4362), reels",
+  "score": 19.1,
   "seen_at": "2026-12-26T19:10+00:00"
  },
  {
@@ -563,8 +733,8 @@
   "fit": {
    "coverededit": "on"
   },
-  "why": "@bruhgram: комментарии в час ×51.0 к норме страницы за 11 ч (6041 лайков, 558 комм.; медиана 2839), feed",
-  "score": 51.0,
+  "why": "@bruhgram: комментарии в час ×44.7 к норме страницы за 12 ч (6563 лайков, 556 комм.; медиана 3199), feed",
+  "score": 44.7,
   "seen_at": "2026-12-26T16:24+00:00"
  },
  {
@@ -579,11 +749,10 @@
    "spottedhollywood"
   ],
   "fit": {
-   "coverededit": "on",
    "spottedhollywood": "adjacent"
   },
-  "why": "@detailed: комментарии в час ×16.7 к норме страницы за 8 ч (None лайков, 101 комм.; медиана 398), feed",
-  "score": 16.7,
+  "why": "@detailed: комментарии в час ×16.2 к норме страницы за 9 ч (None лайков, 107 комм.; медиана 396), feed",
+  "score": 16.2,
   "seen_at": "2026-12-26T16:24+00:00"
  },
  {
@@ -946,6 +1115,23 @@
   "seen_at": "2026-12-26T14:53+00:00"
  },
  {
+  "id": "n-d2957e1e28",
+  "kind": "news",
+  "title": "Ecuador floods and landslides linked to El Niño leave at least 17 dead",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdlB6dElVYXRTa2VRNFB6RFVUd25LZUNja3dXZGdKWHZSVU1oNzNtaXl3bFItUEg1UE01a2drS0NiUERSZm1MQWFBVUh3NXR2NzRQVmt1M0JTc0ExR3JxRGM5Nl9oSFRmeWlkdWdFQW4tbTZWcElPRWlIb1lwa2hoMmhrb3lEM1NLUWp0aDlyTjBoNGc2Y3BvV2tlUDFINDFicWc0aGFzZEtQQQ?oc=5",
+  "src_at": "2026-12-26T03:35+00:00",
+  "source": "Al Jazeera, Euronews.com, France 24",
+  "accounts": [
+   "rocksfalls"
+  ],
+  "fit": {
+   "rocksfalls": "on"
+  },
+  "why": "Google News за сутки: 3 изд. (Al Jazeera, Euronews.com, France 24)",
+  "score": 3.5,
+  "seen_at": "2026-12-26T13:21+00:00"
+ },
+ {
   "id": "n-a301973e3d",
   "kind": "news",
   "title": "Jaxon Smith-Njigba on pace for a record 1,965 receiving yards",
@@ -994,23 +1180,6 @@
   },
   "why": "Google News за сутки: 2 изд. (The Korea Daily, 조선일보)",
   "score": 2.5,
-  "seen_at": "2026-12-26T13:21+00:00"
- },
- {
-  "id": "n-d2957e1e28",
-  "kind": "news",
-  "title": "Ecuador floods and landslides linked to El Niño leave at least 17 dead",
-  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdlB6dElVYXRTa2VRNFB6RFVUd25LZUNja3dXZGdKWHZSVU1oNzNtaXl3bFItUEg1UE01a2drS0NiUERSZm1MQWFBVUh3NXR2NzRQVmt1M0JTc0ExR3JxRGM5Nl9oSFRmeWlkdWdFQW4tbTZWcElPRWlIb1lwa2hoMmhrb3lEM1NLUWp0aDlyTjBoNGc2Y3BvV2tlUDFINDFicWc0aGFzZEtQQQ?oc=5",
-  "src_at": "2026-12-26T03:35+00:00",
-  "source": "Al Jazeera, Euronews.com, France 24",
-  "accounts": [
-   "rocksfalls"
-  ],
-  "fit": {
-   "rocksfalls": "on"
-  },
-  "why": "Google News за сутки: 3 изд. (Al Jazeera, Euronews.com, France 24)",
-  "score": 3.5,
   "seen_at": "2026-12-26T13:21+00:00"
  },
  {
@@ -1116,6 +1285,40 @@
   "seen_at": "2026-12-26T13:21+00:00"
  },
  {
+  "id": "n-ace0fe5647",
+  "kind": "news",
+  "title": "Bronny James and LeBron make NBA history",
+  "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPS3MxQjlRNFVrd05pNkVoV1hvTHdVSVJVd1o1Z3pLR19ZMXd2dnZjbEpOWG5hLXAzc3gzWnRaM1Q3R3gxbHlNdkdXYlByUWRjbzQxeW0tVVBTZGttcVZ6dE0tOWhacEtYbjBJdFZURUNCbzNJNmlIREdRTS1LXzdmaURyb2tzcGpWQzR4MmIzZy04b1cxblJ2WXBuVDBlb2lnOGRRaGRBQnp1bF9GYW9aQmxQN0hrOEpKVWhTekNQek1QZWlMQ2VldHZQc1NvT0FzVnhrODNYdmR2MUFodlhManlEeVVQckJEbFNiUg?oc=5",
+  "src_at": "2026-12-26T16:27+00:00",
+  "source": "CBS Sports, Geelong Advertiser",
+  "accounts": [
+   "basketballmomentsus"
+  ],
+  "fit": {
+   "basketballmomentsus": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (CBS Sports, Geelong Advertiser)",
+  "score": 2.5,
+  "seen_at": "2026-12-26T11:48+00:00"
+ },
+ {
+  "id": "n-0934b3bc41",
+  "kind": "news",
+  "title": "4 Ordering Tips To Get The Best In-N-Out Burger",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1sMWV2azZ6ZWVsVHJlaTk0RjhkYW1aU2htVFA5eUxwWXgtRnN4LWY4d3BHTlVWQTM5akp4TWI0TTc0YVp2QWVXTXdSQ0E4bnU4cFJPWGNjWm1ZUlRqNGlISXNlQWI3TnVYa05XWERWMVZ0Z18xOGFWS2lLalBZUQ?oc=5",
+  "src_at": "2026-12-26T10:20+00:00",
+  "source": "Daily Meal, Tasting Table",
+  "accounts": [
+   "foodservicecrash"
+  ],
+  "fit": {
+   "foodservicecrash": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (Daily Meal, Tasting Table)",
+  "score": 2.5,
+  "seen_at": "2026-12-26T11:48+00:00"
+ },
+ {
   "id": "n-c6bc3c2d6c",
   "kind": "news",
   "title": "Was viral video of Santa Claus being chased by men wearing saffron in Agra staged? What police said",
@@ -1146,23 +1349,6 @@
    "privatehoroscope": "on"
   },
   "why": "Google News за сутки: 2 изд. (Press Trust of India, TheWire.in)",
-  "score": 2.5,
-  "seen_at": "2026-12-26T11:48+00:00"
- },
- {
-  "id": "n-0934b3bc41",
-  "kind": "news",
-  "title": "4 Ordering Tips To Get The Best In-N-Out Burger",
-  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1sMWV2azZ6ZWVsVHJlaTk0RjhkYW1aU2htVFA5eUxwWXgtRnN4LWY4d3BHTlVWQTM5akp4TWI0TTc0YVp2QWVXTXdSQ0E4bnU4cFJPWGNjWm1ZUlRqNGlISXNlQWI3TnVYa05XWERWMVZ0Z18xOGFWS2lLalBZUQ?oc=5",
-  "src_at": "2026-12-26T10:20+00:00",
-  "source": "Daily Meal, Tasting Table",
-  "accounts": [
-   "foodservicecrash"
-  ],
-  "fit": {
-   "foodservicecrash": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (Daily Meal, Tasting Table)",
   "score": 2.5,
   "seen_at": "2026-12-26T11:48+00:00"
  },
@@ -1198,23 +1384,6 @@
   },
   "why": "Google News за сутки: 2 изд. (NewsBreak: Local News & Alerts, WWE)",
   "score": 2.5,
-  "seen_at": "2026-12-26T11:48+00:00"
- },
- {
-  "id": "n-ace0fe5647",
-  "kind": "news",
-  "title": "Bronny James and LeBron make NBA history",
-  "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPS3MxQjlRNFVrd05pNkVoV1hvTHdVSVJVd1o1Z3pLR19ZMXd2dnZjbEpOWG5hLXAzc3gzWnRaM1Q3R3gxbHlNdkdXYlByUWRjbzQxeW0tVVBTZGttcVZ6dE0tOWhacEtYbjBJdFZURUNCbzNJNmlIREdRTS1LXzdmaURyb2tzcGpWQzR4MmIzZy04b1cxblJ2WXBuVDBlb2lnOGRRaGRBQnp1bF9GYW9aQmxQN0hrOEpKVWhTekNQek1QZWlMQ2VldHZQc1NvT0FzVnhrODNYdmR2MUFodlhManlEeVVQckJEbFNiUg?oc=5",
-  "src_at": "2026-12-26T00:51+00:00",
-  "source": "Al Jazeera, Geelong Advertiser, NBA.com",
-  "accounts": [
-   "basketballmomentsus"
-  ],
-  "fit": {
-   "basketballmomentsus": "on"
-  },
-  "why": "Google News за сутки: 3 изд. (Al Jazeera, Geelong Advertiser, NBA.com)",
-  "score": 3.5,
   "seen_at": "2026-12-26T11:48+00:00"
  },
  {
@@ -1757,8 +1926,8 @@
   "fit": {
    "coverededit": "on"
   },
-  "why": "@blowingfact: комментарии в час ×84.6 к норме страницы за 19 ч (70540 лайков, 1267 комм.; медиана 4536), feed",
-  "score": 84.6,
+  "why": "@blowingfact: комментарии в час ×78.8 к норме страницы за 20 ч (73720 лайков, 1337 комм.; медиана 4362), feed",
+  "score": 78.8,
   "seen_at": "2026-12-26T06:28+00:00"
  },
  {
@@ -1774,8 +1943,8 @@
   "fit": {
    "wrestlingmomentsus": "on"
   },
-  "why": "@wwe: комментарии в час ×4.9 к норме страницы за 19 ч (94369 лайков, 1636 комм.; медиана 42982), reels",
-  "score": 4.9,
+  "why": "@wwe: комментарии в час ×4.5 к норме страницы за 21 ч (96547 лайков, 1687 комм.; медиана 48408), reels",
+  "score": 4.5,
   "seen_at": "2026-12-26T06:28+00:00"
  },
  {
@@ -1995,8 +2164,8 @@
   "fit": {
    "basketballmomentsus": "on"
   },
-  "why": "@espn: комментарии в час ×5.9 к норме страницы за 22 ч (347838 лайков, 3197 комм.; медиана 89067), reels",
-  "score": 5.9,
+  "why": "@espn: комментарии в час ×5.7 к норме страницы за 23 ч (349332 лайков, 3204 комм.; медиана 89347), reels",
+  "score": 5.7,
   "seen_at": "2026-12-26T05:44+00:00"
  },
  {
@@ -2004,15 +2173,15 @@
   "kind": "news",
   "title": "Bucks terminate Gary Trent Jr.'s contract",
   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdU1vT2FVZEUtTVlTaWJIYjg4dWMtTDJsQW1ucnNjUlVoaWp6SkNleFl5Q2cwRjRqTGFvZFBldFNyMDl4WmdmUWh5LXpmVGsyWXV5NFl5aEhja0lERkxTRWVfNjdfeEx0NVNmT3Y0YUFKcUFTTkc4VWRlQ0piWTVJc1A5S1FnWkp2OHc?oc=5",
-  "src_at": "2026-12-25T22:57+00:00",
-  "source": "Cecil Daily, Inquirer.net, Yahoo Sports",
+  "src_at": "2026-12-26T02:23+00:00",
+  "source": "KPTV, The Lethbridge Herald, Yahoo Sports",
   "accounts": [
    "basketballmomentsus"
   ],
   "fit": {
    "basketballmomentsus": "adjacent"
   },
-  "why": "Google News за сутки: 3 изд. (Cecil Daily, Inquirer.net, Yahoo Sports)",
+  "why": "Google News за сутки: 3 изд. (KPTV, The Lethbridge Herald, Yahoo Sports)",
   "score": 3,
   "seen_at": "2026-12-26T05:44+00:00"
  },
@@ -2391,6 +2560,23 @@
   "seen_at": "2026-12-26T04:12+00:00"
  },
  {
+  "id": "t-18171110041537797",
+  "kind": "trend",
+  "title": "Packers’ Zaire Franklin responds to play with Kyle Monangai (via Netflix, by_ryan_wood)",
+  "url": "https://www.instagram.com/reel/DhZBHdlkRdb/",
+  "src_at": "2026-12-26T00:02+00:00",
+  "source": "@nflonfox",
+  "accounts": [
+   "americanfootballfights"
+  ],
+  "fit": {
+   "americanfootballfights": "on"
+  },
+  "why": "@nflonfox: комментарии в час ×60.7 к норме страницы за 24 ч (98957 лайков, 15292 комм.; медиана 14845), reels",
+  "score": 60.7,
+  "seen_at": "2026-12-26T02:40+00:00"
+ },
+ {
   "id": "t-18133505348476492",
   "kind": "trend",
   "title": "What an incredible accomplishment for the James family 🙌 #nba #basketball #lebron #family",
@@ -2403,8 +2589,8 @@
   "fit": {
    "basketballmomentsus": "on"
   },
-  "why": "@bleacherreport: лайки в час ×4.5 к норме страницы за 22 ч (271360 лайков, 1521 комм.; медиана 64058), reels",
-  "score": 4.5,
+  "why": "@bleacherreport: лайки в час ×3.7 к норме страницы за 23 ч (275177 лайков, 1536 комм.; медиана 75414), reels",
+  "score": 3.7,
   "seen_at": "2026-12-26T02:40+00:00"
  },
  {
@@ -2628,23 +2814,6 @@
   },
   "why": "@pubity: лайки в час ×110.7 к норме страницы за 20 ч (62352 лайков, 336 комм.; медиана 622), feed",
   "score": 110.7,
-  "seen_at": "2026-12-26T02:40+00:00"
- },
- {
-  "id": "t-18171110041537797",
-  "kind": "trend",
-  "title": "Packers’ Zaire Franklin responds to play with Kyle Monangai (via Netflix, by_ryan_wood)",
-  "url": "https://www.instagram.com/reel/DhZBHdlkRdb/",
-  "src_at": "2026-12-26T00:02+00:00",
-  "source": "@nflonfox",
-  "accounts": [
-   "americanfootballfights"
-  ],
-  "fit": {
-   "americanfootballfights": "on"
-  },
-  "why": "@nflonfox: комментарии в час ×25.1 к норме страницы за 3 ч (31023 лайков, 3573 комм.; медиана 23547), reels",
-  "score": 25.1,
   "seen_at": "2026-12-26T02:40+00:00"
  },
  {
@@ -5308,226 +5477,5 @@
   "why": "Google News за сутки: 2 изд. (ClutchPoints, Yahoo Sports)",
   "score": 2.5,
   "seen_at": "2026-12-25T12:12+00:00"
- },
- {
-  "id": "n-bc8b1ca763",
-  "kind": "news",
-  "title": "Moon phases 2026: When is the December Full Moon?",
-  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5DTmhaX2tReTEtcVp0QTRCd2F4dTFrYzgzV2NZNWk4QmhsMF9LcTdDZi05clhoVVF1NUhaZm93TVJ1TUdRZHpkTWFvRUJ1d0pLRWR1M1NxU1l5aEhsVmdfQUdfZTRxVlZ5S0ZkTl9qd2VzMWVfMVBWTA?oc=5",
-  "src_at": "2026-12-25T03:38+00:00",
-  "source": "Starlust.org, TheSkyLive",
-  "accounts": [
-   "privatehoroscope"
-  ],
-  "fit": {
-   "privatehoroscope": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (Starlust.org, TheSkyLive)",
-  "score": 2.5,
-  "seen_at": "2026-12-25T10:40+00:00"
- },
- {
-  "id": "n-b6e4d72cee",
-  "kind": "news",
-  "title": "James Martin says North Wales restaurant is 'best place to eat in the world'",
-  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSFl2d0FoUkZialB2LTVLNTBkZmNXeE9obHp2MDdJVkhTWElHY2cycVR6ZlVWaFlORG82eHItTFZkM3dpM0NxYkxfSjRVYVlERmxYbkpYU3RLRWx0WnZWMnJFVkV6Y0NibFpyTU1WUF96X1ZPSndQV2hleUc5Y3Z1RkVNQ0J5WXplOTBnNzhrSlBCU1gtekHSAZsBQVVfeXFMTlNUYVFQazdWbmRHNnZoTTVRbGIzZHJiQ2lWYXFtWWdMT0Y5d0U0Z2dZRUs4Ylo3ZDloM0RVMWU3VUdQb25JWnhybVJBS280cEJRVUxkQWR2Rkt6SzVmZW1oazRlOXNNVDV3Qk5LQUw4bWVIWm9DVUZKZDhaTmtvUUYtX1VZNkt2cG13NlR1S2p3NTRXb0ZtV0NGQ3M?oc=5",
-  "src_at": "2026-12-25T08:37+00:00",
-  "source": "North Wales Live, Wales Online",
-  "accounts": [
-   "cookskillchief"
-  ],
-  "fit": {
-   "cookskillchief": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (North Wales Live, Wales Online)",
-  "score": 2.5,
-  "seen_at": "2026-12-25T10:40+00:00"
- },
- {
-  "id": "t-17929587312443819",
-  "kind": "trend",
-  "title": "🎬 Airplane! is a 1980 American comedy film written and directed by the trio of Jim Abrahams, David Zucker, and Jerry Zucker. It stars Robert",
-  "url": "https://www.instagram.com/reel/DhWX4MohHYr/",
-  "src_at": "2026-12-24T23:24+00:00",
-  "source": "@wasted",
-  "accounts": [
-   "spottedhollywood"
-  ],
-  "fit": {
-   "spottedhollywood": "on"
-  },
-  "why": "@wasted: лайки в час ×14.0 к норме страницы за 20 ч (340659 лайков, 1885 комм.; медиана 26308), reels",
-  "score": 14.0,
-  "seen_at": "2026-12-25T10:40+00:00"
- },
- {
-  "id": "n-17a4032c31",
-  "kind": "news",
-  "title": "Horoscopes Today, December 25, 2026",
-  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMmpSZTA1S1BwZ3JwX2dxdjhCQzlWWnpWQmtJNENpZGp4R2l6R2lJdHhVMjdDZkxXdGdrZy0tTnctcTFMaXNmNEV6MzZBaFJHemJ0M00tNUFkNVItQ2hoX25ad3FVaFFieTBqTEdnbjA4Y2I2d1ZoejVaWTJIRFBTLWVjbjVNYW9MUG5wbDRROHM?oc=5",
-  "src_at": "2026-12-25T09:00+00:00",
-  "source": "DailyRepublic.com, USA Today",
-  "accounts": [
-   "privatehoroscope"
-  ],
-  "fit": {
-   "privatehoroscope": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (DailyRepublic.com, USA Today)",
-  "score": 2.5,
-  "seen_at": "2026-12-25T10:40+00:00"
- },
- {
-  "id": "n-5a288ae711",
-  "kind": "news",
-  "title": "The Cocktail Trend That’s Making Holiday Drinks Smell Incredible",
-  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOam85YUdUMW1qQWlEQjlBM1gzbnhrZ0VsNUlkUlhFVEtMYjdvTGdPRnZkaGZpQ01JYUFLUzdiYTFVNkZuSXpjaHFVSkVOazRkaEVmNF9HVnZBWFZrYWM3UmRPS2NhSnhTcDBHR1hxbHFLRXh4WGFxR0JKVEFFaDlVc1lLT0VVR1Y4TVlxbzJoWXo4b0Y5c3pHdVd5T1NDVVpfNGxSdlp6Ul9IcVNUaGo5WUlVV0E5MlFGWGZXZ0JGRkl5Um1wN1pTeHkyUE9mVW8zdjJmVUl3?oc=5",
-  "src_at": "2026-12-24T21:02+00:00",
-  "source": "AOL.com, Good Housekeeping",
-  "accounts": [
-   "firstandlastdrink"
-  ],
-  "fit": {
-   "firstandlastdrink": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (AOL.com, Good Housekeeping)",
-  "score": 2.5,
-  "seen_at": "2026-12-25T10:40+00:00"
- },
- {
-  "id": "n-ee09013868",
-  "kind": "news",
-  "title": "Stranded Truckers Protest in Drass, Seek Zoji La Tunnel Passage",
-  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMTBRTlZKYURMbjIySjdoNlF6MTRFVE9UZWN5WUkyRGdVYTZvOE1wQ3UyT3l2RmFGMm1hY2VUVVZYNndLdFFraEZRcmFoa2hFY19WQmd1UkUxczZKSWFLRXlPNU00SXY4UEUzVjhtYXBlU3J1bXlRMml4alBGOXU1RUt1SzBZVFlzM1RIc25GU3lTS1lWQWU2WHlB?oc=5",
-  "src_at": "2026-12-25T08:48+00:00",
-  "source": "Daily Excelsior, Kashmir Life, ThePrint",
-  "accounts": [
-   "dangerconstruction"
-  ],
-  "fit": {
-   "dangerconstruction": "on"
-  },
-  "why": "Google News за сутки: 3 изд. (Daily Excelsior, Kashmir Life, ThePrint)",
-  "score": 3.5,
-  "seen_at": "2026-12-25T10:40+00:00"
- },
- {
-  "id": "n-e96e501e46",
-  "kind": "news",
-  "title": "Death Toll from Landslide in Southern Peru Rises to 61",
-  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOGpJOXFvR1dBN0ozLUFnQjc5N0kwcG9qd2I4T0lSZWNDQ0RZc1NTVi1qMExITXJsQ3I0YlB4dFAtMW5XU3ZuWkFYNHBJQnJwazhueWRpWGUtdWVGMUhSeW1LOE9QMk1Ecm1mWDh2SDdfeFVPZzlvckJxYUI3eHA3VEtzMXZfUFFlYVczNko5cFNGdndsWUUzNzhJWmVQY0dfMFE?oc=5",
-  "src_at": "2026-12-24T13:07+00:00",
-  "source": "Al Jazeera, Anadolu Ajansı, BBC, Goa Chronicle",
-  "accounts": [
-   "rocksfalls"
-  ],
-  "fit": {
-   "rocksfalls": "on"
-  },
-  "why": "Google News за сутки: 13 изд. (Al Jazeera, Anadolu Ajansı, BBC)",
-  "score": 13.5,
-  "seen_at": "2026-12-25T10:40+00:00"
- },
- {
-  "id": "n-f232f83d4c",
-  "kind": "news",
-  "title": "What fast food restaurants are open on Christmas Day 2026?",
-  "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdzJIdjdxR0c5ckszZWdENGtZMW1yak1ZNU9Fc3JIWGViTG9ZbGJoQU1CbVQzVU5tTGJSMW9NdDB6MVBoZE9KLUlCUlVmRGxkQ05EaFlpNFRNMmxWNlh6NE9KRUxzcnNoYUhjZGlJeGpTdXRfUWxsZU1zWldRT01raXNrZk1rd2xRenU4ajd2ZEt4cnpNUHBWTUZBRUdRQ2NHejdaYm9yYU5XNDQ2eC1hd1BCTGl1ZFh2X29ScGlqaVZlMXplOVM5RnhtSlpEd3pUSWFwbEJYeE56a3piTWFtOTdOV1VaUFluLW9IYw?oc=5",
-  "src_at": "2026-12-24T10:46+00:00",
-  "source": "Depor, Foster's Daily Democrat, Seacoastonline.com, The Providence Journal",
-  "accounts": [
-   "foodservicecrash"
-  ],
-  "fit": {
-   "foodservicecrash": "on"
-  },
-  "why": "Google News за сутки: 4 изд. (Depor, Foster's Daily Democrat, Seacoastonline.com)",
-  "score": 4.5,
-  "seen_at": "2026-12-25T10:40+00:00"
- },
- {
-  "id": "n-aeb822133e",
-  "kind": "news",
-  "title": "Top Openers of Shah Rukh Khan at Indian Box Office: King secures 3rd spot with Rs 48 crore Day 1",
-  "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNbUxic3pUTnlGSDRxcVU1WUJZR0pUaXBubTItUmpQX3Z3THBNOFBlRGl4MWFMRjE2eE84ZFdyRzFxbXZhcTRjRHpsRXdwd29ScTJMeTc4eTd3Z1JIR2J2YWhlLVYydktjcDU1NWlSaDVxcFVkYVlRYlo3Wld5aXk5X05ZNG1LNnlERXRJel8xNmttNjF3MkZfOGtrLUhKYkVqSlYzaGMyVmkwMVRab1pFZklxOEQtS0xYY1hJSGNiX1FkTzFLZW9zOXEySmVlazVSNUVPVXhNRmJNNG1rRzY3RnVZOEFUY3k0UXfSAe8BQVVfeXFMTk51UE40YkF5SVlxM3dLaF8xc0tMRlRhc2FVcXlrblBSUHVjSU1MdVowMUpCZm9wcWpqVk44RFRXLXduaktlM1c3bGV4SGVSR01LOVhoWjdHQXdNeU50dWJWRDV4Y2JVaTRRZEN6ekVTQ3oxb1ZCSVZpRVlpQ25jbUVEWmlsSmU5X0hnQjl0dlNtZURHQkQ0Q2xTWGVCbDRCaGVnZ1hzV1lXVk9TeFp0Nm1rZWJxUm5wdFBIaEIwZTFHMHNMQmc5cmhPeHVRRUlkVlBnU1p3YzROaWNhdUdzaFV0OUJPZ2Z2R0ZjVDZiYkU?oc=5",
-  "src_at": "2026-12-25T07:30+00:00",
-  "source": "IMDb, Koimoi, Pinkvilla",
-  "accounts": [
-   "spottedhollywood"
-  ],
-  "fit": {
-   "spottedhollywood": "adjacent"
-  },
-  "why": "Google News за сутки: 3 изд. (IMDb, Koimoi, Pinkvilla)",
-  "score": 3,
-  "seen_at": "2026-12-25T10:40+00:00"
- },
- {
-  "id": "n-329b9cba78",
-  "kind": "news",
-  "title": "“Disrespectful”: Tony Gonzalez Goes on an Explosive Rant During TNF Broadcast Against Eagles After Zach Ertz Falls Short of NFL Record Against Texans",
-  "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPa2pzN09Wam5VN2wxMjl2ZWJhYi1iVU5lbkpHRWY0RFRJdmJpWjRKaUd6ZmxHaTdPcktvMEIzTEVRNzBSamYzVTVqUDZGbDhVVm14dWE4Z3VOUmFQSHBScnlabk8wcTNYUkNDMjNxSGNacHZVczVnMFNiZnVsOGJmZWh5Y0VZREhVbVR3dGZadUNlZDIwVTJ6ZDRGX0w4TmlSSzdVeXVxWkkxWjBMRlNUeWN2Vk9Sa0tIWE42OWV4RUxsTjNfYjBpT2YyX3A5RnFqMW9XSTNGYWlHbjBaLVpSekx5OTJscFM5aVlnRUV1N1NCWTJkVDZjUi1WYXNxRi1EZmdLYldzOXVZWU9BNkdid1NOZFIwbENBQk53alcwWVBueGhxYk0tM2pDb00wbDJIVF9DZkFzS3g1ZWM?oc=5",
-  "src_at": "2026-12-25T05:40+00:00",
-  "source": "EssentiallySports, NewsBreak: Local News & Alerts",
-  "accounts": [
-   "americanfootballfights"
-  ],
-  "fit": {
-   "americanfootballfights": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (EssentiallySports, NewsBreak: Local News & Alerts)",
-  "score": 2.5,
-  "seen_at": "2026-12-25T10:40+00:00"
- },
- {
-  "id": "n-3efae9f0f7",
-  "kind": "news",
-  "title": "The last full moon of 2026 lights up New York skies",
-  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVUl0V2RfTHBmYm1Tak1EbnhkbkgyOW5HZS1TTUM2WTNhbkFpMm9FdExrZ25sOGFZd1NneF94WlhpYkJJcExOQTFQNjFKZW5Pcmp0enR4REVQNU14Y2p6cDB5RExaSzE5cV9FM2Z2Q0JKX1F4YURxLV9JOEtvV0hDdVRqUjlwaE5wc2xSU2VMcHhSMVnSAZgBQVVfeXFMTjNCRGdIZEswWmVXZTNSdGplWE45SHVXeWJTdnpWMEUzX2ZkWkg4SzMwTVFhSzdKNWhwbXJ4eTRRTU96ZnlnejRhYS0xMExDYVR4NjRWb3ktWkhMSmpNQmliSko4MUVZU2p2VUtpcjdJNDJDY2U1QWN5bktFLVVHR3lpYzRSdDJ0X3h0bjlnSkVmci15M0c5SzM?oc=5",
-  "src_at": "2026-12-24T16:15+00:00",
-  "source": "A News, News.com.au",
-  "accounts": [
-   "privatehoroscope"
-  ],
-  "fit": {
-   "privatehoroscope": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (A News, News.com.au)",
-  "score": 2.5,
-  "seen_at": "2026-12-25T10:40+00:00"
- },
- {
-  "id": "n-7bd8d8b352",
-  "kind": "news",
-  "title": "Full Game Highlights: Denver Nuggets @ Los Angeles Lakers",
-  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRnZzaEhDN0Y4VTVTc1hPcXBWYUNkY01lNndfYVdxdWZJTVJjVEFyQnVZSWdQTGRfbm1kSlNDSWlzS3lqN1JSVkFGN1AzU2xmSGhmMk9hQmV5dlE4TUJQX0txTS1GWkUwVzJkV0lVUFRxeUtvbFItSEpjRGg0ZEZMc3B0RzF2TG1SenJlUGVXU3N0aVk?oc=5",
-  "src_at": "2026-12-25T00:09+00:00",
-  "source": "NBA.com, NBC Palm Springs",
-  "accounts": [
-   "basketballmomentsus"
-  ],
-  "fit": {
-   "basketballmomentsus": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (NBA.com, NBC Palm Springs)",
-  "score": 2.5,
-  "seen_at": "2026-12-25T10:40+00:00"
- },
- {
-  "id": "n-c866113933",
-  "kind": "news",
-  "title": "Obsession director Curry Barker says he only sees flaws when looking back at horror hit, would ‘reshoot the entire film today’ | Hollywood",
-  "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNU0M2U3JwMDJPbGxTdE9pbmJ5M01zSjQ5anVqZldSQlBDOW93UktKN2VoYXA1cm90U081bGwwY1JNUU1qMnV4Sld1SUs3aUdwU2tOMUVCdjVMbzJOOHd4TmQydEpjdWdzVUJlay1CUFpoQW5HekZfcTZRcnpQNVU1Z3h4ZTd6ZG9PcWlrTmJWQ1d5RGl6TllkNEtxcTc3bW15NGhuMzF3OVFTcC1WLVp6TWpRcUZvT2x6STdieDU0cFgzZjBtTnlqTFk1V0tYcmJvRmtwRXNNejNIUXRrOElHZm5MbHBGWUlORldJbnJDdjFySnotTWxiRVhjYmV6STN6MHZ4S1ZDUnZ0dEZSdmFpUW1DUWhqb0xTa0JGLXZfX2tVSXNHS3fSAasCQVVfeXFMTVFUc1RlcFNvamlsVzJfNnFpUUc5QUxQRF9yUnpUUHpkM0NiRERmdGFJVzJ1ejhiblY0bTM1YTFIeHdxSkRmeXg2clY0a1o5MFRTeGExdDUyM29UbzJOX2VrWVhkUDBZTFJlVkg0QlFqVUNvdm43SHZXLTBSYndzeHF4LTBvaWxHdlEzRms5QTVqNktsV1dCanlPUzA5SER5eHdSYWJYcU1wUDRzUUdNOVRNVGFIUWU4Y1Mxc3JZNDdhUkpMRlJWd3JCMk9TR2YwSVRObEVoYTh1Z1RlaXpXS2gtNGZfbW4wTWtodElld0lZR1FZV3VtSDgxZFNuZUFKX25mdFRNay1nUHZ0S1NoUEU3N09hc0xLbmpmazJtS0ZfalJZeW50STU1bDQ?oc=5",
-  "src_at": "2026-12-25T07:01+00:00",
-  "source": "ANI News, Hindustan Times",
-  "accounts": [
-   "monstrousmovies"
-  ],
-  "fit": {
-   "monstrousmovies": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (ANI News, Hindustan Times)",
-  "score": 2.5,
-  "seen_at": "2026-12-25T10:40+00:00"
  }
 ]
