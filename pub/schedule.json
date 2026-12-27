@@ -17911,7 +17911,7 @@
   "account": "americanfootballfights",
   "ig_id": "17841473395733989",
   "slot_msk": "2026-12-28 02:15",
-  "status": "scheduled",
+  "status": "publishing",
   "caption": "Red Grange helped fill NFL stadiums in 1925. A contract dispute led his agent to launch a rival league with the New York Yankees. That team joined the NFL in 1927. When Grange faced the Bears again, he hurt his knee and missed all of 1928. In 1929 he returned to Chicago. Three real photographs, three chapters of his football career.\n\nFollow us: @americanfootballfights",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/f723e1c334e25b62d7a5de6effe2f734b70ae989/m/akm-reserve-281226/akm-new-271226-af-02/01.jpg",
@@ -17923,7 +17923,9 @@
    "b6d91fc4cf5e3fac64385297",
    "f2936df2c5e55deed02d45c8"
   ],
-  "approved": true
+  "approved": true,
+  "creation_id": "17932461600446525",
+  "intent": "2026-12-28T02:16:21+03:00"
  },
  {
   "key": "reserve-281226-akm-new-271226-af-03-r2",
