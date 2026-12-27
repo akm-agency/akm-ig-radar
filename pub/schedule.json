@@ -18182,7 +18182,7 @@
   "account": "dangerconstruction",
   "ig_id": "17841467075123333",
   "slot_msk": "2026-12-28 02:25",
-  "status": "scheduled",
+  "status": "publishing",
   "caption": "Chicago’s original Ferris wheel made an empty test rotation on June 9, 1893. Two days later it carried its first passengers with only six cars attached. Would you have taken that first passenger ride?\n\nFollow us: @dangerconstruction",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/f723e1c334e25b62d7a5de6effe2f734b70ae989/m/akm-reserve-281226/akm-new-271226-dc-01-r2/01.jpg",
@@ -18192,7 +18192,9 @@
    "c64a528ea9b323338ef761f1",
    "6cc0c0b3a4a5790e438817d0"
   ],
-  "approved": true
+  "approved": true,
+  "creation_id": "17973573603235838",
+  "intent": "2026-12-28T02:28:53+03:00"
  },
  {
   "key": "reserve-281226-akm-new-271226-dc-denny01-r2",
