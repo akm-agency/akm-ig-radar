@@ -18243,7 +18243,7 @@
   "account": "djtransitionsworlds",
   "ig_id": "17841472232283282",
   "slot_msk": "2026-12-28 02:27",
-  "status": "publishing",
+  "status": "published",
   "caption": "For more than fourteen years, Radio Veronica broadcast pop music from ships in the North Sea. Its last offshore broadcast on August 31, 1974 was presented by Rob Out. These archival images show Out recording on August 26, earlier fan mail in 1971, and the actual Norderney on the last day.\n\nFollow us: @djtransitionsworlds",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/f723e1c334e25b62d7a5de6effe2f734b70ae989/m/akm-reserve-281226/akm-dj-radio-veronica-4/01.jpg",
@@ -18259,7 +18259,11 @@
   ],
   "approved": true,
   "creation_id": "17945769657407743",
-  "intent": "2026-12-28T02:29:36+03:00"
+  "intent": "2026-12-28T02:29:36+03:00",
+  "media_id": "18461053279123780",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DheHCwPJX7W/",
+  "published_at": "2026-12-28T02:29:43+03:00"
  },
  {
   "key": "reserve-281226-akm-new-271226-dj-symphonysid01",
