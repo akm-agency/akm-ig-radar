@@ -18465,7 +18465,7 @@
   "account": "womandrivings",
   "ig_id": "17841470253119824",
   "slot_msk": "2026-12-28 02:39",
-  "status": "scheduled",
+  "status": "publishing",
   "caption": "Alice Burke and Nell Richardson left New York on April 6, 1916, in their small yellow two-seater, the Golden Flyer. They traveled to promote women’s voting rights, eventually covering about 10,700 miles. Early in the journey they received a black kitten they named Saxon, who traveled with them. A Portland newspaper printed the photograph montage on July 9, 1916, reporting their arrival the previous day. They completed the five-month trip back in New York.\n\nFollow us: @womandrivings",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/f723e1c334e25b62d7a5de6effe2f734b70ae989/m/akm-reserve-281226/akm-new-271226-wd-goldenflyer01-r3/01.jpg",
@@ -18475,7 +18475,9 @@
    "df7d69d6d6d6ca854883d13c",
    "55d6be79300be8d82d9c6b57"
   ],
-  "approved": true
+  "approved": true,
+  "creation_id": "17960217675341771",
+  "intent": "2026-12-28T02:42:08+03:00"
  },
  {
   "key": "reserve-281226-akm-wd-dorothy-levitt-4-r2",
