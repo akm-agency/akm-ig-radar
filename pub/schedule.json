@@ -18400,7 +18400,7 @@
   "account": "rockclimbermoments",
   "ig_id": "17841467091406351",
   "slot_msk": "2026-12-28 02:35",
-  "status": "publishing",
+  "status": "published",
   "caption": "In 1861, twenty-five porters and an experienced guide accompanied Auguste-Rosalie Bisson on Mont Blanc, carrying photographic equipment and a portable darkroom. He exposed three negatives at the summit on July 25. The first image was posed during the descent; the second is cataloged 1861, and the final one is separately dated 1862. None is claimed to be one of the three negatives exposed at the summit.\n\nFollow us: @rockclimbermoments",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/f723e1c334e25b62d7a5de6effe2f734b70ae989/m/akm-reserve-281226/akm-cl-bisson-mont-blanc-3/01.jpg",
@@ -18414,7 +18414,11 @@
   ],
   "approved": true,
   "creation_id": "17975421354236381",
-  "intent": "2026-12-28T02:39:06+03:00"
+  "intent": "2026-12-28T02:39:06+03:00",
+  "media_id": "18111937007341331",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DheIIW8pQpp/",
+  "published_at": "2026-12-28T02:39:13+03:00"
  },
  {
   "key": "reserve-281226-akm-cl-fanny-workman-4",
