@@ -17974,7 +17974,7 @@
   "account": "coverededit",
   "ig_id": "17841406824605519",
   "slot_msk": "2026-12-28 02:23",
-  "status": "scheduled",
+  "status": "publishing",
   "caption": "Look at the benches beside her head. Paris displayed the head and shoulders in 1878. The first photograph was published in 1883. The statue was completed in France, presented in 1884, dismantled, shipped to the US and unveiled in New York in 1886. Which photo feels the strangest?\n\nFollow us: @coverededit",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/f723e1c334e25b62d7a5de6effe2f734b70ae989/m/akm-reserve-281226/akm-ce-liberty-3-v3-captionfix/01.jpg",
@@ -17986,7 +17986,9 @@
    "9b72ae699fcadaaf9fd5a738",
    "322afa2adb7e1c2b3b39ac6f"
   ],
-  "approved": true
+  "approved": true,
+  "creation_id": "18401818954227487",
+  "intent": "2026-12-28T02:25:57+03:00"
  },
  {
   "key": "reserve-281226-akm-ce-mobile-libraries-2-r2",
