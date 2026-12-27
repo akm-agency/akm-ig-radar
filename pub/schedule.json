@@ -18048,7 +18048,7 @@
   "account": "anesthesiareactiontopeople",
   "ig_id": "17841474966080221",
   "slot_msk": "2026-12-28 02:17",
-  "status": "scheduled",
+  "status": "publishing",
   "caption": "The American Red Cross documented this operating room in Luzancy, France, in 1919. The original photograph identifies the doctor administering anesthesia as Olga Stastny and the operating surgeon as Mary Maclachlan, with chief surgeon Charlotte Fairbanks beside them. Stastny graduated from the University of Nebraska College of Medicine in 1913, the only woman in her class.\n\nFollow us: @anesthesiareactiontopeople",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/f723e1c334e25b62d7a5de6effe2f734b70ae989/m/akm-reserve-281226/akm-an-luzancy-1919-2-r2/01.jpg",
@@ -18058,7 +18058,9 @@
    "e5bf7362124934052a810447",
    "f3505d0af104571a58b4b8be"
   ],
-  "approved": true
+  "approved": true,
+  "creation_id": "17922477462498870",
+  "intent": "2026-12-28T02:19:13+03:00"
  },
  {
   "key": "reserve-281226-akm-new-271226-an-apgar-2-r2",
