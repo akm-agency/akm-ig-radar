@@ -18930,7 +18930,7 @@
   "key": "hit28-wo-1-17",
   "account": "womandrivings",
   "slot_msk": "2026-12-28 06:08",
-  "status": "publishing",
+  "status": "published",
   "approved": true,
   "caption": "The black tip of that tail is doing all the work of keeping this stoat visible in the snow.\n\nFollow us: @womandrivings",
   "genre": "story",
@@ -18955,7 +18955,11 @@
   ],
   "ig_id": "17841470253119824",
   "creation_id": "17960232033341771",
-  "intent": "2026-12-28T06:10:12+03:00"
+  "intent": "2026-12-28T06:10:12+03:00",
+  "media_id": "17881157577586381",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DhegS7SjdsD/",
+  "published_at": "2026-12-28T06:10:21+03:00"
  },
  {
   "key": "hit28-rf-2-17",
