@@ -19483,7 +19483,7 @@
   "key": "akm29v2-1ac022bf-bb01",
   "account": "basketballmomentsus",
   "slot_msk": "2026-12-28 23:51",
-  "status": "scheduled",
+  "status": "publishing",
   "approved": true,
   "caption": "A special Christmas for the James family ❤️🎄\n\nFollow us: @basketballmomentsus",
   "genre": "story",
@@ -19499,7 +19499,9 @@
   "ink_index": 10,
   "topic": "general",
   "mascot": null,
-  "cover": "Dad carried him. Now he guards Dad."
+  "cover": "Dad carried him. Now he guards Dad.",
+  "creation_id": "17974957074207460",
+  "intent": "2026-12-28T23:53:32+03:00"
  },
  {
   "key": "akm29v2-1ac022bf-mu",
