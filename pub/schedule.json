@@ -18743,7 +18743,7 @@
   "key": "hit28-af-1-10",
   "account": "americanfootballfights",
   "slot_msk": "2026-12-28 05:24",
-  "status": "publishing",
+  "status": "published",
   "approved": true,
   "caption": "Long before the NBA, these were the photos their parents kept. Who gave it away with just a smile?\n\nFollow us: @americanfootballfights",
   "genre": "story",
@@ -18771,7 +18771,11 @@
   "errors": 2,
   "error": "GErr",
   "creation_id": "17932476534446525",
-  "intent": "2026-12-28T05:51:44+03:00"
+  "intent": "2026-12-28T05:51:44+03:00",
+  "media_id": "18121124275832792",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DheeLv5DE0Z/",
+  "published_at": "2026-12-28T05:51:51+03:00"
  },
  {
   "key": "hit28-cl-1-17",
