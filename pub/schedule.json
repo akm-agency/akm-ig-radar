@@ -19296,7 +19296,7 @@
   "key": "hit28-wo-2-05",
   "account": "womandrivings",
   "slot_msk": "2026-12-28 12:52",
-  "status": "publishing",
+  "status": "published",
   "approved": true,
   "caption": "A loaf of bread survived Vesuvius. Even the baker’s cuts are still there. Some scenes are reconstructions.\n\nFollow us: @womandrivings",
   "genre": "story",
@@ -19317,7 +19317,11 @@
   ],
   "ig_id": "17841470253119824",
   "creation_id": "17960263473341771",
-  "intent": "2026-12-28T12:53:20+03:00"
+  "intent": "2026-12-28T12:53:20+03:00",
+  "media_id": "18115061714241432",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DhfObyKjKBd/",
+  "published_at": "2026-12-28T12:53:29+03:00"
  },
  {
   "key": "hit28-dr-1-15",
