@@ -19511,7 +19511,7 @@
   "key": "akm29v2-1ac022bf-mu",
   "account": "cookskillchief",
   "slot_msk": "2026-12-28 23:51",
-  "status": "publishing",
+  "status": "published",
   "approved": true,
   "caption": "He didn’t say “I told you so.” He just slid the jar back to his side of the table.\n\nFollow us: @cookskillchief",
   "genre": "meme",
@@ -19524,7 +19524,11 @@
   ],
   "ig_id": "17841475434778017",
   "creation_id": "17922979470514493",
-  "intent": "2026-12-28T23:53:49+03:00"
+  "intent": "2026-12-28T23:53:49+03:00",
+  "media_id": "18160424101545806",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DhgaBJ8lCka/",
+  "published_at": "2026-12-28T23:53:56+03:00"
  },
  {
   "key": "akm29v2-1ac022bf-dc01",
