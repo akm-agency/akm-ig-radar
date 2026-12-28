@@ -19430,7 +19430,7 @@
   "key": "akm29v2-1ac022bf-a06",
   "account": "americanfootballfights",
   "slot_msk": "2026-12-28 23:51",
-  "status": "scheduled",
+  "status": "publishing",
   "approved": true,
   "caption": "Dak to Pickens. The second photo settles it.\n\nFollow us: @americanfootballfights",
   "genre": "story",
@@ -19448,7 +19448,9 @@
   "ink_index": 10,
   "topic": "on",
   "mascot": null,
-  "cover": "Freeze it right here. Catch or drop?"
+  "cover": "Freeze it right here. Catch or drop?",
+  "creation_id": "17932570143446525",
+  "intent": "2026-12-28T23:52:51+03:00"
  },
  {
   "key": "akm29v2-1ac022bf-a36",
