@@ -19627,7 +19627,7 @@
   "key": "akm29v2-1ac022bf-a02",
   "account": "rocksfalls",
   "slot_msk": "2026-12-28 23:51",
-  "status": "publishing",
+  "status": "published",
   "approved": true,
   "caption": "This cosmic Christmas tree is a star cluster located about 2,500 light-years from Earth. The lights are stars.\n\nFollow us: @rocksfalls",
   "genre": "story",
@@ -19645,7 +19645,11 @@
   "mascot": null,
   "cover": "It took the lights on this tree 2,500 years to reach us.",
   "creation_id": "17958601581344963",
-  "intent": "2026-12-28T23:56:10+03:00"
+  "intent": "2026-12-28T23:56:10+03:00",
+  "media_id": "18002434917059829",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DhgaSWnGmGR/",
+  "published_at": "2026-12-28T23:56:16+03:00"
  },
  {
   "key": "akm29v2-1ac022bf-a55",
