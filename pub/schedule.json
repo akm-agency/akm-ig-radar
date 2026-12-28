@@ -18845,7 +18845,7 @@
   "key": "hit28-dc-1-11",
   "account": "dangerconstruction",
   "slot_msk": "2026-12-28 05:48",
-  "status": "publishing",
+  "status": "published",
   "approved": true,
   "caption": "New York lights up a tree. In Gubbio, Italy, they light up the whole mountainside.\n\nFollow us: @dangerconstruction",
   "genre": "story",
@@ -18872,7 +18872,11 @@
   ],
   "ig_id": "17841467075123333",
   "creation_id": "17973589950235838",
-  "intent": "2026-12-28T05:53:44+03:00"
+  "intent": "2026-12-28T05:53:44+03:00",
+  "media_id": "18052263842839690",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DheeYCilLFL/",
+  "published_at": "2026-12-28T05:53:53+03:00"
  },
  {
   "key": "hit28-bm-1-10",
