@@ -18977,7 +18977,7 @@
   "key": "hit28-rf-2-17",
   "account": "rocksfalls",
   "slot_msk": "2026-12-28 11:02",
-  "status": "publishing",
+  "status": "published",
   "approved": true,
   "caption": "The black tip of that tail is doing all the work of keeping this stoat visible in the snow.\n\nFollow us: @rocksfalls",
   "genre": "story",
@@ -19007,7 +19007,11 @@
   ],
   "ig_id": "17841470348874856",
   "creation_id": "17958511725344963",
-  "intent": "2026-12-28T11:03:41+03:00"
+  "intent": "2026-12-28T11:03:41+03:00",
+  "media_id": "18113862791309794",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DhfB4l8IBSf/",
+  "published_at": "2026-12-28T11:03:49+03:00"
  },
  {
   "key": "hit28-wr-2-10",
