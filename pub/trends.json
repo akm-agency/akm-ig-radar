@@ -46,8 +46,8 @@
   "fit": {
    "coverededit": "on"
   },
-  "why": "@detailed: комментарии в час ×34.3 к норме страницы за 6 ч (None лайков, 389 комм.; медиана 1256), feed",
-  "score": 34.3,
+  "why": "@detailed: комментарии в час ×35.0 к норме страницы за 9 ч (None лайков, 482 комм.; медиана 1261), feed",
+  "score": 35.0,
   "seen_at": "2026-12-28T05:45+00:00"
  },
  {
@@ -65,8 +65,8 @@
    "americanfootballfights": "on",
    "basketballmomentsus": "on"
   },
-  "why": "@espn: комментарии в час ×16.8 к норме страницы за 5 ч (52542 лайков, 5947 комм.; медиана 86830), feed",
-  "score": 16.8,
+  "why": "@espn: комментарии в час ×14.3 к норме страницы за 8 ч (56403 лайков, 6291 комм.; медиана 86902), feed",
+  "score": 14.3,
   "seen_at": "2026-12-28T05:45+00:00"
  },
  {
@@ -82,25 +82,8 @@
   "fit": {
    "americanfootballfights": "on"
   },
-  "why": "@espn: комментарии в час ×10.4 к норме страницы за 5 ч (76674 лайков, 3830 комм.; медиана 86830), feed",
-  "score": 10.4,
-  "seen_at": "2026-12-28T05:45+00:00"
- },
- {
-  "id": "t-18204519454391739",
-  "kind": "trend",
-  "title": "Do you agree? 🤔 (via nxtrnd) #highschoolfootball #collegefootball #nflfootball #football",
-  "url": "https://www.instagram.com/reel/Dhd9VP3uk2M/",
-  "src_at": "2026-12-27T22:06+00:00",
-  "source": "@bleacherreport",
-  "accounts": [
-   "americanfootballfights"
-  ],
-  "fit": {
-   "americanfootballfights": "on"
-  },
-  "why": "@bleacherreport: комментарии в час ×8.5 к норме страницы за 8 ч (103344 лайков, 7350 комм.; медиана 95672), reels",
-  "score": 8.5,
+  "why": "@espn: комментарии в час ×8.7 к норме страницы за 8 ч (79998 лайков, 3937 комм.; медиана 86902), feed",
+  "score": 8.7,
   "seen_at": "2026-12-28T05:45+00:00"
  },
  {
@@ -116,8 +99,25 @@
   "fit": {
    "coverededit": "on"
   },
-  "why": "@bruhgram: комментарии в час ×8.2 к норме страницы за 9 ч (1600 лайков, 213 комм.; медиана 3103), feed",
-  "score": 8.2,
+  "why": "@bruhgram: комментарии в час ×8.3 к норме страницы за 11 ч (1884 лайков, 248 комм.; медиана 3128), feed",
+  "score": 8.3,
+  "seen_at": "2026-12-28T05:45+00:00"
+ },
+ {
+  "id": "t-18204519454391739",
+  "kind": "trend",
+  "title": "Do you agree? 🤔 (via nxtrnd) #highschoolfootball #collegefootball #nflfootball #football",
+  "url": "https://www.instagram.com/reel/Dhd9VP3uk2M/",
+  "src_at": "2026-12-27T22:06+00:00",
+  "source": "@bleacherreport",
+  "accounts": [
+   "americanfootballfights"
+  ],
+  "fit": {
+   "americanfootballfights": "on"
+  },
+  "why": "@bleacherreport: комментарии в час ×7.6 к норме страницы за 10 ч (111983 лайков, 7828 комм.; медиана 100244), reels",
+  "score": 7.6,
   "seen_at": "2026-12-28T05:45+00:00"
  },
  {
@@ -133,8 +133,8 @@
   "fit": {
    "basketballmomentsus": "on"
   },
-  "why": "@houseofhighlights: лайки в час ×4.4 к норме страницы за 2 ч (127162 лайков, 871 комм.; медиана 110943), reels",
-  "score": 4.4,
+  "why": "@houseofhighlights: лайки в час ×4.2 к норме страницы за 4 ч (199962 лайков, 1016 комм.; медиана 111453), reels",
+  "score": 4.2,
   "seen_at": "2026-12-28T05:45+00:00"
  },
  {
@@ -150,8 +150,8 @@
   "fit": {
    "basketballmomentsus": "on"
   },
-  "why": "@bleacherreport: лайки в час ×4.0 к норме страницы за 4 ч (164316 лайков, 1631 комм.; медиана 95672), reels",
-  "score": 4.0,
+  "why": "@bleacherreport: лайки в час ×3.5 к норме страницы за 7 ч (193322 лайков, 1723 комм.; медиана 100244), reels",
+  "score": 3.5,
   "seen_at": "2026-12-28T05:45+00:00"
  },
  {
@@ -764,11 +764,12 @@
    "spottedhollywood"
   ],
   "fit": {
+   "coverededit": "on",
    "spottedhollywood": "on",
    "rocksfalls": "on"
   },
-  "why": "@blowingfact: комментарии в час ×6.4 к норме страницы за 8 ч (5229 лайков, 223 комм.; медиана 4520), reels",
-  "score": 6.4,
+  "why": "@blowingfact: комментарии в час ×5.8 к норме страницы за 10 ч (5878 лайков, 241 комм.; медиана 4581), reels",
+  "score": 5.8,
   "seen_at": "2026-12-28T00:26+00:00"
  },
  {
@@ -925,6 +926,23 @@
   "seen_at": "2026-12-28T00:26+00:00"
  },
  {
+  "id": "t-17984376179924836",
+  "kind": "trend",
+  "title": "Possibly the most disgusting game in Patriots history",
+  "url": "https://www.instagram.com/reel/Dhd39ivhZCo/",
+  "src_at": "2026-12-27T21:18+00:00",
+  "source": "@barstoolsports",
+  "accounts": [
+   "americanfootballfights"
+  ],
+  "fit": {
+   "americanfootballfights": "on"
+  },
+  "why": "@barstoolsports: комментарии в час ×3.7 к норме страницы за 11 ч (7141 лайков, 825 комм.; медиана 27051), reels",
+  "score": 3.7,
+  "seen_at": "2026-12-27T22:54+00:00"
+ },
+ {
   "id": "t-18161743678525665",
   "kind": "trend",
   "title": "Some childhood characters stay with us for life. 🧽🥹 For some families, SpongeBob became more than a cartoon. He was comfort. He was laughter",
@@ -1044,21 +1062,21 @@
   "seen_at": "2026-12-27T22:54+00:00"
  },
  {
-  "id": "t-17984376179924836",
+  "id": "t-18118217351239770",
   "kind": "trend",
-  "title": "Possibly the most disgusting game in Patriots history",
-  "url": "https://www.instagram.com/reel/Dhd39ivhZCo/",
-  "src_at": "2026-12-27T21:18+00:00",
-  "source": "@barstoolsports",
+  "title": "Harry Potter fans are comparing Alan Rickman’s legendary performance as Severus Snape in 2001 to Paapa Essiedu’s portrayal in HBO’s new seri",
+  "url": "https://www.instagram.com/p/DhdpuVPtjiT/",
+  "src_at": "2026-12-27T19:15+00:00",
+  "source": "@bruhgram",
   "accounts": [
-   "americanfootballfights"
+   "spottedhollywood"
   ],
   "fit": {
-   "americanfootballfights": "on"
+   "spottedhollywood": "adjacent"
   },
-  "why": "@barstoolsports: комментарии в час ×6.3 к норме страницы за 2 ч (4022 лайков, 387 комм.; медиана 21705), reels",
-  "score": 6.3,
-  "seen_at": "2026-12-27T22:54+00:00"
+  "why": "@bruhgram: комментарии в час ×3.4 к норме страницы за 13 ч (1079 лайков, 110 комм.; медиана 3128), feed",
+  "score": 3.4,
+  "seen_at": "2026-12-27T21:21+00:00"
  },
  {
   "id": "t-18100015598174778",
@@ -1092,23 +1110,6 @@
   },
   "why": "@wasted: комментарии в час ×5.3 к норме страницы за 14 ч (23046 лайков, 1712 комм.; медиана 68096), feed",
   "score": 5.3,
-  "seen_at": "2026-12-27T21:21+00:00"
- },
- {
-  "id": "t-18118217351239770",
-  "kind": "trend",
-  "title": "Harry Potter fans are comparing Alan Rickman’s legendary performance as Severus Snape in 2001 to Paapa Essiedu’s portrayal in HBO’s new seri",
-  "url": "https://www.instagram.com/p/DhdpuVPtjiT/",
-  "src_at": "2026-12-27T19:15+00:00",
-  "source": "@bruhgram",
-  "accounts": [
-   "spottedhollywood"
-  ],
-  "fit": {
-   "spottedhollywood": "adjacent"
-  },
-  "why": "@bruhgram: комментарии в час ×3.2 к норме страницы за 10 ч (943 лайков, 93 комм.; медиана 3103), feed",
-  "score": 3.2,
   "seen_at": "2026-12-27T21:21+00:00"
  },
  {
@@ -1668,8 +1669,8 @@
   "fit": {
    "coverededit": "on"
   },
-  "why": "@blowingfact: лайки в час ×9.1 к норме страницы за 14 ч (31271 лайков, 156 комм.; медиана 4520), reels",
-  "score": 9.1,
+  "why": "@blowingfact: лайки в час ×8.8 к норме страницы за 16 ч (33458 лайков, 162 комм.; медиана 4581), reels",
+  "score": 8.8,
   "seen_at": "2026-12-27T17:34+00:00"
  },
  {
@@ -2679,8 +2680,8 @@
   "fit": {
    "womandrivings": "on"
   },
-  "why": "@carthrottle: лайки в час ×12.1 к норме страницы за 21 ч (7012 лайков, 511 комм.; медиана 621), feed",
-  "score": 12.1,
+  "why": "@carthrottle: лайки в час ×11.7 к норме страницы за 24 ч (7210 лайков, 513 комм.; медиана 621), feed",
+  "score": 11.7,
   "seen_at": "2026-12-27T10:41+00:00"
  },
  {
@@ -4650,73 +4651,5 @@
   "why": "Google News за сутки: 2 изд. (NBA.com, Sportsnet.ca)",
   "score": 2,
   "seen_at": "2026-12-26T22:29+00:00"
- },
- {
-  "id": "t-18097159124228279",
-  "kind": "trend",
-  "title": "John Walker has already had his arm broken in a fight over a shield. Back in The Falcon and the Winter Soldier, Sam Wilson and Bucky Barnes ",
-  "url": "https://www.instagram.com/reel/Dhau1oHoxCr/",
-  "src_at": "2026-12-26T16:00+00:00",
-  "source": "@blowingfact",
-  "accounts": [
-   "coverededit"
-  ],
-  "fit": {
-   "coverededit": "on"
-  },
-  "why": "@blowingfact: комментарии в час ×12.3 к норме страницы за 22 ч (14397 лайков, 238 комм.; медиана 4276), reels",
-  "score": 12.3,
-  "seen_at": "2026-12-26T19:10+00:00"
- },
- {
-  "id": "t-17997770643074432",
-  "kind": "trend",
-  "title": "Alan Rickman left some incredibly big shoes to fill Harry Potter and the Philosopher’s Stone (2001) introduced audiences to Rickman’s unforg",
-  "url": "https://www.instagram.com/p/DhaySfTIImb/",
-  "src_at": "2026-12-26T16:30+00:00",
-  "source": "@pickuplines",
-  "accounts": [
-   "coverededit"
-  ],
-  "fit": {
-   "coverededit": "on"
-  },
-  "why": "@pickuplines: комментарии в час ×22.1 к норме страницы за 21 ч (74764 лайков, 2349 комм.; медиана 22441), feed",
-  "score": 22.1,
-  "seen_at": "2026-12-26T19:10+00:00"
- },
- {
-  "id": "t-18168826960498216",
-  "kind": "trend",
-  "title": "Every boy has a character selection screen at the age of four Whether it was trucks, pirates, astronauts, soldiers or medieval knights, ever",
-  "url": "https://www.instagram.com/p/DhYlpMiIhnu/",
-  "src_at": "2026-12-25T20:02+00:00",
-  "source": "@pickuplines",
-  "accounts": [
-   "spottedhollywood"
-  ],
-  "fit": {
-   "spottedhollywood": "adjacent"
-  },
-  "why": "@pickuplines: комментарии в час ×4.3 к норме страницы за 23 ч (9840 лайков, 246 комм.; медиана 21177), feed",
-  "score": 4.3,
-  "seen_at": "2026-12-26T19:10+00:00"
- },
- {
-  "id": "t-18423756664082681",
-  "kind": "trend",
-  "title": "What is the largest Country to never produce an NFL player?",
-  "url": "https://www.instagram.com/reel/Dha1thhsPgF/",
-  "src_at": "2026-12-26T17:00+00:00",
-  "source": "@barstoolsports",
-  "accounts": [
-   "americanfootballfights"
-  ],
-  "fit": {
-   "americanfootballfights": "on"
-  },
-  "why": "@barstoolsports: комментарии в час ×3.2 к норме страницы за 2 ч (2462 лайков, 101 комм.; медиана 7325), reels",
-  "score": 3.2,
-  "seen_at": "2026-12-26T19:10+00:00"
  }
 ]
