@@ -19173,7 +19173,7 @@
   "key": "hit28-cl-2-11",
   "account": "rockclimbermoments",
   "slot_msk": "2026-12-28 12:08",
-  "status": "scheduled",
+  "status": "publishing",
   "approved": true,
   "caption": "New York lights up a tree. In Gubbio, Italy, they light up the whole mountainside.\n\nFollow us: @rockclimbermoments",
   "genre": "story",
@@ -19198,7 +19198,9 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/25fbdf6e836efd625501a7ac251c1df12ab6b7f4/m/akm28-f08bdfc0/cl11-7.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/25fbdf6e836efd625501a7ac251c1df12ab6b7f4/m/akm28-f08bdfc0/cl11-8.jpg"
   ],
-  "ig_id": "17841467091406351"
+  "ig_id": "17841467091406351",
+  "creation_id": "17975474064236381",
+  "intent": "2026-12-28T12:11:44+03:00"
  },
  {
   "key": "hit28-mo-2-12",
