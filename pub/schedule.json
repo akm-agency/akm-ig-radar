@@ -18810,7 +18810,7 @@
   "key": "hit28-mo-1-15",
   "account": "monstrousmovies",
   "slot_msk": "2026-12-28 05:26",
-  "status": "scheduled",
+  "status": "publishing",
   "approved": true,
   "caption": "Tom Cruise sends the cake. Glen Powell throws a party. Henry Cavill handles it alone.\n\nFollow us: @monstrousmovies",
   "genre": "story",
@@ -18833,7 +18833,9 @@
   ],
   "ig_id": "17841465792366621",
   "errors": 2,
-  "error": "GErr"
+  "error": "GErr",
+  "creation_id": "17977976139193079",
+  "intent": "2026-12-28T05:52:29+03:00"
  },
  {
   "key": "hit28-dc-1-11",
