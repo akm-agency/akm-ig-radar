@@ -18609,7 +18609,7 @@
   "key": "hit28-rf-1-05",
   "account": "rocksfalls",
   "slot_msk": "2026-12-28 06:13",
-  "status": "publishing",
+  "status": "published",
   "approved": true,
   "caption": "A loaf of bread survived Vesuvius. Even the baker’s cuts are still there. Some scenes are reconstructions.\n\nFollow us: @rocksfalls",
   "genre": "story",
@@ -18635,7 +18635,11 @@
   ],
   "ig_id": "17841470348874856",
   "creation_id": "17958474552344963",
-  "intent": "2026-12-28T06:17:28+03:00"
+  "intent": "2026-12-28T06:17:28+03:00",
+  "media_id": "18086863526352271",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DhehHiQmijg/",
+  "published_at": "2026-12-28T06:17:36+03:00"
  },
  {
   "key": "hit28-wr-1-36",
