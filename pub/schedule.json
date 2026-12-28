@@ -18691,7 +18691,7 @@
   "key": "hit28-co-1-05",
   "account": "cookskillchief",
   "slot_msk": "2026-12-28 05:16",
-  "status": "publishing",
+  "status": "published",
   "approved": true,
   "caption": "A loaf of bread survived Vesuvius. Even the baker’s cuts are still there. Some scenes are reconstructions.\n\nFollow us: @cookskillchief",
   "genre": "story",
@@ -18712,7 +18712,11 @@
   ],
   "ig_id": "17841475434778017",
   "creation_id": "17922891306514493",
-  "intent": "2026-12-28T05:20:41+03:00"
+  "intent": "2026-12-28T05:20:41+03:00",
+  "media_id": "18445455703198698",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DheaoOMCUT-/",
+  "published_at": "2026-12-28T05:20:50+03:00"
  },
  {
   "key": "hit28-dj-1-12",
