@@ -18845,7 +18845,7 @@
   "key": "hit28-dc-1-11",
   "account": "dangerconstruction",
   "slot_msk": "2026-12-28 05:48",
-  "status": "scheduled",
+  "status": "publishing",
   "approved": true,
   "caption": "New York lights up a tree. In Gubbio, Italy, they light up the whole mountainside.\n\nFollow us: @dangerconstruction",
   "genre": "story",
@@ -18870,7 +18870,9 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/25fbdf6e836efd625501a7ac251c1df12ab6b7f4/m/akm28-f08bdfc0/dc11-7.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/25fbdf6e836efd625501a7ac251c1df12ab6b7f4/m/akm28-f08bdfc0/dc11-8.jpg"
   ],
-  "ig_id": "17841467075123333"
+  "ig_id": "17841467075123333",
+  "creation_id": "17973589950235838",
+  "intent": "2026-12-28T05:53:44+03:00"
  },
  {
   "key": "hit28-bm-1-10",
