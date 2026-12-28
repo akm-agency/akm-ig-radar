@@ -18768,7 +18768,7 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/25fbdf6e836efd625501a7ac251c1df12ab6b7f4/m/akm28-f08bdfc0/af10-5.jpg"
   ],
   "ig_id": "17841473395733989",
-  "errors": 1,
+  "errors": 2,
   "error": "GErr"
  },
  {
@@ -18826,7 +18826,7 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/25fbdf6e836efd625501a7ac251c1df12ab6b7f4/m/akm28-f08bdfc0/mo15-6.jpg"
   ],
   "ig_id": "17841465792366621",
-  "errors": 1,
+  "errors": 2,
   "error": "GErr"
  },
  {
@@ -19207,7 +19207,7 @@
   "key": "hit28-dr-1-15",
   "account": "firstandlastdrink",
   "slot_msk": "2026-12-28 05:18",
-  "status": "scheduled",
+  "status": "blocked",
   "approved": true,
   "caption": "Tom Cruise sends the cake. Glen Powell throws a party. Henry Cavill handles it alone.\n\nFollow us: @firstandlastdrink",
   "genre": "story",
@@ -19229,14 +19229,14 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/c5d2f464948c178ae5460b2ed7cdc584d1671678/m/am28-f08bdfc0/dr15-6.jpg"
   ],
   "ig_id": "17841470771116803",
-  "errors": 2,
+  "errors": 3,
   "error": "GErr"
  },
  {
   "key": "hit28-ho-1-12",
   "account": "spottedhollywood",
   "slot_msk": "2026-12-28 05:18",
-  "status": "scheduled",
+  "status": "blocked",
   "approved": true,
   "caption": "In 2018, Hugh Jackman and Jake Gyllenhaal gave Ryan Reynolds a dress code that applied only to him.\n\nFollow us: @spottedhollywood",
   "genre": "meme",
@@ -19252,7 +19252,7 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/c5d2f464948c178ae5460b2ed7cdc584d1671678/m/am28-f08bdfc0/ho12-3.jpg"
   ],
   "ig_id": "17841411666472880",
-  "errors": 2,
+  "errors": 3,
   "error": "GErr"
  },
  {
@@ -19287,7 +19287,7 @@
   "key": "hit28-ph-1-12",
   "account": "privatehoroscope",
   "slot_msk": "2026-12-28 05:21",
-  "status": "scheduled",
+  "status": "blocked",
   "approved": true,
   "caption": "In 2018, Hugh Jackman and Jake Gyllenhaal gave Ryan Reynolds a dress code that applied only to him.\n\nFollow us: @privatehoroscope",
   "genre": "meme",
@@ -19303,7 +19303,7 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/c5d2f464948c178ae5460b2ed7cdc584d1671678/m/am28-f08bdfc0/ph12-3.jpg"
   ],
   "ig_id": "17841403423897764",
-  "errors": 2,
+  "errors": 3,
   "error": "GErr"
  }
 ]
