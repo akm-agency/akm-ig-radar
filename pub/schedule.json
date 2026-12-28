@@ -19108,7 +19108,7 @@
   "key": "hit28-dj-2-11",
   "account": "djtransitionsworlds",
   "slot_msk": "2026-12-28 11:46",
-  "status": "publishing",
+  "status": "published",
   "approved": true,
   "caption": "New York lights up a tree. In Gubbio, Italy, they light up the whole mountainside.\n\nFollow us: @djtransitionsworlds",
   "genre": "story",
@@ -19135,7 +19135,11 @@
   ],
   "ig_id": "17841472232283282",
   "creation_id": "17945814108407743",
-  "intent": "2026-12-28T11:47:32+03:00"
+  "intent": "2026-12-28T11:47:32+03:00",
+  "media_id": "18221243209369008",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DhfG5tWJKqB/",
+  "published_at": "2026-12-28T11:47:39+03:00"
  },
  {
   "key": "hit28-af-2-36",
