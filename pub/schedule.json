@@ -18728,7 +18728,7 @@
   "key": "hit28-dj-1-12",
   "account": "djtransitionsworlds",
   "slot_msk": "2026-12-28 06:04",
-  "status": "scheduled",
+  "status": "publishing",
   "approved": true,
   "caption": "In 2018, Hugh Jackman and Jake Gyllenhaal gave Ryan Reynolds a dress code that applied only to him.\n\nFollow us: @djtransitionsworlds",
   "genre": "meme",
@@ -18743,7 +18743,9 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/25fbdf6e836efd625501a7ac251c1df12ab6b7f4/m/akm28-f08bdfc0/dj12-2.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/25fbdf6e836efd625501a7ac251c1df12ab6b7f4/m/akm28-f08bdfc0/dj12-3.jpg"
   ],
-  "ig_id": "17841472232283282"
+  "ig_id": "17841472232283282",
+  "creation_id": "17945787600407743",
+  "intent": "2026-12-28T06:06:38+03:00"
  },
  {
   "key": "hit28-af-1-10",
