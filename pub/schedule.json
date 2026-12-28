@@ -19224,7 +19224,9 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/c5d2f464948c178ae5460b2ed7cdc584d1671678/m/am28-f08bdfc0/dr15-5.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/c5d2f464948c178ae5460b2ed7cdc584d1671678/m/am28-f08bdfc0/dr15-6.jpg"
   ],
-  "ig_id": "17841470771116803"
+  "ig_id": "17841470771116803",
+  "errors": 1,
+  "error": "GErr"
  },
  {
   "key": "hit28-ho-1-12",
@@ -19245,7 +19247,9 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/c5d2f464948c178ae5460b2ed7cdc584d1671678/m/am28-f08bdfc0/ho12-2.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/c5d2f464948c178ae5460b2ed7cdc584d1671678/m/am28-f08bdfc0/ho12-3.jpg"
   ],
-  "ig_id": "17841411666472880"
+  "ig_id": "17841411666472880",
+  "errors": 1,
+  "error": "GErr"
  },
  {
   "key": "hit28-ce-1-36",
@@ -19288,6 +19292,8 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/c5d2f464948c178ae5460b2ed7cdc584d1671678/m/am28-f08bdfc0/ph12-2.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/c5d2f464948c178ae5460b2ed7cdc584d1671678/m/am28-f08bdfc0/ph12-3.jpg"
   ],
-  "ig_id": "17841403423897764"
+  "ig_id": "17841403423897764",
+  "errors": 1,
+  "error": "GErr"
  }
 ]
