@@ -19186,5 +19186,96 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/25fbdf6e836efd625501a7ac251c1df12ab6b7f4/m/akm28-f08bdfc0/wo5-5.jpg"
   ],
   "ig_id": "17841470253119824"
+ },
+ {
+  "key": "hit28-dr-1-15",
+  "account": "firstandlastdrink",
+  "slot_msk": "2026-12-28 05:18",
+  "status": "scheduled",
+  "approved": true,
+  "caption": "Tom Cruise sends the cake. Glen Powell throws a party. Henry Cavill handles it alone.\n\nFollow us: @firstandlastdrink",
+  "genre": "story",
+  "frame_ids": [
+   "65045368113dbcc07d6d0be0",
+   "65ff49be51c50e5fd0adc590",
+   "9c3cbd85757c883faa17fc43",
+   "cc59d521b2274fd54e9e6479",
+   "5e4c8f04f0a1b6db670d790e",
+   "be6e895fd4bb7309a9cc2c73"
+  ],
+  "expires_msk": "2026-12-28T15:00:00+03:00",
+  "urls": [
+   "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/c5d2f464948c178ae5460b2ed7cdc584d1671678/m/am28-f08bdfc0/dr15-1.jpg",
+   "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/c5d2f464948c178ae5460b2ed7cdc584d1671678/m/am28-f08bdfc0/dr15-2.jpg",
+   "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/c5d2f464948c178ae5460b2ed7cdc584d1671678/m/am28-f08bdfc0/dr15-3.jpg",
+   "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/c5d2f464948c178ae5460b2ed7cdc584d1671678/m/am28-f08bdfc0/dr15-4.jpg",
+   "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/c5d2f464948c178ae5460b2ed7cdc584d1671678/m/am28-f08bdfc0/dr15-5.jpg",
+   "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/c5d2f464948c178ae5460b2ed7cdc584d1671678/m/am28-f08bdfc0/dr15-6.jpg"
+  ],
+  "ig_id": "17841470771116803"
+ },
+ {
+  "key": "hit28-ho-1-12",
+  "account": "spottedhollywood",
+  "slot_msk": "2026-12-28 05:18",
+  "status": "scheduled",
+  "approved": true,
+  "caption": "In 2018, Hugh Jackman and Jake Gyllenhaal gave Ryan Reynolds a dress code that applied only to him.\n\nFollow us: @spottedhollywood",
+  "genre": "meme",
+  "frame_ids": [
+   "b7272d2d83e0d6cfd87e3fb2",
+   "cad977f8b236c17d591b21e3",
+   "fadc02f9a1a34bf8c57f1ddb"
+  ],
+  "expires_msk": "2026-12-28T15:00:00+03:00",
+  "urls": [
+   "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/c5d2f464948c178ae5460b2ed7cdc584d1671678/m/am28-f08bdfc0/ho12-1.jpg",
+   "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/c5d2f464948c178ae5460b2ed7cdc584d1671678/m/am28-f08bdfc0/ho12-2.jpg",
+   "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/c5d2f464948c178ae5460b2ed7cdc584d1671678/m/am28-f08bdfc0/ho12-3.jpg"
+  ],
+  "ig_id": "17841411666472880"
+ },
+ {
+  "key": "hit28-ce-1-36",
+  "account": "coverededit",
+  "slot_msk": "2026-12-28 05:33",
+  "status": "scheduled",
+  "approved": true,
+  "caption": "Dec. 24 snapshot. Gibbs put up 21 touchdowns in 13 games. Does he get your vote over Smith-Njigba?\n\nFollow us: @coverededit",
+  "genre": "story",
+  "frame_ids": [
+   "13473982916b1d85d54286e1"
+  ],
+  "expires_msk": "2026-12-28T15:00:00+03:00",
+  "experiment": "ink-v1",
+  "ink_index": 10,
+  "topic": "general",
+  "mascot": null,
+  "cover": "Who gets your vote for Offensive Player of the Year?",
+  "urls": [
+   "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/c5d2f464948c178ae5460b2ed7cdc584d1671678/m/am28-f08bdfc0/ce36-1.jpg"
+  ],
+  "ig_id": "17841406824605519"
+ },
+ {
+  "key": "hit28-ph-1-12",
+  "account": "privatehoroscope",
+  "slot_msk": "2026-12-28 05:21",
+  "status": "scheduled",
+  "approved": true,
+  "caption": "In 2018, Hugh Jackman and Jake Gyllenhaal gave Ryan Reynolds a dress code that applied only to him.\n\nFollow us: @privatehoroscope",
+  "genre": "meme",
+  "frame_ids": [
+   "d5985c82ac6312f0c140298a",
+   "95722eb0107345c05994adb2",
+   "048516cc3c6601de907c4672"
+  ],
+  "expires_msk": "2026-12-28T15:00:00+03:00",
+  "urls": [
+   "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/c5d2f464948c178ae5460b2ed7cdc584d1671678/m/am28-f08bdfc0/ph12-1.jpg",
+   "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/c5d2f464948c178ae5460b2ed7cdc584d1671678/m/am28-f08bdfc0/ph12-2.jpg",
+   "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/c5d2f464948c178ae5460b2ed7cdc584d1671678/m/am28-f08bdfc0/ph12-3.jpg"
+  ],
+  "ig_id": "17841403423897764"
  }
 ]
