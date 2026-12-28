@@ -19259,7 +19259,7 @@
   "key": "hit28-ce-1-36",
   "account": "coverededit",
   "slot_msk": "2026-12-28 05:33",
-  "status": "scheduled",
+  "status": "publishing",
   "approved": true,
   "caption": "Dec. 24 snapshot. Gibbs put up 21 touchdowns in 13 games. Does he get your vote over Smith-Njigba?\n\nFollow us: @coverededit",
   "genre": "story",
@@ -19275,7 +19275,9 @@
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/c5d2f464948c178ae5460b2ed7cdc584d1671678/m/am28-f08bdfc0/ce36-1.jpg"
   ],
-  "ig_id": "17841406824605519"
+  "ig_id": "17841406824605519",
+  "creation_id": "18401838547227487",
+  "intent": "2026-12-28T05:47:08+03:00"
  },
  {
   "key": "hit28-ph-1-12",
