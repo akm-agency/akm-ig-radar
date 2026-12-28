@@ -19268,7 +19268,7 @@
   "key": "hit28-bm-2-36",
   "account": "basketballmomentsus",
   "slot_msk": "2026-12-28 12:41",
-  "status": "publishing",
+  "status": "published",
   "approved": true,
   "caption": "Dec. 24 snapshot. Gibbs put up 21 touchdowns in 13 games. Does he get your vote over Smith-Njigba?\n\nFollow us: @basketballmomentsus",
   "genre": "story",
@@ -19286,7 +19286,11 @@
   ],
   "ig_id": "17841466223781469",
   "creation_id": "17974846710207460",
-  "intent": "2026-12-28T12:42:17+03:00"
+  "intent": "2026-12-28T12:42:17+03:00",
+  "media_id": "18113152876967644",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DhfNKYqQ-du/",
+  "published_at": "2026-12-28T12:42:24+03:00"
  },
  {
   "key": "hit28-wo-2-05",
