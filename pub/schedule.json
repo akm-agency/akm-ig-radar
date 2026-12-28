@@ -19534,7 +19534,7 @@
   "key": "akm29v2-1ac022bf-dc01",
   "account": "dangerconstruction",
   "slot_msk": "2026-12-28 23:51",
-  "status": "publishing",
+  "status": "published",
   "approved": true,
   "caption": "Rolex has opened its highest boutique in the world, nearly 10,000 feet above sea level in the Swiss Alps. Located on the sixth floor of the newly transformed Titlis Tower, the boutique features panoramic views of glaciers and snow-covered mountains. Visitors reach the store by cable car before walking through a tunnel carved into the mountain.\n\nFollow us: @dangerconstruction",
   "genre": "story",
@@ -19559,7 +19559,11 @@
   ],
   "ig_id": "17841467075123333",
   "creation_id": "17973684174235838",
-  "intent": "2026-12-28T23:54:46+03:00"
+  "intent": "2026-12-28T23:54:46+03:00",
+  "media_id": "18025511747739127",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DhgaHOKmqHg/",
+  "published_at": "2026-12-28T23:54:54+03:00"
  },
  {
   "key": "akm29v2-1ac022bf-mm01",
