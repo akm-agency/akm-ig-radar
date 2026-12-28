@@ -18639,7 +18639,7 @@
   "key": "hit28-wr-1-36",
   "account": "wrestlingmomentsus",
   "slot_msk": "2026-12-28 05:52",
-  "status": "scheduled",
+  "status": "publishing",
   "approved": true,
   "caption": "Dec. 24 snapshot. Gibbs put up 21 touchdowns in 13 games. Does he get your vote over Smith-Njigba?\n\nFollow us: @wrestlingmomentsus",
   "genre": "story",
@@ -18650,7 +18650,9 @@
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/25fbdf6e836efd625501a7ac251c1df12ab6b7f4/m/akm28-f08bdfc0/wr36-1.jpg"
   ],
-  "ig_id": "17841465833617199"
+  "ig_id": "17841465833617199",
+  "creation_id": "17976678861194454",
+  "intent": "2026-12-28T05:58:07+03:00"
  },
  {
   "key": "hit28-an-1-17",
