@@ -19017,7 +19017,7 @@
   "key": "hit28-wr-2-10",
   "account": "wrestlingmomentsus",
   "slot_msk": "2026-12-28 11:13",
-  "status": "scheduled",
+  "status": "publishing",
   "approved": true,
   "caption": "Long before the NBA, these were the photos their parents kept. Who gave it away with just a smile?\n\nFollow us: @wrestlingmomentsus",
   "genre": "story",
@@ -19036,7 +19036,9 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/25fbdf6e836efd625501a7ac251c1df12ab6b7f4/m/akm28-f08bdfc0/wr10-4.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/25fbdf6e836efd625501a7ac251c1df12ab6b7f4/m/akm28-f08bdfc0/wr10-5.jpg"
   ],
-  "ig_id": "17841465833617199"
+  "ig_id": "17841465833617199",
+  "creation_id": "17976703548194454",
+  "intent": "2026-12-28T11:14:25+03:00"
  },
  {
   "key": "hit28-an-2-12",
