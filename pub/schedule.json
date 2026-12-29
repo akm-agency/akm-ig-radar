@@ -20562,7 +20562,7 @@
   "account": "rocksfalls",
   "key": "AKM56-20261230-rocksfalls-01",
   "slot_msk": "2026-12-30 01:03",
-  "status": "publishing",
+  "status": "published",
   "approved": true,
   "caption": "Nature drew these intricate patterns on a frozen lake in Switzerland. Water rising through tiny openings in the ice can create branching channels and circular markings. Which pattern caught your eye first?\n\nFollow us: @rocksfalls",
   "frame_ids": [
@@ -20585,7 +20585,11 @@
   ],
   "ig_id": "17841470348874856",
   "creation_id": "17958769275344963",
-  "intent": "2026-12-30T01:06:11+03:00"
+  "intent": "2026-12-30T01:06:11+03:00",
+  "media_id": "17889506172522759",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DhjHFVEjpbs/",
+  "published_at": "2026-12-30T01:06:20+03:00"
  },
  {
   "account": "coverededit",
