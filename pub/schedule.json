@@ -20632,7 +20632,7 @@
   "account": "anesthesiareactiontopeople",
   "key": "AKM56-20261230-anesthesiareactiontopeople-01",
   "slot_msk": "2026-12-30 01:07",
-  "status": "scheduled",
+  "status": "publishing",
   "approved": true,
   "caption": "Healthcare workers bringing some festive humor to the hospital.\n\nFollow us: @anesthesiareactiontopeople",
   "frame_ids": [
@@ -20657,7 +20657,9 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/ed6dc3c61bdf84af5970d85be06b3243a930a4c7/m/akm56-20261230/anesthesiareactiontopeople/01/08.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/ed6dc3c61bdf84af5970d85be06b3243a930a4c7/m/akm56-20261230/anesthesiareactiontopeople/01/09.jpg"
   ],
-  "ig_id": "17841474966080221"
+  "ig_id": "17841474966080221",
+  "creation_id": "17922691008498870",
+  "intent": "2026-12-30T01:10:58+03:00"
  },
  {
   "account": "dangerconstruction",
