@@ -20021,7 +20021,7 @@
   "key": "akm29v2-1ac022bf-a35",
   "account": "anesthesiareactiontopeople",
   "slot_msk": "2026-12-29 13:17",
-  "status": "publishing",
+  "status": "published",
   "approved": true,
   "caption": "The lining of the uterus rebuilds over and over. Harvard researchers studying that repair found signs of the process starting even before the old lining had finished shedding.\n\nFollow us: @anesthesiareactiontopeople",
   "genre": "story",
@@ -20038,7 +20038,11 @@
   ],
   "ig_id": "17841474966080221",
   "creation_id": "17922634296498870",
-  "intent": "2026-12-29T13:19:01+03:00"
+  "intent": "2026-12-29T13:19:01+03:00",
+  "media_id": "18123242336003154",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/Dhh2Kv3nRBi/",
+  "published_at": "2026-12-29T13:19:10+03:00"
  },
  {
   "key": "akm29v2-1ac022bf-bb02",
