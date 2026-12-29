@@ -20675,7 +20675,7 @@
   "account": "dangerconstruction",
   "key": "AKM56-20261230-dangerconstruction-01",
   "slot_msk": "2026-12-30 01:09",
-  "status": "scheduled",
+  "status": "publishing",
   "approved": true,
   "caption": "Frank Lloyd Wright's Fallingwater in Pennsylvania, seen through the seasons. Which view best captures the architecture?\n\nFollow us: @dangerconstruction",
   "frame_ids": [
@@ -20690,7 +20690,9 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/ed6dc3c61bdf84af5970d85be06b3243a930a4c7/m/akm56-20261230/dangerconstruction/01/03.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/ed6dc3c61bdf84af5970d85be06b3243a930a4c7/m/akm56-20261230/dangerconstruction/01/04.jpg"
   ],
-  "ig_id": "17841467075123333"
+  "ig_id": "17841467075123333",
+  "creation_id": "17973811515235838",
+  "intent": "2026-12-30T01:15:03+03:00"
  },
  {
   "account": "monstrousmovies",
