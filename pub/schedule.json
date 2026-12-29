@@ -20532,7 +20532,7 @@
   "account": "womandrivings",
   "key": "AKM-PC29-8CDAFBD2-19",
   "slot_msk": "2026-12-30 01:54",
-  "status": "scheduled",
+  "status": "publishing",
   "approved": true,
   "caption": "He said the snowplow was coming. He never said it had a rear wing. The driveway is still waiting.\n\nFollow us: @womandrivings",
   "genre": "meme",
@@ -20553,7 +20553,9 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/89f49dcccecd4eaeaf73e213cc34b6eb7daf7d51/m/pc29-8cdafbd2/19-06.jpg"
   ],
   "expires_msk": "2026-12-30T03:54:00+03:00",
-  "ig_id": "17841470253119824"
+  "ig_id": "17841470253119824",
+  "creation_id": "17960557707341771",
+  "intent": "2026-12-30T01:56:59+03:00"
  },
  {
   "account": "wrestlingmomentsus",
