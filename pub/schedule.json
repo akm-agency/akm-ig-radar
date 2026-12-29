@@ -20499,7 +20499,7 @@
   "account": "rockclimbermoments",
   "key": "AKM-PC29-8CDAFBD2-18",
   "slot_msk": "2026-12-30 01:49",
-  "status": "scheduled",
+  "status": "publishing",
   "approved": true,
   "caption": "Next time a climbing shot makes your palms sweat, look for the other rope. Someone brought a camera up there.\n\nFollow us: @rockclimbermoments",
   "genre": "story",
@@ -20520,7 +20520,9 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/89f49dcccecd4eaeaf73e213cc34b6eb7daf7d51/m/pc29-8cdafbd2/18-06.jpg"
   ],
   "expires_msk": "2026-12-30T03:49:00+03:00",
-  "ig_id": "17841467091406351"
+  "ig_id": "17841467091406351",
+  "creation_id": "17975678766236381",
+  "intent": "2026-12-30T01:50:33+03:00"
  },
  {
   "account": "womandrivings",
