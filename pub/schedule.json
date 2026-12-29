@@ -20443,7 +20443,7 @@
   "account": "cookskillchief",
   "key": "AKM-PC29-8CDAFBD2-13",
   "slot_msk": "2026-12-30 01:25",
-  "status": "publishing",
+  "status": "published",
   "approved": true,
   "caption": "That perfect kitchen photo might be a table pushed up against the wall, two clamps and a very determined photographer. Which trick are you borrowing for your next batch?\n\nFollow us: @cookskillchief",
   "genre": "story",
@@ -20466,7 +20466,11 @@
   "expires_msk": "2026-12-30T03:25:00+03:00",
   "ig_id": "17841475434778017",
   "creation_id": "17923137474514493",
-  "intent": "2026-12-30T01:27:49+03:00"
+  "intent": "2026-12-30T01:27:49+03:00",
+  "media_id": "18042872147855263",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DhjJknHts5h/",
+  "published_at": "2026-12-30T01:27:57+03:00"
  },
  {
   "account": "djtransitionsworlds",
