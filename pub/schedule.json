@@ -20731,7 +20731,7 @@
   "account": "privatehoroscope",
   "key": "AKM56-20261230-privatehoroscope-02",
   "slot_msk": "2026-12-30 01:13",
-  "status": "publishing",
+  "status": "published",
   "approved": true,
   "caption": "December Capricorn vs January Capricorn  Which collection of habits feels more familiar?\n\nFollow us: @privatehoroscope",
   "frame_ids": [
@@ -20744,7 +20744,11 @@
   ],
   "ig_id": "17841403423897764",
   "creation_id": "18495653122114130",
-  "intent": "2026-12-30T01:16:14+03:00"
+  "intent": "2026-12-30T01:16:14+03:00",
+  "media_id": "18107276303539601",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DhjIPHrDdVC/",
+  "published_at": "2026-12-30T01:16:22+03:00"
  },
  {
   "account": "americanfootballfights",
