@@ -19740,7 +19740,7 @@
   "key": "akm29v2-1ac022bf-bb03",
   "account": "basketballmomentsus",
   "slot_msk": "2026-12-29 04:18",
-  "status": "scheduled",
+  "status": "publishing",
   "approved": true,
   "caption": "OMG STEPH MADE LUKA TOUCH EARTH!!! 🤯🤯🤯\n\nFollow us: @basketballmomentsus",
   "genre": "meme",
@@ -19758,7 +19758,9 @@
   "ink_index": 11,
   "topic": "general",
   "mascot": "BM06",
-  "cover": "Keep an eye on Luka."
+  "cover": "Keep an eye on Luka.",
+  "creation_id": "17974992141207460",
+  "intent": "2026-12-29T04:20:13+03:00"
  },
  {
   "key": "akm29v2-1ac022bf-a38",
