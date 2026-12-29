@@ -19993,7 +19993,7 @@
   "key": "akm29v2-1ac022bf-ch",
   "account": "americanfootballfights",
   "slot_msk": "2026-12-29 13:13",
-  "status": "publishing",
+  "status": "published",
   "approved": true,
   "caption": "San Francisco put up nine points. Kansas City never let them into the end zone. Final score, 20–9.\n\nFollow us: @americanfootballfights",
   "genre": "story",
@@ -20011,7 +20011,11 @@
   "mascot": "AF06",
   "cover": "Three field goals. Zero touchdowns.",
   "creation_id": "17932634115446525",
-  "intent": "2026-12-29T13:15:56+03:00"
+  "intent": "2026-12-29T13:15:56+03:00",
+  "media_id": "18165836092502401",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/Dhh1z5uIOHa/",
+  "published_at": "2026-12-29T13:16:03+03:00"
  },
  {
   "key": "akm29v2-1ac022bf-a35",
