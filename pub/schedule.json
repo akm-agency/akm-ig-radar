@@ -20367,7 +20367,7 @@
   "account": "americanfootballfights",
   "key": "AKM-PC29-8CDAFBD2-02",
   "slot_msk": "2026-12-30 01:13",
-  "status": "scheduled",
+  "status": "publishing",
   "approved": true,
   "caption": "Every pickup game has one guy who says he booked the field. This is what happens when nobody asks to see the confirmation.\n\nFollow us: @americanfootballfights",
   "genre": "meme",
@@ -20393,7 +20393,9 @@
   "ink_index": 12,
   "topic": "adjacent",
   "mascot": null,
-  "cover": "“You booked the field, right?”"
+  "cover": "“You booked the field, right?”",
+  "creation_id": "17932698741446525",
+  "intent": "2026-12-30T01:14:16+03:00"
  },
  {
   "account": "basketballmomentsus",
