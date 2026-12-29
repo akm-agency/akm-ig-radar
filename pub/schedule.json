@@ -20405,7 +20405,7 @@
   "account": "basketballmomentsus",
   "key": "AKM-PC29-8CDAFBD2-04",
   "slot_msk": "2026-12-30 01:21",
-  "status": "scheduled",
+  "status": "publishing",
   "approved": true,
   "caption": "Add the six Celtics jersey numbers without swiping back. If you got 158, you stopped one player too soon.\n\nFollow us: @basketballmomentsus",
   "genre": "story",
@@ -20431,7 +20431,9 @@
   "ink_index": 13,
   "topic": "general",
   "mascot": null,
-  "cover": "Add six Celtics jerseys. No swiping back."
+  "cover": "Add six Celtics jerseys. No swiping back.",
+  "creation_id": "17975143557207460",
+  "intent": "2026-12-30T01:24:37+03:00"
  },
  {
   "account": "cookskillchief",
