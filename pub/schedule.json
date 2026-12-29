@@ -20247,7 +20247,7 @@
   "account": "dangerconstruction",
   "key": "AKM-PC29-8CDAFBD2-14",
   "slot_msk": "2026-12-29 06:47",
-  "status": "scheduled",
+  "status": "publishing",
   "approved": true,
   "caption": "The Waldorf Astoria tower in Miami is designed as nine offset boxes. Follow one corner as you swipe. The final image is an architectural rendering.\n\nFollow us: @dangerconstruction",
   "genre": "story",
@@ -20268,7 +20268,9 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/89f49dcccecd4eaeaf73e213cc34b6eb7daf7d51/m/pc29-8cdafbd2/14-06.jpg"
   ],
   "expires_msk": "2026-12-29T08:47:00+03:00",
-  "ig_id": "17841467075123333"
+  "ig_id": "17841467075123333",
+  "creation_id": "17973712287235838",
+  "intent": "2026-12-29T06:48:43+03:00"
  },
  {
   "account": "monstrousmovies",
