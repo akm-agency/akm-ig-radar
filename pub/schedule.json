@@ -20212,7 +20212,7 @@
   "key": "akm29v2-1ac022bf-bw",
   "account": "womandrivings",
   "slot_msk": "2026-12-29 13:53",
-  "status": "publishing",
+  "status": "published",
   "approved": true,
   "caption": "A white BMW M3 Touring on a mountain road. The taillights gave it away.\n\nFollow us: @womandrivings",
   "genre": "story",
@@ -20231,7 +20231,11 @@
   ],
   "ig_id": "17841470253119824",
   "creation_id": "17960445921341771",
-  "intent": "2026-12-29T13:56:37+03:00"
+  "intent": "2026-12-29T13:56:37+03:00",
+  "media_id": "18124157510585130",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/Dhh6eBgkq4R/",
+  "published_at": "2026-12-29T13:56:45+03:00"
  },
  {
   "key": "akm29v2-1ac022bf-a60",
