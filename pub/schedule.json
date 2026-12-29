@@ -19770,7 +19770,7 @@
   "key": "akm29v2-1ac022bf-a38",
   "account": "cookskillchief",
   "slot_msk": "2026-12-29 04:22",
-  "status": "publishing",
+  "status": "published",
   "approved": true,
   "caption": "The crisp potato stacks on slide three have my vote. Which dish gets the last spot on your New Year’s table?\n\nFollow us: @cookskillchief",
   "genre": "story",
@@ -19795,7 +19795,11 @@
   ],
   "ig_id": "17841475434778017",
   "creation_id": "17922997548514493",
-  "intent": "2026-12-29T04:23:33+03:00"
+  "intent": "2026-12-29T04:23:33+03:00",
+  "media_id": "18056272538606461",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/Dhg448YQEwO/",
+  "published_at": "2026-12-29T04:23:46+03:00"
  },
  {
   "key": "akm29v2-1ac022bf-i2",
