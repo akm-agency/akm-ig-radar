@@ -19933,7 +19933,7 @@
   "key": "akm29v2-1ac022bf-mb",
   "account": "womandrivings",
   "slot_msk": "2026-12-29 04:50",
-  "status": "publishing",
+  "status": "published",
   "approved": true,
   "caption": "The Mercedes-AMG GLC 53 got the close-up. The view got the rest of the camera roll.\n\nFollow us: @womandrivings",
   "genre": "story",
@@ -19960,7 +19960,11 @@
   ],
   "ig_id": "17841470253119824",
   "creation_id": "17960361297341771",
-  "intent": "2026-12-29T04:53:37+03:00"
+  "intent": "2026-12-29T04:53:37+03:00",
+  "media_id": "18193949050416332",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/Dhg8VDAm_tU/",
+  "published_at": "2026-12-29T04:53:45+03:00"
  },
  {
   "key": "akm29v2-1ac022bf-a59",
