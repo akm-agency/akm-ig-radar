@@ -19805,7 +19805,7 @@
   "key": "akm29v2-1ac022bf-i2",
   "account": "dangerconstruction",
   "slot_msk": "2026-12-29 04:26",
-  "status": "publishing",
+  "status": "published",
   "approved": true,
   "caption": "The owner’s factory had stainless steel left over. Shisuo Design Office used the offcuts to clad this house in Anhui. Slide two shows where the ground drops away.\n\nFollow us: @dangerconstruction",
   "genre": "story",
@@ -19826,7 +19826,11 @@
   ],
   "ig_id": "17841467075123333",
   "creation_id": "17973701433235838",
-  "intent": "2026-12-29T04:29:43+03:00"
+  "intent": "2026-12-29T04:29:43+03:00",
+  "media_id": "18118026356136335",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/Dhg5l8HjDba/",
+  "published_at": "2026-12-29T04:29:53+03:00"
  },
  {
   "key": "akm29v2-1ac022bf-a43",
