@@ -19906,7 +19906,7 @@
   "key": "akm29v2-1ac022bf-rc01",
   "account": "rockclimbermoments",
   "slot_msk": "2026-12-29 04:42",
-  "status": "publishing",
+  "status": "published",
   "approved": true,
   "caption": "Two days in the Swiss Alps with Josh Dirksen, fresh powder and a film camera with no viewfinder. Imagine getting these shots without knowing exactly what was in the frame.\n\nFollow us: @rockclimbermoments",
   "genre": "story",
@@ -19923,7 +19923,11 @@
   ],
   "ig_id": "17841467091406351",
   "creation_id": "17975576124236381",
-  "intent": "2026-12-29T04:44:39+03:00"
+  "intent": "2026-12-29T04:44:39+03:00",
+  "media_id": "17875308087661023",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/Dhg7TXcmr_7/",
+  "published_at": "2026-12-29T04:44:48+03:00"
  },
  {
   "key": "akm29v2-1ac022bf-mb",
