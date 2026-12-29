@@ -20702,7 +20702,7 @@
   "account": "monstrousmovies",
   "key": "AKM56-20261230-monstrousmovies-01",
   "slot_msk": "2026-12-30 01:11",
-  "status": "scheduled",
+  "status": "publishing",
   "approved": true,
   "caption": "A gallery of posters for the short film Spilled Milk. The campaign highlights its cast and festival recognition.\n\nFollow us: @monstrousmovies",
   "frame_ids": [
@@ -20719,7 +20719,9 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/ed6dc3c61bdf84af5970d85be06b3243a930a4c7/m/akm56-20261230/monstrousmovies/01/04.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/ed6dc3c61bdf84af5970d85be06b3243a930a4c7/m/akm56-20261230/monstrousmovies/01/05.jpg"
   ],
-  "ig_id": "17841465792366621"
+  "ig_id": "17841465792366621",
+  "creation_id": "17978178462193079",
+  "intent": "2026-12-30T01:15:43+03:00"
  },
  {
   "account": "privatehoroscope",
