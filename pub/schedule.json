@@ -20048,7 +20048,7 @@
   "key": "akm29v2-1ac022bf-bb02",
   "account": "basketballmomentsus",
   "slot_msk": "2026-12-29 13:21",
-  "status": "publishing",
+  "status": "published",
   "approved": true,
   "caption": "LeBron James made sure to sign and leave a message on his jersey for his former teammate Austin Reaves! 🥹\n\nFollow us: @basketballmomentsus",
   "genre": "story",
@@ -20070,7 +20070,11 @@
   "mascot": null,
   "cover": "Reaves to LeBron: “I need that jersey.”",
   "creation_id": "17975052459207460",
-  "intent": "2026-12-29T13:22:12+03:00"
+  "intent": "2026-12-29T13:22:12+03:00",
+  "media_id": "18135488782865183",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/Dhh2iNzwiFM/",
+  "published_at": "2026-12-29T13:22:19+03:00"
  },
  {
   "key": "akm29v2-1ac022bf-i1",
