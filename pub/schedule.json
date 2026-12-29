@@ -20224,7 +20224,7 @@
   "account": "anesthesiareactiontopeople",
   "key": "AKM-PC29-8CDAFBD2-12",
   "slot_msk": "2026-12-29 06:35",
-  "status": "scheduled",
+  "status": "publishing",
   "approved": true,
   "caption": "The break room has two chairs, one broken microwave and a sign asking us to practice self-care. The floor has fairy lights.\n\nFollow us: @anesthesiareactiontopeople",
   "genre": "meme",
@@ -20235,7 +20235,9 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/89f49dcccecd4eaeaf73e213cc34b6eb7daf7d51/m/pc29-8cdafbd2/12-01.jpg"
   ],
   "expires_msk": "2026-12-29T08:35:00+03:00",
-  "ig_id": "17841474966080221"
+  "ig_id": "17841474966080221",
+  "creation_id": "17922602259498870",
+  "intent": "2026-12-29T06:37:02+03:00"
  },
  {
   "account": "dangerconstruction",
