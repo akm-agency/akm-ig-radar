@@ -21402,7 +21402,7 @@
   "account": "rockclimbermoments",
   "key": "AKM56-20261230-rockclimbermoments-02",
   "slot_msk": "2026-12-30 06:05",
-  "status": "publishing",
+  "status": "published",
   "approved": true,
   "caption": "Chris Sharma on the limestone tufas of Leonidio, Greece. Swipe through this climbing gallery.\n\nFollow us: @rockclimbermoments",
   "frame_ids": [
@@ -21429,7 +21429,11 @@
   ],
   "ig_id": "17841467091406351",
   "creation_id": "17975698089236381",
-  "intent": "2026-12-30T06:07:52+03:00"
+  "intent": "2026-12-30T06:07:52+03:00",
+  "media_id": "18121837922027051",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DhjpnGtmkzZ/",
+  "published_at": "2026-12-30T06:08:01+03:00"
  },
  {
   "account": "womandrivings",
