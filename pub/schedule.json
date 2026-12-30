@@ -20832,7 +20832,7 @@
   "account": "basketballmomentsus",
   "key": "AKM56-20261230-basketballmomentsus-01",
   "slot_msk": "2026-12-30 03:35",
-  "status": "scheduled",
+  "status": "publishing",
   "approved": true,
   "caption": "On December 28, 2024, Victor Wembanyama met fans for a game of chess in Washington Square Park, New York. A memorable off-court moment.\n\nFollow us: @basketballmomentsus",
   "frame_ids": [
@@ -20843,7 +20843,9 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/5cb48a5379ddd12b785ff63b1d966b6585e35a43/m/akm56-20261230/basketballmomentsus/01/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/5cb48a5379ddd12b785ff63b1d966b6585e35a43/m/akm56-20261230/basketballmomentsus/01/02.jpg"
   ],
-  "ig_id": "17841466223781469"
+  "ig_id": "17841466223781469",
+  "creation_id": "17975160948207460",
+  "intent": "2026-12-30T03:37:13+03:00"
  },
  {
   "account": "basketballmomentsus",
