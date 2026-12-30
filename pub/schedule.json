@@ -20861,7 +20861,7 @@
   "account": "basketballmomentsus",
   "key": "AKM56-20261230-basketballmomentsus-02",
   "slot_msk": "2026-12-30 06:35",
-  "status": "scheduled",
+  "status": "publishing",
   "approved": true,
   "caption": "A look at the Celtics' 11-game winning streak as captured in these game-day graphics. The matchup announcement shown here is from the original post, not a live fixture.\n\nFollow us: @basketballmomentsus",
   "frame_ids": [
@@ -20874,7 +20874,9 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/5cb48a5379ddd12b785ff63b1d966b6585e35a43/m/akm56-20261230/basketballmomentsus/02/02.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/5cb48a5379ddd12b785ff63b1d966b6585e35a43/m/akm56-20261230/basketballmomentsus/02/03.jpg"
   ],
-  "ig_id": "17841466223781469"
+  "ig_id": "17841466223781469",
+  "creation_id": "17975174880207460",
+  "intent": "2026-12-30T06:37:52+03:00"
  },
  {
   "account": "foodservicecrash",
