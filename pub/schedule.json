@@ -21241,7 +21241,7 @@
   "account": "basketballmomentsus",
   "key": "AKM56-20261230-basketballmomentsus-03",
   "slot_msk": "2026-12-31 01:25",
-  "status": "scheduled",
+  "status": "publishing",
   "approved": true,
   "caption": "A look at the Spurs' travel-day outfits. Which one wins the away-game style contest?\n\nFollow us: @basketballmomentsus",
   "frame_ids": [
@@ -21266,7 +21266,9 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/881a9da17b935fb14ad1fe9ba5ba2429d98716c2/m/akm56-20261230/basketballmomentsus/03/08.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/881a9da17b935fb14ad1fe9ba5ba2429d98716c2/m/akm56-20261230/basketballmomentsus/03/09.jpg"
   ],
-  "ig_id": "17841466223781469"
+  "ig_id": "17841466223781469",
+  "creation_id": "17975288793207460",
+  "intent": "2026-12-31T01:27:33+03:00"
  },
  {
   "account": "foodservicecrash",
