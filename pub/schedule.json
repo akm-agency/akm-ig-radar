@@ -20903,7 +20903,7 @@
   "account": "anesthesiareactiontopeople",
   "key": "AKM56-20261230-anesthesiareactiontopeople-02",
   "slot_msk": "2026-12-30 04:35",
-  "status": "scheduled",
+  "status": "publishing",
   "approved": true,
   "caption": "A football player's recovery journey, from the field to rehabilitation and back to training. A personal story of resilience.\n\nFollow us: @anesthesiareactiontopeople",
   "frame_ids": [
@@ -20930,7 +20930,9 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/5cb48a5379ddd12b785ff63b1d966b6585e35a43/m/akm56-20261230/anesthesiareactiontopeople/02/09.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/5cb48a5379ddd12b785ff63b1d966b6585e35a43/m/akm56-20261230/anesthesiareactiontopeople/02/10.jpg"
   ],
-  "ig_id": "17841474966080221"
+  "ig_id": "17841474966080221",
+  "creation_id": "17922703074498870",
+  "intent": "2026-12-30T04:38:55+03:00"
  },
  {
   "account": "cookskillchief",
