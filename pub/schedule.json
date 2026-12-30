@@ -21978,7 +21978,7 @@
   "account": "privatehoroscope",
   "key": "AKM56-20261230-privatehoroscope-03",
   "slot_msk": "2026-12-31 01:50",
-  "status": "publishing",
+  "status": "published",
   "approved": true,
   "caption": "A little end-of-year bingo for earth, air, fire and water signs. How many squares did you check off?\n\nFollow us: @privatehoroscope",
   "frame_ids": [
@@ -21995,7 +21995,11 @@
   ],
   "ig_id": "17841403423897764",
   "creation_id": "18495876049114130",
-  "intent": "2026-12-31T01:53:15+03:00"
+  "intent": "2026-12-31T01:53:15+03:00",
+  "media_id": "18235431925332444",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DhlxR1MjBkj/",
+  "published_at": "2026-12-31T01:53:23+03:00"
  },
  {
   "account": "privatehoroscope",
