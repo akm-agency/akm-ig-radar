@@ -21774,7 +21774,7 @@
   "account": "cookskillchief",
   "key": "AKM56-20261230-cookskillchief-03",
   "slot_msk": "2026-12-31 01:35",
-  "status": "scheduled",
+  "status": "publishing",
   "approved": true,
   "caption": "A breakfast at Wayan'e in Mérida, with tacos, eggs and regional pork dishes. Which would you try first?\n\nFollow us: @cookskillchief",
   "frame_ids": [
@@ -21791,7 +21791,9 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/9f7e4369d889bb8b1313744c43154c28f2e11e88/m/akm56-20261230/cookskillchief/03/04.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/9f7e4369d889bb8b1313744c43154c28f2e11e88/m/akm56-20261230/cookskillchief/03/05.jpg"
   ],
-  "ig_id": "17841475434778017"
+  "ig_id": "17841475434778017",
+  "creation_id": "17923323840514493",
+  "intent": "2026-12-31T01:37:10+03:00"
  },
  {
   "account": "cookskillchief",
