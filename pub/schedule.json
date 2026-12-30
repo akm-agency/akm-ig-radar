@@ -21304,7 +21304,7 @@
   "account": "cookskillchief",
   "key": "AKM56-20261230-cookskillchief-02",
   "slot_msk": "2026-12-30 06:45",
-  "status": "scheduled",
+  "status": "publishing",
   "approved": true,
   "caption": "Cinnamon rolls from dough to a cream-cheese glaze. Swipe through the preparation and baking stages.\n\nFollow us: @cookskillchief",
   "frame_ids": [
@@ -21331,7 +21331,9 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/881a9da17b935fb14ad1fe9ba5ba2429d98716c2/m/akm56-20261230/cookskillchief/02/09.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/881a9da17b935fb14ad1fe9ba5ba2429d98716c2/m/akm56-20261230/cookskillchief/02/10.jpg"
   ],
-  "ig_id": "17841475434778017"
+  "ig_id": "17841475434778017",
+  "creation_id": "17923172118514493",
+  "intent": "2026-12-30T06:48:54+03:00"
  },
  {
   "account": "dangerconstruction",
