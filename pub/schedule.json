@@ -21062,7 +21062,7 @@
   "account": "womandrivings",
   "key": "AKM56-20261230-womandrivings-01",
   "slot_msk": "2026-12-30 04:05",
-  "status": "scheduled",
+  "status": "publishing",
   "approved": true,
   "caption": "A Porsche 911 decorated for the holidays, with a different look in every night shot. Which frame is your favorite?\n\nFollow us: @womandrivings",
   "frame_ids": [
@@ -21087,7 +21087,9 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/5cb48a5379ddd12b785ff63b1d966b6585e35a43/m/akm56-20261230/womandrivings/01/08.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/5cb48a5379ddd12b785ff63b1d966b6585e35a43/m/akm56-20261230/womandrivings/01/09.jpg"
   ],
-  "ig_id": "17841470253119824"
+  "ig_id": "17841470253119824",
+  "creation_id": "17960565513341771",
+  "intent": "2026-12-30T04:07:07+03:00"
  },
  {
   "account": "wrestlingmomentsus",
