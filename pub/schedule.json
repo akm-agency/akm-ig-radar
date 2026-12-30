@@ -22034,7 +22034,7 @@
   "account": "rockclimbermoments",
   "key": "AKM56-20261230-rockclimbermoments-03",
   "slot_msk": "2026-12-31 01:55",
-  "status": "publishing",
+  "status": "published",
   "approved": true,
   "caption": "Matt Segal's return to challenging trad climbing, shown here on a demanding line in the Flatirons.\n\nFollow us: @rockclimbermoments",
   "frame_ids": [
@@ -22051,7 +22051,11 @@
   ],
   "ig_id": "17841467091406351",
   "creation_id": "17975800497236381",
-  "intent": "2026-12-31T01:56:19+03:00"
+  "intent": "2026-12-31T01:56:19+03:00",
+  "media_id": "18355473634269555",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DhlxoM_j9WF/",
+  "published_at": "2026-12-31T01:56:26+03:00"
  },
  {
   "account": "rockclimbermoments",
