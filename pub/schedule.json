@@ -21319,7 +21319,7 @@
   "account": "dangerconstruction",
   "key": "AKM56-20261230-dangerconstruction-02",
   "slot_msk": "2026-12-30 04:37",
-  "status": "publishing",
+  "status": "published",
   "approved": true,
   "caption": "A look at Vidhyashram Global School in Jodhpur: warm stone, shaded corridors, layered volumes and open courtyards.\n\nFollow us: @dangerconstruction",
   "frame_ids": [
@@ -21344,7 +21344,11 @@
   ],
   "ig_id": "17841467075123333",
   "creation_id": "17973824976235838",
-  "intent": "2026-12-30T04:39:53+03:00"
+  "intent": "2026-12-30T04:39:53+03:00",
+  "media_id": "18101921921679297",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DhjfipaDW22/",
+  "published_at": "2026-12-30T04:40:01+03:00"
  },
  {
   "account": "djtransitionsworlds",
