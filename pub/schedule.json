@@ -21178,7 +21178,7 @@
   "account": "coverededit",
   "key": "AKM56-20261230-coverededit-02",
   "slot_msk": "2026-12-30 04:32",
-  "status": "publishing",
+  "status": "published",
   "approved": true,
   "caption": "From an early appearance to a dramatic transformation: seven recognizable anime before-and-after moments. Which one is your favorite?\n\nFollow us: @coverededit",
   "frame_ids": [
@@ -21201,7 +21201,11 @@
   ],
   "ig_id": "17841406824605519",
   "creation_id": "18402135316227487",
-  "intent": "2026-12-30T04:35:17+03:00"
+  "intent": "2026-12-30T04:35:17+03:00",
+  "media_id": "18029035169712704",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DhjfBn-DUca/",
+  "published_at": "2026-12-30T04:35:23+03:00"
  },
  {
   "account": "basketballmomentsus",
