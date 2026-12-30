@@ -21008,7 +21008,7 @@
   "account": "privatehoroscope",
   "key": "AKM56-20261230-privatehoroscope-01",
   "slot_msk": "2026-12-30 04:45",
-  "status": "scheduled",
+  "status": "publishing",
   "approved": true,
   "caption": "A playful birth-date color guide. Find your date and see whether the description resonates with you.\n\nFollow us: @privatehoroscope",
   "frame_ids": [
@@ -21035,7 +21035,9 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/5cb48a5379ddd12b785ff63b1d966b6585e35a43/m/akm56-20261230/privatehoroscope/01/09.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/5cb48a5379ddd12b785ff63b1d966b6585e35a43/m/akm56-20261230/privatehoroscope/01/10.jpg"
   ],
-  "ig_id": "17841403423897764"
+  "ig_id": "17841403423897764",
+  "creation_id": "18495677161114130",
+  "intent": "2026-12-30T04:47:04+03:00"
  },
  {
   "account": "rockclimbermoments",
