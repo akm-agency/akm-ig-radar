@@ -21099,7 +21099,7 @@
   "account": "wrestlingmomentsus",
   "key": "AKM56-20261230-wrestlingmomentsus-01",
   "slot_msk": "2026-12-30 04:15",
-  "status": "scheduled",
+  "status": "publishing",
   "approved": true,
   "caption": "From fan to WWE performer: a look at Roxanne Perez's throwback social media post from 2018.\n\nFollow us: @wrestlingmomentsus",
   "frame_ids": [
@@ -21110,7 +21110,9 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/5cb48a5379ddd12b785ff63b1d966b6585e35a43/m/akm56-20261230/wrestlingmomentsus/01/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/5cb48a5379ddd12b785ff63b1d966b6585e35a43/m/akm56-20261230/wrestlingmomentsus/01/02.jpg"
   ],
-  "ig_id": "17841465833617199"
+  "ig_id": "17841465833617199",
+  "creation_id": "17976892839194454",
+  "intent": "2026-12-30T04:18:11+03:00"
  },
  {
   "account": "rocksfalls",
