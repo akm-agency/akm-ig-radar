@@ -20813,7 +20813,7 @@
   "account": "americanfootballfights",
   "key": "AKM56-20261230-americanfootballfights-02",
   "slot_msk": "2026-12-30 06:25",
-  "status": "publishing",
+  "status": "published",
   "approved": true,
   "caption": "Green Bay players in the tunnel just before stepping onto the field. Game time.\n\nFollow us: @americanfootballfights",
   "frame_ids": [
@@ -20828,7 +20828,11 @@
   ],
   "ig_id": "17841473395733989",
   "creation_id": "17932719126446525",
-  "intent": "2026-12-30T06:27:14+03:00"
+  "intent": "2026-12-30T06:27:14+03:00",
+  "media_id": "17937138705165295",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/Dhjr0yRmoM3/",
+  "published_at": "2026-12-30T06:27:22+03:00"
  },
  {
   "account": "basketballmomentsus",
