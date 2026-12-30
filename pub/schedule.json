@@ -20936,7 +20936,7 @@
   "account": "cookskillchief",
   "key": "AKM56-20261230-cookskillchief-01",
   "slot_msk": "2026-12-30 03:45",
-  "status": "publishing",
+  "status": "published",
   "approved": true,
   "caption": "New Year's Eve food inspiration: party bites, festive drinks, dinner ideas and dessert. Which dish would you put on the table?\n\nFollow us: @cookskillchief",
   "frame_ids": [
@@ -20965,7 +20965,11 @@
   ],
   "ig_id": "17841475434778017",
   "creation_id": "17923148136514493",
-  "intent": "2026-12-30T03:46:41+03:00"
+  "intent": "2026-12-30T03:46:41+03:00",
+  "media_id": "18112909787263033",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DhjZdr4tLOq/",
+  "published_at": "2026-12-30T03:46:49+03:00"
  },
  {
   "account": "djtransitionsworlds",
