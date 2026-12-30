@@ -21177,7 +21177,7 @@
   "account": "americanfootballfights",
   "key": "AKM56-20261230-americanfootballfights-03",
   "slot_msk": "2026-12-31 01:10",
-  "status": "scheduled",
+  "status": "publishing",
   "approved": true,
   "caption": "A series of game-day shots featuring the Falcons' No. 8. Swipe to follow the play.\n\nFollow us: @americanfootballfights",
   "frame_ids": [
@@ -21196,7 +21196,9 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/881a9da17b935fb14ad1fe9ba5ba2429d98716c2/m/akm56-20261230/americanfootballfights/03/05.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/881a9da17b935fb14ad1fe9ba5ba2429d98716c2/m/akm56-20261230/americanfootballfights/03/06.jpg"
   ],
-  "ig_id": "17841473395733989"
+  "ig_id": "17841473395733989",
+  "creation_id": "17932816281446525",
+  "intent": "2026-12-31T01:13:13+03:00"
  },
  {
   "account": "coverededit",
