@@ -20784,7 +20784,7 @@
   "account": "americanfootballfights",
   "key": "AKM56-20261230-americanfootballfights-01",
   "slot_msk": "2026-12-30 03:25",
-  "status": "publishing",
+  "status": "published",
   "approved": true,
   "caption": "A look inside the Ravens' locker room after the game. The celebrations say it all.\n\nFollow us: @americanfootballfights",
   "frame_ids": [
@@ -20803,7 +20803,11 @@
   ],
   "ig_id": "17841473395733989",
   "creation_id": "17932705854446525",
-  "intent": "2026-12-30T03:28:34+03:00"
+  "intent": "2026-12-30T03:28:34+03:00",
+  "media_id": "18490917124115151",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DhjXYQ7joYZ/",
+  "published_at": "2026-12-30T03:28:41+03:00"
  },
  {
   "account": "americanfootballfights",
