@@ -21505,7 +21505,7 @@
   "account": "rocksfalls",
   "key": "AKM56-20261230-rocksfalls-03",
   "slot_msk": "2026-12-31 01:03",
-  "status": "publishing",
+  "status": "published",
   "approved": true,
   "caption": "A look at some of the extraordinary images captured by the James Webb Space Telescope. Which view of the universe is your favorite?\n\nFollow us: @rocksfalls",
   "frame_ids": [
@@ -21528,7 +21528,11 @@
   ],
   "ig_id": "17841470348874856",
   "creation_id": "17958963204344963",
-  "intent": "2026-12-31T01:04:20+03:00"
+  "intent": "2026-12-31T01:04:20+03:00",
+  "media_id": "18124381445117488",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DhlrqqxDcUu/",
+  "published_at": "2026-12-31T01:04:27+03:00"
  },
  {
   "account": "rocksfalls",
