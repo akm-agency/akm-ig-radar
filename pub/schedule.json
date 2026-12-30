@@ -22078,7 +22078,7 @@
   "account": "womandrivings",
   "key": "AKM56-20261230-womandrivings-03",
   "slot_msk": "2026-12-31 02:00",
-  "status": "publishing",
+  "status": "published",
   "approved": true,
   "caption": "Forty years of the BMW M3 in a gallery of generations. Which era would you choose?\n\nFollow us: @womandrivings",
   "frame_ids": [
@@ -22103,7 +22103,11 @@
   ],
   "ig_id": "17841470253119824",
   "creation_id": "17960703009341771",
-  "intent": "2026-12-31T02:02:16+03:00"
+  "intent": "2026-12-31T02:02:16+03:00",
+  "media_id": "18144903961734669",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DhlyTCfDavA/",
+  "published_at": "2026-12-31T02:02:23+03:00"
  },
  {
   "account": "womandrivings",
