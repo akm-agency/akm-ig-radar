@@ -21596,7 +21596,7 @@
   "account": "coverededit",
   "key": "AKM56-20261230-coverededit-03",
   "slot_msk": "2026-12-31 01:05",
-  "status": "scheduled",
+  "status": "publishing",
   "approved": true,
   "caption": "Shawn Mendes once mentioned old Mariah Carey songs in a post. Mariah shared her own playful response. Swipe for the exchange.\n\nFollow us: @coverededit",
   "frame_ids": [
@@ -21609,7 +21609,9 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/9f7e4369d889bb8b1313744c43154c28f2e11e88/m/akm56-20261230/coverededit/03/02.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/9f7e4369d889bb8b1313744c43154c28f2e11e88/m/akm56-20261230/coverededit/03/03.jpg"
   ],
-  "ig_id": "17841406824605519"
+  "ig_id": "17841406824605519",
+  "creation_id": "18402261748227487",
+  "intent": "2026-12-31T01:07:27+03:00"
  },
  {
   "account": "coverededit",
