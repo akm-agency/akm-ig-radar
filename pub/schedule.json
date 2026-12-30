@@ -21439,7 +21439,7 @@
   "account": "womandrivings",
   "key": "AKM56-20261230-womandrivings-02",
   "slot_msk": "2026-12-30 06:15",
-  "status": "scheduled",
+  "status": "publishing",
   "approved": true,
   "caption": "Red Bull Racing on a wet track. The rain, spray and motion make for striking racing photographs.\n\nFollow us: @womandrivings",
   "frame_ids": [
@@ -21452,7 +21452,9 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/881a9da17b935fb14ad1fe9ba5ba2429d98716c2/m/akm56-20261230/womandrivings/02/02.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/881a9da17b935fb14ad1fe9ba5ba2429d98716c2/m/akm56-20261230/womandrivings/02/03.jpg"
   ],
-  "ig_id": "17841470253119824"
+  "ig_id": "17841470253119824",
+  "creation_id": "17960576133341771",
+  "intent": "2026-12-30T06:17:35+03:00"
  },
  {
   "account": "wrestlingmomentsus",
