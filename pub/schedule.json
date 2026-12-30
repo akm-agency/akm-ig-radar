@@ -21122,7 +21122,7 @@
   "account": "rocksfalls",
   "key": "AKM56-20261230-rocksfalls-02",
   "slot_msk": "2026-12-30 04:30",
-  "status": "scheduled",
+  "status": "publishing",
   "approved": true,
   "caption": "A blue glow on the shoreline as waves disturb tiny light-producing marine organisms. The night sky makes the effect even more striking.\n\nFollow us: @rocksfalls",
   "frame_ids": [
@@ -21141,7 +21141,9 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/881a9da17b935fb14ad1fe9ba5ba2429d98716c2/m/akm56-20261230/rocksfalls/02/05.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/881a9da17b935fb14ad1fe9ba5ba2429d98716c2/m/akm56-20261230/rocksfalls/02/06.jpg"
   ],
-  "ig_id": "17841470348874856"
+  "ig_id": "17841470348874856",
+  "creation_id": "17958791046344963",
+  "intent": "2026-12-30T04:31:46+03:00"
  },
  {
   "account": "americanfootballfights",
