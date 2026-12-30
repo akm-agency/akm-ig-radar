@@ -21814,7 +21814,7 @@
   "account": "dangerconstruction",
   "key": "AKM56-20261230-dangerconstruction-03",
   "slot_msk": "2026-12-31 01:30",
-  "status": "scheduled",
+  "status": "publishing",
   "approved": true,
   "caption": "A selection of unusual design ideas from 2026: furniture, a fruit carousel, a playground and more. Which one stands out?\n\nFollow us: @dangerconstruction",
   "frame_ids": [
@@ -21833,7 +21833,9 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/9f7e4369d889bb8b1313744c43154c28f2e11e88/m/akm56-20261230/dangerconstruction/03/06.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/9f7e4369d889bb8b1313744c43154c28f2e11e88/m/akm56-20261230/dangerconstruction/03/07.jpg"
   ],
-  "ig_id": "17841467075123333"
+  "ig_id": "17841467075123333",
+  "creation_id": "17973936894235838",
+  "intent": "2026-12-31T01:33:55+03:00"
  },
  {
   "account": "dangerconstruction",
