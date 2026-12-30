@@ -21928,7 +21928,7 @@
   "account": "monstrousmovies",
   "key": "AKM56-20261230-monstrousmovies-03",
   "slot_msk": "2026-12-31 01:45",
-  "status": "scheduled",
+  "status": "publishing",
   "approved": true,
   "caption": "A look back at the Harry Potter films through the Tomatometer ratings shown in these graphics. Which film is your favorite?\n\nFollow us: @monstrousmovies",
   "frame_ids": [
@@ -21939,7 +21939,9 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/9f7e4369d889bb8b1313744c43154c28f2e11e88/m/akm56-20261230/monstrousmovies/03/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/9f7e4369d889bb8b1313744c43154c28f2e11e88/m/akm56-20261230/monstrousmovies/03/02.jpg"
   ],
-  "ig_id": "17841465792366621"
+  "ig_id": "17841465792366621",
+  "creation_id": "17978294454193079",
+  "intent": "2026-12-31T01:47:42+03:00"
  },
  {
   "account": "monstrousmovies",
