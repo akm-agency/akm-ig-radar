@@ -21876,7 +21876,7 @@
   "account": "dangerconstruction",
   "key": "AKM56-20261230-dangerconstruction-04",
   "slot_msk": "2026-12-31 04:30",
-  "status": "publishing",
+  "status": "published",
   "approved": true,
   "caption": "A look inside the Delft student rowing clubhouse, with reclaimed wood, exposed construction and views across the water.\n\nFollow us: @dangerconstruction",
   "frame_ids": [
@@ -21903,7 +21903,11 @@
   ],
   "ig_id": "17841467075123333",
   "creation_id": "17973948639235838",
-  "intent": "2026-12-31T04:31:36+03:00"
+  "intent": "2026-12-31T04:31:36+03:00",
+  "media_id": "18028715912955573",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DhmDZdyDS63/",
+  "published_at": "2026-12-31T04:31:52+03:00"
  },
  {
   "account": "djtransitionsworlds",
