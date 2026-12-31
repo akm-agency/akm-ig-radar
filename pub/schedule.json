@@ -21677,7 +21677,7 @@
   "account": "basketballmomentsus",
   "key": "AKM56-20261230-basketballmomentsus-04",
   "slot_msk": "2026-12-31 04:25",
-  "status": "scheduled",
+  "status": "publishing",
   "approved": true,
   "caption": "A classic Denzel Washington movie scene featuring a pair of basketball shoes. Swipe through the exchange.\n\nFollow us: @basketballmomentsus",
   "frame_ids": [
@@ -21702,7 +21702,9 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/9f7e4369d889bb8b1313744c43154c28f2e11e88/m/akm56-20261230/basketballmomentsus/04/08.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/9f7e4369d889bb8b1313744c43154c28f2e11e88/m/akm56-20261230/basketballmomentsus/04/09.jpg"
   ],
-  "ig_id": "17841466223781469"
+  "ig_id": "17841466223781469",
+  "creation_id": "17975304009207460",
+  "intent": "2026-12-31T04:28:01+03:00"
  },
  {
   "account": "foodservicecrash",
