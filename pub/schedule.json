@@ -22110,7 +22110,7 @@
   "account": "rockclimbermoments",
   "key": "AKM56-20261230-rockclimbermoments-04",
   "slot_msk": "2026-12-31 04:55",
-  "status": "scheduled",
+  "status": "publishing",
   "approved": true,
   "caption": "Even Alex Honnold sometimes comes off the rock. Swipe for the two moments in the sequence.\n\nFollow us: @rockclimbermoments",
   "frame_ids": [
@@ -22121,7 +22121,9 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/9f7e4369d889bb8b1313744c43154c28f2e11e88/m/akm56-20261230/rockclimbermoments/04/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/9f7e4369d889bb8b1313744c43154c28f2e11e88/m/akm56-20261230/rockclimbermoments/04/02.jpg"
   ],
-  "ig_id": "17841467091406351"
+  "ig_id": "17841467091406351",
+  "creation_id": "17975811105236381",
+  "intent": "2026-12-31T04:57:45+03:00"
  },
  {
   "account": "womandrivings",
