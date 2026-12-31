@@ -22168,7 +22168,7 @@
   "account": "womandrivings",
   "key": "AKM56-20261230-womandrivings-04",
   "slot_msk": "2026-12-31 05:00",
-  "status": "publishing",
+  "status": "published",
   "approved": true,
   "caption": "The BMW X5 driving through snow, seen from different angles in these winter photographs.\n\nFollow us: @womandrivings",
   "frame_ids": [
@@ -22191,7 +22191,11 @@
   ],
   "ig_id": "17841470253119824",
   "creation_id": "17960714994341771",
-  "intent": "2026-12-31T05:04:00+03:00"
+  "intent": "2026-12-31T05:04:00+03:00",
+  "media_id": "17901801180417233",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DhmHG1Xjt9c/",
+  "published_at": "2026-12-31T05:04:08+03:00"
  },
  {
   "account": "wrestlingmomentsus",
