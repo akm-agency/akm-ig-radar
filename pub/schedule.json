@@ -21591,7 +21591,7 @@
   "account": "americanfootballfights",
   "key": "AKM56-20261230-americanfootballfights-04",
   "slot_msk": "2026-12-31 04:10",
-  "status": "scheduled",
+  "status": "publishing",
   "approved": true,
   "caption": "Jake Moody and a 64-yard kick highlighted in the Falcons' game-day gallery. A big moment for the team.\n\nFollow us: @americanfootballfights",
   "frame_ids": [
@@ -21614,7 +21614,9 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/9f7e4369d889bb8b1313744c43154c28f2e11e88/m/akm56-20261230/americanfootballfights/04/07.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/9f7e4369d889bb8b1313744c43154c28f2e11e88/m/akm56-20261230/americanfootballfights/04/08.jpg"
   ],
-  "ig_id": "17841473395733989"
+  "ig_id": "17841473395733989",
+  "creation_id": "17932828788446525",
+  "intent": "2026-12-31T04:13:41+03:00"
  },
  {
   "account": "coverededit",
