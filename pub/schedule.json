@@ -22224,7 +22224,7 @@
   "account": "wrestlingmomentsus",
   "key": "AKM56-20261230-wrestlingmomentsus-04",
   "slot_msk": "2026-12-31 05:05",
-  "status": "scheduled",
+  "status": "publishing",
   "approved": true,
   "caption": "A look at the WWE ring and crowd during a chaotic match segment featuring the performers shown here. Swipe through the ringside photos.\n\nFollow us: @wrestlingmomentsus",
   "frame_ids": [
@@ -22239,6 +22239,8 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/9f7e4369d889bb8b1313744c43154c28f2e11e88/m/akm56-20261230/wrestlingmomentsus/04/03.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/9f7e4369d889bb8b1313744c43154c28f2e11e88/m/akm56-20261230/wrestlingmomentsus/04/04.jpg"
   ],
-  "ig_id": "17841465833617199"
+  "ig_id": "17841465833617199",
+  "creation_id": "17977025991194454",
+  "intent": "2026-12-31T05:07:28+03:00"
  }
 ]
