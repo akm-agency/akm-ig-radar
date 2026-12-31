@@ -21828,7 +21828,7 @@
   "account": "cookskillchief",
   "key": "AKM56-20261230-cookskillchief-04",
   "slot_msk": "2026-12-31 04:35",
-  "status": "publishing",
+  "status": "published",
   "approved": true,
   "caption": "A spiced walnut and raspberry-jam Linzer-style dessert, sliced into bars. Perfect inspiration for a winter baking session.\n\nFollow us: @cookskillchief",
   "frame_ids": [
@@ -21841,7 +21841,11 @@
   ],
   "ig_id": "17841475434778017",
   "creation_id": "17923341615514493",
-  "intent": "2026-12-31T04:38:08+03:00"
+  "intent": "2026-12-31T04:38:08+03:00",
+  "media_id": "17982991980170569",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DhmEJUZFFjl/",
+  "published_at": "2026-12-31T04:38:18+03:00"
  },
  {
   "account": "dangerconstruction",
