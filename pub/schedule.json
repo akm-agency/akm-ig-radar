@@ -22048,7 +22048,7 @@
   "account": "privatehoroscope",
   "key": "AKM56-20261230-privatehoroscope-04",
   "slot_msk": "2026-12-31 04:50",
-  "status": "publishing",
+  "status": "published",
   "approved": true,
   "caption": "A playful look at how Capricorn is described in different astrological placements. Which placement is yours?\n\nFollow us: @privatehoroscope",
   "frame_ids": [
@@ -22073,7 +22073,11 @@
   ],
   "ig_id": "17841403423897764",
   "creation_id": "18495897607114130",
-  "intent": "2026-12-31T04:54:31+03:00"
+  "intent": "2026-12-31T04:54:31+03:00",
+  "media_id": "18365493202216320",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DhmGBXCCZVW/",
+  "published_at": "2026-12-31T04:54:38+03:00"
  },
  {
   "account": "rockclimbermoments",
