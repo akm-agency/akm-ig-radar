@@ -22168,7 +22168,7 @@
   "account": "womandrivings",
   "key": "AKM56-20261230-womandrivings-04",
   "slot_msk": "2026-12-31 05:00",
-  "status": "scheduled",
+  "status": "publishing",
   "approved": true,
   "caption": "The BMW X5 driving through snow, seen from different angles in these winter photographs.\n\nFollow us: @womandrivings",
   "frame_ids": [
@@ -22189,7 +22189,9 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/9f7e4369d889bb8b1313744c43154c28f2e11e88/m/akm56-20261230/womandrivings/04/06.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/9f7e4369d889bb8b1313744c43154c28f2e11e88/m/akm56-20261230/womandrivings/04/07.jpg"
   ],
-  "ig_id": "17841470253119824"
+  "ig_id": "17841470253119824",
+  "creation_id": "17960714994341771",
+  "intent": "2026-12-31T05:04:00+03:00"
  },
  {
   "account": "wrestlingmomentsus",
