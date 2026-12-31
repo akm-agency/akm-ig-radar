@@ -21645,7 +21645,7 @@
   "account": "coverededit",
   "key": "AKM56-20261230-coverededit-04",
   "slot_msk": "2026-12-31 04:05",
-  "status": "scheduled",
+  "status": "blocked",
   "approved": true,
   "caption": "A meme about the most unexpected things that could save the Avengers universe: a Nokia 3310, George Russell, Willem Dafoe and more. Which is your pick?\n\nFollow us: @coverededit",
   "frame_ids": [
@@ -21664,7 +21664,8 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/9f7e4369d889bb8b1313744c43154c28f2e11e88/m/akm56-20261230/coverededit/04/05.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/9f7e4369d889bb8b1313744c43154c28f2e11e88/m/akm56-20261230/coverededit/04/06.jpg"
   ],
-  "ig_id": "17841406824605519"
+  "ig_id": "17841406824605519",
+  "note": "повтор фото в ленте или в карусели"
  },
  {
   "account": "basketballmomentsus",
