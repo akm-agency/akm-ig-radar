@@ -22652,7 +22652,7 @@
   "account": "monstrousmovies",
   "ig_id": "17841465792366621",
   "slot_msk": "2027-01-02 01:52",
-  "status": "scheduled",
+  "status": "publishing",
   "caption": "Try covering the figure in the middle of the street. The walls still look like they’re closing in. Which part of The Cabinet of Dr. Caligari would make you turn around first?",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/04b2a5fe3ab6becf1cc3ae6068fc09da60bd6f7c/m/jan02_2d7430ee/mm1/01.jpg",
@@ -22671,7 +22671,9 @@
    "0b7d558f298ce8e01b9cada4"
   ],
   "approved": true,
-  "expires_msk": "2027-01-02T11:59:00+03:00"
+  "expires_msk": "2027-01-02T11:59:00+03:00",
+  "creation_id": "17978622090193079",
+  "intent": "2027-01-02T01:55:05+03:00"
  },
  {
   "key": "akm-270102-ph1-30f1c77d",
