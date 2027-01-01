@@ -22748,7 +22748,7 @@
   "account": "womandrivings",
   "ig_id": "17841470253119824",
   "slot_msk": "2027-01-02 02:04",
-  "status": "scheduled",
+  "status": "publishing",
   "caption": "My passenger can remember the floor or the color of the sign. Never both. I’d love to see how they’d describe the parking spot in the last photo.\n\nPhoto credits · https://akm-agency.github.io/akm-ig-radar/i/63fb9baa/",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/04b2a5fe3ab6becf1cc3ae6068fc09da60bd6f7c/m/jan02_63fb9baa/c1/01.jpg",
@@ -22767,7 +22767,9 @@
    "5d9a30c059b9e6f6570bb2f5"
   ],
   "approved": true,
-  "expires_msk": "2027-01-02T11:59:00+03:00"
+  "expires_msk": "2027-01-02T11:59:00+03:00",
+  "creation_id": "17961293076341771",
+  "intent": "2027-01-02T02:05:47+03:00"
  },
  {
   "key": "akm-270102-w1-ef774482",
