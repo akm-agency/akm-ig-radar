@@ -22343,7 +22343,7 @@
   "account": "womandrivings",
   "ig_id": "17841470253119824",
   "slot_msk": "2027-01-01 03:05",
-  "status": "scheduled",
+  "status": "blocked",
   "caption": "Subscribe to → @womandrivings to be the first to receive useful information every day.\n\nNight shifts behind the wheel demand absolute situational awareness and clever engineering solutions.\n\nFrom heavy steel partitions to silent alarms, cities slowly adapted to protect urban drivers on lonely night routes.\n\nHave you ever noticed these hidden safety features in modern city cabs?\n\nFollow → @womandrivings",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/main/m/n1206/a8-womandrivi-0103-4b53d2/01.jpg",
@@ -22354,7 +22354,8 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/main/m/n1206/a8-womandrivi-0103-4b53d2/06.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/main/m/n1206/a8-womandrivi-0103-4b53d2/07.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/main/m/n1206/a8-womandrivi-0103-4b53d2/08.jpg"
-  ]
+  ],
+  "note": "совпадает подпись в ленте, требуется проверка"
  },
  {
   "key": "a8-wrestlingm-3123-4400dd",
