@@ -22588,7 +22588,7 @@
   "account": "cookskillchief",
   "ig_id": "17841475434778017",
   "slot_msk": "2027-01-02 01:44",
-  "status": "scheduled",
+  "status": "publishing",
   "caption": "I used to pick the darkest croissant in the basket. Now I want to see the inside. Are you reaching for the shattering ends or the soft middle?\n\nPhoto credits · https://akm-agency.github.io/akm-ig-radar/i/595def78/",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/04b2a5fe3ab6becf1cc3ae6068fc09da60bd6f7c/m/jan02_595def78/ck1/01.jpg",
@@ -22607,7 +22607,9 @@
    "4607b3378cd817f416270eb1"
   ],
   "approved": true,
-  "expires_msk": "2027-01-02T11:59:00+03:00"
+  "expires_msk": "2027-01-02T11:59:00+03:00",
+  "creation_id": "17923861452514493",
+  "intent": "2027-01-02T01:45:17+03:00"
  },
  {
   "key": "akm-270102-dj1-da31e92a",
