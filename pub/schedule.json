@@ -22620,7 +22620,7 @@
   "account": "djtransitionsworlds",
   "ig_id": "17841472232283282",
   "slot_msk": "2027-01-02 01:48",
-  "status": "scheduled",
+  "status": "publishing",
   "caption": "One hand is easy to follow because the record moves. The other can cut the sound in and out with a tiny flick. Which hand do you watch when a DJ scratches?\n\nPhoto credits · https://akm-agency.github.io/akm-ig-radar/i/da31e92a/",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/04b2a5fe3ab6becf1cc3ae6068fc09da60bd6f7c/m/jan02_da31e92a/dj1/01.jpg",
@@ -22639,7 +22639,9 @@
    "fe84cd5f15058254c26b7d79"
   ],
   "approved": true,
-  "expires_msk": "2027-01-02T11:59:00+03:00"
+  "expires_msk": "2027-01-02T11:59:00+03:00",
+  "creation_id": "17946514815407743",
+  "intent": "2027-01-02T01:51:41+03:00"
  },
  {
   "key": "akm-270102-mm1-2d7430ee",
