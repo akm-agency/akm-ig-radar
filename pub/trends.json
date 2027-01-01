@@ -1,5 +1,126 @@
 [
  {
+  "id": "t-18024739271971215",
+  "kind": "trend",
+  "title": "In 2004, Amenah Bahrami suffered a horrific acid attack after rejecting a man’s marriage proposal in Iran. The attack left her permanently b",
+  "url": "https://www.instagram.com/p/DhoJFrvHRJS/",
+  "src_at": "2026-12-31T20:59+00:00",
+  "source": "@bruhgram",
+  "accounts": [
+   "coverededit"
+  ],
+  "fit": {
+   "coverededit": "on"
+  },
+  "why": "@bruhgram: комментарии в час ×11.8 к норме страницы за 6 ч (None лайков, 84 комм.; медиана 3011), feed",
+  "score": 11.8,
+  "seen_at": "2027-01-01T02:45+00:00"
+ },
+ {
+  "id": "t-18098336588364206",
+  "kind": "trend",
+  "title": "Pedro Pascal doesn’t waste words on trolls. Under his post about a press stop in Brazil for his new movie Behemoth!, one commenter wrote: “H",
+  "url": "https://www.instagram.com/p/DhoaYWSls_U/",
+  "src_at": "2026-12-31T22:30+00:00",
+  "source": "@meme.ig",
+  "accounts": [
+   "coverededit",
+   "spottedhollywood"
+  ],
+  "fit": {
+   "coverededit": "on",
+   "spottedhollywood": "on"
+  },
+  "why": "@meme.ig: комментарии в час ×9.6 к норме страницы за 4 ч (7058 лайков, 180 комм.; медиана 8987), feed",
+  "score": 9.6,
+  "seen_at": "2027-01-01T02:45+00:00"
+ },
+ {
+  "id": "n-00f71bbfc1",
+  "kind": "news",
+  "title": "NYC gay bar apologizes after receiving death threats for airing ‘Harry Potter’",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9tVkkyaU5KTV9FdTFZU1pJcXRPTEQtLWtEdHE1eUJTZ0dSTFBNdERsVF9tTzVpUnVTaGFlZEtQMW1ha29QNTZLQktCR1ZfZ1dJOTE0c0dIbDAwUzdUVWV1bGVLYTR2Nzd4UkZBNFdGaGZJQXRtSEppVTdSLXVsZw?oc=5",
+  "src_at": "2026-12-31T05:08+00:00",
+  "source": "Breitbart, Complex, Daily Press, Digg",
+  "accounts": [
+   "firstandlastdrink"
+  ],
+  "fit": {
+   "firstandlastdrink": "on"
+  },
+  "why": "Google News за сутки: 16 изд. (Breitbart, Complex, Daily Press)",
+  "score": 16.5,
+  "seen_at": "2027-01-01T02:45+00:00"
+ },
+ {
+  "id": "n-0e0a9d8639",
+  "kind": "news",
+  "title": "Falcons Cut James Pearce Jr. After Second Fight With Za'Darius Smith Injures Teammate",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE00aUJLb2hRSmd6S3NaLWp2NVA3X0FxNlRNd2FvRWNaUFRvdGVEN1R2OFJFX1lkMkxKd1JmYUsxRXFXLVF1WWFJcjNWcDktVkE?oc=5",
+  "src_at": "2026-12-31T18:07+00:00",
+  "source": "NFL.com, Sandra Rose, Yahoo Sports, 懂球帝",
+  "accounts": [
+   "americanfootballfights"
+  ],
+  "fit": {
+   "americanfootballfights": "on"
+  },
+  "why": "Google News за сутки: 4 изд. (NFL.com, Sandra Rose, Yahoo Sports)",
+  "score": 4.5,
+  "seen_at": "2027-01-01T02:45+00:00"
+ },
+ {
+  "id": "n-d1cdf53bc2",
+  "kind": "news",
+  "title": "Dog seen in viral Boone County animal abuse video settles in with new family",
+  "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOS3ZtSl9NVldpcmhETWlkSEllS0ktY0pndW8tRDVZMXJCdnRtd0RYQ2RRc29ET01jMjVGcUk1NHJ6Z0U2Z3Ricl9IVjc5UGRhZnVtZnFPV0VRUFJhYlNBMHhFVlBsMlBpdi1ueGN5OWE0SE9xSmtlSjhPQWVnbUx5WWhlNkhOQ3laNDJ3SHVINDg2OXVmaUdsb3ZzaklCWk9teHVJc0xCR2IyZXAtemF4bUhEVGFZbHgxVFYySEwxbFgzVUxPMjBjdFoxR3FpSkhBN0NucUczT0NjNGFYdEtBbXNSYnpROHc0UWpyMng1M1cwRFE?oc=5",
+  "src_at": "2026-12-31T22:30+00:00",
+  "source": "KOMU 8, Marietta Daily Journal",
+  "accounts": [
+   "coverededit"
+  ],
+  "fit": {
+   "coverededit": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (KOMU 8, Marietta Daily Journal)",
+  "score": 2.5,
+  "seen_at": "2027-01-01T02:45+00:00"
+ },
+ {
+  "id": "n-6e8834a3e8",
+  "kind": "news",
+  "title": "Peter Walker, Hollywood's Original Marlboro Man And Veteran Actor, Passes Away At 99 | Filmfare.com",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOelExMVRMVVhnYXIzMDNPM1hTbGJLSWVjZ3JuX1JBZDYzVUNmU0NrTkxoQllQT1lRc25oZERNWEhTS2ZmcGFkSzdpSlExc3RWZG10RnRxa1I4UWJGRHFqVXlibmxIMGxfWEtEcGk1Q2k2ckVFSFdTR0pFUzQwQ2owN0kyT2g1Q0szVmtMNEMzOTR3OG10VmsyS1puZFdyTTZXVVlhd0RaYnBGSkhUdTloWmNWS2NBQ1dQSXdtT01LbGJjOVlKMlNDV2sybDY1UdIBzAFBVV95cUxOcjVPSUVuV19CU3AxN1lLa2pxal9lcV9DRWtQNFdrZVhxVzE2ckdaMkdRVDhnNGswQmxqcloyN2VYZklMVXZzR2dDNVpRaEhnWTEzX0EtN2pFOGxjWl9hdDlvMW56cnkwa2Q3TE1KMFFLM1ZVOXljekNsNkFCX05qLTFyUE1UUG1ZUWFfR0ZWM2NfVGMwdzYxdWRzR3d0VXk1VlJRUjcwWTRmMnlIRHRnaFdVYnN0R18wM01LbER2aHQ3azZmdHRKbUVHSTA?oc=5",
+  "src_at": "2026-12-31T12:20+00:00",
+  "source": "ANI News, Filmfare",
+  "accounts": [
+   "spottedhollywood"
+  ],
+  "fit": {
+   "spottedhollywood": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (ANI News, Filmfare)",
+  "score": 2.5,
+  "seen_at": "2027-01-01T02:45+00:00"
+ },
+ {
+  "id": "n-6f4d5f067e",
+  "kind": "news",
+  "title": "Report: WWE Expected To Make 'Best Effort' To Re-Sign Bayley",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOFpHSHZTSTd0ZHg1MWtUOExBWVFuNGxlb3U2SEwxWlY5Vlh2N3pJbFFhNTJvOHZYWjFINm5xM1VNaU0tcGVDZzNfWUpTR21mc3ZUQW9xeEJfeHpIVDlieXg2M292aFduWEhTSnB4M2RYZTZ3TjlLNjFQQ3pab0tpbUVYR0YtdE1faThfVWNpazFpblp1?oc=5",
+  "src_at": "2026-12-31T21:04+00:00",
+  "source": "Wrestling Inc., Yahoo Sports",
+  "accounts": [
+   "wrestlingmomentsus"
+  ],
+  "fit": {
+   "wrestlingmomentsus": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (Wrestling Inc., Yahoo Sports)",
+  "score": 2.5,
+  "seen_at": "2027-01-01T02:45+00:00"
+ },
+ {
   "id": "n-91699145bf",
   "kind": "news",
   "title": "Packers LB Zaire Franklin was fined $17,911 by the NFL after grabbing Bears RB Kyle Monangai’s ankle, and his agent says they will appeal",
@@ -34,6 +155,59 @@
   "seen_at": "2027-01-01T01:13+00:00"
  },
  {
+  "id": "t-18120339245203221",
+  "kind": "trend",
+  "title": "Matt Damon's mother, Nancy Carlsson-Paige, is a professor who has spent her career on how young children are taught. He was at the Save Our ",
+  "url": "https://www.instagram.com/reel/DhoQQcDu6nO/",
+  "src_at": "2026-12-31T22:03+00:00",
+  "source": "@blowingfact",
+  "accounts": [
+   "coverededit",
+   "spottedhollywood"
+  ],
+  "fit": {
+   "coverededit": "on",
+   "spottedhollywood": "adjacent"
+  },
+  "why": "@blowingfact: комментарии в час ×17.1 к норме страницы за 5 ч (4677 лайков, 182 комм.; медиана 3811), reels",
+  "score": 17.1,
+  "seen_at": "2027-01-01T00:30+00:00"
+ },
+ {
+  "id": "t-18138469243750357",
+  "kind": "trend",
+  "title": "“Tonight it’s yours… but I will see you soon.” 👀 Last week on #AEWDynamite, kylefletcherpro made his intentions clear to TNT Champion darbya",
+  "url": "https://www.instagram.com/reel/DhoCW-mmgEI/",
+  "src_at": "2026-12-31T20:01+00:00",
+  "source": "@aew",
+  "accounts": [
+   "wrestlingmomentsus"
+  ],
+  "fit": {
+   "wrestlingmomentsus": "adjacent"
+  },
+  "why": "@aew: комментарии в час ×4.0 к норме страницы за 7 ч (7263 лайков, 64 комм.; медиана 5294), reels",
+  "score": 4.0,
+  "seen_at": "2027-01-01T00:30+00:00"
+ },
+ {
+  "id": "t-18101722757139176",
+  "kind": "trend",
+  "title": "THE ART OF WAR vs. THE ART OF VIOLENCE. 🔥 unbesiegbar_dragunov puts the AEW National Title on the line against brodyxking at #AEWDynamite: N",
+  "url": "https://www.instagram.com/p/DhoJIfJiLij/",
+  "src_at": "2026-12-31T21:00+00:00",
+  "source": "@aew",
+  "accounts": [
+   "wrestlingmomentsus"
+  ],
+  "fit": {
+   "wrestlingmomentsus": "on"
+  },
+  "why": "@aew: комментарии в час ×3.5 к норме страницы за 6 ч (8847 лайков, 52 комм.; медиана 5294), feed",
+  "score": 3.5,
+  "seen_at": "2027-01-01T00:30+00:00"
+ },
+ {
   "id": "n-50505d2da3",
   "kind": "news",
   "title": "Best Horror Films of 2026: The MaddWolf Top 20",
@@ -48,40 +222,6 @@
   },
   "why": "Google News за сутки: 5 изд. (Comics Beat, Fangoria, Ginger Nuts of Horror)",
   "score": 5.5,
-  "seen_at": "2027-01-01T00:30+00:00"
- },
- {
-  "id": "n-057e5dec15",
-  "kind": "news",
-  "title": "Falcons release James Pearce Jr. after allegedly injuring teammate Za'Darius Smith in a fight",
-  "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdzFVbmhBV2tPSm54S21xcjJEVWg5ZlNLeFhGblZFVXJCME9GMlBScDE3ZWVtSXVoeXJPZkV6REhFb1hoMmNMRzhqdnVPTUgwNmNOcmt6VDJ0UHhVOEhqZjRxQzFsMlpJQnpPRUZyWkxrRmh4TUczOTBrRjVnaFpIanBxUnJZSkY2Njh6RmdEVURSc2otUEh1MzhJdnJNYjcxSW1xaW1VQXJHbHBTbnJ2VXl4d1ZscDJwc05FLUNVTFZtYlo2OWhSWDRfdFBNVGZkQ2VkY1UxdkdfSGZNeG90cnFLeWs1TmhGaHJLV0Z3?oc=5",
-  "src_at": "2026-12-31T18:07+00:00",
-  "source": "NFL.com, Sandra Rose, Yahoo Sports",
-  "accounts": [
-   "americanfootballfights"
-  ],
-  "fit": {
-   "americanfootballfights": "on"
-  },
-  "why": "Google News за сутки: 3 изд. (NFL.com, Sandra Rose, Yahoo Sports)",
-  "score": 3.5,
-  "seen_at": "2027-01-01T00:30+00:00"
- },
- {
-  "id": "n-b6414ab785",
-  "kind": "news",
-  "title": "'Avengers: Doomsday' Officially Ties All-Time Box Office Record Set by 2026's Biggest Movie",
-  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE53dzEyd3FoVGV6WWc3dHdNekRJWkZQT3RJSXVwR3kzT01hM1REM3lfUmdiRG1haTVTOFduMGJiSUVfY3hRUzFNUnh1NlVTMC1jS19LcnFHQVQ0S0oyckZvaExpMWs3U0UzdlNiTEtBeE9XM1BoMDdVM1R2UQ?oc=5",
-  "src_at": "2026-12-31T03:28+00:00",
-  "source": "IMDb, MovieWeb, Yahoo",
-  "accounts": [
-   "spottedhollywood"
-  ],
-  "fit": {
-   "spottedhollywood": "on"
-  },
-  "why": "Google News за сутки: 3 изд. (IMDb, MovieWeb, Yahoo)",
-  "score": 3.5,
   "seen_at": "2027-01-01T00:30+00:00"
  },
  {
@@ -170,6 +310,40 @@
   "seen_at": "2027-01-01T00:30+00:00"
  },
  {
+  "id": "n-057e5dec15",
+  "kind": "news",
+  "title": "Falcons release James Pearce Jr. after allegedly injuring teammate Za'Darius Smith in a fight",
+  "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdzFVbmhBV2tPSm54S21xcjJEVWg5ZlNLeFhGblZFVXJCME9GMlBScDE3ZWVtSXVoeXJPZkV6REhFb1hoMmNMRzhqdnVPTUgwNmNOcmt6VDJ0UHhVOEhqZjRxQzFsMlpJQnpPRUZyWkxrRmh4TUczOTBrRjVnaFpIanBxUnJZSkY2Njh6RmdEVURSc2otUEh1MzhJdnJNYjcxSW1xaW1VQXJHbHBTbnJ2VXl4d1ZscDJwc05FLUNVTFZtYlo2OWhSWDRfdFBNVGZkQ2VkY1UxdkdfSGZNeG90cnFLeWs1TmhGaHJLV0Z3?oc=5",
+  "src_at": "2026-12-31T18:07+00:00",
+  "source": "NFL.com, Sandra Rose, Yahoo Sports",
+  "accounts": [
+   "americanfootballfights"
+  ],
+  "fit": {
+   "americanfootballfights": "on"
+  },
+  "why": "Google News за сутки: 3 изд. (NFL.com, Sandra Rose, Yahoo Sports)",
+  "score": 3.5,
+  "seen_at": "2027-01-01T00:30+00:00"
+ },
+ {
+  "id": "n-b6414ab785",
+  "kind": "news",
+  "title": "'Avengers: Doomsday' Officially Ties All-Time Box Office Record Set by 2026's Biggest Movie",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE53dzEyd3FoVGV6WWc3dHdNekRJWkZQT3RJSXVwR3kzT01hM1REM3lfUmdiRG1haTVTOFduMGJiSUVfY3hRUzFNUnh1NlVTMC1jS19LcnFHQVQ0S0oyckZvaExpMWs3U0UzdlNiTEtBeE9XM1BoMDdVM1R2UQ?oc=5",
+  "src_at": "2026-12-31T03:28+00:00",
+  "source": "IMDb, MovieWeb, Yahoo",
+  "accounts": [
+   "spottedhollywood"
+  ],
+  "fit": {
+   "spottedhollywood": "on"
+  },
+  "why": "Google News за сутки: 3 изд. (IMDb, MovieWeb, Yahoo)",
+  "score": 3.5,
+  "seen_at": "2027-01-01T00:30+00:00"
+ },
+ {
   "id": "n-de12932a7c",
   "kind": "news",
   "title": "Knicks Land Jalen Smith Trade News From Top NBA Insider",
@@ -187,25 +361,6 @@
   "seen_at": "2027-01-01T00:30+00:00"
  },
  {
-  "id": "t-18120339245203221",
-  "kind": "trend",
-  "title": "Matt Damon's mother, Nancy Carlsson-Paige, is a professor who has spent her career on how young children are taught. He was at the Save Our ",
-  "url": "https://www.instagram.com/reel/DhoQQcDu6nO/",
-  "src_at": "2026-12-31T22:03+00:00",
-  "source": "@blowingfact",
-  "accounts": [
-   "coverededit",
-   "spottedhollywood"
-  ],
-  "fit": {
-   "coverededit": "on",
-   "spottedhollywood": "adjacent"
-  },
-  "why": "@blowingfact: комментарии в час ×21.6 к норме страницы за 2 ч (3360 лайков, 138 комм.; медиана 2923), reels",
-  "score": 21.6,
-  "seen_at": "2027-01-01T00:30+00:00"
- },
- {
   "id": "t-18112189211648577",
   "kind": "trend",
   "title": "Growing up watching anime was something special. From Naruto, Dragon Ball Z and One Piece to Pokémon, Beyblade, Bakugan and Yu-Gi-Oh!, there",
@@ -220,40 +375,6 @@
   },
   "why": "@enjoythenostalgia: комментарии в час ×18.4 к норме страницы за 4 ч (144 лайков, 67 комм.; медиана 1255), feed",
   "score": 18.4,
-  "seen_at": "2027-01-01T00:30+00:00"
- },
- {
-  "id": "t-18101722757139176",
-  "kind": "trend",
-  "title": "THE ART OF WAR vs. THE ART OF VIOLENCE. 🔥 unbesiegbar_dragunov puts the AEW National Title on the line against brodyxking at #AEWDynamite: N",
-  "url": "https://www.instagram.com/p/DhoJIfJiLij/",
-  "src_at": "2026-12-31T21:00+00:00",
-  "source": "@aew",
-  "accounts": [
-   "wrestlingmomentsus"
-  ],
-  "fit": {
-   "wrestlingmomentsus": "on"
-  },
-  "why": "@aew: лайки в час ×5.4 к норме страницы за 3 ч (7031 лайков, 43 комм.; медиана 3436), feed",
-  "score": 5.4,
-  "seen_at": "2027-01-01T00:30+00:00"
- },
- {
-  "id": "t-18138469243750357",
-  "kind": "trend",
-  "title": "“Tonight it’s yours… but I will see you soon.” 👀 Last week on #AEWDynamite, kylefletcherpro made his intentions clear to TNT Champion darbya",
-  "url": "https://www.instagram.com/reel/DhoCW-mmgEI/",
-  "src_at": "2026-12-31T20:01+00:00",
-  "source": "@aew",
-  "accounts": [
-   "wrestlingmomentsus"
-  ],
-  "fit": {
-   "wrestlingmomentsus": "adjacent"
-  },
-  "why": "@aew: комментарии в час ×4.5 к норме страницы за 4 ч (5671 лайков, 54 комм.; медиана 3436), reels",
-  "score": 4.5,
   "seen_at": "2027-01-01T00:30+00:00"
  },
  {
@@ -342,20 +463,20 @@
   "seen_at": "2027-01-01T00:30+00:00"
  },
  {
-  "id": "n-dfd1717648",
-  "kind": "news",
-  "title": "NYC Gay Bar Says Staff Got Death Threats Over 'Harry Potter' Airing: 'Deeply and Regretfully Sorry'",
-  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbVYwc3RvdWtueHItXzduUzhNREpzcndZRDFqdXBvVE81Zi1VYkFKT1RreC1sX3F3bTBvNnhoeTFIcXh2S2hnR2kzU01kT2FVVjZBZ0hXenpnVWliS01vWDlfMUduemJWeEw3Q1BtTFlRYk1wUTFQT1dINm9HdWxBZjZjcU0yRkl3Y0lNcUZJbkVwR25lVHgwUWdn?oc=5",
-  "src_at": "2026-12-31T01:48+00:00",
-  "source": "Breitbart, Complex, Daily Press, Digg",
+  "id": "t-18131523574924118",
+  "kind": "trend",
+  "title": "For professional tower climber Kevin Schmidt, replacing a lightbulb can mean climbing more than 1,500 feet above the ground. This spectacula",
+  "url": "https://www.instagram.com/reel/DhoFsr7vEsY/",
+  "src_at": "2026-12-31T20:30+00:00",
+  "source": "@explaining",
   "accounts": [
-   "firstandlastdrink"
+   "rockclimbermoments"
   ],
   "fit": {
-   "firstandlastdrink": "on"
+   "rockclimbermoments": "on"
   },
-  "why": "Google News за сутки: 16 изд. (Breitbart, Complex, Daily Press)",
-  "score": 16.5,
+  "why": "@explaining: комментарии в час ×3.1 к норме страницы за 6 ч (1908 лайков, 135 комм.; медиана 6329), reels",
+  "score": 3.1,
   "seen_at": "2026-12-31T22:58+00:00"
  },
  {
@@ -363,33 +484,16 @@
   "kind": "news",
   "title": "George Pickens Fined $100K by NFL for Media Snub",
   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZENwV3NYMG5jZzdQVHVMQkQxNklTMklxYUkza3ZxclZYWHdUSG43UXVVZHVjdEFaYVFqRWh1SEZBQVpqdzNILWdsY3oyUUZ2M0VERzh0ZG5mLVA1Y01HMzVOb1hZYU92azl0TDVmZXVBeUJESl9pbFVXNnUzLWNzTEVrMVVqSFZyTllzd0RxZHFUYjRadFlF?oc=5",
-  "src_at": "2026-12-31T01:36+00:00",
-  "source": "Awful Announcing, Fox News, Hoodline, NBC 5 Dallas-Fort Worth",
+  "src_at": "2026-12-31T06:36+00:00",
+  "source": "Hoodline, NBC 5 Dallas-Fort Worth, NBC Sports, Sportsnaut",
   "accounts": [
    "americanfootballfights"
   ],
   "fit": {
    "americanfootballfights": "on"
   },
-  "why": "Google News за сутки: 12 изд. (Awful Announcing, Fox News, Hoodline)",
-  "score": 12.5,
-  "seen_at": "2026-12-31T22:58+00:00"
- },
- {
-  "id": "n-3193de71df",
-  "kind": "news",
-  "title": "Kevin Owens Explains the Confusion Behind His WrestleMania 38 Match With Steve Austin",
-  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTUNzM3d1eElXQ0FxYXREOGxQUGwzWWEzeWphLS1PUmRPbjVMWWtKRk9KaVJmWHBxMHFIbnBGVlV0cWxvRlY5MjZMdnRsV09IazBkLVh4UjBEWGJfNnRKejdoWmlaTFlFQ3RaVjdFNXpzcmRxVk1Fa19wb01sc09uZ05kTWIyOXNfZUVLdS1NWWw4UGVTM2NOaU5laEY?oc=5",
-  "src_at": "2026-12-31T12:06+00:00",
-  "source": "F4W/WON, Heavy.com, Sports Illustrated, Yahoo Sports",
-  "accounts": [
-   "wrestlingmomentsus"
-  ],
-  "fit": {
-   "wrestlingmomentsus": "on"
-  },
-  "why": "Google News за сутки: 4 изд. (F4W/WON, Heavy.com, Sports Illustrated)",
-  "score": 4.5,
+  "why": "Google News за сутки: 8 изд. (Hoodline, NBC 5 Dallas-Fort Worth, NBC Sports)",
+  "score": 8.5,
   "seen_at": "2026-12-31T22:58+00:00"
  },
  {
@@ -458,6 +562,40 @@
   },
   "why": "Google News за сутки: 2 изд. (Cageside Seats, Yahoo Sports)",
   "score": 2.5,
+  "seen_at": "2026-12-31T22:58+00:00"
+ },
+ {
+  "id": "n-dfd1717648",
+  "kind": "news",
+  "title": "NYC Gay Bar Says Staff Got Death Threats Over 'Harry Potter' Airing: 'Deeply and Regretfully Sorry'",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbVYwc3RvdWtueHItXzduUzhNREpzcndZRDFqdXBvVE81Zi1VYkFKT1RreC1sX3F3bTBvNnhoeTFIcXh2S2hnR2kzU01kT2FVVjZBZ0hXenpnVWliS01vWDlfMUduemJWeEw3Q1BtTFlRYk1wUTFQT1dINm9HdWxBZjZjcU0yRkl3Y0lNcUZJbkVwR25lVHgwUWdn?oc=5",
+  "src_at": "2026-12-31T01:48+00:00",
+  "source": "Breitbart, Complex, Daily Press, Digg",
+  "accounts": [
+   "firstandlastdrink"
+  ],
+  "fit": {
+   "firstandlastdrink": "on"
+  },
+  "why": "Google News за сутки: 16 изд. (Breitbart, Complex, Daily Press)",
+  "score": 16.5,
+  "seen_at": "2026-12-31T22:58+00:00"
+ },
+ {
+  "id": "n-3193de71df",
+  "kind": "news",
+  "title": "Kevin Owens Explains the Confusion Behind His WrestleMania 38 Match With Steve Austin",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTUNzM3d1eElXQ0FxYXREOGxQUGwzWWEzeWphLS1PUmRPbjVMWWtKRk9KaVJmWHBxMHFIbnBGVlV0cWxvRlY5MjZMdnRsV09IazBkLVh4UjBEWGJfNnRKejdoWmlaTFlFQ3RaVjdFNXpzcmRxVk1Fa19wb01sc09uZ05kTWIyOXNfZUVLdS1NWWw4UGVTM2NOaU5laEY?oc=5",
+  "src_at": "2026-12-31T12:06+00:00",
+  "source": "F4W/WON, Heavy.com, Sports Illustrated, Yahoo Sports",
+  "accounts": [
+   "wrestlingmomentsus"
+  ],
+  "fit": {
+   "wrestlingmomentsus": "on"
+  },
+  "why": "Google News за сутки: 4 изд. (F4W/WON, Heavy.com, Sports Illustrated)",
+  "score": 4.5,
   "seen_at": "2026-12-31T22:58+00:00"
  },
  {
@@ -563,23 +701,6 @@
   "seen_at": "2026-12-31T22:58+00:00"
  },
  {
-  "id": "t-18131523574924118",
-  "kind": "trend",
-  "title": "For professional tower climber Kevin Schmidt, replacing a lightbulb can mean climbing more than 1,500 feet above the ground. This spectacula",
-  "url": "https://www.instagram.com/reel/DhoFsr7vEsY/",
-  "src_at": "2026-12-31T20:30+00:00",
-  "source": "@explaining",
-  "accounts": [
-   "rockclimbermoments"
-  ],
-  "fit": {
-   "rockclimbermoments": "on"
-  },
-  "why": "@explaining: комментарии в час ×3.5 к норме страницы за 2 ч (1045 лайков, 86 комм.; медиана 4290), reels",
-  "score": 3.5,
-  "seen_at": "2026-12-31T22:58+00:00"
- },
- {
   "id": "n-eedc65e11f",
   "kind": "news",
   "title": "The 53 Best Movies to Stream Right Now (December 2026)",
@@ -635,37 +756,37 @@
   "seen_at": "2026-12-31T22:58+00:00"
  },
  {
-  "id": "n-6a2fff7f52",
-  "kind": "news",
-  "title": "Golden Globes 2027 Host Nikki Glaser Reveals Why She Won’t Joke About Taylor Swift at Awards Show",
-  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMHNsR2dKRE93aF9uQmJNZTczZUNZRGQ4NG9oaTZXTm40Z1VXSzBvVG1kNmZ6bHkzSGxxZzVVQ09MdEZzOFA5STZ4WG1CWXE2cUl3Vy1JUGp2S29oTUp1aWN0ZXlyVFdmb0lNUnJDYUhYaW51NEVBUEtnVkVDQWI2a1l0UUFOcDEteDRQWnRPTjMyU19NczNCN0RKak90aEo1NHZwTUhYeUk?oc=5",
-  "src_at": "2026-12-31T02:40+00:00",
-  "source": "AOL.co.uk, E! News, Enstarz, IMDb",
-  "accounts": [
-   "spottedhollywood"
-  ],
-  "fit": {
-   "spottedhollywood": "on"
-  },
-  "why": "Google News за сутки: 8 изд. (AOL.co.uk, E! News, Enstarz)",
-  "score": 8.5,
-  "seen_at": "2026-12-31T21:25+00:00"
- },
- {
   "id": "n-0bc5f3be5e",
   "kind": "news",
   "title": "Construction worker injured in wall collapse at Attleboro demolition site",
   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYlNPR2tXeHRUUHRuY2NFYmlhMFRSMXZlT2pfMGh3bHJYS0FrdUR0NElQSjRxRzdPdHBINmZOT0JYUFJNdEZ5WU94Q2pBTXF4Q2RMbkFmNFdwd1VZTVppVUZXdndLVTBGa3hnVzNGcDZVUVUyemY4VG52UWI2Ql85RE9uamxKbloyYldWNjJkUVZFd1BYU252emJhUF9GZnVLTi00MG84UlJyR1FERTlUQ0s4MU9zQQ?oc=5",
   "src_at": "2026-12-31T14:47+00:00",
-  "source": "Facebook, NBC Boston, Patch, The Sun Chronicle",
+  "source": "Facebook, NBC Boston, NewsBreak: Local News & Alerts, Patch",
   "accounts": [
    "dangerconstruction"
   ],
   "fit": {
    "dangerconstruction": "on"
   },
-  "why": "Google News за сутки: 8 изд. (Facebook, NBC Boston, Patch)",
-  "score": 8.5,
+  "why": "Google News за сутки: 9 изд. (Facebook, NBC Boston, NewsBreak: Local News & Alerts)",
+  "score": 9.5,
+  "seen_at": "2026-12-31T21:25+00:00"
+ },
+ {
+  "id": "n-6a2fff7f52",
+  "kind": "news",
+  "title": "Golden Globes 2027 Host Nikki Glaser Reveals Why She Won’t Joke About Taylor Swift at Awards Show",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMHNsR2dKRE93aF9uQmJNZTczZUNZRGQ4NG9oaTZXTm40Z1VXSzBvVG1kNmZ6bHkzSGxxZzVVQ09MdEZzOFA5STZ4WG1CWXE2cUl3Vy1JUGp2S29oTUp1aWN0ZXlyVFdmb0lNUnJDYUhYaW51NEVBUEtnVkVDQWI2a1l0UUFOcDEteDRQWnRPTjMyU19NczNCN0RKak90aEo1NHZwTUhYeUk?oc=5",
+  "src_at": "2026-12-31T09:00+00:00",
+  "source": "AOL.co.uk, E! News, IMDb, Just Jared",
+  "accounts": [
+   "spottedhollywood"
+  ],
+  "fit": {
+   "spottedhollywood": "on"
+  },
+  "why": "Google News за сутки: 7 изд. (AOL.co.uk, E! News, IMDb)",
+  "score": 7.5,
   "seen_at": "2026-12-31T21:25+00:00"
  },
  {
@@ -683,6 +804,23 @@
   },
   "why": "Google News за сутки: 3 изд. (Fashion Times UK, NewsBreak: Local News & Alerts, news.sbs.co.kr)",
   "score": 3.5,
+  "seen_at": "2026-12-31T21:25+00:00"
+ },
+ {
+  "id": "n-bb442b0f25",
+  "kind": "news",
+  "title": "Reasi police takes action on viral video of rash and negligent driving in Katra",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVjEzYmlkd0xUY3h5UV9oVGZ4RzdEWEdubko5NGtHaTFkMnAwb0RqczhrMDFvLVhTbHNOeXhtVmJ1OVU3T1RaYXVEMm1WOE9RTjlTR3J1M3dTVnZuVGlVN0dXYk03dTk0UmlJc0pBNGdab3Q3WmhNbW5WVEpIRVY4UDR0TFVrWE81N2J0ZWF5blVaZXM?oc=5",
+  "src_at": "2026-12-31T07:26+00:00",
+  "source": "Early Times, Jammu Links News",
+  "accounts": [
+   "womandrivings"
+  ],
+  "fit": {
+   "womandrivings": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (Early Times, Jammu Links News)",
+  "score": 2.5,
   "seen_at": "2026-12-31T21:25+00:00"
  },
  {
@@ -734,23 +872,6 @@
   },
   "why": "@enjoythenostalgia: комментарии в час ×24.4 к норме страницы за 5 ч (5124 лайков, 97 комм.; медиана 1255), feed",
   "score": 24.4,
-  "seen_at": "2026-12-31T21:25+00:00"
- },
- {
-  "id": "n-bb442b0f25",
-  "kind": "news",
-  "title": "Reasi police takes action on viral video of rash and negligent driving in Katra",
-  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVjEzYmlkd0xUY3h5UV9oVGZ4RzdEWEdubko5NGtHaTFkMnAwb0RqczhrMDFvLVhTbHNOeXhtVmJ1OVU3T1RaYXVEMm1WOE9RTjlTR3J1M3dTVnZuVGlVN0dXYk03dTk0UmlJc0pBNGdab3Q3WmhNbW5WVEpIRVY4UDR0TFVrWE81N2J0ZWF5blVaZXM?oc=5",
-  "src_at": "2026-12-31T07:26+00:00",
-  "source": "Early Times, Jammu Links News",
-  "accounts": [
-   "womandrivings"
-  ],
-  "fit": {
-   "womandrivings": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (Early Times, Jammu Links News)",
-  "score": 2.5,
   "seen_at": "2026-12-31T21:25+00:00"
  },
  {
@@ -1011,6 +1132,23 @@
   "seen_at": "2026-12-31T19:53+00:00"
  },
  {
+  "id": "n-5ee568d014",
+  "kind": "news",
+  "title": "Kevin Owens Pulls Back the Curtain on WrestleMania 38 Match vs Steve Austin",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZ2N5ZS04NjhzSWNTc3BYMnQtMlhQcEk2a3hKZGVzYmZiTGZaVFZ0NkJoZDZXQTBPMFU0QXQ5RHZyUUlNNDQtT0FvVWl1anZaNldiUnBiMUtsUFVQeUtua1ZTZUxvVnljSFg0UjU5TUxOeU9MaEhVRF83M0FVQktmOEVQNFpfX0VnbDJiSU1XTjc0YjNPcUJYQXkxenZTVjl3blB5Q1BkbzRCZmY4Vlg3UHRyTWRfNFdHdmc?oc=5",
+  "src_at": "2026-12-31T12:06+00:00",
+  "source": "F4W/WON, Sports Illustrated",
+  "accounts": [
+   "wrestlingmomentsus"
+  ],
+  "fit": {
+   "wrestlingmomentsus": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (F4W/WON, Sports Illustrated)",
+  "score": 2.5,
+  "seen_at": "2026-12-31T19:53+00:00"
+ },
+ {
   "id": "n-91f3e2c4ea",
   "kind": "news",
   "title": "Gordon Ramsay Serves Up New Meal Kits With Daughter Tilly: What’s On Menu",
@@ -1130,23 +1268,6 @@
   "seen_at": "2026-12-31T19:53+00:00"
  },
  {
-  "id": "n-5ee568d014",
-  "kind": "news",
-  "title": "Kevin Owens Pulls Back the Curtain on WrestleMania 38 Match vs Steve Austin",
-  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZ2N5ZS04NjhzSWNTc3BYMnQtMlhQcEk2a3hKZGVzYmZiTGZaVFZ0NkJoZDZXQTBPMFU0QXQ5RHZyUUlNNDQtT0FvVWl1anZaNldiUnBiMUtsUFVQeUtua1ZTZUxvVnljSFg0UjU5TUxOeU9MaEhVRF83M0FVQktmOEVQNFpfX0VnbDJiSU1XTjc0YjNPcUJYQXkxenZTVjl3blB5Q1BkbzRCZmY4Vlg3UHRyTWRfNFdHdmc?oc=5",
-  "src_at": "2026-12-31T16:23+00:00",
-  "source": "Heavy.com, Sports Illustrated",
-  "accounts": [
-   "wrestlingmomentsus"
-  ],
-  "fit": {
-   "wrestlingmomentsus": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (Heavy.com, Sports Illustrated)",
-  "score": 2.5,
-  "seen_at": "2026-12-31T19:53+00:00"
- },
- {
   "id": "n-9d784c81b0",
   "kind": "news",
   "title": "NYC Gay Bar Receives Death Threats For Playing ‘Harry Potter’ Series, Issues Apology",
@@ -1164,23 +1285,6 @@
   "seen_at": "2026-12-31T19:53+00:00"
  },
  {
-  "id": "n-4546b1f626",
-  "kind": "news",
-  "title": "Becky Lynch Rips Aaron Rodgers at WWE Live Event in Pittsburgh",
-  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRzB6YXRhellPbnFOWERmSnFySHBLenJJLTNsRzJRRHJkNHBSYnJfakpoV2x1Mmc1LTdPSlZaaG41MnpPaXZ1RmVsOWtnTC1Od2FaRjV5UDdYb2RQTVduWnprcW9TODFreXNpUk1xblVfOXQ4QkZUVVN2V3c0RlR3bWp1TWtudHpJTGQxYk9lb1JyRGctNEtFdjlha1JCN2xMYnJmMWgyd0Q?oc=5",
-  "src_at": "2026-12-31T04:28+00:00",
-  "source": "Bleacher Report, Sports Illustrated, Yahoo Sports",
-  "accounts": [
-   "wrestlingmomentsus"
-  ],
-  "fit": {
-   "wrestlingmomentsus": "on"
-  },
-  "why": "Google News за сутки: 3 изд. (Bleacher Report, Sports Illustrated, Yahoo Sports)",
-  "score": 3.5,
-  "seen_at": "2026-12-31T19:10+00:00"
- },
- {
   "id": "n-ecbe4200ca",
   "kind": "news",
   "title": "Which Restaurants Are Open on New Year’s Day 2027? McDonald’s, Starbucks and Fast Food Holiday Hours",
@@ -1195,6 +1299,23 @@
   },
   "why": "Google News за сутки: 2 изд. (Depor, Newsweek)",
   "score": 2.5,
+  "seen_at": "2026-12-31T19:10+00:00"
+ },
+ {
+  "id": "n-4546b1f626",
+  "kind": "news",
+  "title": "Becky Lynch Rips Aaron Rodgers at WWE Live Event in Pittsburgh",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRzB6YXRhellPbnFOWERmSnFySHBLenJJLTNsRzJRRHJkNHBSYnJfakpoV2x1Mmc1LTdPSlZaaG41MnpPaXZ1RmVsOWtnTC1Od2FaRjV5UDdYb2RQTVduWnprcW9TODFreXNpUk1xblVfOXQ4QkZUVVN2V3c0RlR3bWp1TWtudHpJTGQxYk9lb1JyRGctNEtFdjlha1JCN2xMYnJmMWgyd0Q?oc=5",
+  "src_at": "2026-12-31T04:28+00:00",
+  "source": "Bleacher Report, Sports Illustrated, Yahoo Sports",
+  "accounts": [
+   "wrestlingmomentsus"
+  ],
+  "fit": {
+   "wrestlingmomentsus": "on"
+  },
+  "why": "Google News за сутки: 3 изд. (Bleacher Report, Sports Illustrated, Yahoo Sports)",
+  "score": 3.5,
   "seen_at": "2026-12-31T19:10+00:00"
  },
  {
@@ -1370,19 +1491,36 @@
   "seen_at": "2026-12-31T19:10+00:00"
  },
  {
-  "id": "n-000d205b88",
-  "kind": "news",
-  "title": "Worker hospitalized after being hit by falling bricks at Mass. construction site",
-  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRDlTOUdvc1QtMERCcFRNLTFwakhvMVVqcWg5VEZJcFlTZ2NwUjBRRzk5eWEtNFB5Q1dmaU8tSHhDZlZRSl9IYkRtWmJRaWRmclpidGZKdE1uUGEyejV2RHF3ZnpGVmJqQzBnY0RIX2RTT05mVkhZSkxydnk4V3VtVEYySlJpZ3VMVFFCNmtVdVdubGJTMjdEMXVSOUp1bVBFNXprWk5UVkY3Z3lYV2Zxc3R6N09sbUYzcjVWdV9VSdIB0wFBVV95cUxQV00zNmVpdzAySVVSOWxLcGp3aFg4MEtZOWlpOVZka0NIUFRVN20tRGZ2cGZvdDliYjhRVXJYTEJvMEFsVTJuczZhVFg3UkZ4SlBhcmhIVjRLRmFPazN3SkYxSXY4M3dHaENnYWFjVGlFVHh1dEVGUVRYTzl0eXpBZGNHMVFGWll4anFQQ3hZOThjR2JDeG9UZmhpOHhReGdvaEUyWHQ1ektnUGpmb0ZFWjJ0X3NfS0EyOVJ2VklTQzFyOHlTdzczbWJFNjdxVmtnQlBF?oc=5",
-  "src_at": "2026-12-31T12:55+00:00",
-  "source": "MassLive.com, 재경일보",
+  "id": "t-18031210109949298",
+  "kind": "trend",
+  "title": "Ryan Reynolds and Blake Lively have been married since 2012, and they still talk to each other online like rivals. She bought ESPN+ “just to",
+  "url": "https://www.instagram.com/p/Dhnj6ZtFreI/",
+  "src_at": "2026-12-31T15:34+00:00",
+  "source": "@meme.ig",
   "accounts": [
-   "dangerconstruction"
+   "coverededit"
   ],
   "fit": {
-   "dangerconstruction": "on"
+   "coverededit": "on"
   },
-  "why": "Google News за сутки: 2 изд. (MassLive.com, 재경일보)",
+  "why": "@meme.ig: комментарии в час ×9.7 к норме страницы за 11 ч (26949 лайков, 294 комм.; медиана 8987), feed",
+  "score": 9.7,
+  "seen_at": "2026-12-31T17:38+00:00"
+ },
+ {
+  "id": "n-cc8e41a373",
+  "kind": "news",
+  "title": "Could Knicks coach Mike Brown be suspended after heated referee clash?",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMUNQd2I0M0NPRDZZQk9EeDFPWVlld210QjByOHZlSllZMEVFR2VhVmY5c0NQYzN2b1BtT2ZrdkdvVlhKdDljai05OE1ta3lnWDlDakZCdjNJdmw3Y1dNdWlGdnB2RTdPYWZJcDZzQm02N2dkeko0d2dsem9kcDNtMkdIZTYxb0x0MEJrS1FBMkFLNzllRHJCQUFUT3ZOdUJPNlRTY2ViMkozQ1pyLTRCY3BLQTdGVzNhbndEb3B3UXM?oc=5",
+  "src_at": "2026-12-31T17:02+00:00",
+  "source": "USA Today, Yahoo",
+  "accounts": [
+   "basketballmomentsus"
+  ],
+  "fit": {
+   "basketballmomentsus": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (USA Today, Yahoo)",
   "score": 2.5,
   "seen_at": "2026-12-31T17:38+00:00"
  },
@@ -1417,6 +1555,23 @@
    "cookskillchief": "on"
   },
   "why": "Google News за сутки: 2 изд. (AL.com, PennLive.com)",
+  "score": 2.5,
+  "seen_at": "2026-12-31T17:38+00:00"
+ },
+ {
+  "id": "n-000d205b88",
+  "kind": "news",
+  "title": "Worker hospitalized after being hit by falling bricks at Mass. construction site",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRDlTOUdvc1QtMERCcFRNLTFwakhvMVVqcWg5VEZJcFlTZ2NwUjBRRzk5eWEtNFB5Q1dmaU8tSHhDZlZRSl9IYkRtWmJRaWRmclpidGZKdE1uUGEyejV2RHF3ZnpGVmJqQzBnY0RIX2RTT05mVkhZSkxydnk4V3VtVEYySlJpZ3VMVFFCNmtVdVdubGJTMjdEMXVSOUp1bVBFNXprWk5UVkY3Z3lYV2Zxc3R6N09sbUYzcjVWdV9VSdIB0wFBVV95cUxQV00zNmVpdzAySVVSOWxLcGp3aFg4MEtZOWlpOVZka0NIUFRVN20tRGZ2cGZvdDliYjhRVXJYTEJvMEFsVTJuczZhVFg3UkZ4SlBhcmhIVjRLRmFPazN3SkYxSXY4M3dHaENnYWFjVGlFVHh1dEVGUVRYTzl0eXpBZGNHMVFGWll4anFQQ3hZOThjR2JDeG9UZmhpOHhReGdvaEUyWHQ1ektnUGpmb0ZFWjJ0X3NfS0EyOVJ2VklTQzFyOHlTdzczbWJFNjdxVmtnQlBF?oc=5",
+  "src_at": "2026-12-31T12:55+00:00",
+  "source": "MassLive.com, 재경일보",
+  "accounts": [
+   "dangerconstruction"
+  ],
+  "fit": {
+   "dangerconstruction": "on"
+  },
+  "why": "Google News за сутки: 2 изд. (MassLive.com, 재경일보)",
   "score": 2.5,
   "seen_at": "2026-12-31T17:38+00:00"
  },
@@ -1486,23 +1641,6 @@
   },
   "why": "Google News за сутки: 4 изд. (Cowboys Wire, Sportsnaut, Yahoo Sports)",
   "score": 4.5,
-  "seen_at": "2026-12-31T17:38+00:00"
- },
- {
-  "id": "t-18031210109949298",
-  "kind": "trend",
-  "title": "Ryan Reynolds and Blake Lively have been married since 2012, and they still talk to each other online like rivals. She bought ESPN+ “just to",
-  "url": "https://www.instagram.com/p/Dhnj6ZtFreI/",
-  "src_at": "2026-12-31T15:34+00:00",
-  "source": "@meme.ig",
-  "accounts": [
-   "coverededit"
-  ],
-  "fit": {
-   "coverededit": "on"
-  },
-  "why": "@meme.ig: комментарии в час ×11.3 к норме страницы за 6 ч (21339 лайков, 243 комм.; медиана 7846), feed",
-  "score": 11.3,
   "seen_at": "2026-12-31T17:38+00:00"
  },
  {
@@ -1658,23 +1796,6 @@
   },
   "why": "Google News за сутки: 3 изд. (NewsBreak: Local News & Alerts, Polygon.com, Sports Illustrated)",
   "score": 3.5,
-  "seen_at": "2026-12-31T17:38+00:00"
- },
- {
-  "id": "n-cc8e41a373",
-  "kind": "news",
-  "title": "Could Knicks coach Mike Brown be suspended after heated referee clash?",
-  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQT052ZDZhNjdELVVKZFI3RXpJbXdKbjBFX2JtYUY1Y2ctanZmS0xRLUNVVU84elpqV3pNQnVjRFdyLUlsRUdJWHMycERnRnY1ZnF2Wk04Ri03QVVad2tpWnNHb2h2V3k4VzNoMlZ2UC1VVDU2MVdYemxiRzdHRmZWZmo1aw?oc=5",
-  "src_at": "2026-12-31T17:02+00:00",
-  "source": "USA Today, Yahoo",
-  "accounts": [
-   "basketballmomentsus"
-  ],
-  "fit": {
-   "basketballmomentsus": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (USA Today, Yahoo)",
-  "score": 2.5,
   "seen_at": "2026-12-31T17:38+00:00"
  },
  {
@@ -2053,6 +2174,23 @@
   "seen_at": "2026-12-31T16:05+00:00"
  },
  {
+  "id": "t-18213605824325048",
+  "kind": "trend",
+  "title": "Pour one out for these cars that won’t make it to 2027",
+  "url": "https://www.instagram.com/p/DhnLXG6FCPk/",
+  "src_at": "2026-12-31T12:00+00:00",
+  "source": "@carthrottle",
+  "accounts": [
+   "womandrivings"
+  ],
+  "fit": {
+   "womandrivings": "on"
+  },
+  "why": "@carthrottle: лайки в час ×6.2 к норме страницы за 15 ч (2937 лайков, 57 комм.; медиана 601), feed",
+  "score": 6.2,
+  "seen_at": "2026-12-31T14:33+00:00"
+ },
+ {
   "id": "n-63d5178ec5",
   "kind": "news",
   "title": "Knicks’ Mike Brown ejected after heated confrontation with ref in win vs. Jazz",
@@ -2070,20 +2208,20 @@
   "seen_at": "2026-12-31T14:33+00:00"
  },
  {
-  "id": "t-18213605824325048",
-  "kind": "trend",
-  "title": "Pour one out for these cars that won’t make it to 2027",
-  "url": "https://www.instagram.com/p/DhnLXG6FCPk/",
-  "src_at": "2026-12-31T12:00+00:00",
-  "source": "@carthrottle",
+  "id": "n-7a374842d2",
+  "kind": "news",
+  "title": "Man charged with murder over Leverkusen building collapse",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMjZ2b2laZHJiY3hsckI4QkdGNjFSZ0RMS3l0Rk9UdDM0QXMxaDFMSTZuZjhxa3JxanVnV3EzWm0zRXZfcG5Ca1hpdGw5UUJ2SlpyblE3b1VtRmxOT1JraWdpY3U0U3VUdEYxYl84WnZlWmNOZklBaWFqdV9OUVF1SGQtWkJpVUs5VFNrbUlZS3oyNlB0WWlKVXE5MFdmdGV3SWc?oc=5",
+  "src_at": "2026-12-31T04:55+00:00",
+  "source": "DW.com, The Business Standard",
   "accounts": [
-   "womandrivings"
+   "dangerconstruction"
   ],
   "fit": {
-   "womandrivings": "on"
+   "dangerconstruction": "on"
   },
-  "why": "@carthrottle: лайки в час ×6.8 к норме страницы за 9 ч (2546 лайков, 51 комм.; медиана 594), feed",
-  "score": 6.8,
+  "why": "Google News за сутки: 2 изд. (DW.com, The Business Standard)",
+  "score": 2.5,
   "seen_at": "2026-12-31T14:33+00:00"
  },
  {
@@ -2203,23 +2341,6 @@
   },
   "why": "Google News за сутки: 12 изд. (Audacy, Bleacher Report, Bozeman Daily Chronicle)",
   "score": 12.5,
-  "seen_at": "2026-12-31T14:33+00:00"
- },
- {
-  "id": "n-7a374842d2",
-  "kind": "news",
-  "title": "Man charged with murder over Leverkusen building collapse",
-  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMjZ2b2laZHJiY3hsckI4QkdGNjFSZ0RMS3l0Rk9UdDM0QXMxaDFMSTZuZjhxa3JxanVnV3EzWm0zRXZfcG5Ca1hpdGw5UUJ2SlpyblE3b1VtRmxOT1JraWdpY3U0U3VUdEYxYl84WnZlWmNOZklBaWFqdV9OUVF1SGQtWkJpVUs5VFNrbUlZS3oyNlB0WWlKVXE5MFdmdGV3SWc?oc=5",
-  "src_at": "2026-12-31T04:50+00:00",
-  "source": "DW.com, The Business Standard",
-  "accounts": [
-   "dangerconstruction"
-  ],
-  "fit": {
-   "dangerconstruction": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (DW.com, The Business Standard)",
-  "score": 2.5,
   "seen_at": "2026-12-31T14:33+00:00"
  },
  {
@@ -2729,8 +2850,8 @@
   "fit": {
    "spottedhollywood": "adjacent"
   },
-  "why": "@clips: лайки в час ×7.7 к норме страницы за 18 ч (14416 лайков, 118 комм.; медиана 2157), feed",
-  "score": 7.7,
+  "why": "@clips: лайки в час ×7.4 к норме страницы за 20 ч (14839 лайков, 122 комм.; медиана 2174), feed",
+  "score": 7.4,
   "seen_at": "2026-12-31T08:58+00:00"
  },
  {
@@ -5722,109 +5843,5 @@
   "why": "Google News за сутки: 2 изд. (The Staff Canteen, observer.com)",
   "score": 2.5,
   "seen_at": "2026-12-30T14:56+00:00"
- },
- {
-  "id": "n-4d84cbb896",
-  "kind": "news",
-  "title": "Hawaii volcano erupts again as Kilauea breaks lava records",
-  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1mV29NWm10eFBrTTF4MmJ4bS1LTWVIMGw2bklJSE83czI4SF8xR3hIWEdTSHZkbG9IM2NZeXJjaGZQRHNsd2Z6YU16WVVBQ09vaXFHQ056YnQ4RWZVbEVEY3hocVA?oc=5",
-  "src_at": "2026-12-30T08:07+00:00",
-  "source": "BBC, FlipItMoney, GK Today, NewsBreak: Local News & Alerts",
-  "accounts": [
-   "rocksfalls"
-  ],
-  "fit": {
-   "rocksfalls": "on"
-  },
-  "why": "Google News за сутки: 5 изд. (BBC, FlipItMoney, GK Today)",
-  "score": 5.5,
-  "seen_at": "2026-12-30T13:24+00:00"
- },
- {
-  "id": "n-1305313035",
-  "kind": "news",
-  "title": "Building collapse kills 6 in eastern Pakistan",
-  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPX0tpY0Z4dXo2SlFIRGxmSjh1MEJrNnZXZUsyYS1vaFhjOWNDVTJXZXRUdFVIaGRYdlB2dUtsMW5BSzg2UHlJQkZzSTEtQlZDYlFQdk12elpzb2llYmdPaHA1UjZsUGZXMUxBSU1fVlZaMDdqYkMwUlpxRnp0LTVJN1FxeHZtd08tUHM0VmtTSWh0WjTSAZgBQVVfeXFMTURySGZBQ2Q3VndxZUNza2FtVm9TMFZXVGdoaWNSakxMNll6Ym5WZFIwdmkybjBNTWgtOUJmVlJzNnRwUFZRZ01UdnhTZEh4TFpVQlJDX2pVU09oVVNnWTdLVm5oTTdSd19FTVh4aE1BYzJsUExpLTFXVFAyYnNTZW0xc3V4STNZLVktMUNrWDRFdHkxRUJsRUM?oc=5",
-  "src_at": "2026-12-30T11:45+00:00",
-  "source": "Gulf News, The Korea Times",
-  "accounts": [
-   "dangerconstruction"
-  ],
-  "fit": {
-   "dangerconstruction": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (Gulf News, The Korea Times)",
-  "score": 2.5,
-  "seen_at": "2026-12-30T13:24+00:00"
- },
- {
-  "id": "n-f9c31444ae",
-  "kind": "news",
-  "title": "WWE power rankings, updated entering 2027",
-  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOanlLc3p1T2dvNzh3ZktvamVGdVpLMENWcG9TblhNekhScV9RdlJQcFk2Um01U2xOZlFab3V5MWQ0elFDWG9XUy02anBiR0dhTWE2akR6ZW9OUEc0UGRiZ3BxZlBNc2E1QmFwWXRORElLdXQ3QTh5Skp4UnctVUFlTU1FUUZDTzhMbDN4ZF9jSUdVbExiU2hMV3dB?oc=5",
-  "src_at": "2026-12-30T12:00+00:00",
-  "source": "ESPN, Yahoo Sports",
-  "accounts": [
-   "basketballmomentsus",
-   "wrestlingmomentsus"
-  ],
-  "fit": {
-   "basketballmomentsus": "adjacent",
-   "wrestlingmomentsus": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (ESPN, Yahoo Sports)",
-  "score": 2.5,
-  "seen_at": "2026-12-30T13:24+00:00"
- },
- {
-  "id": "n-bedc9355c7",
-  "kind": "news",
-  "title": "Harlem potluck planned after viral ‘The Wire’ photo shoot incident",
-  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeTdpQ0ZoQ3VzazNaWVg1OWw5YUdKcnJFeER1THl3dnhfdWlleUJsUC1PakN5OEFxR3poNEpXdkxiTWpwZjI1RWlGeFN0VXVSRnVzUFZsUFFGVl9rZWNGU2RFRkRDSFctOWQyaG9YVkVBN0tRdWV2azNTYVdfQU9MdTRWb0pkTDBiSTR5eHlPOE4?oc=5",
-  "src_at": "2026-12-30T05:41+00:00",
-  "source": "PIX11, Yahoo",
-  "accounts": [
-   "coverededit"
-  ],
-  "fit": {
-   "coverededit": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (PIX11, Yahoo)",
-  "score": 2.5,
-  "seen_at": "2026-12-30T13:24+00:00"
- },
- {
-  "id": "n-87e5e55ea3",
-  "kind": "news",
-  "title": "'King' Box Office Collection Day 7 (LIVE): The Shah Rukh Khan, Deepika Padukone, Abhishek Bachchan film i",
-  "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxQOXR2WVBFemloQ01hOUZTOEVQa29WWDRWSldOT19vQTAyV2pGVkhOVVhZWFgtWHRvUjR5Wk9ZM29obmNVWXJzRVFwSDgxb083YjFuazdRdC01UHVhcHN5ZWgxNGd1YlVFTXVWWUN6RjhHOFlpS2F5anlYTEJjY2JyWlI2TVlRbm52bFZKWGVVYzBCZ3pXRE5qaUppcnlmeGxRbkV6TkdfOFdlVnlsWWlpOTNZMDRRTXk0Skxwc1NyYU9uWU81RXBia2JCY1Q0YWp5UHhVTFRzbjFCVEhKb1VUemRZVExJeHU5cy00aEtENGVLTnJKWkpYLWpkaG44NzRnNnY0Vko0RWstSFBzT2szUm5oM1hhS1I1anRmaDExZjJ5UjJuWnoySTJWZGEzZnRyYm9ydnhyaTV6bkpVMEJmYXVMMVp4OHU2VEVqNERvY0lsZjM5Mk5J0gHcAkFVX3lxTE80ZVlLdjRRdzBZY1B2cE96LVJXbXFibFdqSEpieEprd29Ed2s3TUNfVDNRSmNCLVNGUGdTYTByQ05mSEx6M2FlRlpwb0tFZjFIUWljdmdEWkllWjAxaHBIUzQ2WWQ4U21pcEI1Q21oc3lUbWZoZ3FfSHFadkdHY29vYm0ySjNMWm1NWmtNMTY0ODZRUkF3aWNlWnF5UEFXaENJcTVtZjZBc0VLU2VZNl8yanV4LUU1cUhDVlV2MXFHMmdHRnVWSl96VFBvRmNSVzJuRmE3TXJ3WUZ6cHJlLVN6TG4xMjFrNDRDbjVlRDl2SEtKVlM5YUl6R0tUdDlnbTdsbmkzck9pSTBwYXhUdnZUWVRsSV8wbEJhSE9nMlNUdG5Wb2pzZ1N3cDRsX1FuUG1UWnFtTTg5TktkaGFSclVnRHFEMjNQTGJsYXRGZVVQUS00cTIzcXBwdHROcA?oc=5",
-  "src_at": "2026-12-30T03:58+00:00",
-  "source": "Gulf News, The Times of India",
-  "accounts": [
-   "spottedhollywood"
-  ],
-  "fit": {
-   "spottedhollywood": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (Gulf News, The Times of India)",
-  "score": 2.5,
-  "seen_at": "2026-12-30T13:24+00:00"
- },
- {
-  "id": "n-c66488e6b4",
-  "kind": "news",
-  "title": "AJK PM orders probe into bridge collapse",
-  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdmw5UW1RQk5RX2E5VndIVGZGSnRpdVBPWWkxSmR2dkJ5NHBINDFhSldfbDBNWFRDd1BSWkktenRTOU5jazRnQ09sWl9fNnVPM0xodGpBdWxRWGpGM0JsQUZJSzJyY0VJMGlLNk4zYkNSN3hHLVY3T3NxbkZPdTdBRERmMNIBiwFBVV95cUxObVRvTnhWVmNab2E5TDBoWGFMUTdDR3hjZHpZQWh4NkY4b3JzV2l2MFJFVzZjVmdIbjRDNlBnMDA0aVFNRjdoNTZQZkVjcVYwZnR5ODR1SExLZzFTTER0Y216RWNXS0Q1WjR0a1VxaExPbjdfNjd3dV9PeldMOEN2UDAzdFZrY2lnbGhn?oc=5",
-  "src_at": "2026-12-29T13:46+00:00",
-  "source": "ETV Bharat, The Express Tribune",
-  "accounts": [
-   "dangerconstruction"
-  ],
-  "fit": {
-   "dangerconstruction": "on"
-  },
-  "why": "Google News за сутки: 2 изд. (ETV Bharat, The Express Tribune)",
-  "score": 2.5,
-  "seen_at": "2026-12-30T13:24+00:00"
  }
 ]
