@@ -23790,7 +23790,7 @@
   "account": "rockclimbermoments",
   "ig_id": "17841467091406351",
   "slot_msk": "2027-01-02 10:00",
-  "status": "scheduled",
+  "status": "publishing",
   "caption": "Two different spots in Mallorca. Start at the waterline and trace the cave roof in the second photo. If you get stuck, look just right of center, above the dark opening.\n\nPhoto credits · https://akm-agency.github.io/akm-ig-radar/i/fa51217f/",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/04b2a5fe3ab6becf1cc3ae6068fc09da60bd6f7c/m/jan02_fa51217f/cl4/01.jpg",
@@ -23801,7 +23801,9 @@
    "c5f5b9bb85c7ed1945d70356"
   ],
   "approved": true,
-  "expires_msk": "2027-01-02T11:59:00+03:00"
+  "expires_msk": "2027-01-02T11:59:00+03:00",
+  "creation_id": "17976159363236381",
+  "intent": "2027-01-02T10:03:11+03:00"
  },
  {
   "key": "akm-270102-c4-23661493",
