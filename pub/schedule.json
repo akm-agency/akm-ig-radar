@@ -23368,7 +23368,7 @@
   "account": "cookskillchief",
   "ig_id": "17841475434778017",
   "slot_msk": "2027-01-02 07:04",
-  "status": "scheduled",
+  "status": "publishing",
   "caption": "The part I always steal is the little ridge that lifts off the top of a loaf. Look at the split beside it. That’s where a cut in the dough opened up.\n\nPhoto credits · https://akm-agency.github.io/akm-ig-radar/i/785cc94a/",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/04b2a5fe3ab6becf1cc3ae6068fc09da60bd6f7c/m/jan02_785cc94a/ck3/01.jpg",
@@ -23381,7 +23381,9 @@
    "48a96f69818efca507366cb0"
   ],
   "approved": true,
-  "expires_msk": "2027-01-02T11:59:00+03:00"
+  "expires_msk": "2027-01-02T11:59:00+03:00",
+  "creation_id": "17923911888514493",
+  "intent": "2027-01-02T07:05:16+03:00"
  },
  {
   "key": "akm-270102-dj3-d28d571d",
