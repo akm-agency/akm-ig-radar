@@ -24455,7 +24455,7 @@
   "account": "djtransitionsworlds",
   "ig_id": "17841472232283282",
   "slot_msk": "2027-01-02 20:24",
-  "status": "scheduled",
+  "status": "publishing",
   "caption": "You get one lighting cue for the drop. Would you kill the lights for a beat or turn that whole ceiling red?",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_e89f6bf5ac/dj6/01.jpg",
@@ -24473,7 +24473,9 @@
    "A concert crowd beneath beams of light. The lights that make a beat feel twice as big. Adapted from a photo by Shadster (CC BY-SA 4.0).",
    "A distant blue stage against the night. Same festival, almost dark. The stage shrinks to a blue line. Adapted from a photo by Shadster (CC BY-SA 4.0).",
    "Red light patterns above a crowd. Now the ceiling is part of the pattern too. Adapted from a photo by Ultrafan123 (CC BY-SA 4.0)."
-  ]
+  ],
+  "creation_id": "17946634131407743",
+  "intent": "2027-01-02T20:27:55+03:00"
  },
  {
   "key": "akm-8-270102-mm6-cea4cd79cb",
