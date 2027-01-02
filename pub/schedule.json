@@ -23612,7 +23612,7 @@
   "account": "coverededit",
   "ig_id": "17841406824605519",
   "slot_msk": "2027-01-02 09:32",
-  "status": "publishing",
+  "status": "published",
   "caption": "My family has exactly two settings for a group photo. Which one goes on the holiday card and which one goes in the siblings’ chat?\n\nPhoto credits · https://akm-agency.github.io/akm-ig-radar/i/82be041c/",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/04b2a5fe3ab6becf1cc3ae6068fc09da60bd6f7c/m/jan02_82be041c/ce4/01.jpg",
@@ -23625,7 +23625,11 @@
   "approved": true,
   "expires_msk": "2027-01-02T11:59:00+03:00",
   "creation_id": "18402690946227487",
-  "intent": "2027-01-02T09:34:46+03:00"
+  "intent": "2027-01-02T09:34:46+03:00",
+  "media_id": "17963420523303598",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DhrvrvZj3T3/",
+  "published_at": "2027-01-02T09:34:55+03:00"
  },
  {
   "key": "akm-270102-b4-9299e093",
