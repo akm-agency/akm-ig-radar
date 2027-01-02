@@ -22934,7 +22934,7 @@
   "account": "basketballmomentsus",
   "ig_id": "17841466223781469",
   "slot_msk": "2027-01-02 04:16",
-  "status": "scheduled",
+  "status": "publishing",
   "caption": "Steph Curry helped present two jerseys at the White House after Golden State’s 2022 title. One went to Vice President Kamala Harris. Can you guess who got the other before the last photo?\n\nPhoto credits · https://akm-agency.github.io/akm-ig-radar/i/0ba48be3/",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/04b2a5fe3ab6becf1cc3ae6068fc09da60bd6f7c/m/jan02_0ba48be3/b2/01.jpg",
@@ -22953,7 +22953,9 @@
    "02be00f2eee2c4be655bc6ea"
   ],
   "approved": true,
-  "expires_msk": "2027-01-02T11:59:00+03:00"
+  "expires_msk": "2027-01-02T11:59:00+03:00",
+  "creation_id": "17975619735207460",
+  "intent": "2027-01-02T04:18:32+03:00"
  },
  {
   "key": "akm-270102-an2-5af43ead",
