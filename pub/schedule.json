@@ -25283,7 +25283,7 @@
   "account": "womandrivings",
   "ig_id": "17841470253119824",
   "slot_msk": "2027-01-02 18:10",
-  "status": "scheduled",
+  "status": "publishing",
   "caption": "My passenger saw a photo opportunity. I saw a long walk home. Whoever brought the horse to the last slide had the right idea.",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_e7ec457c7a/c8/01.jpg",
@@ -25296,7 +25296,9 @@
    "cd1871815476e08f0d2e4889"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "creation_id": "17961457320341771",
+  "intent": "2027-01-02T18:15:40+03:00"
  },
  {
   "key": "akm-8-270102-w2-c9a57c4c00",
