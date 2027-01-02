@@ -23126,7 +23126,7 @@
   "account": "rockclimbermoments",
   "ig_id": "17841467091406351",
   "slot_msk": "2027-01-02 04:40",
-  "status": "scheduled",
+  "status": "publishing",
   "caption": "A crack can swallow a fingertip, a hand or half a climber. These are different routes. Watch what changes as the gap gets wider. Which photo made your shoulders tense up?\n\nPhoto credits · https://akm-agency.github.io/akm-ig-radar/i/8be2276a/",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/04b2a5fe3ab6becf1cc3ae6068fc09da60bd6f7c/m/jan02_8be2276a/cl2/01.jpg",
@@ -23145,7 +23145,9 @@
    "386db73ad0cc7f74b013943b"
   ],
   "approved": true,
-  "expires_msk": "2027-01-02T11:59:00+03:00"
+  "expires_msk": "2027-01-02T11:59:00+03:00",
+  "creation_id": "17976135651236381",
+  "intent": "2027-01-02T04:43:42+03:00"
  },
  {
   "key": "akm-270102-c2-2882a0f2",
