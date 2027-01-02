@@ -23222,7 +23222,7 @@
   "account": "dangerconstruction",
   "ig_id": "17841467075123333",
   "slot_msk": "2027-01-02 06:40",
-  "status": "scheduled",
+  "status": "publishing",
   "caption": "They called the World Trade Center excavation the bathtub. Look at what ran right through it while the foundations went in. Who else thought that was a temporary catwalk?\n\nPhoto credits · https://akm-agency.github.io/akm-ig-radar/i/4843c6bf/",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/04b2a5fe3ab6becf1cc3ae6068fc09da60bd6f7c/m/jan02_4843c6bf/d3/01.jpg",
@@ -23235,7 +23235,9 @@
    "ea8656ca5b740cccf13bc70b"
   ],
   "approved": true,
-  "expires_msk": "2027-01-02T11:59:00+03:00"
+  "expires_msk": "2027-01-02T11:59:00+03:00",
+  "creation_id": "17974433634235838",
+  "intent": "2027-01-02T06:42:09+03:00"
  },
  {
   "key": "akm-270102-r3-64c822ff",
