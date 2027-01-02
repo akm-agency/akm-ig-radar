@@ -23688,7 +23688,7 @@
   "account": "cookskillchief",
   "ig_id": "17841475434778017",
   "slot_msk": "2027-01-02 09:44",
-  "status": "scheduled",
+  "status": "publishing",
   "caption": "Same craving, different plans for the afternoon. One of these needs a plate. The other barely makes it out of the drive-through.",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/04b2a5fe3ab6becf1cc3ae6068fc09da60bd6f7c/m/jan02_f6a98e8a/ck4/01.jpg",
@@ -23701,7 +23701,9 @@
    "8578fe375ec9ee07635bf2a6"
   ],
   "approved": true,
-  "expires_msk": "2027-01-02T11:59:00+03:00"
+  "expires_msk": "2027-01-02T11:59:00+03:00",
+  "creation_id": "17923928073514493",
+  "intent": "2027-01-02T09:45:38+03:00"
  },
  {
   "key": "akm-270102-dj4-4d28c561",
