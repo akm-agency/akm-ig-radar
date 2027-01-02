@@ -72,15 +72,21 @@ def wait_ready(cid, tok):
     raise GErr("контейнер не готов")
 
 
-def prepare_feed(ig, caption, urls, tok):
+def prepare_feed(ig, caption, urls, tok, alt_texts=None):
     """Single IMAGE containers carry their own caption and have no children."""
     if not isinstance(urls, list) or not 1 <= len(urls) <= 10:
         raise GErr("expected 1–10 feed images")
+    if alt_texts is not None and (not isinstance(alt_texts, list) or len(alt_texts) != len(urls) or
+            any(not isinstance(s, str) or not 1 <= len(s.strip()) <= 1000 or
+                re.search(r"(?i)https?://|github[.]io|www[.]", s) for s in alt_texts)):
+        raise GErr("invalid slide description")
+    def description(i):
+        return {"alt_text": alt_texts[i]} if alt_texts else {}
     if len(urls) == 1:
-        cont = call("POST", f"{ig}/media", tok, image_url=urls[0], caption=caption)["id"]
+        cont = call("POST", f"{ig}/media", tok, image_url=urls[0], caption=caption, **description(0))["id"]
     else:
         kids = [call("POST", f"{ig}/media", tok, image_url=u,
-                     is_carousel_item="true")["id"] for u in urls]
+                     is_carousel_item="true", **description(i))["id"] for i, u in enumerate(urls)]
         for kid in kids:
             wait_ready(kid, tok)
         cont = call("POST", f"{ig}/media", tok, media_type="CAROUSEL",
@@ -119,7 +125,7 @@ def publish(row, tok, rows):
     # No public POST until both the real feed and the latest queue have been checked.
     ids = guard.visual(call, row, tok, recent)
     guard.unique(dict(row, frame_ids=ids), rows)
-    cont = prepare_feed(ig, cap, row["urls"], tok)
+    cont = prepare_feed(ig, cap, row["urls"], tok, row.get("alt_texts"))
     fresh, delay = guard.feed(call, row, tok)
     if delay or {i["id"] for i in fresh} != {i["id"] for i in recent}:
         row["note"] = "лента изменилась во время сборки, отложено"

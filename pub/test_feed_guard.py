@@ -35,6 +35,21 @@ class TestGuard(unittest.TestCase):
                 self.assertEqual(runner.publish(r, "stub", [r]), "blocked")
                 self.assertEqual(r["status"], "blocked")
 
+    def test_slide_descriptions(self):
+        calls = []
+        def dummy(action, path, tok, **kwargs):
+            calls.append(kwargs)
+            return {"id": str(len(calls))}
+        with patch.object(runner,"call",side_effect=dummy),patch.object(runner,"wait_ready"):
+            runner.prepare_feed("1","Story",["x","y"],"stub",["First","Second"])
+            self.assertEqual([x.get("alt_text") for x in calls],["First","Second",None])
+            self.assertEqual([x.get("caption") for x in calls],[None,None,"Story"])
+            calls.clear()
+            runner.prepare_feed("1","Story",["x","y"],"stub")
+            self.assertTrue(all("alt_text" not in x for x in calls))
+            with self.assertRaises(runner.GErr):
+                runner.prepare_feed("1","Story",["x","y"],"stub",["First"])
+
     def test_duplicates(self):
         r=job()
         for other in [r.copy(),job(key="2",caption="other"),job(key="x",slot_msk="old",urls=["/b"],caption="NO just one",status="published"),
