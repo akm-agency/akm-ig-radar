@@ -20886,7 +20886,7 @@
   "account": "foodservicecrash",
   "key": "AKM56-20261230-foodservicecrash-01",
   "slot_msk": "2026-12-30 03:30",
-  "status": "scheduled",
+  "status": "blocked",
   "approved": true,
   "caption": "A look back at festive Bon Appétit magazine covers from different eras. Which holiday table looks best?\n\nFollow us: @foodservicecrash",
   "frame_ids": [
@@ -20909,7 +20909,8 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/5cb48a5379ddd12b785ff63b1d966b6585e35a43/m/akm56-20261230/foodservicecrash/01/07.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/5cb48a5379ddd12b785ff63b1d966b6585e35a43/m/akm56-20261230/foodservicecrash/01/08.jpg"
   ],
-  "ig_id": "17841470926811680"
+  "ig_id": "17841470926811680",
+  "note": "QC: старая приписка Follow с упоминанием, нет проверки финальных слайдов. Срок прошёл."
  },
  {
   "account": "anesthesiareactiontopeople",
@@ -21278,7 +21279,7 @@
   "account": "foodservicecrash",
   "key": "AKM56-20261230-foodservicecrash-02",
   "slot_msk": "2026-12-30 06:30",
-  "status": "scheduled",
+  "status": "blocked",
   "approved": true,
   "caption": "A look inside Yiaga in Melbourne's Fitzroy Gardens, a restaurant built around Australian ingredients and design.\n\nFollow us: @foodservicecrash",
   "frame_ids": [
@@ -21291,7 +21292,8 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/881a9da17b935fb14ad1fe9ba5ba2429d98716c2/m/akm56-20261230/foodservicecrash/02/02.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/881a9da17b935fb14ad1fe9ba5ba2429d98716c2/m/akm56-20261230/foodservicecrash/02/03.jpg"
   ],
-  "ig_id": "17841470926811680"
+  "ig_id": "17841470926811680",
+  "note": "QC: старая приписка Follow с упоминанием, нет проверки финальных слайдов. Срок прошёл."
  },
  {
   "account": "anesthesiareactiontopeople",
@@ -21714,7 +21716,7 @@
   "account": "foodservicecrash",
   "key": "AKM56-20261230-foodservicecrash-03",
   "slot_msk": "2026-12-31 01:15",
-  "status": "scheduled",
+  "status": "blocked",
   "approved": true,
   "caption": "A look at Bar Chucho in New York and some of the food and drink featured in a restaurant guide.\n\nFollow us: @foodservicecrash",
   "frame_ids": [
@@ -21733,13 +21735,14 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/9f7e4369d889bb8b1313744c43154c28f2e11e88/m/akm56-20261230/foodservicecrash/03/05.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/9f7e4369d889bb8b1313744c43154c28f2e11e88/m/akm56-20261230/foodservicecrash/03/06.jpg"
   ],
-  "ig_id": "17841470926811680"
+  "ig_id": "17841470926811680",
+  "note": "QC: старая приписка Follow с упоминанием, нет проверки финальных слайдов. Срок прошёл."
  },
  {
   "account": "foodservicecrash",
   "key": "AKM56-20261230-foodservicecrash-04",
   "slot_msk": "2026-12-31 04:15",
-  "status": "scheduled",
+  "status": "blocked",
   "approved": true,
   "caption": "Food-inspired Christmas tree ornaments, from a tiny hot dog to cheese balls and a pickle. Which one belongs on your tree?\n\nFollow us: @foodservicecrash",
   "frame_ids": [
@@ -21764,7 +21767,8 @@
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/9f7e4369d889bb8b1313744c43154c28f2e11e88/m/akm56-20261230/foodservicecrash/04/08.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/9f7e4369d889bb8b1313744c43154c28f2e11e88/m/akm56-20261230/foodservicecrash/04/09.jpg"
   ],
-  "ig_id": "17841470926811680"
+  "ig_id": "17841470926811680",
+  "note": "QC: старая приписка Follow с упоминанием, нет проверки финальных слайдов. Срок прошёл."
  },
  {
   "account": "anesthesiareactiontopeople",
