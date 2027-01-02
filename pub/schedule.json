@@ -24395,9 +24395,9 @@
   "key": "akm-8-270102-d7-19730e3e20",
   "account": "dangerconstruction",
   "ig_id": "17841467075123333",
-  "slot_msk": "2027-01-02 19:06",
+  "slot_msk": "2027-01-02 20:21",
   "status": "scheduled",
-  "caption": "A bucket wheel in a mine, a crawler on a pad and a paver in the street. Try using a road or vehicle as a ruler in each shot. Which one fooled you most?",
+  "caption": "Try guessing the size of the first machine before you look at the road beside it. Then use the crew in the last photo as your ruler.",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_19730e3e20/d7/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_19730e3e20/d7/02.jpg",
@@ -24409,15 +24409,20 @@
    "c6c14f2ec09662f5d89b4bdd"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "A bucket-wheel excavator in an open pit. Three machines that look huge until you zoom out. Adapted from a photo by Raimond Spekking (CC BY-SA 4.0).",
+   "A long crane beside a building and road. The crawler crane leaves room for a whole job site around it.",
+   "An asphalt paver and workers in the street. Even a small paving machine fills a lane when the crew gets close. Adapted from a photo by Dw1975 (CC BY-SA 3.0)."
+  ]
  },
  {
   "key": "akm-8-270102-dj6-e89f6bf5ac",
   "account": "djtransitionsworlds",
   "ig_id": "17841472232283282",
-  "slot_msk": "2027-01-02 19:09",
+  "slot_msk": "2027-01-02 20:24",
   "status": "scheduled",
-  "caption": "Three lighting looks from Ultra Europe. If you had to bring the kick back on a single color change, would you go from dark to blue or straight to red?",
+  "caption": "You get one lighting cue for the drop. Would you kill the lights for a beat or turn that whole ceiling red?",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_e89f6bf5ac/dj6/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_e89f6bf5ac/dj6/02.jpg",
@@ -24429,7 +24434,12 @@
    "913772546f7943524081cb4c"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "A concert crowd beneath beams of light. The lights that make a beat feel twice as big. Adapted from a photo by Shadster (CC BY-SA 4.0).",
+   "A distant blue stage against the night. Same festival, almost dark. The stage shrinks to a blue line. Adapted from a photo by Shadster (CC BY-SA 4.0).",
+   "Red light patterns above a crowd. Now the ceiling is part of the pattern too. Adapted from a photo by Ultrafan123 (CC BY-SA 4.0)."
+  ]
  },
  {
   "key": "akm-8-270102-mm6-cea4cd79cb",
@@ -24455,9 +24465,9 @@
   "key": "akm-8-270102-ph3-854aea310c",
   "account": "privatehoroscope",
   "ig_id": "17841403423897764",
-  "slot_msk": "2027-01-02 19:15",
+  "slot_msk": "2027-01-02 20:30",
   "status": "scheduled",
-  "caption": "Nobody was supposed to know who brought what. Then one person showed up with custom wrapping paper. Which sign gives the game away first?",
+  "caption": "Think back to Secret Santa. Who gave themselves away before you even opened the gift, and was it the wrapping paper or the handwriting?",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_854aea310c/ph3/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_854aea310c/ph3/02.jpg",
@@ -24473,7 +24483,14 @@
    "b6761b00f4ff9447350a34ba"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "Wrapped presents on the floor. How the signs give away the secret Santa gift. Adapted from a photo by katorisi (CC BY 3.0).",
+   "Gifts in gold paper. Aries, Hands it over a week early. Taurus, Asks about food allergies twice. Gemini, Tells the one friend who talks. Adapted from a photo by Hp.Baumeler (CC BY-SA 4.0).",
+   "A pile of wrapping paper. Cancer, Adds a childhood photo. Leo, Uses a bow bigger than the box. Virgo, Includes the exchange policy. Adapted from a photo by mattbuck ( category ) (CC BY-SA 4.0).",
+   "Decorated heart-shaped cookies. Libra, Sends two colors for approval. Scorpio, Wraps a tiny box in a huge one. Sagittarius, Bought it at the airport.",
+   "A display of wrapping supplies. Capricorn, Left the receipt in the bag. Aquarius, Made the wrapping paper too. Pisces, Recognizes their own handwriting. Adapted from a photo by RF Vila (CC BY-SA 4.0)."
+  ]
  },
  {
   "key": "akm-8-270102-cl1-c3f006976c",
@@ -24504,9 +24521,9 @@
   "key": "akm-8-270102-c1-ac03f67eca",
   "account": "womandrivings",
   "ig_id": "17841470253119824",
-  "slot_msk": "2027-01-02 19:21",
+  "slot_msk": "2027-01-02 20:36",
   "status": "scheduled",
-  "caption": "Try explaining to a passenger that these are different generations when both cars are making exactly the same face. Which Beetle waved at you first?",
+  "caption": "I tried to explain three generations of the Beetle to my passenger. She pointed at the headlights and said it was the same guy in different outfits.",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_ac03f67eca/c1/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_ac03f67eca/c1/02.jpg",
@@ -24518,7 +24535,12 @@
    "6a48a3ce24ed0833de706d77"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "A cream vintage Volkswagen Beetle. They changed almost everything except the Beetle's smile. Adapted from a photo by Herranderssvensson (CC BY-SA 3.0).",
+   "A red Beetle with lights on the fenders. Driver's clue. The old headlights sit way out on the fenders.",
+   "A light green New Beetle. Passenger's clue. Two round eyes and that little grin still work."
+  ]
  },
  {
   "key": "akm-8-270102-w7-ba57295994",
@@ -24549,9 +24571,9 @@
   "key": "akm-8-270102-r6-a3dd456fc2",
   "account": "rocksfalls",
   "ig_id": "17841470348874856",
-  "slot_msk": "2027-01-02 22:00",
+  "slot_msk": "2027-01-02 20:00",
   "status": "scheduled",
-  "caption": "Astronauts photographed Florence and Maysak from the space station. The satellite view of Emnati gives you a whole spiral to search. Which eye looks deepest?",
+  "caption": "Look at the shadow inside the eye of Typhoon Maysak. That dark curve gives away how tall the wall of clouds really is. Can you spot the second ring in the last frame?",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_a3dd456fc2/r6/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_a3dd456fc2/r6/02.jpg",
@@ -24563,15 +24585,20 @@
    "d05bb9d8687cf652837cc2e5"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "A round opening in dense white clouds. What a storm's eye looks like from directly above.",
+   "A deep shadow inside the eye of a typhoon. Look across Typhoon Maysak and the cloud wall casts a long shadow.",
+   "Cyclone Emnati from above. Pull back from Cyclone Emnati. Can you pick out a second ring?"
+  ]
  },
  {
   "key": "akm-8-270102-n4-ec0d804f06",
   "account": "americanfootballfights",
   "ig_id": "17841473395733989",
-  "slot_msk": "2027-01-02 22:03",
+  "slot_msk": "2027-01-02 20:03",
   "status": "scheduled",
-  "caption": "Brady’s Michigan tape looks strange if you grew up looking for 12. Which detail did you spot first, the number or the winged helmet?",
+  "caption": "Picture Tom Brady in a Michigan jersey. What number did you just put on it? Swipe to the college photo before you lock in your answer.",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_ec0d804f06/n4/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_ec0d804f06/n4/02.jpg",
@@ -24583,15 +24610,20 @@
    "468c0a9cce4cc994485c683f"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "A Brady jersey with the number 12. Which number did Brady wear before 12? Adapted from a photo by Erik Drost (CC BY 2.0).",
+   "Tom Brady wearing 12 for New England. In New England, the familiar 12 takes over the front of the jersey. Adapted from a photo by Andrew Campbell (CC BY 2.0).",
+   "Brady playing quarterback for Michigan in number 10. Now go back to Michigan. Brady wore number 10 in college. Adapted from a photo by Robert Kalmbach (CC BY 4.0)."
+  ]
  },
  {
   "key": "akm-8-270102-ce4-1ecb68cac6",
   "account": "coverededit",
   "ig_id": "17841406824605519",
-  "slot_msk": "2027-01-02 22:06",
+  "slot_msk": "2027-01-02 20:06",
   "status": "scheduled",
-  "caption": "I got the soup. Somebody at this table thinks I also got half a seafood tower. Who's asking for the itemized bill?",
+  "caption": "I ordered a side salad. The guy who ordered oysters for the table just said splitting the bill evenly would be easier for everyone.",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_1ecb68cac6/ce4/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_1ecb68cac6/ce4/02.jpg",
@@ -24603,15 +24635,20 @@
    "05c66183e0cd67abcf201018"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "A kitten with its mouth open. Three faces you make when the bill lands. Adapted from a photo by Valerius Geng (CC BY-SA 3.0).",
+   "A caracal stares sideways. When someone suggests splitting it evenly. Adapted from a photo by Prozhony (CC BY-SA 4.0).",
+   "A tabby kitten yawns. When you remember who ordered three rounds of oysters. Adapted from a photo by Nancy Wong (CC BY-SA 4.0)."
+  ]
  },
  {
   "key": "akm-8-270102-b2-4c08c56d57",
   "account": "basketballmomentsus",
   "ig_id": "17841466223781469",
-  "slot_msk": "2027-01-02 22:09",
+  "slot_msk": "2027-01-02 20:09",
   "status": "scheduled",
-  "caption": "Three Curry possessions, three different problems for the defense. At what point do you stop watching the ball and start watching where he looks?",
+  "caption": "Pause on the second slide. If you’re guarding Steph, are you watching his eyes, his hands or the teammate you just left wide open?",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_4c08c56d57/b2/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_4c08c56d57/b2/02.jpg",
@@ -24623,15 +24660,20 @@
    "77927b795994a8441f571cab"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "Stephen Curry holds the ball away from a defender. Watch Steph's eyes when the defense thinks he's trapped. Adapted from a photo by Keith Allison from Hanover, MD, USA (CC BY-SA 2.0).",
+   "Curry shoots between two players in red. Two red jerseys close in. Look past the defenders to the ball. Adapted from a photo by Erik Drost (CC BY 2.0).",
+   "A defender reaches up to contest a shot. Now check the arm reaching up before the shot even leaves his hand. Adapted from a photo by Keith Allison from Hanover, MD, USA (CC BY-SA 2.0)."
+  ]
  },
  {
   "key": "akm-8-270102-fs3-d3e2be817b",
   "account": "foodservicecrash",
   "ig_id": "17841470926811680",
-  "slot_msk": "2027-01-02 22:12",
+  "slot_msk": "2027-01-02 20:12",
   "status": "scheduled",
-  "caption": "The cashier asked if we wanted a second order. The passenger said no and immediately started shopping in my bag. What's the fry tax in your car?",
+  "caption": "I used to trust people who said they only wanted a few fries. Now I put the basket in the middle and order a second one for myself.",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_d3e2be817b/fs3/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_d3e2be817b/fs3/02.jpg",
@@ -24643,15 +24685,20 @@
    "7d396e55a65e76a7d9d51fe0"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "A burger with fries and ketchup. “I'll just have a few of your fries” Adapted from a photo by Missvain (CC BY 4.0).",
+   "A paper tray full of fries. This is how many fries I thought we were sharing. Adapted from a photo by cyclonebill (CC BY-SA 2.0).",
+   "Fries covered in toppings. This is the order that finally got everyone their own fork. Adapted from a photo by JIP (CC BY-SA 4.0)."
+  ]
  },
  {
   "key": "akm-8-270102-an4-2405fe4ec8",
   "account": "anesthesiareactiontopeople",
   "ig_id": "17841474966080221",
-  "slot_msk": "2027-01-02 22:15",
+  "slot_msk": "2027-01-02 20:15",
   "status": "scheduled",
-  "caption": "A fictional wake-up joke for anyone who still dreams about missing finals. Dad walked straight into the wisdom tooth punchline. Would you have seen it coming?",
+  "caption": "Imagine waking up at the dentist convinced you just slept through finals. Then Dad opens his mouth and somehow makes the situation worse.",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_2405fe4ec8/an4/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_2405fe4ec8/an4/02.jpg",
@@ -24663,15 +24710,20 @@
    "0accbe0441e8f85a6d38b2bd"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "A painting of two people asleep outdoors. “Did I pass the exam while I was asleep?”",
+   "An X-ray of teeth. Dad says, “It was a dental exam.” Adapted from a photo by Coronation Dental Specialty Group (CC BY-SA 3.0).",
+   "Dental instruments arranged in a row. “So why did they take away my wisdom?” Adapted from a photo by Hillcrestpvtltd (CC BY-SA 3.0)."
+  ]
  },
  {
   "key": "akm-8-270102-ck7-e1fa343ca9",
   "account": "cookskillchief",
   "ig_id": "17841475434778017",
-  "slot_msk": "2027-01-02 22:18",
+  "slot_msk": "2027-01-02 20:18",
   "status": "scheduled",
-  "caption": "That first jam line belongs to a Victoria sponge. The next two cakes have their own tells even before you taste them. Which one could you pick out blindfolded?",
+  "caption": "That stripe of jam gives away the Victoria sponge. The next two cakes have clues in the crust and the shape of the slice. How many did you get before the reveal?",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_e1fa343ca9/ck7/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_e1fa343ca9/ck7/02.jpg",
@@ -24683,7 +24735,12 @@
    "a3b4dec615910d3e35370985"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "A sponge cake with a layer of jam. Three cakes you can identify from one slice. Adapted from a photo by Victoria Spongebob (CC BY-SA 4.0).",
+   "A square slice of castella with a brown top. The fine crumb and straight brown cap give away the castella. Adapted from a photo by katorisi (CC BY-SA 3.0).",
+   "A ring cake dusted with sugar. A curve on both sides of the slice points to a Bundt pan. Adapted from a photo by Katrin Morenz (CC BY-SA 2.0)."
+  ]
  },
  {
   "key": "akm-8-270102-d2-a92804f90d",
@@ -24709,9 +24766,9 @@
   "key": "akm-8-270102-dj1-7fc3d4f9d6",
   "account": "djtransitionsworlds",
   "ig_id": "17841472232283282",
-  "slot_msk": "2027-01-02 22:24",
+  "slot_msk": "2027-01-02 22:39",
   "status": "scheduled",
-  "caption": "A Martin Garrix crowd at VELD and two views from Ultra Europe made me imagine the same transition. How long would you dare leave the room in silence before the drop?",
+  "caption": "Ten seconds is a long time when a whole room is waiting for the bass to come back. How many beats would you leave empty before you hit play?",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_7fc3d4f9d6/dj1/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_7fc3d4f9d6/dj1/02.jpg",
@@ -24723,15 +24780,20 @@
    "a02d0ebb2ee59ee71b4dc251"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "A DJ facing a crowd lit by flames. What 10 seconds of silence here would feel like. Adapted from a photo by Veld Music Festival (CC BY-SA 2.0).",
+   "A stadium crowd in daylight. Picture the whole floor at Ultra Europe holding the last note. Adapted from a photo by Shadster (CC BY-SA 4.0).",
+   "Red beams crisscrossing a dark stage. Now give the lights and the bass the exact same cue. Adapted from a photo by Shadster (CC BY-SA 4.0)."
+  ]
  },
  {
   "key": "akm-8-270102-mm2-b0b123ce45",
   "account": "monstrousmovies",
   "ig_id": "17841465792366621",
-  "slot_msk": "2027-01-02 22:27",
+  "slot_msk": "2027-01-02 20:27",
   "status": "scheduled",
-  "caption": "Evans City Cemetery looks almost peaceful in daylight. One row of people walking in the same direction is enough to change that. Did you recognize the location first?",
+  "caption": "Romero made a quiet cemetery feel dangerous enough that an empty path still makes you check the background. Did you recognize the chapel before the last slide?",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_b0b123ce45/mm2/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_b0b123ce45/mm2/02.jpg",
@@ -24743,7 +24805,12 @@
    "2da36c9c7401615ee55f4e5f"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "Daylight over gravestones and trees. The scariest thing in this cemetery is missing. Adapted from a photo by Willjay (CC BY-SA 3.0).",
+   "A small stone chapel. This quiet chapel sits in the cemetery from Night of the Living Dead. Adapted from a photo by Marty Aligata (CC BY-SA 4.0).",
+   "A black-and-white still of a crowd from Night of the Living Dead. Now put Romero's crowd back in the picture."
+  ]
  },
  {
   "key": "akm-8-270102-ph7-4f484b5a42",
@@ -24780,9 +24847,9 @@
   "key": "akm-8-270102-cl5-179f51a1b8",
   "account": "rockclimbermoments",
   "ig_id": "17841467091406351",
-  "slot_msk": "2027-01-02 22:33",
+  "slot_msk": "2027-01-02 20:33",
   "status": "scheduled",
-  "caption": "Fitz Roy fills the skyline like a fortress. Cerro Torre looks like someone drew one sharp line straight up. Which silhouette would you recognize without a label?",
+  "caption": "Fitz Roy fills the skyline. Cerro Torre looks thin enough to draw with one pencil stroke. Which silhouette did you recognize first?",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_179f51a1b8/cl5/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_179f51a1b8/cl5/02.jpg",
@@ -24794,15 +24861,20 @@
    "40bb0d4439f3efc7d7009e05"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "Rock spires rising above snow. One skyline two peaks which is steeper? Adapted from a photo by Gedankenstuecke (CC BY-SA 4.0).",
+   "Fitz Roy across Laguna Capri. The broad crown of Fitz Roy stands out across Laguna Capri. Adapted from a photo by Alejandro Dau (CC BY-SA 4.0).",
+   "The narrow summit of Cerro Torre. Now trace Cerro Torre. The whole summit narrows to a needle. Adapted from a photo by Gagea (CC BY-SA 3.0)."
+  ]
  },
  {
   "key": "akm-8-270102-c7-0acb11a759",
   "account": "womandrivings",
   "ig_id": "17841470253119824",
-  "slot_msk": "2027-01-02 22:36",
+  "slot_msk": "2027-01-02 22:51",
   "status": "scheduled",
-  "caption": "My favorite pickup instructions are a color, a make and absolutely no street name. What detail would you text someone trying to find you?",
+  "caption": "He texted “I’m by the Porsche with the round headlights.” Great. That narrows it down to the entire parking lot.",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_0acb11a759/c7/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_0acb11a759/c7/02.jpg",
@@ -24814,15 +24886,20 @@
    "2e5f957a66b58126dd1fef60"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "A blue Porsche indoors. He said the car was impossible to miss. Adapted from a photo by nakhon100 (CC BY 2.0).",
+   "A red Porsche with round headlights. “It's the red Porsche with the round headlights.”",
+   "A silver Porsche in a driveway. “I'm next to a silver one. How many Porsches are here?”"
+  ]
  },
  {
   "key": "akm-8-270102-w6-d69a85a6e6",
   "account": "wrestlingmomentsus",
   "ig_id": "17841465833617199",
-  "slot_msk": "2027-01-02 22:39",
+  "slot_msk": "2027-01-02 20:39",
   "status": "scheduled",
-  "caption": "One shot holds the gold close. Another puts it high enough for the back row. Which version of Rhea would you put on a poster?",
+  "caption": "One photo says she won the title. Another says she owns the whole building. Which Rhea Ripley pose belongs on the entrance screen?",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_d69a85a6e6/w6/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_d69a85a6e6/w6/02.jpg",
@@ -24834,15 +24911,20 @@
    "89253eefa02496c1cfd36875"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "Rhea Ripley smiles with a title belt. Rhea Ripley's most dramatic change was in the pose. Adapted from a photo by Carter Sterling (CC BY-SA 2.0).",
+   "Ripley lifts the belt overhead. In 2019, the title went straight up above her head. Adapted from a photo by Dcd722 (CC BY-SA 4.0).",
+   "Ripley makes her entrance under green lights. At WrestleMania, the whole entrance became a victory pose. Adapted from a photo by Diego Serrano (CC BY 2.0)."
+  ]
  },
  {
   "key": "akm-8-270102-r8-1f13776c74",
   "account": "rocksfalls",
   "ig_id": "17841470348874856",
-  "slot_msk": "2027-01-03 00:25",
+  "slot_msk": "2027-01-02 22:15",
   "status": "scheduled",
-  "caption": "That blue arch is in Argentina’s Perito Moreno Glacier. The last view jumps to Iceland to show ice out in open water. What did you use for scale in the first frame?",
+  "caption": "That patch of deep blue looks like a doorway. Now pull back until you can see how far the ice stretches across the water at Perito Moreno.",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_1f13776c74/r8/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_1f13776c74/r8/02.jpg",
@@ -24854,15 +24936,20 @@
    "60cba16fd056a008906c1a5e"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "A dark arch in a blue glacier. What looks like a tunnel through a wall of ice? Adapted from a photo by Martin St-Amant ( S23678 ) (CC BY-SA 3.0).",
+   "The wide face of Perito Moreno. Zoom out at Perito Moreno. The ice runs right across the water. Adapted from a photo by Fernando (CC BY-SA 4.0).",
+   "Chunks of ice floating on a lagoon in Iceland. In Iceland, pieces of ice drift free of the glacier."
+  ]
  },
  {
   "key": "akm-8-270102-n6-c879096290",
   "account": "americanfootballfights",
   "ig_id": "17841473395733989",
-  "slot_msk": "2027-01-03 00:28",
+  "slot_msk": "2027-01-02 22:18",
   "status": "scheduled",
-  "caption": "The cover is a Dan Carpenter field goal against Miami. The other formations come from a Calgary practice and a Chiefs game. What tipped you off first about the kick?",
+  "caption": "Forget the ball for a second. Look for the player a few steps behind the holder. How fast could you pick out the kicker from this high up?",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_c879096290/n6/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_c879096290/n6/02.jpg",
@@ -24874,15 +24961,20 @@
    "f6caa875aa8bfae2cbd0cfd4"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "A field goal formation seen from above. Can you spot the kicker from the upper deck? Adapted from a photo by Alan Kotok (CC BY 2.0).",
+   "Two teams face each other at the line. Compare the spacing here. Look at the gap between the lines. Adapted from a photo by DanM (Calgary) (CC BY 2.0).",
+   "Players spread out near the end zone. Now look at how far the play spreads out near the end zone. Adapted from a photo by elisfkc2 (CC BY-SA 2.0)."
+  ]
  },
  {
   "key": "akm-8-270102-ce3-0810285eb9",
   "account": "coverededit",
   "ig_id": "17841406824605519",
-  "slot_msk": "2027-01-03 00:31",
+  "slot_msk": "2027-01-02 22:21",
   "status": "scheduled",
-  "caption": "The email took 40 minutes to write. The reply was one word. Does “interesting” get a thumbs-up or a resignation letter?",
+  "caption": "My boss replied “interesting” with no punctuation. I’ve reread it nine times and somehow every version sounds worse.",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_0810285eb9/ce3/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_0810285eb9/ce3/02.jpg",
@@ -24894,15 +24986,20 @@
    "828f4e1241b818853c3e2024"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "A raccoon balances in a tree. Me pretending to work after I hit send.",
+   "A raccoon stares straight ahead. Casually checking if the boss is typing. Adapted from a photo by Rhododendrites (CC BY-SA 4.0).",
+   "A raccoon beside a skunk. Casually reading the word “interesting” for the ninth time. Adapted from a photo by User:Piepie Modified by: GeeAlice (CC BY-SA 3.0)."
+  ]
  },
  {
   "key": "akm-8-270102-b6-e2368b0964",
   "account": "basketballmomentsus",
   "ig_id": "17841466223781469",
-  "slot_msk": "2027-01-03 00:34",
+  "slot_msk": "2027-01-02 22:24",
   "status": "scheduled",
-  "caption": "Give these three completely unrelated game faces the same imaginary whistle. Giannis, LeBron or Steph, who's getting the first word in?",
+  "caption": "Giannis wants the whistle. LeBron wants an explanation. Steph looks like he’s ready to try the exact same shot again. Which one are you at pickup?",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_e2368b0964/b6/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_e2368b0964/b6/02.jpg",
@@ -24914,15 +25011,20 @@
    "b36da9711356be328b5ee0df"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "Giannis in a Bucks jersey reacts on court. Three MVP faces when the whistle goes quiet. Adapted from a photo by Keith Allison from Hanover, MD, USA (CC BY-SA 2.0).",
+   "LeBron James looks up with his hands on his hips. LeBron looks like he's waiting for a very specific explanation. Adapted from a photo by Keith Allison (CC BY-SA 2.0).",
+   "Stephen Curry glances upward. Steph looks like he already heard it. Adapted from a photo by Noah Salzman (CC BY-SA 3.0)."
+  ]
  },
  {
   "key": "akm-8-270102-fs2-6e3697e076",
   "account": "foodservicecrash",
   "ig_id": "17841470926811680",
-  "slot_msk": "2027-01-03 00:37",
+  "slot_msk": "2027-01-02 22:27",
   "status": "scheduled",
-  "caption": "Imagine getting to the register and deciding you wanted a burrito after all. Are you asking for a tortilla on the side or committing to the bowl?",
+  "caption": "You’ve built the perfect Chipotle bowl. Now comes the real test. Can you look the person behind the counter in the eye and ask for it all in a tortilla?",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_6e3697e076/fs2/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_6e3697e076/fs2/02.jpg",
@@ -24934,15 +25036,20 @@
    "359134c34b173e1697f9da02"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "A Chipotle restaurant entrance. The Chipotle order that changed halfway down the line.",
+   "A bowl piled with lettuce. “I'll take a bowl. Extra lettuce, please.” Adapted from a photo by 乾隆帝 (CC BY-SA 3.0).",
+   "A burrito cut in half. “Actually, can you wrap all of that in a tortilla?” Adapted from a photo by RightCowLeftCoast (CC BY-SA 4.0)."
+  ]
  },
  {
   "key": "akm-8-270102-an1-ad68197cfe",
   "account": "anesthesiareactiontopeople",
   "ig_id": "17841474966080221",
-  "slot_msk": "2027-01-03 00:40",
+  "slot_msk": "2027-01-02 22:30",
   "status": "scheduled",
-  "caption": "An imagined recovery room exchange between a very organized patient and a mom with access to the takeout bag. What would your note say?",
+  "caption": "Imagine waking up to a handwritten warning from your past self. Mom promised to read it out loud. The fries are already half gone.",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_ad68197cfe/an1/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_ad68197cfe/an1/02.jpg",
@@ -24954,15 +25061,20 @@
    "818076049f5d7864b5406f20"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "Rows of waiting-room seats. “I left myself a note before I went under”",
+   "Pages of an open book. Mom says, “You made me promise to read it in recovery.” Adapted from a photo by Wellcome Images (CC BY 4.0).",
+   "A basket of fries and dip. “Dear future me, don't let her eat the fries.” Adapted from a photo by Sanjay Acharya (CC BY-SA 3.0)."
+  ]
  },
  {
   "key": "akm-8-270102-ck4-da80daa615",
   "account": "cookskillchief",
   "ig_id": "17841475434778017",
-  "slot_msk": "2027-01-03 00:43",
+  "slot_msk": "2027-01-02 22:33",
   "status": "scheduled",
-  "caption": "I love a lemon glaze that stops halfway down the cake. Compare those drips with the straight edges on the petits fours. Are you team pour or team piping bag?",
+  "caption": "Follow the icing down the side of each cake. One drips, one hugs every corner and one holds a perfect swirl. Which texture would you pick for a lemon cake?",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_da80daa615/ck4/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_da80daa615/ck4/02.jpg",
@@ -24974,15 +25086,20 @@
    "26df8d24c536d80675ac3639"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "White glaze dripping down a lemon cake. The glaze test starts at the edge of a lemon cake. Adapted from a photo by Stacy (CC BY 2.0).",
+   "Small square cakes with smooth colored icing. On petits fours, the icing coats the sides in one smooth sheet. Adapted from a photo by Erica (CC BY-SA 2.0).",
+   "Swirls of frosting on carrot cupcakes. On carrot cupcakes, thick frosting holds every ridge of a swirl. Adapted from a photo by brandonink2001 (CC BY-SA 2.0)."
+  ]
  },
  {
   "key": "akm-8-270102-d5-90d42b25ca",
   "account": "dangerconstruction",
   "ig_id": "17841467075123333",
-  "slot_msk": "2027-01-03 00:46",
+  "slot_msk": "2027-01-02 22:36",
   "status": "scheduled",
-  "caption": "At Fallingwater, the terraces look like a stack of trays pulled halfway out of a cabinet. The same trick shows up on the walk to the house. Did you catch it?",
+  "caption": "At Fallingwater, the stairs seem to drop straight into the stream. Follow the edge of the terrace back to the stone wall and see how much hangs out over the water.",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_90d42b25ca/d5/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_90d42b25ca/d5/02.jpg",
@@ -24994,15 +25111,20 @@
    "bfe018515c707f09752e0c1f"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "Fallingwater above a forest stream. This house hangs over a waterfall.",
+   "Steps descend beneath a concrete terrace. Follow the concrete edge back toward the stone wall.",
+   "The roof extends beyond a walkway. Even the walkway roof reaches past its supports. Adapted from a photo by AaronBarlow (CC BY-SA 4.0)."
+  ]
  },
  {
   "key": "akm-8-270102-dj3-3a1124ae32",
   "account": "djtransitionsworlds",
   "ig_id": "17841472232283282",
-  "slot_msk": "2027-01-03 00:49",
+  "slot_msk": "2027-01-03 01:54",
   "status": "scheduled",
-  "caption": "A festival in red, a club with both hands up and a Miami skyline behind the mixer. Which Guetta setup would you give the last song of the night?",
+  "caption": "The best part of a DJ taking both hands off the decks is hearing what the crowd does next. Which David Guetta set would you want to hear from the booth?",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_3a1124ae32/dj3/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_3a1124ae32/dj3/02.jpg",
@@ -25014,15 +25136,20 @@
    "1af29829ea1e385dc2cf5914"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "A concert crowd lit in red. David Guetta's three very different ways to end a mix. Adapted from a photo by Ruben Ortega (CC BY-SA 4.0).",
+   "David Guetta raises both hands in a club. In a club, both hands in the air let the room take over.",
+   "Guetta with Miami buildings behind him. In Miami, the view behind the decks does half the work. Adapted from a photo by Nicovdwoude (CC BY-SA 4.0)."
+  ]
  },
  {
   "key": "akm-8-270102-mm7-28598441f6",
   "account": "monstrousmovies",
   "ig_id": "17841465792366621",
-  "slot_msk": "2027-01-03 00:52",
+  "slot_msk": "2027-01-02 22:42",
   "status": "scheduled",
-  "caption": "An empty room is usually good news on a road trip. Add the name Bates and suddenly I’ve got another hundred miles in me. Which movie ruined an ordinary sign for you?",
+  "caption": "The only time I’d be relieved to see a NO VACANCY sign. Even in broad daylight, the Bates Motel makes me want to keep driving.",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_28598441f6/mm7/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_28598441f6/mm7/02.jpg",
@@ -25034,15 +25161,20 @@
    "bc90992df1b6b3c261d2055b"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "A neon Bates Motel sign. A motel sign that makes you lock the car. Adapted from a photo by Nevit Dilmen ( talk ) (CC BY-SA 3.0).",
+   "A person walks past a car at the motel set. Even in daylight the Bates Motel set feels like a bad place to park. Adapted from a photo by Mike Peel (CC BY-SA 4.0).",
+   "A poster for Alfred Hitchcock’s Psycho. One word on the poster explains why. Psycho."
+  ]
  },
  {
   "key": "akm-8-270102-ph2-a659945f61",
   "account": "privatehoroscope",
   "ig_id": "17841403423897764",
-  "slot_msk": "2027-01-03 00:55",
+  "slot_msk": "2027-01-02 22:45",
   "status": "scheduled",
-  "caption": "Give the quiet friend a mic and a three-minute song and see who ends up running the night. Who are you picking for a duet?",
+  "caption": "One friend sings both halves of the duet. Another spends the entire night managing the queue. Which sign do you want next to you when the chorus hits?",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_a659945f61/ph2/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_a659945f61/ph2/02.jpg",
@@ -25058,15 +25190,22 @@
    "aef1770e0d5d76fe3d18c5d7"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "A crowd beneath geometric ceiling lights. Give each sign a karaoke mic for one song. Adapted from a photo by Arnold Jaeger Werner (CC BY 2.0).",
+   "People holding sparklers. Aries, Grabs it before the intro. Taurus, Requests a stool and a ballad. Gemini, Sings both parts of the duet. Adapted from a photo by Marco (CC BY 2.0).",
+   "Two karaoke booths. Cancer, Dedicates it to a childhood friend. Leo, Makes the room sing backup. Virgo, Knows where the long pause goes. Adapted from a photo by JialiangGao (CC BY-SA 4.0).",
+   "A lit karaoke entrance. Libra, Asks the crowd to pick one. Scorpio, Makes eye contact on every line. Sagittarius, Picks a song in another language.",
+   "A building with a large KTV sign. Capricorn, Keeps the queue moving. Aquarius, Finds the weirdest remix. Pisces, Cries before the key change. Adapted from a photo by User:Vmenkov (CC BY-SA 3.0)."
+  ]
  },
  {
   "key": "akm-8-270102-cl4-72de8814a5",
   "account": "rockclimbermoments",
   "ig_id": "17841467091406351",
-  "slot_msk": "2027-01-03 00:58",
+  "slot_msk": "2027-01-02 22:48",
   "status": "scheduled",
-  "caption": "Those little spots on a competition wall look almost interchangeable from the seats. Up close, one takes a hand and the other barely gives a shoe somewhere to land. Do you read hands or feet first?",
+  "caption": "The handhold is easy to spot from the mat. Now find the tiny foothold your shoe needs three moves later. Which one did you miss on your first read?",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_72de8814a5/cl4/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_72de8814a5/cl4/02.jpg",
@@ -25078,7 +25217,12 @@
    "b998673b2b91e17eda6eebcd"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "Climbers studying an indoor wall. Try to read a climbing route from the floor. Adapted from a photo by ColdSleeper (CC BY 2.0).",
+   "A broad pale pink climbing hold. This is the hold you hope the next reach lands on. Adapted from a photo by Polarbear24 (CC BY-SA 4.0).",
+   "A small red foothold. And this is the one your shoe has to find without looking. Adapted from a photo by Polarbear24 (CC BY-SA 4.0)."
+  ]
  },
  {
   "key": "akm-8-270102-c8-e7ec457c7a",
@@ -25104,9 +25248,9 @@
   "key": "akm-8-270102-w2-c9a57c4c00",
   "account": "wrestlingmomentsus",
   "ig_id": "17841465833617199",
-  "slot_msk": "2027-01-03 01:04",
+  "slot_msk": "2027-01-02 22:54",
   "status": "scheduled",
-  "caption": "There’s the look Punk gives the person across the ring, and then there’s the grin at a panel with AJ Lee. Which version would you hand a live mic to?",
+  "caption": "CM Punk gets a microphone in the first shot and doesn’t need it in the second. Then AJ Lee sits next to him and the whole expression changes.",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_c9a57c4c00/w2/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_c9a57c4c00/w2/02.jpg",
@@ -25118,15 +25262,20 @@
    "c0d9de65d94c38c28a731593"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "CM Punk speaking into a microphone. CM Punk doesn't need a ring to cut a promo. Adapted from a photo by Kevin Paul (CC BY 4.0).",
+   "CM Punk shouting in the ring. Even without a mic, that stare looks like the start of a speech. Adapted from a photo by Ralph Arvesen (CC BY-SA 2.0).",
+   "AJ Lee and CM Punk smiling on a panel. Put him next to AJ Lee at Comic-Con and watch the expression change. Adapted from a photo by Kevin Paul (CC BY 4.0)."
+  ]
  },
  {
   "key": "akm-8-270102-r2-1592c55424",
   "account": "rocksfalls",
   "ig_id": "17841470348874856",
-  "slot_msk": "2027-01-03 02:50",
+  "slot_msk": "2027-01-03 01:30",
   "status": "scheduled",
-  "caption": "Yellowstone’s Grand Prismatic Spring looks like a giant eye from above. At the edge, it breaks up into bands of color. Which view makes it look bigger?",
+  "caption": "From above, the blue takes up almost the whole frame. Get down to eye level at Grand Prismatic Spring and the orange seems to go on forever. Which view surprised you?",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_1592c55424/r2/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_1592c55424/r2/02.jpg",
@@ -25138,15 +25287,20 @@
    "99caa2340b4103cdcb1bedbc"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "An aerial view of a blue spring with an orange rim. How a blue pool turns orange at the edges. Adapted from a photo by Carsten Steger (CC BY-SA 4.0).",
+   "Steam drifting across the water. From the overlook, steam starts to hide the blue center.",
+   "Orange bands beside the blue pool. Down near the edge, the orange bands stretch across the frame. Adapted from a photo by Vmm1234! (CC BY-SA 4.0)."
+  ]
  },
  {
   "key": "akm-8-270102-n3-b0e95d786f",
   "account": "americanfootballfights",
   "ig_id": "17841473395733989",
-  "slot_msk": "2027-01-03 02:53",
+  "slot_msk": "2027-01-03 01:33",
   "status": "scheduled",
-  "caption": "Two Eagles shots of Jalen Hurts, then an old Falcons escape by Michael Vick. Freeze the last play a little earlier and tell me where you’d expect the tackle.",
+  "caption": "Watch the defender’s hand on the first slide. Then look at the gap between Dwight Freeney’s fingertips and Michael Vick on the last one. Which escape looked closer?",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_b0e95d786f/n3/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_b0e95d786f/n3/02.jpg",
@@ -25158,15 +25312,20 @@
    "9ad2cd156a9bd880451d57a0"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "A quarterback extends his arm to evade a tackle. A quarterback runs who has the angle? Adapted from a photo by All-Pro Reels (CC BY-SA 2.0).",
+   "Jalen Hurts in a green number one jersey. Jalen Hurts wears 1. On the first play his free arm buys him space. Adapted from a photo by All-Pro Reels (CC BY-SA 2.0).",
+   "A diving defender reaches for Michael Vick. Michael Vick is already past the reach of Dwight Freeney."
+  ]
  },
  {
   "key": "akm-8-270102-ce1-f8b9697c77",
   "account": "coverededit",
   "ig_id": "17841406824605519",
-  "slot_msk": "2027-01-03 02:56",
+  "slot_msk": "2027-01-03 01:36",
   "status": "scheduled",
-  "caption": "Somewhere in Pisa there's a photographer who spent 20 minutes moving my hands and zero seconds checking my face. Who's the director on your trips?",
+  "caption": "We spent forty minutes lining up one photo in Pisa. Somewhere in a stranger’s camera roll I’m holding up absolutely nothing.",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_f8b9697c77/ce1/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_f8b9697c77/ce1/02.jpg",
@@ -25178,15 +25337,20 @@
    "aa2c2775dff8907753076f73"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "Tourists posing with raised hands in Pisa. That one person who directed your entire vacation.",
+   "A visitor holds out a hand beside the tower. “A little to the left. No, my left.”",
+   "A woman pretends to support the Leaning Tower. “Perfect. Now pretend you own a construction company.” Adapted from a photo by Rp2006 (CC BY-SA 4.0)."
+  ]
  },
  {
   "key": "akm-8-270102-b1-95bd1e9ec3",
   "account": "basketballmomentsus",
   "ig_id": "17841466223781469",
-  "slot_msk": "2027-01-03 02:59",
+  "slot_msk": "2027-01-03 01:39",
   "status": "scheduled",
-  "caption": "The number on a Cavs jersey fits on a chest. The one in Cleveland took up a building. Which version of LeBron do you picture when you hear 23?",
+  "caption": "Cleveland put LeBron’s 23 on the side of a building. If you could hang one of these jerseys in your room, would it be the Cavs wine red or the Lakers gold?",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_95bd1e9ec3/b1/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_95bd1e9ec3/b1/02.jpg",
@@ -25198,15 +25362,20 @@
    "4c0537b5991cc043d42af498"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "A giant number 23 on a Cleveland building. How big can a number 23 possibly get? Adapted from a photo by Erik Drost (CC BY 2.0).",
+   "LeBron wearing a Cavaliers jersey. Start with LeBron's first Cleveland look. Find the number. Adapted from a photo by Keith Allison from Kinston, USA (CC BY-SA 2.0).",
+   "LeBron wearing a yellow Lakers jersey. Now put it in purple and gold. Did you even need the name? Adapted from a photo by Erik Drost (CC BY 4.0)."
+  ]
  },
  {
   "key": "akm-8-270102-fs1-fe427bb91c",
   "account": "foodservicecrash",
   "ig_id": "17841470926811680",
-  "slot_msk": "2027-01-03 03:02",
+  "slot_msk": "2027-01-03 01:42",
   "status": "scheduled",
-  "caption": "There's a whole range of toast between “warm bread” and “call the manager.” Which shade do you point to at breakfast?",
+  "caption": "Somewhere between “a little darker” and the smoke alarm is the exact shade of toast every customer expects you to guess.",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_fe427bb91c/fs1/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_fe427bb91c/fs1/02.jpg",
@@ -25218,15 +25387,20 @@
    "a8082a27e0933bafca002768"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "Dark toast and toast with jam. When a customer asks for toast a little darker. Adapted from a photo by Hughessd01 (CC BY-SA 4.0).",
+   "A side-by-side comparison of bread and toast. “I meant the slice on the right.” Adapted from a photo by Rainer Z (CC BY-SA 3.0).",
+   "A chrome toaster. “Got it. We're taking this thing off the highest setting.” Adapted from a photo by Donovan Govan (CC BY-SA 3.0)."
+  ]
  },
  {
   "key": "akm-8-270102-an2-934d2531d8",
   "account": "anesthesiareactiontopeople",
   "ig_id": "17841474966080221",
-  "slot_msk": "2027-01-03 03:05",
+  "slot_msk": "2027-01-03 01:45",
   "status": "scheduled",
-  "caption": "In this fictional wake-up scene, a blue shirt earns a husband a medical career that lasts about eight seconds. Would your partner play along?",
+  "caption": "Imagine coming out of anesthesia, spotting your husband in a blue shirt and asking how long he’s been working there. He’s already thinking about a uniform change.",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_934d2531d8/an2/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_934d2531d8/an2/02.jpg",
@@ -25238,15 +25412,20 @@
    "272b080012d23f7e903b897a"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "A person in blue scrubs. “Is my husband the new nurse here?” Adapted from a photo by Adenosine Triphosphate (CC BY-SA 4.0).",
+   "A blue shirt laid flat. “Honey, I wore a blue shirt to the hospital.” Adapted from a photo by James Heilman, MD (CC BY-SA 3.0).",
+   "A black stethoscope. “Then why did I just ask you for a second opinion?” Adapted from a photo by Stethoscopes (CC BY-SA 3.0)."
+  ]
  },
  {
   "key": "akm-8-270102-ck5-0530cfeb2f",
   "account": "cookskillchief",
   "ig_id": "17841475434778017",
-  "slot_msk": "2027-01-03 03:08",
+  "slot_msk": "2027-01-03 01:48",
   "status": "scheduled",
-  "caption": "The first piece was made with 80 layers of dough. I'd still try to count them before taking a bite. Do you go for a crunchy corner or a syrupy center?",
+  "caption": "The top of a tray of baklava tells you who gets the corner. The side of a single piece tells you how much work went into it. Are you taking the edge or the middle?",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_0530cfeb2f/ck5/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_0530cfeb2f/ck5/02.jpg",
@@ -25258,15 +25437,20 @@
    "c0aee7043484a6ddd7a13158"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "Pieces of baklava on a plate. How many layers fit in one bite of baklava?",
+   "A tray cut into diamonds. From the top, you can count the cuts but barely see a layer. Adapted from a photo by Nicole Bratt from Seattle, WA, USA (CC BY-SA 2.0).",
+   "A single layered pastry seen from the side. Turn one piece sideways. Now the stack looks like pages in a book. Adapted from a photo by Roozitaa (CC BY-SA 3.0)."
+  ]
  },
  {
   "key": "akm-8-270102-d8-6277d35f82",
   "account": "dangerconstruction",
   "ig_id": "17841467075123333",
-  "slot_msk": "2027-01-03 03:11",
+  "slot_msk": "2027-01-03 01:51",
   "status": "scheduled",
-  "caption": "A straddle carrier drives over a container and picks it up between its legs. Compare the height of that lift with the reach of a crane. Which one would you rather operate?",
+  "caption": "The yellow machine drives right over its load. Compare its wheels with the two cranes that follow. Where would you put the operator’s seat to see all four corners?",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_6277d35f82/d8/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_6277d35f82/d8/02.jpg",
@@ -25278,15 +25462,20 @@
    "5d3f00dd3316ededb0aa2739"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "A yellow straddle carrier holding a container. How do you lift a container without a hook?",
+   "An old crane on a waterfront. Compare that with this old mast crane on the waterfront.",
+   "An aerial view of tower cranes. A tower crane reaches out. The carrier on slide one drives right over the box."
+  ]
  },
  {
   "key": "akm-8-270102-dj8-6c454e8315",
   "account": "djtransitionsworlds",
   "ig_id": "17841472232283282",
-  "slot_msk": "2027-01-03 03:14",
+  "slot_msk": "2027-01-03 05:24",
   "status": "scheduled",
-  "caption": "Swedish House Mafia look tiny against that wall of blue. Two other stages turn the same silhouette into a completely different show. For the drop, would you cut to a wide shot or go tight?",
+  "caption": "It took me a second to find the people inside that circle of light. By the last shot, one pair of arms takes up the whole stage. Which view would you keep for the final drop?",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_6c454e8315/dj8/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_6c454e8315/dj8/02.jpg",
@@ -25298,15 +25487,20 @@
    "ee3666ee2b8dea75cb28bfd3"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "Silhouettes on a blue stage. When the DJ is the smallest thing on stage. Adapted from a photo by HollywoodAdam78 (CC BY-SA 4.0).",
+   "A large illuminated circle above a DJ booth. Find the performers inside the big circle of light. Adapted from a photo by FriedC (CC BY-SA 4.0).",
+   "A DJ stretches both arms wide. Now one pair of outstretched arms fills the whole screen. Adapted from a photo by Secretaría de Cultura de la Ciudad de México (CC BY-SA 2.0)."
+  ]
  },
  {
   "key": "akm-8-270102-mm4-5b06656d17",
   "account": "monstrousmovies",
   "ig_id": "17841465792366621",
-  "slot_msk": "2027-01-03 03:17",
+  "slot_msk": "2027-01-03 01:57",
   "status": "scheduled",
-  "caption": "Bandages make a great outline for an invisible man. The poster artists had two other answers. Would you buy a ticket for the hint or the full panic?",
+  "caption": "Try designing a poster for The Invisible Man without showing the man. Would you keep the glowing eyes or let the people around him do all the screaming?",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_5b06656d17/mm4/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_5b06656d17/mm4/02.jpg",
@@ -25318,15 +25512,20 @@
    "ce855578d8fd5efab1f432ab"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "A bandaged figure beside a woman in a black-and-white still. How do you sell a monster nobody can see?",
+   "Two glowing eyes on a dark poster. The Invisible Man teaser gives us two glowing eyes in the dark.",
+   "A painted poster for The Invisible Man. The next one puts the panic on everyone else’s face."
+  ]
  },
  {
   "key": "akm-8-270102-ph8-388e07949c",
   "account": "privatehoroscope",
   "ig_id": "17841403423897764",
-  "slot_msk": "2027-01-03 03:20",
+  "slot_msk": "2027-01-03 02:00",
   "status": "scheduled",
-  "caption": "A thermos, a scarf and a very short-lived friendship with a snowman. How many of these winter squares could you check off in one afternoon?",
+  "caption": "First snow of the year. Someone’s already got a thermos, someone’s building a snow creature and someone’s still naming it. Which square belongs to your sign?",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_388e07949c/ph8/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_388e07949c/ph8/02.jpg",
@@ -25342,15 +25541,22 @@
    "9a91469affb8b0b31121070c"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "A tiny snowman in a mountain valley. Winter bingo which square does your sign claim? Adapted from a photo by Graham1250 (CC BY 4.0).",
+   "A snow-covered courtyard. Aries, Throws the first snowball. Taurus, Brings a thermos for the walk. Gemini, Starts a neighborhood snow chat. Adapted from a photo by Antony-22 (CC BY-SA 4.0).",
+   "An old photograph of people beside a snow figure. Cancer, Gives the snowman a real scarf. Leo, Stages a tiny winter photo shoot. Virgo, Clears a perfect rectangle of snow.",
+   "Two snowmen and a bundled-up person. Libra, Makes matching snow angels. Scorpio, Leaves a mysterious trail of prints. Sagittarius, Turns a sidewalk into a ski run.",
+   "A small snow creature. Capricorn, Shovels before everyone wakes up. Aquarius, Builds a snow creature with antennas. Pisces, Names it and worries about the sun."
+  ]
  },
  {
   "key": "akm-8-270102-cl8-d60ca62d3b",
   "account": "rockclimbermoments",
   "ig_id": "17841467091406351",
-  "slot_msk": "2027-01-03 03:23",
+  "slot_msk": "2027-01-03 02:03",
   "status": "scheduled",
-  "caption": "The bright rectangles below the climber are crash pads. Look at where the rock begins and where a climber might come off it. How far apart are those two spots?",
+  "caption": "The pad looks huge when you’re standing next to it. Now look up at the last climber under that roof. How small does the landing look from there?",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_d60ca62d3b/cl8/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_d60ca62d3b/cl8/02.jpg",
@@ -25362,15 +25568,20 @@
    "4c2aff4167c570e8660dae71"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "Crash pads below a large boulder. Why bring a mattress to a boulder? Adapted from a photo by Rafae98 (CC BY-SA 4.0).",
+   "A climber and a spotter beside a rock. Stand close to the start and the landing suddenly matters. Adapted from a photo by Jarek Tuszyński (CC BY-SA 3.0).",
+   "A climber hanging beneath an overhang. Now look under the roof. The rock sticks out past the first footholds. Adapted from a photo by Mark Donoher (CC BY 2.0)."
+  ]
  },
  {
   "key": "akm-8-270102-c6-9cfa5054d6",
   "account": "womandrivings",
   "ig_id": "17841470253119824",
-  "slot_msk": "2027-01-03 03:26",
+  "slot_msk": "2027-01-03 02:06",
   "status": "scheduled",
-  "caption": "The difference between volunteering for shotgun and actually volunteering to sit in the back is one extra pair of doors. Which Wrangler are you taking?",
+  "caption": "Two doors are fine until somebody in the back wants a coffee at every stop. Who’s climbing out first on your next road trip?",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_9cfa5054d6/c6/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_9cfa5054d6/c6/02.jpg",
@@ -25382,15 +25593,20 @@
    "8b2179dfd2c8304824d952df"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "A white Jeep in a parking lot. When the driver says the Jeep has plenty of room. Adapted from a photo by Greg Gjerdingen from Willmar, USA (CC BY 2.0).",
+   "A silver two-door Jeep. Two doors. The passenger in back is already negotiating.",
+   "A green four-door Jeep. Four doors. Suddenly everybody can get out for snacks. Adapted from a photo by Rudolf Stricker (CC BY-SA 3.0)."
+  ]
  },
  {
   "key": "akm-8-270102-w1-1e83fa045c",
   "account": "wrestlingmomentsus",
   "ig_id": "17841465833617199",
-  "slot_msk": "2027-01-03 03:29",
+  "slot_msk": "2027-01-03 02:09",
   "status": "scheduled",
-  "caption": "Stardust had the star painted across his face. Cody in a white suit can get the same double take just walking down the aisle. Which entrance look was your first?",
+  "caption": "Cover the ring gear and look at the face. Which version of Cody Rhodes did you see first, the rookie, the face paint or the guy in the suit?",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_1e83fa045c/w1/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_1e83fa045c/w1/02.jpg",
@@ -25402,15 +25618,20 @@
    "de8ff572edee4767d49b0caf"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "Cody Rhodes in face paint with a microphone. Before the suit Cody Rhodes wore a different face. Adapted from a photo by Anton Jackson (CC BY-SA 2.0).",
+   "Cody Rhodes in an early wrestling match. Look back at early Cody alongside Hardcore Holly. Adapted from a photo by TheChanel (CC BY 2.0).",
+   "Cody Rhodes in a light suit in the ring. Then the paint comes off and the white suit walks in. Adapted from a photo by grenwail (CC BY 2.0)."
+  ]
  },
  {
   "key": "akm-8-270102-r3-39269841bc",
   "account": "rocksfalls",
   "ig_id": "17841470348874856",
-  "slot_msk": "2027-01-03 05:15",
+  "slot_msk": "2027-01-03 05:00",
   "status": "scheduled",
-  "caption": "The road in the first photo is in Leilani Estates during Kīlauea’s 2018 eruption. Compare the height of the lava with the trees, then look for the line of fire from the air. Which view tells you more?",
+  "caption": "It’s hard to judge the size of a lava flow until you can see the painted lines of a road disappear beneath it. Look for the houses in the second photo.",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_39269841bc/r3/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_39269841bc/r3/02.jpg",
@@ -25422,15 +25643,20 @@
    "f7b6c8811ca6a52d733f7b7b"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "Lava across a road with double yellow lines. How close did lava get to this neighborhood?",
+   "Smoke among the trees of Leilani Estates. From above Leilani Estates, the first clue is smoke in the trees.",
+   "Aerial view of a glowing fissure. Another aerial view shows the glowing channels that open near a fissure."
+  ]
  },
  {
   "key": "akm-8-270102-n7-6a5de57501",
   "account": "americanfootballfights",
   "ig_id": "17841473395733989",
-  "slot_msk": "2027-01-03 05:18",
+  "slot_msk": "2027-01-03 05:03",
   "status": "scheduled",
-  "caption": "Same quarterback, different uniform. If someone showed you just the practice photo, how long would it take to pick out Aaron Rodgers?",
+  "caption": "Your eyes go straight to 12 when you’re looking for Aaron Rodgers in a Packers photo. Try the same trick on the practice field in the last slide.",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_6a5de57501/n7/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_6a5de57501/n7/02.jpg",
@@ -25442,15 +25668,20 @@
    "4f75f0c82d7901764c931384"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "Aaron Rodgers in a Packers cap. The number change that still fools Packers fans. Adapted from a photo by All-Pro Reels (CC BY-SA 2.0).",
+   "A white Rodgers jersey with the number 12. That old number 12 made it into a Hall of Fame display. Adapted from a photo by Erik Drost (CC BY 2.0).",
+   "Rodgers wears number 8 at practice. At Steelers practice, look between 66 and 54. There's number 8."
+  ]
  },
  {
   "key": "akm-8-270102-ce7-638935a139",
   "account": "coverededit",
   "ig_id": "17841406824605519",
-  "slot_msk": "2027-01-03 05:21",
+  "slot_msk": "2027-01-03 05:06",
   "status": "scheduled",
-  "caption": "The goodbye in the kitchen is a practice round. The real one starts when everybody has shoes on. Who in your family needs a countdown?",
+  "caption": "My mom said we were leaving in five minutes. I put my coat on. She walked back into the kitchen to show somebody a photo from 2009.",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_638935a139/ce7/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_638935a139/ce7/02.jpg",
@@ -25462,15 +25693,20 @@
    "149856f375d3ad46d090c9ea"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "Three meerkats standing upright. When mom says we're leaving in five minutes. Adapted from a photo by Charles J. Sharp (CC BY-SA 4.0).",
+   "Two young meerkats huddled together. The adults start a second conversation by the door. Adapted from a photo by Francis C. Franklin (CC BY-SA 3.0).",
+   "A single meerkat waiting on the ground. The kid who's been wearing a coat for 45 minutes. Adapted from a photo by Lestat (Jan Mehlich) (CC BY-SA 3.0)."
+  ]
  },
  {
   "key": "akm-8-270102-b4-3fcf16cd63",
   "account": "basketballmomentsus",
   "ig_id": "17841466223781469",
-  "slot_msk": "2027-01-03 05:24",
+  "slot_msk": "2027-01-03 05:09",
   "status": "scheduled",
-  "caption": "One pair for the tunnel, one for the court and one you keep in the box. How are you splitting up the Jordans, Kobes and Superstars?",
+  "caption": "You can tell when someone fell in love with basketball by the first pair they point to. Red and black high-tops, the Zoom Kobe 1 or shell toes?",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_3fcf16cd63/b4/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_3fcf16cd63/b4/02.jpg",
@@ -25482,15 +25718,20 @@
    "0157482b9290023187db08bd"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "Red and black high-top sneakers. The sneaker rotation that gives away your basketball era. Adapted from a photo by HI 622 (CC BY-SA 4.0).",
+   "White and red Zoom Kobe shoes. The Zoom Kobe 1. That black swoosh runs almost the entire side. Adapted from a photo by BrightKicks (CC BY 3.0).",
+   "White sneakers with black stripes on an outdoor court. Or do you go straight back to shell toes and three stripes? Adapted from a photo by Yahoo! Blog from Sunnyvale, California, USA (CC BY 2.0)."
+  ]
  },
  {
   "key": "akm-8-270102-fs8-0a12860eae",
   "account": "foodservicecrash",
   "ig_id": "17841470926811680",
-  "slot_msk": "2027-01-03 05:27",
+  "slot_msk": "2027-01-03 05:12",
   "status": "scheduled",
-  "caption": "The first photo is a McDonald’s walk-up window. When everybody in the car wants a separate bag, getting out and ordering on foot starts to sound pretty good. Which line would you join?",
+  "caption": "The person who walked here wants coffee. The person in the car wants coffee. Only one of them knows where to line up.",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_0a12860eae/fs8/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_0a12860eae/fs8/02.jpg",
@@ -25502,15 +25743,20 @@
    "a3d7fc59deebbcda35c38a45"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "Bicycles outside a café. The drive thru for people who forgot the car. Adapted from a photo by z22 (CC BY-SA 3.0).",
+   "A restaurant with a drive-through lane. At this stop you can see exactly where the cars go.",
+   "A small pink roadside coffee shop. Even the coffee shop has a lane. I'd still take the walk-up window. Adapted from a photo by Frank Schulenburg (CC BY-SA 4.0)."
+  ]
  },
  {
   "key": "akm-8-270102-an5-b32b720362",
   "account": "anesthesiareactiontopeople",
   "ig_id": "17841474966080221",
-  "slot_msk": "2027-01-03 05:30",
+  "slot_msk": "2027-01-03 05:15",
   "status": "scheduled",
-  "caption": "In this made-up recovery room conversation, the slippers are yours and the shopping trip was a dream. What’s the most convincing purchase you’ve ever dreamed up?",
+  "caption": "Picture waking up in recovery, seeing a row of wheelchairs and immediately checking whether you kept the receipt for those sparkly shoes.",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_b32b720362/an5/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_b32b720362/an5/02.jpg",
@@ -25522,15 +25768,20 @@
    "aac40f15492211ee1aa4bff5"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "Pairs of glittering shoes. The first thing she asked for was a receipt. Adapted from a photo by Marcin Konsek (CC BY-SA 4.0).",
+   "Wheelchairs lined up in a hallway. “Did we go shopping? Why are there so many carts?”",
+   "Beds in a hospital room. “Those are wheelchairs, Mom. You came in wearing those slippers.” Adapted from a photo by Presidencia de la República Mexicana (CC BY 2.0)."
+  ]
  },
  {
   "key": "akm-8-270102-ck1-f66a0e623b",
   "account": "cookskillchief",
   "ig_id": "17841475434778017",
-  "slot_msk": "2027-01-03 05:33",
+  "slot_msk": "2027-01-03 05:18",
   "status": "scheduled",
-  "caption": "One mound of potato or a single pancake that fills the pan? Look at the ratio of browned edge to soft middle. Which one gets the sour cream at your table?",
+  "caption": "I make the first potato pancake tiny so I can check the crisp edges. Somehow the next five turn into taste tests too. What goes on yours?",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_f66a0e623b/ck1/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_f66a0e623b/ck1/02.jpg",
@@ -25542,15 +25793,20 @@
    "57daf7471efa6763476a9062"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "A potato pancake frying in a pan. The potato pancake test starts at the crispy edges. Adapted from a photo by Jonathunder (CC BY-SA 3.0).",
+   "Several small golden pancakes. Small rounds give every pancake its own golden rim. Adapted from a photo by Daniel Spils (CC BY-SA 2.0).",
+   "A Swedish potato pancake with pork and berries. On a Swedish raggmunk, pork and berries almost hide the crisp edge. Adapted from a photo by Traveler100 (CC BY-SA 3.0)."
+  ]
  },
  {
   "key": "akm-8-270102-d3-d0e62ac863",
   "account": "dangerconstruction",
   "ig_id": "17841467075123333",
-  "slot_msk": "2027-01-03 05:36",
+  "slot_msk": "2027-01-03 05:21",
   "status": "scheduled",
-  "caption": "The first wall has a grid of open pockets. The next two show what a retaining wall looks like before the finished street hides it. Which one have you seen on a job site?",
+  "caption": "Look down the top edge of each wall. One has a row of curves and another folds like an accordion. Which pattern have you walked past on a job site?",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_d0e62ac863/d3/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_d0e62ac863/d3/02.jpg",
@@ -25562,15 +25818,20 @@
    "acea31454def65cbd5bb9037"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "A retaining wall below a road. Three ways to hold back a hillside. Adapted from a photo by Eurico Zimbres Zimbres (CC BY-SA 3.0).",
+   "A row of closely spaced piles around a pit. One wall starts as a row of round piles. Look for the scalloped edge. Adapted from a photo by Mecanismo (CC BY-SA 4.0).",
+   "Interlocking steel sheets lining an excavation. The next one folds back and forth like an accordion. Those are steel sheets. Adapted from a photo by störfix (CC BY-SA 3.0)."
+  ]
  },
  {
   "key": "akm-8-270102-dj4-70cbf70b11",
   "account": "djtransitionsworlds",
   "ig_id": "17841472232283282",
-  "slot_msk": "2027-01-03 05:39",
+  "slot_msk": "2027-01-03 12:54",
   "status": "scheduled",
-  "caption": "The red slipmats leave a lot of room for records and very little for screens. Which booth would you want for a surprise back-to-back set?",
+  "caption": "Two turntables, a mixer and a lot of empty space where the screens usually go. If you got one hour in this booth, which record would you bring first?",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_70cbf70b11/dj4/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_70cbf70b11/dj4/02.jpg",
@@ -25582,15 +25843,20 @@
    "3790442a075ff45ae33d1a53"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "Two red turntables and a mixer. Can you tell what's missing from this DJ booth? Adapted from a photo by Toglenn (CC BY-SA 4.0).",
+   "A CDJ with a screen above the platter. A single CDJ puts a screen right above the platter. Adapted from a photo by Fabexplosive and Zinnmann (CC BY-SA 3.0).",
+   "A booth combining digital players and a turntable. Then somebody brings the turntables back and keeps the players too. Adapted from a photo by Arnold Jaeger Werner (CC BY 2.0)."
+  ]
  },
  {
   "key": "akm-8-270102-mm8-f90b1d4c28",
   "account": "monstrousmovies",
   "ig_id": "17841465792366621",
-  "slot_msk": "2027-01-03 05:42",
+  "slot_msk": "2027-01-03 05:27",
   "status": "scheduled",
-  "caption": "Start with the space between the two leads in Rear Window, then follow that patch of light behind the actors in Spellbound. By the time you get to the poster for The Birds, are you still watching the faces?",
+  "caption": "Look at the space between the two people in the first shot. Now watch what Hitchcock puts in that same patch of empty space on the poster for The Birds.",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_f90b1d4c28/mm8/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_f90b1d4c28/mm8/02.jpg",
@@ -25602,15 +25868,20 @@
    "6174f58e2de0e8f426de8607"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "Two people on opposite sides of a room. Three Hitchcock shots one place to look for trouble.",
+   "A couple seated across from one another on a train. In Spellbound, the window frames a couple facing each other.",
+   "Birds swoop across a Hitchcock film poster. In The Birds, the danger flies straight through the empty space."
+  ]
  },
  {
   "key": "akm-8-270102-ph5-b5a0eaf0f3",
   "account": "privatehoroscope",
   "ig_id": "17841403423897764",
-  "slot_msk": "2027-01-03 05:45",
+  "slot_msk": "2027-01-03 05:30",
   "status": "scheduled",
-  "caption": "Some people want the big entrance. Some just want the strawberry on top. Which birthday wish would actually make your day?",
+  "caption": "I’d take a card with an inside joke over a surprise party. My best friend would need two separate parties. Which birthday wish got your sign exactly right?",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_b5a0eaf0f3/ph5/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_b5a0eaf0f3/ph5/02.jpg",
@@ -25626,15 +25897,22 @@
    "95073f9d09c35d57352a2b94"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "A cake with multicolored icing. What every sign secretly wants on their birthday.",
+   "A round pink cake. Aries, First swing at the party game. Taurus, The corner with the most frosting. Gemini, Two parties in different friend groups.",
+   "A slice of white layer cake. Cancer, A card with an inside joke. Leo, A very convincing fake surprise. Virgo, To know exactly when it ends. Adapted from a photo by Toby Oxborrow from Kowloon, Hong Kong (CC BY-SA 2.0).",
+   "A slice of cake topped with a strawberry. Libra, One photo everyone likes. Scorpio, A private dinner with no speeches. Sagittarius, An envelope with a boarding pass.",
+   "A round cake with a wedge missing. Capricorn, Someone else to book the table. Aquarius, An oddly specific homemade gift. Pisces, A playlist from ten years ago."
+  ]
  },
  {
   "key": "akm-8-270102-cl3-f8c6b3d631",
   "account": "rockclimbermoments",
   "ig_id": "17841467091406351",
-  "slot_msk": "2027-01-03 05:48",
+  "slot_msk": "2027-01-03 05:33",
   "status": "scheduled",
-  "caption": "A frozen column makes sense at first glance. Then the route goes upside down and the ice tools are still out. Which move would you replay in slow motion?",
+  "caption": "Start with the frozen waterfall. Then find the point where the ice ends and the climber is hanging beside bare rock. Which frame made your palms sweat?",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_f8c6b3d631/cl3/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_f8c6b3d631/cl3/02.jpg",
@@ -25646,15 +25924,20 @@
    "8f362102a7ff43d124c3c7aa"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "A climber on a frozen waterfall. This waterfall turned into a climbing wall.",
+   "A climber suspended beside an icicle and rock wall. Now the ice runs out. The climber has rock on one side and air below. Adapted from a photo by KSszilas (CC BY-SA 4.0).",
+   "An ice climber on an overhanging section. On a competition route, even a ceiling can be part of the climb. Adapted from a photo by UIAA_mountains (CC BY 2.0)."
+  ]
  },
  {
   "key": "akm-8-270102-c3-200175cc92",
   "account": "womandrivings",
   "ig_id": "17841470253119824",
-  "slot_msk": "2027-01-03 05:51",
+  "slot_msk": "2027-01-03 05:36",
   "status": "scheduled",
-  "caption": "I might have guessed Porsche from the front. I’d walk around the Toyota 86 Style Cb before making a bet. Which badge did you expect?",
+  "caption": "Would you recognize a Toyota 86 from the headlights alone? Check the back of the white car before the blue Subaru BRZ enters the picture.",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_200175cc92/c3/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_200175cc92/c3/02.jpg",
@@ -25666,15 +25949,20 @@
    "2ebb24d3303967656356f20e"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "Front view of a white Toyota 86. Which end of this Toyota 86 gives it away?",
+   "Rear view of the white coupe. Walk around the back. Now the taillights should look familiar.",
+   "A blue Subaru BRZ on display. Here's the Subaru BRZ for comparison. Look at that nose."
+  ]
  },
  {
   "key": "akm-8-270102-w3-77052922e3",
   "account": "wrestlingmomentsus",
   "ig_id": "17841465833617199",
-  "slot_msk": "2027-01-03 05:54",
+  "slot_msk": "2027-01-03 05:39",
   "status": "scheduled",
-  "caption": "A plain black shirt, two words and a pair of arms stretched across the ropes. If Becky Lynch could bring back just one piece of that look, which would you pick?",
+  "caption": "Take away the shirt and you can still pick Becky Lynch out of an arena. What gave her away first for you, the hair, the walk or the arms out wide?",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_77052922e3/w3/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_77052922e3/w3/02.jpg",
@@ -25686,15 +25974,20 @@
    "d66bec8a9ae376f733491f05"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "Becky Lynch in a black The Man shirt. Two words that took over Becky Lynch's gear. Adapted from a photo by InFlamester20 (CC BY-SA 4.0).",
+   "Becky walks toward the ring. Even without the black tee, the orange hair gives Becky away. Adapted from a photo by Diego Serrano (CC BY 2.0).",
+   "Becky beside the ropes in red gear. Watch what happens to the pose when she steps between the ropes. Adapted from a photo by Miguel Discart from Bruxelles, Belgique (CC BY-SA 2.0)."
+  ]
  },
  {
   "key": "akm-8-270102-r4-33a3fa5dc9",
   "account": "rocksfalls",
   "ig_id": "17841470348874856",
-  "slot_msk": "2027-01-03 16:00",
+  "slot_msk": "2027-01-03 12:30",
   "status": "scheduled",
-  "caption": "Seen from the fields, the plume looks as if it’s rising straight out of the snow. The view from above shows how much of the mountain is hidden under ice. Where would you draw the boundary?",
+  "caption": "That quiet white ridge behind the farm is Eyjafjallajökull. Now go back to the first photo and see how little of the skyline you can still make out through the ash.",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_33a3fa5dc9/r4/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_33a3fa5dc9/r4/02.jpg",
@@ -25706,15 +25999,20 @@
    "bb6091f18f079f4bedef2fbe"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "An ash plume over a snow-covered volcano. A volcano hiding under a sheet of Icelandic ice. Adapted from a photo by Árni Friðriksson (CC BY-SA 3.0).",
+   "A green field and farm below a white ridge. Before the 2010 eruption, Eyjafjallajökull looked like a white ridge. Adapted from a photo by Remy Osman (CC BY-SA 3.0).",
+   "Ice and dark ridges seen from above. From above, dark ridges peek through the ice along the edge."
+  ]
  },
  {
   "key": "akm-8-270102-n1-4eb47b31ac",
   "account": "americanfootballfights",
   "ig_id": "17841473395733989",
-  "slot_msk": "2027-01-03 16:03",
+  "slot_msk": "2027-01-03 12:33",
   "status": "scheduled",
-  "caption": "Two measurements at Cal, two different games. Eastern Washington came up short in the second photo. Would you make a call from the first angle or ask for a closer look?",
+  "caption": "Look at the nose of the football next to the stick. From the stands I’d have called that a first down. Did the close-up change your call?",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_4eb47b31ac/n1/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_4eb47b31ac/n1/02.jpg",
@@ -25726,15 +26024,20 @@
    "805948c0a294e1748b1d6578"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "Officials measure the spot near the end zone. Close enough for a first down or inches short? Adapted from a photo by BrokenSphere (CC BY-SA 4.0).",
+   "The ball sits just short of the marker. This one came up short. Look at the nose of the ball against the stick. Adapted from a photo by BrokenSphere (CC BY-SA 3.0).",
+   "Two teams lined up before a snap. Once the teams line up again, that tiny gap is gone from view."
+  ]
  },
  {
   "key": "akm-8-270102-ce5-46487836fb",
   "account": "coverededit",
   "ig_id": "17841406824605519",
-  "slot_msk": "2027-01-03 16:06",
+  "slot_msk": "2027-01-03 12:36",
   "status": "scheduled",
-  "caption": "All afternoon he sleeps like he just worked a double. I switch off one lamp and suddenly the apartment has a qualifying lap. What time does yours start?",
+  "caption": "Every night my cat waits for the exact moment my breathing slows down. Apparently that’s the starting signal for lap one of the hallway Grand Prix.",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_46487836fb/ce5/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_46487836fb/ce5/02.jpg",
@@ -25746,15 +26049,20 @@
    "19c99ccdc2f11d095e0882c3"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "A black and white kitten curled up. My cat has a very strict bedtime routine.",
+   "A wide-eyed cat peering into the camera. Step one. Wait for both of my eyes to close. Adapted from a photo by TOBERTZ CHAVEZ (CC BY 2.0).",
+   "A black cat arches its back. Step two. Start the hallway grand prix. Adapted from a photo by Tony Alter (CC BY 2.0)."
+  ]
  },
  {
   "key": "akm-8-270102-b3-37967ff304",
   "account": "basketballmomentsus",
   "ig_id": "17841466223781469",
-  "slot_msk": "2027-01-03 16:09",
+  "slot_msk": "2027-01-03 12:39",
   "status": "scheduled",
-  "caption": "I love that Dirk has to make a bigger adjustment to greet people on the sideline than to get a shot off. Who has the best walk back to the bench?",
+  "caption": "A high five from Dirk Nowitzki comes with a height adjustment. The best part is watching how far he has to lower the ball when the defenders close in.",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_37967ff304/b3/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_37967ff304/b3/02.jpg",
@@ -25766,15 +26074,20 @@
    "fb1dc4f8e264598bf0a21437"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "Dirk Nowitzki reaches out to fans. How a seven-footer fixes the height gap on a high five. Adapted from a photo by scott mecum (CC BY 2.0).",
+   "Nowitzki in a Germany jersey between defenders. See how high Dirk's shoulders sit next to the defense. Adapted from a photo by jan fante (CC BY-SA 2.0).",
+   "A defender crowds Nowitzki as he holds the ball low. Put him in a crowd and watch how far the ball has to come down. Adapted from a photo by Keith Allison (CC BY-SA 2.0)."
+  ]
  },
  {
   "key": "akm-8-270102-fs7-aef8121aa6",
   "account": "foodservicecrash",
   "ig_id": "17841470926811680",
-  "slot_msk": "2027-01-03 16:12",
+  "slot_msk": "2027-01-03 12:42",
   "status": "scheduled",
-  "caption": "Tiny cup on a saucer or a little paper cup to go? This imaginary order needs a hand gesture before anyone touches the machine.",
+  "caption": "A customer asks for a small coffee. Before you reach for a cup, are they thinking one sip at the counter or twenty minutes on the highway?",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_aef8121aa6/fs7/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_aef8121aa6/fs7/02.jpg",
@@ -25786,15 +26099,20 @@
    "620b55a31df91709a08046c6"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "A small coffee cup and metal pot on a tray. A customer asked for a small coffee and got this. Adapted from a photo by Silverije (CC BY-SA 3.0).",
+   "A shot of espresso in a glass. “Small like a shot of espresso?” Adapted from a photo by Francesc Fort (CC BY-SA 4.0).",
+   "A red paper cup beside an orange. “Small like the cup that fits in my car.” Adapted from a photo by cyclonebill from Copenhagen, Denmark (CC BY-SA 2.0)."
+  ]
  },
  {
   "key": "akm-8-270102-an8-87fe67998b",
   "account": "anesthesiareactiontopeople",
   "ig_id": "17841474966080221",
-  "slot_msk": "2027-01-03 16:15",
+  "slot_msk": "2027-01-03 12:45",
   "status": "scheduled",
-  "caption": "An imaginary wake-up conversation with a dad who has spent too many nights in a sleeping bag. What's the one comfort you'd take camping if the car had room?",
+  "caption": "Imagine Dad waking up from anesthesia and immediately trying to negotiate an upgrade for the next family camping trip. The hospital bed was his opening offer.",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_87fe67998b/an8/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_87fe67998b/an8/02.jpg",
@@ -25806,15 +26124,20 @@
    "5d9553564b3dc6cc76be9701"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "An empty hospital bed. “Can we take the hospital bed home with us?” Adapted from a photo by Jacob Windham from Mobile, USA (CC BY 2.0).",
+   "A blue stethoscope. “No, Dad. And the stethoscope stays here too.” Adapted from a photo by Doc James (CC BY-SA 4.0).",
+   "A sleeping bag on bare ground. “Fine. But I'm done sleeping on the ground when we go camping.”"
+  ]
  },
  {
   "key": "akm-8-270102-ck8-2c1fd89fb0",
   "account": "cookskillchief",
   "ig_id": "17841475434778017",
-  "slot_msk": "2027-01-03 16:18",
+  "slot_msk": "2027-01-03 12:48",
   "status": "scheduled",
-  "caption": "Start with four gingerbread walls and a piping bag. Somehow the next decision is where to put the train station. Which tiny detail would you build first?",
+  "caption": "We started with one gingerbread house. Somebody added a neighbor, then a railway. What’s the first building you’d add to this little town?",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_2c1fd89fb0/ck8/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_2c1fd89fb0/ck8/02.jpg",
@@ -25826,15 +26149,20 @@
    "915712e6aea9c7f860056f21"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "Decorated gingerbread houses with snowy trees. The gingerbread house that grew into a whole town. Adapted from a photo by Diana (CC BY 2.0).",
+   "A single gingerbread cottage. Start with one roof. The white icing draws a line along every seam. Adapted from a photo by Louis174936 (CC BY-SA 4.0).",
+   "A miniature town with a railway. Add a railway and a few neighbors. Now the table needs a town map. Adapted from a photo by Claire Powers (CC BY 2.0)."
+  ]
  },
  {
   "key": "akm-8-270102-d4-288641b9e5",
   "account": "dangerconstruction",
   "ig_id": "17841467075123333",
-  "slot_msk": "2027-01-03 16:21",
+  "slot_msk": "2027-01-03 12:51",
   "status": "scheduled",
-  "caption": "The hopper gets all the attention when the truck pulls up. The screed at the back is what spreads and levels the mat before the rollers get a turn. Ever watched one pass from start to finish?",
+  "caption": "Watch the back of the paver. The long bar stretching across the lane is the screed. Once you spot it, you’ll know where to look the next time you pass a paving crew.",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_288641b9e5/d4/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_288641b9e5/d4/02.jpg",
@@ -25846,7 +26174,12 @@
    "9921ff5e22054e2502b1606d"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "A paving machine laying fresh asphalt. What actually makes fresh asphalt flat?",
+   "The front of a white paver. Find the hopper up front. That's where the mix goes in. Adapted from a photo by Dw1975 (CC BY-SA 3.0).",
+   "A crew beside the screed at the rear. Now look behind the crew. The long bar across the lane is the screed. Adapted from a photo by Dw1975 (CC BY-SA 3.0)."
+  ]
  },
  {
   "key": "akm-8-270102-dj7-bd8dfe6cbd",
@@ -25872,9 +26205,9 @@
   "key": "akm-8-270102-mm1-5a95fe999f",
   "account": "monstrousmovies",
   "ig_id": "17841465792366621",
-  "slot_msk": "2027-01-03 16:27",
+  "slot_msk": "2027-01-03 12:57",
   "status": "scheduled",
-  "caption": "That batlike cape is from London After Midnight. The next face belongs to the Phantom. Would you have recognized Lon Chaney in the last photo without the first two?",
+  "caption": "Look at the eyes in the first two photos. Then look at the man smiling over his makeup kit. How long did it take you to find Lon Chaney in all three?",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_5a95fe999f/mm1/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_5a95fe999f/mm1/02.jpg",
@@ -25886,15 +26219,20 @@
    "ea57a7c0692eeddc8de12257"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "A figure in a dark costume with arms raised. The man behind these two faces packed his own kit.",
+   "Lon Chaney as the Phantom. Look at the sunken eyes on Lon Chaney's Phantom.",
+   "Chaney smiling over an open makeup kit. Here's Chaney with the makeup kit and a face you might walk right past."
+  ]
  },
  {
   "key": "akm-8-270102-ph6-01d540ae2e",
   "account": "privatehoroscope",
   "ig_id": "17841403423897764",
-  "slot_msk": "2027-01-03 16:30",
+  "slot_msk": "2027-01-03 13:00",
   "status": "scheduled",
-  "caption": "Give twelve friends a wedding to run and the seating chart becomes a personality test. Who gets the rings and who gets the microphone?",
+  "caption": "Every wedding has one guest who quietly rewrites the seating chart and another who starts the dance battle. Which job would your friends hand you before dinner?",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_01d540ae2e/ph6/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_01d540ae2e/ph6/02.jpg",
@@ -25910,15 +26248,22 @@
    "8e4c741efb5b44a70b0b9f67"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "Tiered wedding cakes. The wedding job each sign would quietly take over. Adapted from a photo by Tom Harpel from Seattle, Washington, United States (CC BY 2.0).",
+   "A couple cutting a wedding cake. Aries, Starts the dance battle. Taurus, Approves every cake flavor. Gemini, Interviews both families.",
+   "Hands fastening a bracelet. Cancer, Keeps tissues in every pocket. Leo, Rehearses the grand entrance. Virgo, Fixes a loose button in seconds. Adapted from a photo by Satbir Singh (CC BY 2.0).",
+   "An arrangement of lights. Libra, Moves two cousins apart at dinner. Scorpio, Guards the surprise speech. Sagittarius, Gets the last guests on the bus.",
+   "An overhead view of a circular decoration. Capricorn, Keeps the photographer on schedule. Aquarius, Builds a camera booth from scratch. Pisces, Saves a flower from every table. Adapted from a photo by Original: AjoyDutta1997 Derivative work: Aristeas (CC BY-SA 4.0)."
+  ]
  },
  {
   "key": "akm-8-270102-cl7-d83751a82a",
   "account": "rockclimbermoments",
   "ig_id": "17841467091406351",
-  "slot_msk": "2027-01-03 16:33",
+  "slot_msk": "2027-01-03 13:03",
   "status": "scheduled",
-  "caption": "The strangest thing about a big wall bed is how ordinary it looks once somebody lies down. What would keep you up longer, the drop or the thought of rolling over?",
+  "caption": "There’s a tiny bedroom halfway up that wall. Swipe to the last photo and look at the edge of the portaledge. Could you actually fall asleep up there?",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_d83751a82a/cl7/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_d83751a82a/cl7/02.jpg",
@@ -25930,15 +26275,20 @@
    "5019bca8f64d5960ea48c067"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "A climber and equipment seen from above. Where do you sleep halfway up a cliff? Adapted from a photo by KSszilas (CC BY-SA 4.0).",
+   "A climber on a sheer rock face. Start with a spot on a wall that has almost nowhere to stand. Adapted from a photo by Mia & Steve Mestdagh (CC BY-SA 2.0).",
+   "A person in a sleeping bag on a suspended platform. Then hang a little floor from the rock. That's a portaledge. Adapted from a photo by mariachily (CC BY 2.0)."
+  ]
  },
  {
   "key": "akm-8-270102-c5-94485ce47d",
   "account": "womandrivings",
   "ig_id": "17841470253119824",
-  "slot_msk": "2027-01-03 16:36",
+  "slot_msk": "2027-01-03 13:06",
   "status": "scheduled",
-  "caption": "Two seats, two completely different things to check first. Who gets control of the music on a road trip in your car?",
+  "caption": "I’m looking for the speed limit. My passenger has spent the last two exits trying to pair her phone. Which side of the car sounds like you?",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_94485ce47d/c5/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_94485ce47d/c5/02.jpg",
@@ -25950,15 +26300,20 @@
    "5a29566e54418e08f8b160d0"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "A steering wheel beside two beige seats. Same trip two completely different dashboards.",
+   "A central screen and dashboard. The passenger sees a screen and starts looking for the music.",
+   "A lit speedometer in the dark. The driver sees a glowing needle and remembers the speed limit. Adapted from a photo by Kskhh (CC BY-SA 4.0)."
+  ]
  },
  {
   "key": "akm-8-270102-w5-aee7dc3bd2",
   "account": "wrestlingmomentsus",
   "ig_id": "17841465833617199",
-  "slot_msk": "2027-01-03 16:39",
+  "slot_msk": "2027-01-03 13:09",
   "status": "scheduled",
-  "caption": "The black vest. The title held overhead. The red around his neck. Which detail instantly puts a Roman Reigns entrance in your head?",
+  "caption": "You can place a Roman Reigns entrance in an era before the music even starts. Was it the vest, the belt or the red necklace that brought a match back to you?",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_aee7dc3bd2/w5/01.jpg",
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_aee7dc3bd2/w5/02.jpg",
@@ -25970,7 +26325,12 @@
    "0a6c1f3d09548bc7659591b9"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "alt_texts": [
+   "Roman Reigns in a black vest. Roman Reigns before the belts and the red glove. Adapted from a photo by miguel.discart (CC BY-SA 2.0).",
+   "Reigns holding up a championship belt. The vest gives way to gold held high above his head. Adapted from a photo by vindicatorprime (CC BY-SA 2.0).",
+   "Reigns wearing a red necklace. Now the necklace tells you who's coming before the bell. Adapted from a photo by Diego Serrano (CC BY 2.0)."
+  ]
  },
  {
   "key": "akm-8-270102-r7-8c4eab1fd9",
