@@ -22812,7 +22812,7 @@
   "account": "dangerconstruction",
   "ig_id": "17841467075123333",
   "slot_msk": "2027-01-02 04:00",
-  "status": "scheduled",
+  "status": "publishing",
   "caption": "Watch the concrete disappear between the first and last photos. Most visitors see Hoover Dam from the other side. This one faces Lake Mead.\n\nPhoto credits · https://akm-agency.github.io/akm-ig-radar/i/4551ce46/",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/04b2a5fe3ab6becf1cc3ae6068fc09da60bd6f7c/m/jan02_4551ce46/d2/01.jpg",
@@ -22831,7 +22831,9 @@
    "004523248bbb3e52c4ab16b6"
   ],
   "approved": true,
-  "expires_msk": "2027-01-02T11:59:00+03:00"
+  "expires_msk": "2027-01-02T11:59:00+03:00",
+  "creation_id": "17974406280235838",
+  "intent": "2027-01-02T04:01:47+03:00"
  },
  {
   "key": "akm-270102-r2-60c74f15",
