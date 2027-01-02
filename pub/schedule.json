@@ -24512,7 +24512,7 @@
   "account": "privatehoroscope",
   "ig_id": "17841403423897764",
   "slot_msk": "2027-01-02 20:30",
-  "status": "scheduled",
+  "status": "publishing",
   "caption": "Think back to Secret Santa. Who gave themselves away before you even opened the gift, and was it the wrapping paper or the handwriting?",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_854aea310c/ph3/01.jpg",
@@ -24536,7 +24536,9 @@
    "A pile of wrapping paper. Cancer, Adds a childhood photo. Leo, Uses a bow bigger than the box. Virgo, Includes the exchange policy. Adapted from a photo by mattbuck ( category ) (CC BY-SA 4.0).",
    "Decorated heart-shaped cookies. Libra, Sends two colors for approval. Scorpio, Wraps a tiny box in a huge one. Sagittarius, Bought it at the airport.",
    "A display of wrapping supplies. Capricorn, Left the receipt in the bag. Aquarius, Made the wrapping paper too. Pisces, Recognizes their own handwriting. Adapted from a photo by RF Vila (CC BY-SA 4.0)."
-  ]
+  ],
+  "creation_id": "18496586284114130",
+  "intent": "2027-01-02T20:31:24+03:00"
  },
  {
   "key": "akm-8-270102-cl1-c3f006976c",
