@@ -25,6 +25,16 @@ def job(**kw):
 
 
 class TestGuard(unittest.TestCase):
+    def test_internal_caption_blocked_before_media_creation(self):
+        for cap in ("Title\n\nPhoto credits · https://akm-agency.github.io/akm-ig-radar/i/abcd/",
+                    "AKM-Agency.GitHub.io", "akm-agency.\u200bgithub%2Eio",
+                    "https://github.com/akm-agency/akm-ig-radar/",
+                    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/main/test"):
+            r = job(caption=cap)
+            with patch.object(runner, "call", side_effect=AssertionError("network")):
+                self.assertEqual(runner.publish(r, "stub", [r]), "blocked")
+                self.assertEqual(r["status"], "blocked")
+
     def test_duplicates(self):
         r=job()
         for other in [r.copy(),job(key="2",caption="other"),job(key="x",slot_msk="old",urls=["/b"],caption="NO just one",status="published"),

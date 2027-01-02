@@ -94,6 +94,14 @@ def publish(row, tok, rows):
         raise ValueError('нет доступа')
     guard.unique(row, rows)
     ig, cap = row["ig_id"], row["caption"]
+    # Never allow an internal AKM address into an Instagram caption.
+    normalized = re.sub(r"[\s\u200b-\u200d\ufeff]+", "", urllib.parse.unquote(cap)).casefold()
+    if any(fragment in normalized for fragment in (
+        'akm-agency.github.io', 'github.com/akm-agency/akm-ig-radar',
+        'githubusercontent.com/akm-agency/akm-ig-radar'
+    )):
+        row.update(status="blocked", note="В подписи внутренний адрес АКМ")
+        return "blocked"
     pilot = row.get("experiment") == "ink-v1"
     if pilot:
         from topic_rule import ink_check
