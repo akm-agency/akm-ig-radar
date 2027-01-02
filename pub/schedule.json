@@ -25258,7 +25258,7 @@
   "account": "dangerconstruction",
   "ig_id": "17841467075123333",
   "slot_msk": "2027-01-02 22:36",
-  "status": "scheduled",
+  "status": "publishing",
   "caption": "At Fallingwater, the stairs seem to drop straight into the stream. Follow the edge of the terrace back to the stone wall and see how much hangs out over the water.",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_90d42b25ca/d5/01.jpg",
@@ -25276,7 +25276,9 @@
    "Fallingwater above a forest stream. This house hangs over a waterfall.",
    "Steps descend beneath a concrete terrace. Follow the concrete edge back toward the stone wall.",
    "The roof extends beyond a walkway. Even the walkway roof reaches past its supports. Adapted from a photo by AaronBarlow (CC BY-SA 4.0)."
-  ]
+  ],
+  "creation_id": "17974563615235838",
+  "intent": "2027-01-02T22:38:06+03:00"
  },
  {
   "key": "akm-8-270102-dj3-3a1124ae32",
