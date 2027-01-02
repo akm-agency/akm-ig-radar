@@ -24960,7 +24960,7 @@
   "account": "rockclimbermoments",
   "ig_id": "17841467091406351",
   "slot_msk": "2027-01-02 20:33",
-  "status": "scheduled",
+  "status": "publishing",
   "caption": "Fitz Roy fills the skyline. Cerro Torre looks thin enough to draw with one pencil stroke. Which silhouette did you recognize first?",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_179f51a1b8/cl5/01.jpg",
@@ -24978,7 +24978,9 @@
    "Rock spires rising above snow. One skyline two peaks which is steeper? Adapted from a photo by Gedankenstuecke (CC BY-SA 4.0).",
    "Fitz Roy across Laguna Capri. The broad crown of Fitz Roy stands out across Laguna Capri. Adapted from a photo by Alejandro Dau (CC BY-SA 4.0).",
    "The narrow summit of Cerro Torre. Now trace Cerro Torre. The whole summit narrows to a needle. Adapted from a photo by Gagea (CC BY-SA 3.0)."
-  ]
+  ],
+  "creation_id": "17976234591236381",
+  "intent": "2027-01-02T20:35:20+03:00"
  },
  {
   "key": "akm-8-270102-c7-0acb11a759",
