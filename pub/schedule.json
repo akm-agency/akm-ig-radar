@@ -23292,7 +23292,7 @@
   "account": "coverededit",
   "ig_id": "17841406824605519",
   "slot_msk": "2027-01-02 06:52",
-  "status": "scheduled",
+  "status": "publishing",
   "caption": "Every dog owner knows the vocabulary gets smaller every year. We had to start spelling out the word walk. What word can’t you say in your house anymore?\n\nPhoto credits · https://akm-agency.github.io/akm-ig-radar/i/dffe6c1c/",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/04b2a5fe3ab6becf1cc3ae6068fc09da60bd6f7c/m/jan02_dffe6c1c/ce3/01.jpg",
@@ -23303,7 +23303,9 @@
    "98ca7cbca786418133036206"
   ],
   "approved": true,
-  "expires_msk": "2027-01-02T11:59:00+03:00"
+  "expires_msk": "2027-01-02T11:59:00+03:00",
+  "creation_id": "18402674392227487",
+  "intent": "2027-01-02T06:53:34+03:00"
  },
  {
   "key": "akm-270102-b3-67012548",
