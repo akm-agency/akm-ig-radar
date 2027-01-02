@@ -25053,7 +25053,7 @@
   "account": "rocksfalls",
   "ig_id": "17841470348874856",
   "slot_msk": "2027-01-02 22:15",
-  "status": "scheduled",
+  "status": "publishing",
   "caption": "That patch of deep blue looks like a doorway. Now pull back until you can see how far the ice stretches across the water at Perito Moreno.",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_1f13776c74/r8/01.jpg",
@@ -25071,7 +25071,9 @@
    "A dark arch in a blue glacier. What looks like a tunnel through a wall of ice? Adapted from a photo by Martin St-Amant ( S23678 ) (CC BY-SA 3.0).",
    "The wide face of Perito Moreno. Zoom out at Perito Moreno. The ice runs right across the water. Adapted from a photo by Fernando (CC BY-SA 4.0).",
    "Chunks of ice floating on a lagoon in Iceland. In Iceland, pieces of ice drift free of the glacier."
-  ]
+  ],
+  "creation_id": "17959615089344963",
+  "intent": "2027-01-02T22:17:40+03:00"
  },
  {
   "key": "akm-8-270102-n6-c879096290",
