@@ -24853,7 +24853,7 @@
   "account": "privatehoroscope",
   "ig_id": "17841403423897764",
   "slot_msk": "2027-01-02 18:04",
-  "status": "scheduled",
+  "status": "publishing",
   "caption": "You left the group chat on read. One friend is typing an apology for bothering you. Another has already sent a calendar invite. Which sign are you?",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_4f484b5a42/ph7/01.jpg",
@@ -24877,7 +24877,9 @@
    "A handwritten postcard. Cancer, Checks if they got home safely. Leo, Reacts to their own message. Virgo, Checks which number they used.",
    "An illustrated California postcard. Libra, Types sorry to bother you twice. Scorpio, Remembers the exact minute. Sagittarius, Assumes the friend is on a plane.",
    "The address side of a postcard. Capricorn, Follows up with a calendar invite. Aquarius, Mails a postcard as a joke. Pisces, Writes a whole apology in Notes."
-  ]
+  ],
+  "creation_id": "18496561186114130",
+  "intent": "2027-01-02T18:07:17+03:00"
  },
  {
   "key": "akm-8-270102-cl5-179f51a1b8",
