@@ -24168,7 +24168,7 @@
   "account": "womandrivings",
   "ig_id": "17841470253119824",
   "slot_msk": "2027-01-02 16:06",
-  "status": "scheduled",
+  "status": "publishing",
   "caption": "“Sure, it’ll fit in the back.” That sentence means two very different things depending on which Bronco is picking you up. Which one would you call for moving day?\n\nPhoto credits · https://akm-agency.github.io/akm-ig-radar/i/fc165de80f/",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_fc165de80f/c4/01.jpg",
@@ -24181,7 +24181,9 @@
    "29e268d029f0d302d30de9b4"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "creation_id": "17961427224341771",
+  "intent": "2027-01-02T16:08:43+03:00"
  },
  {
   "key": "akm-8-270102-w4-cc9681ca1d",
