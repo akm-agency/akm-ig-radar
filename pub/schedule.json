@@ -24112,7 +24112,7 @@
   "account": "privatehoroscope",
   "ig_id": "17841403423897764",
   "slot_msk": "2027-01-02 16:00",
-  "status": "publishing",
+  "status": "published",
   "caption": "The coffee was supposed to be the cheap part of the day. Whose excuse are you borrowing at the register?",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_57ab42c9b6/ph4/01.jpg",
@@ -24131,7 +24131,11 @@
   "approved": true,
   "expires_msk": "2027-01-03T23:59:00+03:00",
   "creation_id": "18496536805114130",
-  "intent": "2027-01-02T16:02:21+03:00"
+  "intent": "2027-01-02T16:02:21+03:00",
+  "media_id": "18164211124511792",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DhscB9EDSde/",
+  "published_at": "2027-01-02T16:02:28+03:00"
  },
  {
   "key": "akm-8-270102-cl2-d42081904b",
