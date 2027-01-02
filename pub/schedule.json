@@ -26222,7 +26222,7 @@
   "account": "djtransitionsworlds",
   "ig_id": "17841472232283282",
   "slot_msk": "2027-01-02 17:58",
-  "status": "scheduled",
+  "status": "publishing",
   "caption": "Three booths, three sets of hands. Watch where Kool Herc, Qbert and Jazzy Jeff reach first. What’s the one piece of gear you’d keep from each setup?",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_bd8dfe6cbd/dj7/01.jpg",
@@ -26235,7 +26235,9 @@
    "ff3be0c959386c51d72ca833"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "creation_id": "17946619668407743",
+  "intent": "2027-01-02T18:03:21+03:00"
  },
  {
   "key": "akm-8-270102-mm1-5a95fe999f",
