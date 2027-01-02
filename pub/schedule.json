@@ -23936,7 +23936,7 @@
   "account": "basketballmomentsus",
   "ig_id": "17841466223781469",
   "slot_msk": "2027-01-02 15:39",
-  "status": "scheduled",
+  "status": "publishing",
   "caption": "That first photo puts former teammates on opposite sides of a drive. In these other matchups, where would you want help to arrive?\n\nPhoto credits · https://akm-agency.github.io/akm-ig-radar/i/065511ce47/",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_065511ce47/b5/01.jpg",
@@ -23949,7 +23949,9 @@
    "1f9e74e7546e20c8edb5b44c"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "creation_id": "17975672334207460",
+  "intent": "2027-01-02T15:40:58+03:00"
  },
  {
   "key": "akm-8-270102-fs4-9289d8a30c",
