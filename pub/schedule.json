@@ -24455,7 +24455,7 @@
   "account": "djtransitionsworlds",
   "ig_id": "17841472232283282",
   "slot_msk": "2027-01-02 20:24",
-  "status": "publishing",
+  "status": "published",
   "caption": "You get one lighting cue for the drop. Would you kill the lights for a beat or turn that whole ceiling red?",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_e89f6bf5ac/dj6/01.jpg",
@@ -24475,7 +24475,11 @@
    "Red light patterns above a crowd. Now the ceiling is part of the pattern too. Adapted from a photo by Ultrafan123 (CC BY-SA 4.0)."
   ],
   "creation_id": "17946634131407743",
-  "intent": "2027-01-02T20:27:55+03:00"
+  "intent": "2027-01-02T20:27:55+03:00",
+  "media_id": "18124056445791235",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/Dhs6bk9mEs1/",
+  "published_at": "2027-01-02T20:28:04+03:00"
  },
  {
   "key": "akm-8-270102-mm6-cea4cd79cb",
