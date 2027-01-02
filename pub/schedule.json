@@ -24086,7 +24086,7 @@
   "account": "monstrousmovies",
   "ig_id": "17841465792366621",
   "slot_msk": "2027-01-02 15:57",
-  "status": "scheduled",
+  "status": "publishing",
   "caption": "Boris Karloff is beside the Bride in the first shot and looming over a very different scene in the second. What gave him away before the portrait?",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_7372609ea7/mm3/01.jpg",
@@ -24099,7 +24099,9 @@
    "f605f47485caef7cc607be0a"
   ],
   "approved": true,
-  "expires_msk": "2027-01-03T23:59:00+03:00"
+  "expires_msk": "2027-01-03T23:59:00+03:00",
+  "creation_id": "17978715816193079",
+  "intent": "2027-01-02T15:59:06+03:00"
  },
  {
   "key": "akm-8-270102-ph4-57ab42c9b6",
