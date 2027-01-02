@@ -24614,7 +24614,7 @@
   "account": "rocksfalls",
   "ig_id": "17841470348874856",
   "slot_msk": "2027-01-02 20:00",
-  "status": "scheduled",
+  "status": "publishing",
   "caption": "Look at the shadow inside the eye of Typhoon Maysak. That dark curve gives away how tall the wall of clouds really is. Can you spot the second ring in the last frame?",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_a3dd456fc2/r6/01.jpg",
@@ -24632,7 +24632,9 @@
    "A round opening in dense white clouds. What a storm's eye looks like from directly above.",
    "A deep shadow inside the eye of a typhoon. Look across Typhoon Maysak and the cloud wall casts a long shadow.",
    "Cyclone Emnati from above. Pull back from Cyclone Emnati. Can you pick out a second ring?"
-  ]
+  ],
+  "creation_id": "17959603761344963",
+  "intent": "2027-01-02T20:01:56+03:00"
  },
  {
   "key": "akm-8-270102-n4-ec0d804f06",
