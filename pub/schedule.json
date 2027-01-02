@@ -23544,7 +23544,7 @@
   "account": "dangerconstruction",
   "ig_id": "17841467075123333",
   "slot_msk": "2027-01-02 09:20",
-  "status": "scheduled",
+  "status": "publishing",
   "caption": "A boat passing over a river sounds like a riddle until you see the Magdeburg Water Bridge from above. Swipe for the view from a much narrower aqueduct in Wales. Which crossing looks stranger?\n\nPhoto credits · https://akm-agency.github.io/akm-ig-radar/i/0c65bffa/",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/04b2a5fe3ab6becf1cc3ae6068fc09da60bd6f7c/m/jan02_0c65bffa/d4/01.jpg",
@@ -23555,7 +23555,9 @@
    "2d75307469ee5949bf20b29d"
   ],
   "approved": true,
-  "expires_msk": "2027-01-02T11:59:00+03:00"
+  "expires_msk": "2027-01-02T11:59:00+03:00",
+  "creation_id": "17974455228235838",
+  "intent": "2027-01-02T09:22:27+03:00"
  },
  {
   "key": "akm-270102-r4-da6f3c76",
