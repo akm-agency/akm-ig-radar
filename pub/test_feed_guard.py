@@ -70,7 +70,7 @@ class TestGuard(unittest.TestCase):
                 self.assertEqual(network.call_count,1)
 
     def simulate(self,*,result=None,feed=None,lose_lock=False,no_link=False):
-        r=job()
+        r=job(frame_ids=["x"])
         writes=[]; sends=[]; queries=[]
         def store(before,after,**kw):
             if lose_lock:raise guard.Unsafe("changed")
@@ -88,7 +88,7 @@ class TestGuard(unittest.TestCase):
                 return {"id":"p"}
             self.assertEqual(path,"p")
             return {} if no_link else {"permalink":"https://example.invalid/p"}
-        with patch.object(guard,"write_state",side_effect=store),patch.object(guard,"visual",return_value=["x"]),patch.object(runner,"call",side_effect=api),patch.object(runner,"prepare_feed",return_value="c"):
+        with patch.object(runner.qa,"radar",return_value=["x"]),patch.object(guard,"write_state",side_effect=store),patch.object(guard,"visual",return_value=["x"]),patch.object(runner,"call",side_effect=api),patch.object(runner,"prepare_feed",return_value="c"):
             try:runner.publish(r,"test",[r])
             except guard.Unsafe:self.assertFalse(sends);return r,writes,sends
         return r,writes,sends

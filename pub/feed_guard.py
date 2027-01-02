@@ -135,7 +135,7 @@ def similar(a, b, fa, fb):
     return any(sum(x*y for x,y in zip(u,v)) > .946 for u in fa for v in fb)
 
 
-def visual(call, row, tok, items):
+def visual(call, row, tok, items, *, expected):
     urls = list(row['urls'])
     used = []
     for it in items:
@@ -153,7 +153,13 @@ def visual(call, row, tok, items):
             break
     with concurrent.futures.ThreadPoolExecutor(5) as pool:
         blobs = list(pool.map(download,urls+used))
-    ids = [hashlib.sha256(b).hexdigest()[:24] for b in blobs[:len(urls)]]
+    hashes = [hashlib.sha256(b).hexdigest() for b in blobs[:len(urls)]]
+    if len(expected)!=len(hashes):
+        raise Unsafe('QC: неполный набор кадров')
+    for n,(actual,reviewed) in enumerate(zip(hashes,expected),1):
+        if actual!=reviewed:
+            raise Unsafe(f'QC: изменён слайд {n}')
+    ids = [h[:24] for h in hashes]
     if row.get('frame_ids') and ids != row['frame_ids']:
         raise Unsafe('карточки изменены после согласования')
     pics = thumbs(blobs)
@@ -182,6 +188,10 @@ def write_state(expected, updated, *, reserve=False):
             raise Unsafe('строка изменилась, отправка запрещена')
         if reserve:
             unique(dict(expected, frame_ids=updated['frame_ids']), rows)
+            if expected.get('approved') is True:
+                import quality_gate as qa
+                if git("show",base+":pub/feed_reviews.json") != qa.REGISTRY.read_bytes().strip():
+                    raise Unsafe("QC: реестр изменился, нужна новая сверка")
         rows[current[0]] = updated
         raw = json.dumps(rows,ensure_ascii=False,indent=1).encode()
         with tempfile.TemporaryDirectory() as work:

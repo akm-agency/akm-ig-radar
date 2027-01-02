@@ -7,6 +7,7 @@ import json, os, re, sys, time, urllib.parse, urllib.request, urllib.error
 from datetime import datetime, timedelta, timezone
 
 import feed_guard as guard
+import quality_gate as qa
 
 API = "https://graph.facebook.com/v21.0"
 MSK = timezone(timedelta(hours=3))
@@ -80,6 +81,9 @@ def prepare_feed(ig, caption, urls, tok, alt_texts=None):
             any(not isinstance(s, str) or not 1 <= len(s.strip()) <= 1000 or
                 re.search(r"(?i)https?://|github[.]io|www[.]", s) for s in alt_texts)):
         raise GErr("invalid slide description")
+    qa.text(caption)
+    for value in alt_texts or []:
+        qa.text(value,alt=True)
     def description(i):
         return {"alt_text": alt_texts[i]} if alt_texts else {}
     if len(urls) == 1:
@@ -100,13 +104,10 @@ def publish(row, tok, rows):
         raise ValueError('нет доступа')
     guard.unique(row, rows)
     ig, cap = row["ig_id"], row["caption"]
-    # Never allow an internal AKM address into an Instagram caption.
-    normalized = re.sub(r"[\s\u200b-\u200d\ufeff]+", "", urllib.parse.unquote(cap)).casefold()
-    if any(fragment in normalized for fragment in (
-        'akm-agency.github.io', 'github.com/akm-agency/akm-ig-radar',
-        'githubusercontent.com/akm-agency/akm-ig-radar'
-    )):
-        row.update(status="blocked", note="В подписи внутренний адрес АКМ")
+    try:
+        hashes = qa.radar(row)
+    except qa.Rejected as e:
+        row.update(status="blocked",note=str(e))
         return "blocked"
     pilot = row.get("experiment") == "ink-v1"
     if pilot:
@@ -123,8 +124,12 @@ def publish(row, tok, rows):
         row["note"] = "жду интервал между публикациями"
         return "wait"
     # No public POST until both the real feed and the latest queue have been checked.
-    ids = guard.visual(call, row, tok, recent)
+    ids = guard.visual(call, row, tok, recent, expected=hashes)
+    if ids != row.get("frame_ids"):
+        raise guard.Unsafe("QC: кадры не совпали с допуском")
     guard.unique(dict(row, frame_ids=ids), rows)
+    if qa.radar(row) != hashes or cap != row['caption']:
+        raise guard.Unsafe("QC: версия изменилась при проверке")
     cont = prepare_feed(ig, cap, row["urls"], tok, row.get("alt_texts"))
     fresh, delay = guard.feed(call, row, tok)
     if delay or {i["id"] for i in fresh} != {i["id"] for i in recent}:
@@ -148,6 +153,9 @@ def publish(row, tok, rows):
         if delay or {i["id"] for i in last} != {i["id"] for i in fresh} or datetime.now(MSK) >= deadline:
             row.update(status="verify", note="окно или лента изменились, отправка отменена")
             return "blocked"
+        if qa.radar(row) != hashes or cap != row["caption"]:
+            row.update(status="verify",note="QC: версия изменилась перед выпуском")
+            return "blocked"
         mid = call("POST", f"{ig}/media_publish", tok, once=True, creation_id=cont)["id"]
         row.update(status="verify",media_id=mid,by="cloud")
         link = call("GET", mid, tok, fields="permalink").get("permalink")
@@ -167,7 +175,7 @@ def main():
     rows = json.load(open(SCHED, encoding="utf-8"))
     now = datetime.now(MSK)
     covered = sorted({r["account"] for r in rows if token_for(r["ig_id"])})
-    json.dump({"heartbeat": now.isoformat(timespec="seconds"), "covered": covered, "tokens": len(TOKS), "feed_guard": "once-v1"},
+    json.dump({"heartbeat": now.isoformat(timespec="seconds"), "covered": covered, "tokens": len(TOKS), "feed_guard": "once-v1", "quality_gate": qa.VERSION},
               open(STATUS, "w"), indent=1)
     changed = []
     for row in rows:
