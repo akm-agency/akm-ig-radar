@@ -24060,7 +24060,7 @@
   "account": "djtransitionsworlds",
   "ig_id": "17841472232283282",
   "slot_msk": "2027-01-02 15:54",
-  "status": "publishing",
+  "status": "published",
   "caption": "Robert Hood, Mix Master Mike and DJ Babu all have their own stance behind the decks. When you cue the next record, which ear gets the headphones?\n\nPhoto credits · https://akm-agency.github.io/akm-ig-radar/i/1e749ab693/",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_1e749ab693/dj5/01.jpg",
@@ -24075,7 +24075,11 @@
   "approved": true,
   "expires_msk": "2027-01-03T23:59:00+03:00",
   "creation_id": "17946603318407743",
-  "intent": "2027-01-02T15:56:04+03:00"
+  "intent": "2027-01-02T15:56:04+03:00",
+  "media_id": "18127541126123270",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/DhsbTsTDeBk/",
+  "published_at": "2027-01-02T15:56:12+03:00"
  },
  {
   "key": "akm-8-270102-mm3-7372609ea7",
