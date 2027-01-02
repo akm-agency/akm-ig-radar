@@ -1,5 +1,5 @@
 {
- "heartbeat": "2027-01-02T20:13:49+03:00",
+ "heartbeat": "2027-01-02T20:16:40+03:00",
  "covered": [
   "anesthesiareactiontopeople",
   "basketballmomentsus",
@@ -17,5 +17,6 @@
   "wrestlingmomentsus"
  ],
  "tokens": 16,
- "feed_guard": "once-v1"
+ "feed_guard": "once-v1",
+ "quality_gate": "feed-clean-1"
 }
