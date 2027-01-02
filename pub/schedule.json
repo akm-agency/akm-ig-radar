@@ -24670,7 +24670,7 @@
   "account": "coverededit",
   "ig_id": "17841406824605519",
   "slot_msk": "2027-01-02 20:06",
-  "status": "scheduled",
+  "status": "publishing",
   "caption": "I ordered a side salad. The guy who ordered oysters for the table just said splitting the bill evenly would be easier for everyone.",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_1ecb68cac6/ce4/01.jpg",
@@ -24688,7 +24688,9 @@
    "A kitten with its mouth open. Three faces you make when the bill lands. Adapted from a photo by Valerius Geng (CC BY-SA 3.0).",
    "A caracal stares sideways. When someone suggests splitting it evenly. Adapted from a photo by Prozhony (CC BY-SA 4.0).",
    "A tabby kitten yawns. When you remember who ordered three rounds of oysters. Adapted from a photo by Nancy Wong (CC BY-SA 4.0)."
-  ]
+  ],
+  "creation_id": "18402762454227487",
+  "intent": "2027-01-02T20:08:14+03:00"
  },
  {
   "key": "akm-8-270102-b2-4c08c56d57",
