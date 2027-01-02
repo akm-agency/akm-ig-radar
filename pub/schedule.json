@@ -25196,7 +25196,7 @@
   "account": "anesthesiareactiontopeople",
   "ig_id": "17841474966080221",
   "slot_msk": "2027-01-02 22:30",
-  "status": "scheduled",
+  "status": "publishing",
   "caption": "Imagine waking up to a handwritten warning from your past self. Mom promised to read it out loud. The fries are already half gone.",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_ad68197cfe/an1/01.jpg",
@@ -25214,7 +25214,9 @@
    "Rows of waiting-room seats. “I left myself a note before I went under”",
    "Pages of an open book. Mom says, “You made me promise to read it in recovery.” Adapted from a photo by Wellcome Images (CC BY 4.0).",
    "A basket of fries and dip. “Dear future me, don't let her eat the fries.” Adapted from a photo by Sanjay Acharya (CC BY-SA 3.0)."
-  ]
+  ],
+  "creation_id": "17923289442498870",
+  "intent": "2027-01-02T22:32:09+03:00"
  },
  {
   "key": "akm-8-270102-ck4-da80daa615",
