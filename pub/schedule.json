@@ -25227,7 +25227,7 @@
   "account": "cookskillchief",
   "ig_id": "17841475434778017",
   "slot_msk": "2027-01-02 22:33",
-  "status": "scheduled",
+  "status": "publishing",
   "caption": "Follow the icing down the side of each cake. One drips, one hugs every corner and one holds a perfect swirl. Which texture would you pick for a lemon cake?",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/a5c29fc3ee63cbcacb04464800277f4dbe5b347b/m/ja8_da80daa615/ck4/01.jpg",
@@ -25245,7 +25245,9 @@
    "White glaze dripping down a lemon cake. The glaze test starts at the edge of a lemon cake. Adapted from a photo by Stacy (CC BY 2.0).",
    "Small square cakes with smooth colored icing. On petits fours, the icing coats the sides in one smooth sheet. Adapted from a photo by Erica (CC BY-SA 2.0).",
    "Swirls of frosting on carrot cupcakes. On carrot cupcakes, thick frosting holds every ridge of a swirl. Adapted from a photo by brandonink2001 (CC BY-SA 2.0)."
-  ]
+  ],
+  "creation_id": "17924007045514493",
+  "intent": "2027-01-02T22:35:04+03:00"
  },
  {
   "key": "akm-8-270102-d5-90d42b25ca",
