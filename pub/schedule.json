@@ -23494,7 +23494,7 @@
   "account": "womandrivings",
   "ig_id": "17841470253119824",
   "slot_msk": "2027-01-02 07:24",
-  "status": "publishing",
+  "status": "published",
   "caption": "“You’ve got plenty of room” sounds different from the sidewalk. Be honest. Are you the one directing traffic or the one turning the radio down to park?",
   "urls": [
    "https://raw.githubusercontent.com/akm-agency/akm-ig-radar/04b2a5fe3ab6becf1cc3ae6068fc09da60bd6f7c/m/jan02_ca261909/c3/01.jpg",
@@ -23507,7 +23507,11 @@
   "approved": true,
   "expires_msk": "2027-01-02T11:59:00+03:00",
   "creation_id": "17961349836341771",
-  "intent": "2027-01-02T07:25:35+03:00"
+  "intent": "2027-01-02T07:25:35+03:00",
+  "media_id": "17966733279299054",
+  "by": "cloud",
+  "permalink": "https://www.instagram.com/p/Dhrg5lPH_8p/",
+  "published_at": "2027-01-02T07:25:43+03:00"
  },
  {
   "key": "akm-270102-w3-f3542c52",
